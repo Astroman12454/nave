@@ -1,0 +1,244 @@
+{
+  "case": "Air Canada Flight 143 (Gimli Glider)",
+  "title": "The 60-Ton Boeing 767 That Turned Into a Glider",
+  "pillar": "air",
+  "hook": {
+    "type": "in_media_res",
+    "line": "At forty-one thousand feet, both engines of a fully loaded Boeing 767 suddenly go quiet."
+  },
+  "protagonist": {
+    "name": "Captain Robert Pearson",
+    "goal": "Land a fuel-starved airliner safely without engine power"
+  },
+  "promise": {
+    "line": "Can an experienced glider pilot maneuver a dead-stick jet onto an abandoned runway?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_a",
+      "title": "Aviation Safety Network - Air Canada Flight 143",
+      "url": "https://aviation-safety.net/database/record.php?id=19830723-0"
+    },
+    {
+      "id": "s_b",
+      "title": "Final Report of the Board of Inquiry into Air Canada Flight 143",
+      "url": "https://skybrary.aero/bookshelf/books/2443.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Air Canada Flight 143 lost power in both engines at 41,000 feet on July 23, 1983.",
+      "source_ids": [
+        "s_a",
+        "s_b"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Captain Robert Pearson was commanding the Boeing 767 flight.",
+      "source_ids": [
+        "s_a",
+        "s_b"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "A miscalculation between metric and imperial fuel measurements left the plane with insufficient fuel.",
+      "source_ids": [
+        "s_b"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The engine blackout shut down main digital cockpit displays, forcing dependence on emergency battery backup instruments.",
+      "source_ids": [
+        "s_b"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Pearson diverted to Gimli, a former RCAF airfield 60 miles away.",
+      "source_ids": [
+        "s_b"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "Pearson used a forward slip maneuver learned in gliders to lose altitude rapidly.",
+      "source_ids": [
+        "s_b"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Gimli's decommissioned runway was hosting a sports car race event with spectators.",
+      "source_ids": [
+        "s_b"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "The nose landing gear failed to lock and collapsed on touchdown, causing the nose to drag on the tarmac.",
+      "source_ids": [
+        "s_a",
+        "s_b"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "All 61 passengers and 8 crew survived without severe injuries.",
+      "source_ids": [
+        "s_a",
+        "s_b"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "At forty-one thousand feet, both engines of a fully loaded Boeing 767 suddenly go quiet.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "3D low-poly aerial view of a Boeing 767 gliding above cloud layer, red flashing engine failure graphic overlay."
+    },
+    {
+      "id": "s2",
+      "narration": "Captain Robert Pearson faces an instant nightmare: zero thrust, descending fast.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "3D low-poly cockpit interior showing Captain Pearson gripping control yoke as main flight screens go dark."
+    },
+    {
+      "id": "s3",
+      "narration": "The cause? A deadly metric calculation error during refueling left the tanks half empty.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "3D investigation evidence screen showing fuel gauge diagrams, converting pounds to kilograms with red mathematical alert icons."
+    },
+    {
+      "id": "s4",
+      "narration": "Without engine power, main flight screens vanish, leaving only emergency battery instruments.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "3D close-up of dark electronic screens and small analog backup mechanical gauges dimly illuminated."
+    },
+    {
+      "id": "s5",
+      "narration": "Pearson's target is Gimli, a former airbase sixty miles away.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "3D tactical map screen displaying flight vector and glide slope toward Gimli airfield."
+    },
+    {
+      "id": "s6",
+      "narration": "As the airliner sinks, Pearson realizes they are dropping too fast to reach the runway.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "3D cockpit windshield view looking down over green terrain dropping rapidly closer."
+    },
+    {
+      "id": "s7",
+      "narration": "Drawing on his background as a glider pilot, Pearson attempts a risky trick.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "3D side view of the Boeing 767 executing a sharp banking inclination in mid-air."
+    },
+    {
+      "id": "s8",
+      "narration": "He forces the massive jet into a sideways slip to bleed off height without speeding up.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "3D dynamic camera angle tracking aircraft sliding sideways through air with drag airflows vector graphics."
+    },
+    {
+      "id": "s9",
+      "narration": "Unbeknownst to the crew, Gimli's runway has been turned into a crowded racetrack.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "normal",
+      "plano": "3D ground shot of runway asphalt filled with racing cars, spectator tents, and guardrails."
+    },
+    {
+      "id": "s10",
+      "narration": "The main landing gear touches down hard, but the unpowered nose gear collapses.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "fast",
+      "plano": "3D low-angle shot of main tires hitting tarmac, followed by nose gear folding backward."
+    },
+    {
+      "id": "s11",
+      "narration": "Sparks fly as the jet's nose scrapes heavily along the guardrails, coming to a halt.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "fast",
+      "plano": "3D tracking shot of fuselage nose grinding along central steel barrier with glowing spark particles."
+    },
+    {
+      "id": "s12",
+      "narration": "Miraculously, Pearson stops the airliner feet away from spectators with zero casualties.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "normal",
+      "plano": "3D wide aerial shot of stationary 767 on track, emergency slides deployed, crowd watching unharmed."
+    },
+    {
+      "id": "s13",
+      "narration": "Was Pearson's glider maneuver pure genius, or extreme luck? What would you have done?",
+      "claim_ids": [
+        "c6",
+        "c9"
+      ],
+      "pace": "slow",
+      "plano": "3D investigation case board display with photo of plane, red header 'Gimli Glider', and comment prompt box."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Jet That Ran Out of Fuel at 41,000 Feet ✈️💥 #shorts #aviation #maydayatlas",
+    "question": "Was Captain Pearson's glider maneuver pure skill or extreme luck? Let us know below!"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_nave": {
+    "fecha": "2026-12-05",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Gimli Glider – Air Canada 143",
+      "year": 1983,
+      "pillar": "air",
+      "angle": "A 767 runs out of fuel at 41,000 ft and glides to a racetrack",
+      "official_source": "Canadian Board of Inquiry (Lockwood) report",
+      "parts": 1,
+      "cross_section": "planeo sin motores, pista con coches",
+      "status": "pending",
+      "date": "1983-07-23"
+    },
+    "revisor": {
+      "pasa": true,
+      "fallos": []
+    },
+    "estado": "propuesto"
+  }
+}

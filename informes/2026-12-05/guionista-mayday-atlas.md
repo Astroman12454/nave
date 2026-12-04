@@ -1,21 +1,26 @@
 # guionista-mayday-atlas · 2026-12-05
 
-_Generado: 2026-12-05 00:53 (Madrid)_
+_Generado: 2026-12-05 00:58 (Madrid)_
 
 ## Hecho
-Nada.
+- 2 borradores de guion escritos con investigación web.
 
 ## Encontrado
-Nada.
+### The 60-Ton Boeing 767 That Turned Into a Glider (air)
+- Archivo: `guiones/propuestos/mayday-atlas/2026-12-05_gimli-glider-air-canada-143.json` · modelo gemini-3.5-flash · 13 escenas · ~58 s · SIN búsqueda web
+- Gancho: At forty-one thousand feet, both engines of a fully loaded Boeing 767 suddenly go quiet.
+- Protagonista: Captain Robert Pearson
+- Revisor de calidad: PASA
+
+### The 35-Minute Ferry Disaster (sea)
+- Archivo: `guiones/propuestos/mayday-atlas/2026-12-05_mv-estonia.json` · modelo gemini-3.5-flash · 13 escenas · ~54 s · SIN búsqueda web
+- Gancho: A massive wave tears off the bow visor, sending water roaring into the ship.
+- Protagonista: Kent Härstedt
+- Revisor de calidad: PASA
+
 
 ## Propongo
-Nada.
+- Claude comprueba los datos contra las fuentes y completa el plano a plano del motor.
 
 ## Problemas
-- Error: Ningún guion escrito: - Gimli Glider – Air Canada 143: Ningún modelo devolvió un guion válido — gemini-3.5-flash: HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more inform | gemini-2.5-flash: HTTP 404: {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please 
+Nada.

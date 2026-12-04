@@ -1,0 +1,202 @@
+{
+  "case": "MV Estonia (1994)",
+  "title": "The 35-Minute Ferry Disaster",
+  "pillar": "sea",
+  "hook": {
+    "type": "in_media_res",
+    "line": "A massive wave tears off the bow visor, sending water roaring into the ship."
+  },
+  "protagonist": {
+    "name": "Kent Härstedt",
+    "goal": "Reach the open top deck before the ferry flips upside down and sinks."
+  },
+  "promise": {
+    "line": "Will Kent escape the black corridors of the capsizing ferry before it sinks?",
+    "payoff": "s13"
+  },
+  "sources": [
+    {
+      "id": "s_jaic",
+      "title": "JAIC Final Report on the Sinking of the MV Estonia",
+      "url": "https://www.estonia-ferry.com/jaic-report"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On September 28, 1994, heavy wave impacts broke the bow visor locks of the MV Estonia, flooding the car deck.",
+      "source_ids": [
+        "s_jaic"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Water flooding the car deck rapidly listed the ship to starboard and caused total electrical failure.",
+      "source_ids": [
+        "s_jaic"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Passenger Kent Härstedt navigated severely tilted hallways to reach the outer deck and enter the ocean.",
+      "source_ids": [
+        "s_jaic"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The MV Estonia sank within 40 minutes, causing 852 fatalities with only 137 survivors rescued.",
+      "source_ids": [
+        "s_jaic"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A massive wave tears off the bow visor, sending water roaring into the ship.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "3D low-poly recreation of MV Estonia in dark stormy seas; red highlight highlights the bow visor snapping off."
+    },
+    {
+      "id": "s2",
+      "narration": "On September 28, 1994, passenger Kent Härstedt wakes up to a violent crash.",
+      "claim_ids": [
+        "c1",
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "3D evidence screen with Tallinn-Stockholm route map; camera cuts to tilting low-poly passenger cabin."
+    },
+    {
+      "id": "s3",
+      "narration": "Kent's goal: reach the top deck before the ferry flips over completely.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "3D investigation scene showing Kent standing on the wall of a corridor tilting at 40 degrees."
+    },
+    {
+      "id": "s4",
+      "narration": "Tons of water rush onto the car deck, tilting the hull instantly.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Cutaway 3D diagram showing water filling the vehicle deck and destabilizing ship ballast."
+    },
+    {
+      "id": "s5",
+      "narration": "The tilt reaches forty degrees, throwing furniture and passengers down dark corridors.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "3D lounge scene showing furniture sliding down a steep floor with red directional arrows."
+    },
+    {
+      "id": "s6",
+      "narration": "The power cuts out completely, leaving hundreds trapped inside the sinking ship.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "3D interior shot transitioning abruptly from flickering red emergency lighting to complete pitch black."
+    },
+    {
+      "id": "s7",
+      "narration": "Kent climbs handrails like ladder rungs, pulling himself up toward the exit.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Close-up 3D render of character hands gripping wall handrails vertically against a 60-degree tilt line."
+    },
+    {
+      "id": "s8",
+      "narration": "Outside, freezing fifty-knot winds batter the ferry as it lies on its side.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Wide 3D external view showing the ship completely on its starboard side in massive foaming waves."
+    },
+    {
+      "id": "s9",
+      "narration": "Kent scrambles onto the outer hull just as the stern begins to sink.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "3D character model stepping onto the exposed slippery side of the hull under gray storm skies."
+    },
+    {
+      "id": "s10",
+      "narration": "With lifeboats unable to launch, he jumps into the icy Baltic Sea.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "3D wide shot of low-poly character leaping into dark churning ocean waters."
+    },
+    {
+      "id": "s11",
+      "narration": "In just thirty-five minutes, the Estonia plunges into the depths.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "slow",
+      "plano": "3D radar evidence overlay showing the ship's red tracking point vanishing beneath water surface."
+    },
+    {
+      "id": "s12",
+      "narration": "Clinging to an overturned raft in freezing water, Kent fights hypothermia for hours.",
+      "claim_ids": [
+        "c3",
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "3D scene showing small overturned life raft tossed in open ocean waves with rain particles."
+    },
+    {
+      "id": "s13",
+      "narration": "At dawn, a rescue helicopter spots Kent—he is one of only 137 survivors.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "3D investigation screen showing searchlight cone hitting raft, displaying survivor counter: 137 / 989."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "How a Storm Sank the MS Estonia in 35 Minutes 🚢🌊 #shorts #disaster",
+    "question": "Should bow-door ferries be banned entirely in open seas, or was this mechanical failure unavoidable?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_nave": {
+    "fecha": "2026-12-05",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "MV Estonia",
+      "year": 1994,
+      "pillar": "sea",
+      "angle": "The bow visor tears off in a storm; the ferry sinks in 35 minutes",
+      "official_source": "JAIC final report (1997)",
+      "parts": 2,
+      "cross_section": "proa abierta, garaje inundado",
+      "status": "pending",
+      "date": "1994-09-28"
+    },
+    "revisor": {
+      "pasa": true,
+      "fallos": []
+    },
+    "estado": "propuesto"
+  }
+}
