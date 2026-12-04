@@ -12,5 +12,12 @@
     "ultima": "2026-12-05 00:47",
     "ok": true,
     "nota": "6 vídeos analizados"
+  },
+  "guionista-mayday-atlas": {
+    "fallos_seguidos": 1,
+    "apagado": false,
+    "ultima": "2026-12-05 00:53",
+    "ok": false,
+    "nota": "Ningún guion escrito: - Gimli Glider – Air Canada 143: Ningún modelo devolvió un guion válido — gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current qu"
   }
 }
