@@ -13,7 +13,9 @@ Público objetivo: **Estados Unidos**.
 
 - Publicaciones: **19:00 y 00:00** (hora de Madrid).
 - Producción: una hora antes de cada publicación (18:00 y 23:00).
-- 2 episodios al día renderizados automáticamente (autorizado). Cada uno sale solo tras el «publica».
+- **PAUSA vigente (Luis, 30-11-2026): la producción automática está desactivada.** Nada se renderiza ni se publica
+  hasta que Luis lo pida. Los bots solo investigan y proponen guiones.
+- Cada vídeo sale solo tras el «publica».
 
 ## Estilo vigente
 

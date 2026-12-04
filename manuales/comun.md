@@ -5,7 +5,7 @@ Lo leen todos los bots antes de cada tarea. Solo lo edita Claude.
 ## Normas que no se saltan nunca
 
 1. Nada se publica sin el «publica» de Luis.
-2. Ningún render fuera de lo autorizado. Autorizado hoy: 2 episodios diarios de Mayday Atlas. Cualquier otro render necesita permiso de Luis.
+2. Ningún render sin que Luis lo pida. La producción automática de Mayday Atlas está en pausa desde el 30-11-2026.
 3. Cada error que Luis señala se convierte en un control en `controles/reglas.yaml`, no en una nota.
 4. Solo vías oficiales: APIs con plan gratuito, API de YouTube y Codex. Ningún bot hace clics en webs.
 5. Todo lo que hace un bot queda en `informes/AAAA-MM-DD/<bot>.md`.

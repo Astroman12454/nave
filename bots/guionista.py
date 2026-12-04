@@ -1,0 +1,205 @@
+"""Guionista Mayday Atlas: escribe cada día borradores de guion para el canal.
+
+- Elige casos pendientes del banco del motor (disaster-autopilot/episodes/_backlog.json),
+  sin repetir lo ya producido y rotando pilares (survival, air, sea, land, coldwar).
+- Gemini investiga el caso con búsqueda de Google y escribe el guion con fuentes y afirmaciones.
+- El resultado es la CAPA NARRATIVA del episodio (gancho, protagonista, promesa, fuentes,
+  afirmaciones, escenas con narración y plano). Claude revisa los datos y completa el plano a plano
+  del motor antes de cualquier producción. Este bot nunca renderiza ni publica.
+"""
+import json
+import re
+import urllib.request
+
+from comun import RAIZ, clave, config, ejecutar, escribir_informe, hoy, http_json
+
+API = "https://generativelanguage.googleapis.com/v1beta/models"
+MOTOR = "https://raw.githubusercontent.com/disaster-shorts-lab/disaster-autopilot/main/episodes"
+
+PROMPT = """Eres el guionista del canal de YouTube Shorts «Mayday Atlas» (en inglés, público de EE. UU.).
+
+MANUAL DEL CANAL:
+---
+{manual}
+---
+CONTROLES QUE EL GUION DEBE PASAR:
+---
+{controles}
+---
+LO QUE FUNCIONA AHORA EN SHORTS VIRALES (informe del Analista, puede estar vacío):
+---
+{analisis}
+---
+CASO A ESCRIBIR: {caso} ({anio}). Pilar: {pilar}. Ángulo propuesto: {angulo}. Fuente oficial orientativa: {fuente}.
+
+Investiga el caso con la búsqueda. Usa SOLO datos que aparezcan en fuentes que hayas encontrado; si no puedes
+comprobar un dato, no lo uses. Nada de audio de torre o cabina inventado.
+
+Escribe UN guion de 40 a 60 segundos (unas 3 palabras por segundo, 120-180 palabras de narración en total):
+- Escena 1: algo está pasando y hay riesgo, ya en la primera frase.
+- Un protagonista con nombre real y una meta.
+- La respuesta o el desenlace se guarda para las últimas escenas.
+- 10 a 15 escenas; cada una con una frase corta de narración y un plano visual concreto (qué se ve, dónde, quién).
+- Termina con una pregunta de opinión o dilema para los comentarios.
+
+Devuelve SOLO un bloque ```json con esta forma exacta:
+{{
+  "case": "...", "title": "...", "pillar": "{pilar}",
+  "hook": {{"type": "ending_first | in_media_res | question", "line": "..."}},
+  "protagonist": {{"name": "...", "goal": "..."}},
+  "promise": {{"line": "...", "payoff": "s<n>"}},
+  "sources": [{{"id": "s_a", "title": "...", "url": "https://..."}}],
+  "claims": [{{"id": "c1", "text": "...", "source_ids": ["s_a"]}}],
+  "scenes": [{{"id": "s1", "narration": "...", "claim_ids": ["c1"], "pace": "fast | normal | slow", "plano": "..."}}],
+  "metadata": {{"youtube_title": "...", "question": "..."}}
+}}
+"""
+
+
+def leer_motor(nombre: str) -> dict:
+    with urllib.request.urlopen(f"{MOTOR}/{nombre}", timeout=60) as r:
+        return json.loads(r.read().decode())
+
+
+def elegir_casos(n: int) -> list[dict]:
+    backlog = leer_motor("_backlog.json")["cases"]
+    producidos = leer_motor("_produced.json")
+    hechos = {e.get("case", "").lower() for e in producidos.get("episodes", [])}
+    rotacion = producidos.get("pillar_rotation", ["survival", "air", "sea", "land", "coldwar"])
+    ultimo = (producidos.get("episodes") or [{}])[-1].get("pillar")
+    inicio = (rotacion.index(ultimo) + 1) % len(rotacion) if ultimo in rotacion else 0
+    orden = rotacion[inicio:] + rotacion[:inicio]
+
+    ya_propuestos = {p.stem for p in (RAIZ / "guiones").rglob("*.json")}
+    libres = [c for c in backlog
+              if c.get("status") == "pending"
+              and c["case"].lower() not in hechos
+              and _slug(c["case"]) not in {s.split("_", 1)[-1] for s in ya_propuestos}]
+    elegidos = []
+    for pilar in orden * 2:
+        if len(elegidos) == n:
+            break
+        caso = next((c for c in libres if c["pillar"] == pilar and c not in elegidos), None)
+        if caso:
+            elegidos.append(caso)
+    return elegidos
+
+
+def _slug(texto: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", texto.lower()).strip("-")[:50]
+
+
+def _ultimo_analisis() -> str:
+    informes = sorted((RAIZ / "informes").glob("*/analista.md"))
+    return informes[-1].read_text(encoding="utf-8")[:8000] if informes else ""
+
+
+def escribir(caso: dict, modelos: list[str], key: str, cfg: dict) -> tuple[dict, str]:
+    texto = PROMPT.format(
+        manual=(RAIZ / cfg["canales"]["mayday-atlas"]["manual"]).read_text(encoding="utf-8"),
+        controles=(RAIZ / "controles" / "reglas.yaml").read_text(encoding="utf-8"),
+        analisis=_ultimo_analisis(),
+        caso=caso["case"], anio=caso.get("year", "?"), pilar=caso["pillar"],
+        angulo=caso.get("angle", ""), fuente=caso.get("official_source", ""),
+    )
+    cuerpo = {"contents": [{"parts": [{"text": texto}]}], "tools": [{"google_search": {}}]}
+    errores = []
+    for modelo in modelos:
+        try:
+            r = http_json(f"{API}/{modelo}:generateContent?key={key}", cuerpo, timeout=300)
+            salida = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
+            m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
+            guion = json.loads(m.group(1))
+            web = r["candidates"][0].get("groundingMetadata", {}).get("groundingChunks", [])
+            guion["_busquedas"] = [c["web"].get("title", "") for c in web if "web" in c][:15]
+            return guion, modelo
+        except Exception as exc:  # siguiente modelo
+            errores.append(f"{modelo}: {str(exc)[:150]}")
+    raise RuntimeError("Ningún modelo devolvió un guion válido — " + " | ".join(errores))
+
+
+def revisar(g: dict) -> list[str]:
+    """Revisor de calidad (texto). Devuelve la lista de fallos; vacía = pasa."""
+    fallos = []
+    escenas = g.get("scenes", [])
+    palabras = sum(len(s.get("narration", "").split()) for s in escenas)
+    segundos = palabras / 3
+    if not 35 <= segundos <= 65:
+        fallos.append(f"duración estimada {segundos:.0f} s ({palabras} palabras); objetivo 40-60 s")
+    if escenas and len(escenas[0].get("narration", "").split()) > 15:
+        fallos.append("escena 1 demasiado larga para enganchar en 5 s")
+    nombre = (g.get("protagonist") or {}).get("name", "").strip()
+    if not nombre:
+        fallos.append("sin protagonista con nombre")
+    elif not any(nombre.split()[0].lower() in s.get("narration", "").lower() for s in escenas):
+        fallos.append(f"el protagonista ({nombre}) no aparece en la narración")
+    payoff = (g.get("promise") or {}).get("payoff", "")
+    ids = [s.get("id") for s in escenas]
+    if payoff not in ids:
+        fallos.append("la promesa no apunta a ninguna escena")
+    elif ids.index(payoff) < len(ids) * 0.66:
+        fallos.append("la respuesta llega demasiado pronto (antes del último tercio)")
+    fuentes = {s.get("id") for s in g.get("sources", [])}
+    if not fuentes:
+        fallos.append("sin fuentes")
+    for c in g.get("claims", []):
+        if not set(c.get("source_ids", [])) & fuentes:
+            fallos.append(f"afirmación {c.get('id')} sin fuente válida")
+    afirmaciones = {c.get("id") for c in g.get("claims", [])}
+    for s in escenas:
+        if not s.get("plano"):
+            fallos.append(f"{s.get('id')} sin plano visual")
+        if s.get("claim_ids") and not set(s["claim_ids"]) <= afirmaciones:
+            fallos.append(f"{s.get('id')} cita afirmaciones que no existen")
+    if not (g.get("metadata") or {}).get("question"):
+        fallos.append("sin pregunta final para los comentarios")
+    return fallos
+
+
+def run() -> str:
+    cfg = config()
+    gcfg = cfg["guionista"]
+    key = clave("GEMINI_API_KEY")
+    casos = elegir_casos(gcfg["guiones_por_dia"])
+    if not casos:
+        raise RuntimeError("No quedan casos pendientes en el banco del motor")
+
+    destino = RAIZ / "guiones" / "propuestos" / "mayday-atlas"
+    destino.mkdir(parents=True, exist_ok=True)
+    encontrado, problemas, ok = [], [], 0
+    for caso in casos:
+        try:
+            guion, modelo = escribir(caso, gcfg["modelos"], key, cfg)
+        except RuntimeError as exc:
+            problemas.append(f"- {caso['case']}: {exc}")
+            continue
+        fallos = revisar(guion)
+        guion["_nave"] = {"fecha": hoy(), "modelo": modelo, "caso_banco": caso,
+                          "revisor": {"pasa": not fallos, "fallos": fallos}, "estado": "propuesto"}
+        archivo = destino / f"{hoy()}_{_slug(caso['case'])}.json"
+        archivo.write_text(json.dumps(guion, indent=2, ensure_ascii=False), encoding="utf-8")
+        ok += 1
+        palabras = sum(len(s.get("narration", "").split()) for s in guion.get("scenes", []))
+        encontrado += [
+            f"### {guion.get('title', caso['case'])} ({caso['pillar']})",
+            f"- Archivo: `{archivo.relative_to(RAIZ)}` · modelo {modelo} · {len(guion.get('scenes', []))} escenas · "
+            f"~{palabras / 3:.0f} s",
+            f"- Gancho: {guion.get('scenes', [{}])[0].get('narration', '')}",
+            f"- Protagonista: {(guion.get('protagonist') or {}).get('name', '—')}",
+            f"- Revisor de calidad: {'PASA' if not fallos else 'NO PASA — ' + '; '.join(fallos)}",
+            "",
+        ]
+
+    if ok == 0:
+        raise RuntimeError("Ningún guion escrito: " + "; ".join(problemas)[:400])
+    escribir_informe("guionista-mayday-atlas", {
+        "Hecho": [f"- {ok} borradores de guion escritos con investigación web."],
+        "Encontrado": encontrado,
+        "Propongo": ["- Claude comprueba los datos contra las fuentes y completa el plano a plano del motor."],
+        "Problemas": problemas,
+    })
+    return f"{ok} guiones propuestos"
+
+
+if __name__ == "__main__":
+    ejecutar("guionista-mayday-atlas", run)
