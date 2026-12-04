@@ -39,10 +39,22 @@ def detalles(ids: list[str], key: str) -> list[dict]:
     return salida
 
 
-def puntuar(v: dict, ahora: dt.datetime) -> dict | None:
+def _idioma_ok(sn: dict, idioma: str) -> bool:
+    """Descarta vídeos en otro idioma (p. ej. hindi o tamil) aunque la búsqueda sea en inglés."""
+    declarado = (sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "").lower()
+    if declarado and not declarado.startswith(idioma):
+        return False
+    letras = [ch for ch in sn.get("title", "") if ch.isalpha()]
+    no_latinas = [ch for ch in letras if ord(ch) > 0x24F]
+    return not letras or len(no_latinas) / len(letras) < 0.2
+
+
+def puntuar(v: dict, ahora: dt.datetime, idioma: str, dur_min: int) -> dict | None:
     est, sn = v.get("statistics", {}), v.get("snippet", {})
     dur = _duracion_s(v.get("contentDetails", {}).get("duration"))
-    if dur == 0 or dur > 180:  # solo Shorts
+    if dur < dur_min or dur > 180:  # solo Shorts con historia, no memes de 6 s
+        return None
+    if not _idioma_ok(sn, idioma):
         return None
     vistas = int(est.get("viewCount", 0))
     likes = int(est.get("likeCount", 0))
@@ -76,7 +88,7 @@ def run() -> str:
         for q in c["busquedas"]:
             ids += buscar(q, c["region"], c["idioma"], desde, ex["resultados_por_busqueda"], key)
         ids = list(dict.fromkeys(ids))
-        videos = [p for v in detalles(ids, key) if (p := puntuar(v, ahora)) and p["vistas"] >= ex["minimo_vistas"]]
+        videos = [p for v in detalles(ids, key) if (p := puntuar(v, ahora, c["idioma"], ex["duracion_minima_s"])) and p["vistas"] >= ex["minimo_vistas"]]
         videos.sort(key=lambda p: p["vistas_por_hora"], reverse=True)
         top = videos[: ex["top_por_canal"]]
         resultado[canal] = top
@@ -99,7 +111,7 @@ def run() -> str:
 
     escribir_informe("explorador", {
         "Hecho": [f"- Búsquedas en {len(cfg['canales'])} canales, Shorts de las últimas {ex['horas_atras']} h "
-                  f"con al menos {ex['minimo_vistas']:,} vistas, ordenados por vistas por hora."],
+                  f"con al menos {ex['minimo_vistas']:,} vistas y {ex['duracion_minima_s']} s, en {', '.join(sorted({c['idioma'] for c in cfg['canales'].values()}))}, ordenados por vistas por hora."],
         "Encontrado": encontrado,
         "Propongo": ["- El Analista estudia los primeros de cada lista."],
     })

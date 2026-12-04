@@ -29,11 +29,16 @@
     "horas_atras": 72,
     "resultados_por_busqueda": 25,
     "minimo_vistas": 50000,
-    "top_por_canal": 10
+    "top_por_canal": 10,
+    "duracion_minima_s": 15
   },
   "analista": {
     "videos_por_canal": 3,
-    "modelos": ["gemini-3.5-flash", "gemini-2.5-flash", "gemini-2.0-flash"]
+    "modelos": [
+      "gemini-3.5-flash",
+      "gemini-2.5-flash",
+      "gemini-2.0-flash"
+    ]
   },
   "fallos_para_apagar": 3
 }
