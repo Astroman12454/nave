@@ -19,9 +19,10 @@ jobs:
   guionista:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    if: ${{ hashFiles('PARAR') == '' }}
     steps:
       - uses: actions/checkout@v4
+      - name: Comprobar interruptor PARAR
+        run: if [ -f PARAR ]; then echo "Nave detenida."; exit 1; fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -30,7 +31,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python bots/guionista.py
       - name: Guardar guiones e informe
-        if: always()
+        if: always() && hashFiles('PARAR') == ''
         run: |
           git config user.name "nave-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
