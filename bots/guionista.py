@@ -9,6 +9,7 @@
 """
 import json
 import re
+import time
 import urllib.request
 
 from comun import RAIZ, clave, config, ejecutar, escribir_informe, hoy, http_json
@@ -53,6 +54,12 @@ Devuelve SOLO un bloque ```json con esta forma exacta:
   "scenes": [{{"id": "s1", "narration": "...", "claim_ids": ["c1"], "pace": "fast | normal | slow", "plano": "..."}}],
   "metadata": {{"youtube_title": "...", "question": "..."}}
 }}
+"""
+
+
+SIN_BUSQUEDA = """
+(Hoy no tienes búsqueda web. Usa solo datos que conozcas con seguridad y cita como fuentes los informes
+oficiales o artículos de referencia reales del caso. Claude comprobará cada dato antes de aprobarlo.)
 """
 
 
@@ -102,9 +109,11 @@ def escribir(caso: dict, modelos: list[str], key: str, cfg: dict) -> tuple[dict,
         caso=caso["case"], anio=caso.get("year", "?"), pilar=caso["pillar"],
         angulo=caso.get("angle", ""), fuente=caso.get("official_source", ""),
     )
-    cuerpo = {"contents": [{"parts": [{"text": texto}]}], "tools": [{"google_search": {}}]}
+    con_busqueda = {"contents": [{"parts": [{"text": texto}]}], "tools": [{"google_search": {}}]}
+    sin_busqueda = {"contents": [{"parts": [{"text": texto + SIN_BUSQUEDA}]}]}
     errores = []
-    for modelo in modelos:
+    # Primero con búsqueda de Google; si el plan gratuito la agota (429), sin búsqueda: Claude verifica los datos.
+    for modelo, cuerpo in [(m, c) for c in (con_busqueda, sin_busqueda) for m in modelos]:
         try:
             r = http_json(f"{API}/{modelo}:generateContent?key={key}", cuerpo, timeout=300)
             salida = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
@@ -112,6 +121,7 @@ def escribir(caso: dict, modelos: list[str], key: str, cfg: dict) -> tuple[dict,
             guion = json.loads(m.group(1))
             web = r["candidates"][0].get("groundingMetadata", {}).get("groundingChunks", [])
             guion["_busquedas"] = [c["web"].get("title", "") for c in web if "web" in c][:15]
+            guion["_con_busqueda"] = "tools" in cuerpo
             return guion, modelo
         except Exception as exc:  # siguiente modelo
             errores.append(f"{modelo}: {str(exc)[:150]}")
@@ -167,7 +177,9 @@ def run() -> str:
     destino = RAIZ / "guiones" / "propuestos" / "mayday-atlas"
     destino.mkdir(parents=True, exist_ok=True)
     encontrado, problemas, ok = [], [], 0
-    for caso in casos:
+    for n, caso in enumerate(casos):
+        if n:
+            time.sleep(40)  # margen para el límite por minuto del plan gratuito
         try:
             guion, modelo = escribir(caso, gcfg["modelos"], key, cfg)
         except RuntimeError as exc:
@@ -183,7 +195,7 @@ def run() -> str:
         encontrado += [
             f"### {guion.get('title', caso['case'])} ({caso['pillar']})",
             f"- Archivo: `{archivo.relative_to(RAIZ)}` · modelo {modelo} · {len(guion.get('scenes', []))} escenas · "
-            f"~{palabras / 3:.0f} s",
+            f"~{palabras / 3:.0f} s · {'con' if guion.get('_con_busqueda') else 'SIN'} búsqueda web",
             f"- Gancho: {guion.get('scenes', [{}])[0].get('narration', '')}",
             f"- Protagonista: {(guion.get('protagonist') or {}).get('name', '—')}",
             f"- Revisor de calidad: {'PASA' if not fallos else 'NO PASA — ' + '; '.join(fallos)}",

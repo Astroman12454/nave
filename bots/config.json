@@ -36,8 +36,8 @@
     "videos_por_canal": 3,
     "modelos": [
       "gemini-3.5-flash",
-      "gemini-2.5-flash",
-      "gemini-2.0-flash"
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash-lite"
     ]
   },
   "fallos_para_apagar": 3,
@@ -45,7 +45,8 @@
     "guiones_por_dia": 2,
     "modelos": [
       "gemini-3.5-flash",
-      "gemini-2.5-flash"
+      "gemini-3-flash-preview",
+      "gemini-3.5-flash-lite"
     ]
   }
 }
