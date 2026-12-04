@@ -1,0 +1,41 @@
+# Controles automáticos de la nave.
+# Cada error que Luis señala se convierte en una regla aquí. Solo los edita Claude.
+# El Revisor de calidad los aplica a cada guion y a cada vídeo; si uno falla, el vídeo no pasa.
+
+comunes:
+  - id: cambio-composicion
+    descripcion: Cambio de composición (otra imagen u otro escenario) cada 2,2 s como máximo
+    max_segundos_por_plano: 2.2
+    aplica_a: [video, guion]
+  - id: pantalla-nunca-quieta
+    descripcion: Siempre hay movimiento en pantalla; ningún tramo estático
+    max_segundos_estatico: 0.5
+    aplica_a: [video]
+  - id: plano-es-imagen-nueva
+    descripcion: Un cambio de plano cambia de escenario u objeto, no solo mueve la cámara
+    aplica_a: [guion]
+
+mayday-atlas:
+  - id: gancho-5s
+    descripcion: Algo pasando, con riesgo, en los primeros 5 segundos
+    max_segundos_hasta_riesgo: 5
+    aplica_a: [guion, video]
+  - id: protagonista-con-nombre
+    descripcion: Hay un protagonista con nombre y una meta
+    aplica_a: [guion]
+  - id: respuesta-al-final
+    descripcion: La respuesta o desenlace se guarda hasta el final
+    aplica_a: [guion]
+  - id: ritmo-narracion
+    descripcion: Narración a unas 3 palabras por segundo
+    palabras_por_segundo: {min: 2.6, max: 3.4}
+    aplica_a: [video]
+  - id: estilo-vigente
+    descripcion: Estilo 3D de investigación hasta nueva orden
+    estilo: investigacion-3d
+    aplica_a: [guion]
+
+orynax:
+  - id: miedo-por-plano
+    descripcion: Cada plano debe aportar tensión o inquietud
+    aplica_a: [guion]
