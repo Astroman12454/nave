@@ -1,0 +1,39 @@
+{
+  "canales": {
+    "mayday-atlas": {
+      "manual": "manuales/mayday-atlas.md",
+      "region": "US",
+      "idioma": "en",
+      "busquedas": [
+        "plane crash survival story",
+        "shipwreck survivor true story",
+        "real disaster story",
+        "extreme survival true story",
+        "cold war incident",
+        "how they survived"
+      ]
+    },
+    "orynax": {
+      "manual": "manuales/orynax.md",
+      "region": "US",
+      "idioma": "en",
+      "busquedas": [
+        "creepypasta horror",
+        "scary pov horror story",
+        "horror animation short",
+        "dont open the door horror"
+      ]
+    }
+  },
+  "explorador": {
+    "horas_atras": 72,
+    "resultados_por_busqueda": 25,
+    "minimo_vistas": 50000,
+    "top_por_canal": 10
+  },
+  "analista": {
+    "videos_por_canal": 3,
+    "modelos": ["gemini-3.5-flash", "gemini-2.5-flash", "gemini-2.0-flash"]
+  },
+  "fallos_para_apagar": 3
+}

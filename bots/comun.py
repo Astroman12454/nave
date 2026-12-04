@@ -1,0 +1,107 @@
+"""Utilidades compartidas por todos los bots de la nave (solo librería estándar)."""
+import datetime as dt
+import json
+import os
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+RAIZ = Path(__file__).resolve().parent.parent
+MADRID = ZoneInfo("Europe/Madrid")
+ESTADO = RAIZ / "bots" / "estado.json"
+
+
+def hoy() -> str:
+    return dt.datetime.now(MADRID).strftime("%Y-%m-%d")
+
+
+def ahora() -> str:
+    return dt.datetime.now(MADRID).strftime("%Y-%m-%d %H:%M")
+
+
+def config() -> dict:
+    return json.loads((RAIZ / "bots" / "config.json").read_text(encoding="utf-8"))
+
+
+def nave_parada() -> bool:
+    return (RAIZ / "PARAR").exists()
+
+
+def clave(nombre: str) -> str:
+    valor = os.environ.get(nombre, "").strip()
+    if not valor:
+        raise RuntimeError(f"Falta el secreto {nombre}")
+    return valor
+
+
+def http_json(url: str, cuerpo: dict | None = None, timeout: int = 120) -> dict:
+    datos = json.dumps(cuerpo).encode() if cuerpo is not None else None
+    req = urllib.request.Request(url, data=datos, headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        detalle = e.read().decode(errors="replace")[:500]
+        # Nunca mostrar la URL completa: puede llevar la clave.
+        raise RuntimeError(f"HTTP {e.code}: {detalle}") from None
+
+
+def escribir_informe(bot: str, secciones: dict[str, list[str]]) -> Path:
+    carpeta = RAIZ / "informes" / hoy()
+    carpeta.mkdir(parents=True, exist_ok=True)
+    ruta = carpeta / f"{bot}.md"
+    lineas = [f"# {bot} · {hoy()}", "", f"_Generado: {ahora()} (Madrid)_", ""]
+    for titulo in ("Hecho", "Encontrado", "Propongo", "Problemas"):
+        lineas.append(f"## {titulo}")
+        contenido = secciones.get(titulo) or ["Nada."]
+        lineas += contenido
+        lineas.append("")
+    ruta.write_text("\n".join(lineas), encoding="utf-8")
+    return ruta
+
+
+def _estado() -> dict:
+    return json.loads(ESTADO.read_text(encoding="utf-8")) if ESTADO.exists() else {}
+
+
+def registrar(bot: str, ok: bool, nota: str = "") -> bool:
+    """Guarda el resultado. Devuelve True si el bot debe quedar apagado."""
+    estado = _estado()
+    e = estado.get(bot, {"fallos_seguidos": 0, "apagado": False})
+    e["ultima"] = ahora()
+    e["ok"] = ok
+    e["nota"] = nota[:200]
+    e["fallos_seguidos"] = 0 if ok else e.get("fallos_seguidos", 0) + 1
+    if e["fallos_seguidos"] >= config()["fallos_para_apagar"]:
+        e["apagado"] = True
+    estado[bot] = e
+    ESTADO.write_text(json.dumps(estado, indent=2, ensure_ascii=False), encoding="utf-8")
+    return e["apagado"]
+
+
+def bot_apagado(bot: str) -> bool:
+    return _estado().get(bot, {}).get("apagado", False)
+
+
+def ejecutar(bot: str, funcion) -> None:
+    """Envoltorio común: PARAR, apagado por fallos, informe de error."""
+    if nave_parada():
+        print("Archivo PARAR presente: la nave está detenida.")
+        return
+    if bot_apagado(bot):
+        print(f"{bot} está apagado por fallos seguidos. Claude debe revisarlo.")
+        return
+    try:
+        nota = funcion() or "ok"
+        registrar(bot, True, nota)
+        print(f"{bot}: {nota}")
+    except Exception as exc:  # noqa: BLE001 — todo fallo se registra
+        apagado = registrar(bot, False, str(exc))
+        escribir_informe(bot, {
+            "Problemas": [f"- Error: {exc}"] + (["- **Bot apagado tras 3 fallos seguidos.**"] if apagado else []),
+        })
+        print(f"{bot} falló: {exc}", file=sys.stderr)
+        sys.exit(1)

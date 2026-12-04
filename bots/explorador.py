@@ -1,0 +1,110 @@
+"""Explorador: busca los Shorts más virales de los últimos días en el nicho de cada canal.
+
+Usa solo la API oficial de YouTube (YOUTUBE_API_KEY). Cuota: ~100 unidades por búsqueda,
+así que con la configuración actual gasta ~1.000 de las 10.000 diarias gratuitas.
+"""
+import datetime as dt
+import json
+import re
+import urllib.parse
+
+from comun import RAIZ, clave, config, ejecutar, escribir_informe, hoy, http_json
+
+API = "https://www.googleapis.com/youtube/v3"
+
+
+def _duracion_s(iso: str) -> int:
+    m = re.fullmatch(r"P(?:\d+D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso or "")
+    if not m:
+        return 0
+    h, mi, s = (int(x or 0) for x in m.groups())
+    return h * 3600 + mi * 60 + s
+
+
+def buscar(q: str, region: str, idioma: str, desde: str, n: int, key: str) -> list[str]:
+    params = {
+        "part": "id", "type": "video", "q": q, "videoDuration": "short",
+        "order": "viewCount", "publishedAfter": desde, "regionCode": region,
+        "relevanceLanguage": idioma, "maxResults": n, "key": key,
+    }
+    datos = http_json(f"{API}/search?{urllib.parse.urlencode(params)}")
+    return [i["id"]["videoId"] for i in datos.get("items", []) if i.get("id", {}).get("videoId")]
+
+
+def detalles(ids: list[str], key: str) -> list[dict]:
+    salida = []
+    for i in range(0, len(ids), 50):
+        params = {"part": "snippet,statistics,contentDetails", "id": ",".join(ids[i:i + 50]), "key": key}
+        salida += http_json(f"{API}/videos?{urllib.parse.urlencode(params)}").get("items", [])
+    return salida
+
+
+def puntuar(v: dict, ahora: dt.datetime) -> dict | None:
+    est, sn = v.get("statistics", {}), v.get("snippet", {})
+    dur = _duracion_s(v.get("contentDetails", {}).get("duration"))
+    if dur == 0 or dur > 180:  # solo Shorts
+        return None
+    vistas = int(est.get("viewCount", 0))
+    likes = int(est.get("likeCount", 0))
+    publicado = dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
+    horas = max((ahora - publicado).total_seconds() / 3600, 1)
+    return {
+        "id": v["id"],
+        "url": f"https://www.youtube.com/shorts/{v['id']}",
+        "titulo": sn.get("title", ""),
+        "canal": sn.get("channelTitle", ""),
+        "publicado": sn["publishedAt"],
+        "duracion_s": dur,
+        "vistas": vistas,
+        "likes": likes,
+        "comentarios": int(est.get("commentCount", 0)),
+        "vistas_por_hora": round(vistas / horas),
+        "likes_por_mil": round(likes / vistas * 1000, 1) if vistas else 0,
+    }
+
+
+def run() -> str:
+    cfg = config()
+    ex = cfg["explorador"]
+    key = clave("YOUTUBE_API_KEY")
+    ahora = dt.datetime.now(dt.timezone.utc)
+    desde = (ahora - dt.timedelta(hours=ex["horas_atras"])).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    resultado, encontrado, total = {}, [], 0
+    for canal, c in cfg["canales"].items():
+        ids = []
+        for q in c["busquedas"]:
+            ids += buscar(q, c["region"], c["idioma"], desde, ex["resultados_por_busqueda"], key)
+        ids = list(dict.fromkeys(ids))
+        videos = [p for v in detalles(ids, key) if (p := puntuar(v, ahora)) and p["vistas"] >= ex["minimo_vistas"]]
+        videos.sort(key=lambda p: p["vistas_por_hora"], reverse=True)
+        top = videos[: ex["top_por_canal"]]
+        resultado[canal] = top
+        total += len(top)
+
+        encontrado.append(f"### {canal} — {len(top)} virales")
+        if top:
+            encontrado += ["", "| # | Vídeo | Canal | Vistas | Vistas/h | Likes/1000 | Duración |",
+                           "| --- | --- | --- | --- | --- | --- | --- |"]
+            for n, p in enumerate(top, 1):
+                titulo = p["titulo"].replace("|", "/")[:70]
+                encontrado.append(
+                    f"| {n} | [{titulo}]({p['url']}) | {p['canal'][:25]} | {p['vistas']:,} | "
+                    f"{p['vistas_por_hora']:,} | {p['likes_por_mil']} | {p['duracion_s']} s |")
+        encontrado.append("")
+
+    datos = RAIZ / "datos" / "virales"
+    datos.mkdir(parents=True, exist_ok=True)
+    (datos / f"{hoy()}.json").write_text(json.dumps(resultado, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    escribir_informe("explorador", {
+        "Hecho": [f"- Búsquedas en {len(cfg['canales'])} canales, Shorts de las últimas {ex['horas_atras']} h "
+                  f"con al menos {ex['minimo_vistas']:,} vistas, ordenados por vistas por hora."],
+        "Encontrado": encontrado,
+        "Propongo": ["- El Analista estudia los primeros de cada lista."],
+    })
+    return f"{total} virales guardados"
+
+
+if __name__ == "__main__":
+    ejecutar("explorador", run)

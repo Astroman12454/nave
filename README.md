@@ -45,8 +45,8 @@ panel/       estado.md — estado de cada bot y vídeos esperando el «publica»
 
 ## Fases
 
-1. **Esqueleto** ← en curso
-2. Explorador + Analista (solo lectura, 1 semana de prueba)
+1. **Esqueleto** ✓
+2. **Explorador + Analista** ← en curso (solo lectura, 1 semana de prueba)
 3. Guionista Mayday Atlas + revisiones programadas de Claude
 4. ChatGPT subjefe + ORYNAX dentro de la nave
 5. Unión con los motores: Productor y Revisor de calidad

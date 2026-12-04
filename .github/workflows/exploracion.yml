@@ -1,0 +1,51 @@
+name: Exploración nocturna (Explorador + Analista)
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # 03:17 en Madrid (invierno)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nave-informes
+  cancel-in-progress: false
+
+jobs:
+  explorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Comprobar interruptor PARAR
+        id: parar
+        run: |
+          if [ -f PARAR ]; then echo "parada=1" >> "$GITHUB_OUTPUT"; echo "Nave detenida."; fi
+
+      - uses: actions/setup-python@v5
+        if: steps.parar.outputs.parada != '1'
+        with:
+          python-version: "3.12"
+
+      - name: Explorador
+        if: steps.parar.outputs.parada != '1'
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python bots/explorador.py
+
+      - name: Analista
+        if: steps.parar.outputs.parada != '1'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python bots/analista.py
+
+      - name: Guardar informes
+        if: always() && steps.parar.outputs.parada != '1'
+        run: |
+          git config user.name "nave-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for p in informes datos bots/estado.json; do [ -e "$p" ] && git add "$p"; done
+          git diff --cached --quiet || git commit -m "Informes $(TZ=Europe/Madrid date +%F)"
+          git pull --rebase --autostash && git push
