@@ -1,0 +1,227 @@
+{
+  "case": "MS Herald of Free Enterprise Capsizing (1987)",
+  "title": "The Open Bow Door Disaster",
+  "pillar": "sea",
+  "hook": {
+    "type": "stakes",
+    "line": "Seawater surges directly into an open car ferry hull.",
+    "header": "A FERRY FLOODS AT SEA",
+    "header_hi": "193 PASSENGERS TRAPPED"
+  },
+  "protagonist": {
+    "name": "Mark Stanley",
+    "goal": "close the bow doors before water floods the deck"
+  },
+  "promise": {
+    "line": "Will the ferry survive after taking on tons of seawater?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_sheen",
+      "title": "MV Herald of Free Enterprise Report of Court No. 8074 Formal Investigation",
+      "url": "https://assets.publishing.service.gov.uk/media/547c703ce5274a429d0000bd/maibreport_heraldof freeenterprise-1987.pdf"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On March 6, 1987, MS Herald of Free Enterprise departed Zeebrugge with its bow doors left open.",
+      "source_ids": [
+        "s_sheen"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Assistant Boatswain Mark Stanley was tasked with closing the doors but fell asleep in his cabin.",
+      "source_ids": [
+        "s_sheen"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "As the ferry accelerated to 18 knots, water rushed over the bow sill onto the car deck.",
+      "source_ids": [
+        "s_sheen"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The free surface effect of water moving across the vehicle deck caused immediate instability.",
+      "source_ids": [
+        "s_sheen"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "The ferry listed heavily to port and capsized within 90 seconds.",
+      "source_ids": [
+        "s_sheen"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "193 passengers and crew members died in the disaster.",
+      "source_ids": [
+        "s_sheen"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "The ship came to rest on a shallow sandbar, preventing complete submersion.",
+      "source_ids": [
+        "s_sheen"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "Seawater surges directly into an open car ferry hull.",
+      "claim_ids": [
+        "c1",
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "3D low-poly exterior shot of the ferry bow pushing through water with bow doors wide open."
+    },
+    {
+      "id": "s2",
+      "narration": "On March 6th, 1987, the Herald of Free Enterprise leaves Belgium.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "normal",
+      "plano": "3D wide aerial reconstruction of Zeebrugge harbor as the vessel departs."
+    },
+    {
+      "id": "s3",
+      "narration": "Assistant Boatswain Mark Stanley is tasked with securing the bow doors.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "3D interior view of the lower car deck looking toward the open bow doors."
+    },
+    {
+      "id": "s4",
+      "narration": "Exhausted from maintenance work, Stanley falls asleep in his cabin.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "3D cutaway section of the crew quarters below deck with a sleeping figure."
+    },
+    {
+      "id": "s5",
+      "narration": "No indicator on the bridge shows whether the doors are shut.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "normal",
+      "plano": "3D close-up shot of the ship bridge control panel lacking door status lights."
+    },
+    {
+      "id": "s6",
+      "narration": "As the captain accelerates to eighteen knots, the bow dips low.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "3D exterior side elevation showing the ship bow dipping below the bow wave."
+    },
+    {
+      "id": "s7",
+      "narration": "Tons of freezing water suddenly crash onto the lower car deck.",
+      "claim_ids": [
+        "c3",
+        "c4"
+      ],
+      "pace": "fast",
+      "plano": "3D internal view of parked cars being struck by massive rushing seawater."
+    },
+    {
+      "id": "s8",
+      "narration": "The massive volume of water shifts freely across the open floor.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "fast",
+      "plano": "3D technical diagram highlighting the free surface effect balancing vector."
+    },
+    {
+      "id": "s9",
+      "narration": "In under ninety seconds, the massive ferry violently tilts to port.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "3D exterior stern shot showing the hull rolling ninety degrees onto its side."
+    },
+    {
+      "id": "s10",
+      "narration": "Trapped passengers scramble as lights fail and water floods every room.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "3D interior view of a passenger lounge tilting sideways as water rushes in."
+    },
+    {
+      "id": "s11",
+      "narration": "The vessel slams into a shallow sandbar, staying partially above water.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "normal",
+      "plano": "3D underwater cross-section showing the hull coming to rest on the seabed sandbar."
+    },
+    {
+      "id": "s12",
+      "narration": "Rescuers arrive quickly, but one hundred ninety-three people lose their lives.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "slow",
+      "plano": "3D wide night shot of rescue helicopters hovering over the half-submerged wreck."
+    },
+    {
+      "id": "s13",
+      "narration": "Was this tragedy pure human error, or a fatal design flaw?",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "slow",
+      "plano": "3D schematic overlay contrasting crew operational duties with bridge indicator systems."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Open Door Ship Disaster: Herald of Free Enterprise",
+    "question": "Was this tragedy pure human error, or a fatal design flaw?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_nave": {
+    "fecha": "2026-12-05",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Herald of Free Enterprise",
+      "year": 1987,
+      "pillar": "sea",
+      "angle": "A ferry leaves port with its bow doors open",
+      "official_source": "Sheen formal investigation (Court No. 8074, 1987)",
+      "parts": 1,
+      "cross_section": "puertas abiertas, agua en la cubierta de coches",
+      "status": "pending",
+      "date": "1987-03-06"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "propuesto"
+  }
+}

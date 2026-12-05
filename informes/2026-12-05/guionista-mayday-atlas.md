@@ -1,21 +1,21 @@
 # guionista-mayday-atlas · 2026-12-05
 
-_Generado: 2026-12-05 13:43 (Madrid)_
+_Generado: 2026-12-05 16:43 (Madrid)_
 
 ## Hecho
 - 2 borradores de guion escritos (0 con búsqueda web).
 
 ## Encontrado
-### A380 Engine Explodes Mid-Air (air)
-- Archivo: `guiones/propuestos/mayday-atlas/2026-12-05_qantas-32-a380-engine-failure.json` · modelo gemini-3.5-flash · 13 escenas · ~54 s · SIN búsqueda web
-- Gancho: Four minutes after takeoff, a violent explosion tore through the massive Airbus A380.
-- Protagonista: Captain Richard de Crespigny
+### An Airbus Glides 19 Minutes Over the Atlantic (air)
+- Archivo: `guiones/propuestos/mayday-atlas/2026-12-05_air-transat-236.json` · modelo gemini-3.5-flash · 14 escenas · ~44 s · SIN búsqueda web
+- Gancho: An Airbus loses all power mid-flight over the Atlantic.
+- Protagonista: Captain Robert Piché
 - Revisor de calidad: NO PASA — escrito sin búsqueda web: datos y fuentes sin comprobar
 
-### The Cruise Ship That Sailed Too Close (sea)
-- Archivo: `guiones/propuestos/mayday-atlas/2026-12-05_costa-concordia.json` · modelo gemini-3.5-flash · 14 escenas · ~56 s · SIN búsqueda web
-- Gancho: At 9:45 PM, a giant cruise ship sails straight toward dark coastal rocks.
-- Protagonista: Francesco Schettino
+### The Open Bow Door Disaster (sea)
+- Archivo: `guiones/propuestos/mayday-atlas/2026-12-05_herald-of-free-enterprise.json` · modelo gemini-3.5-flash · 13 escenas · ~47 s · SIN búsqueda web
+- Gancho: Seawater surges directly into an open car ferry hull.
+- Protagonista: Mark Stanley
 - Revisor de calidad: NO PASA — escrito sin búsqueda web: datos y fuentes sin comprobar
 
 
