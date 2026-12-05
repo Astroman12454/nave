@@ -34,14 +34,22 @@ mayday-atlas:
     descripcion: Estilo 3D de investigación hasta nueva orden
     estilo: investigacion-3d
     aplica_a: [guion]
-
-orynax:
-  - id: miedo-por-plano
-    descripcion: Cada plano debe aportar tensión o inquietud
-    aplica_a: [guion]
   - id: fuentes-comprobadas
     descripcion: >
       Cada afirmación se comprueba abriendo su fuente; ninguna cifra (distancia, peso, viento, minutos)
       ni acción del protagonista sin fuente leída. Un guion escrito sin búsqueda web no pasa el revisor.
     origen: "Claude 2026-12-05: los 2 guiones del día salieron sin búsqueda, con fuentes que no abrían y datos inventados"
+    aplica_a: [guion]
+    # Movido aquí desde «orynax» en la revisión del 05-12 tarde (estaba en el canal equivocado).
+  - id: tema-del-canal
+    descripcion: >
+      El Explorador solo guarda virales del nicho: el título lleva una palabra del tema (crash, survived, sinking…)
+      y ni el título, ni la descripción ni las etiquetas llevan palabras excluidas (star wars, diy, movie…).
+      Listas en bots/config.json (debe_contener / excluir).
+    origen: "Claude 2026-12-05: dos exploraciones seguidas con «virales» de manualidades, memes y clips de películas"
+    aplica_a: [exploracion]
+
+orynax:
+  - id: miedo-por-plano
+    descripcion: Cada plano debe aportar tensión o inquietud
     aplica_a: [guion]

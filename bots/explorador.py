@@ -49,12 +49,25 @@ def _idioma_ok(sn: dict, idioma: str) -> bool:
     return not letras or len(no_latinas) / len(letras) < 0.2
 
 
-def puntuar(v: dict, ahora: dt.datetime, idioma: str, dur_min: int) -> dict | None:
+def _tema_ok(sn: dict, debe: list[str], excluir: list[str]) -> bool:
+    """Control tema-del-canal (reglas.yaml): el título, la descripción o las etiquetas deben ser del nicho.
+    Evita «virales» de manualidades o clips de películas que solo comparten una palabra con la búsqueda."""
+    texto = " ".join([sn.get("title", ""), sn.get("description", ""), " ".join(sn.get("tags", []))]).lower()
+    if any(x in texto for x in excluir):
+        return False
+    titulo = sn.get("title", "").lower()
+    return not debe or any(x in titulo for x in debe)
+
+
+def puntuar(v: dict, ahora: dt.datetime, idioma: str, dur_min: int,
+            debe: list[str] | None = None, excluir: list[str] | None = None) -> dict | None:
     est, sn = v.get("statistics", {}), v.get("snippet", {})
     dur = _duracion_s(v.get("contentDetails", {}).get("duration"))
     if dur < dur_min or dur > 180:  # solo Shorts con historia, no memes de 6 s
         return None
     if not _idioma_ok(sn, idioma):
+        return None
+    if not _tema_ok(sn, debe or [], excluir or []):
         return None
     vistas = int(est.get("viewCount", 0))
     likes = int(est.get("likeCount", 0))
@@ -88,7 +101,8 @@ def run() -> str:
         for q in c["busquedas"]:
             ids += buscar(q, c["region"], c["idioma"], desde, ex["resultados_por_busqueda"], key)
         ids = list(dict.fromkeys(ids))
-        videos = [p for v in detalles(ids, key) if (p := puntuar(v, ahora, c["idioma"], ex["duracion_minima_s"])) and p["vistas"] >= ex["minimo_vistas"]]
+        videos = [p for v in detalles(ids, key) if (p := puntuar(v, ahora, c["idioma"], ex["duracion_minima_s"],
+                                                                       c.get("debe_contener"), c.get("excluir"))) and p["vistas"] >= ex["minimo_vistas"]]
         videos.sort(key=lambda p: p["vistas_por_hora"], reverse=True)
         top = videos[: ex["top_por_canal"]]
         resultado[canal] = top

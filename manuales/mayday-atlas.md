@@ -38,3 +38,6 @@ Público objetivo: **Estados Unidos**.
 - 2026-12-05 · **Cierre con pregunta que divide** (¿habilidad o suerte?, ¿tú qué habrías hecho?) para disparar
   comentarios; visto en [Juliane Koepcke, 75 k vistas](https://www.youtube.com/shorts/77dCz78u8mM) y en terror
   ([doppelganger, 694 k](https://www.youtube.com/shorts/Qj0OSXDROx8)). La pregunta sale después de la respuesta, nunca la sustituye.
+- 2026-12-05 · **Alternar plano cerrado y plano general:** mandos, caras o instrumentos en peligro ↔ el avión o barco
+  visto desde fuera, cambiando cada 1–2 s; mantiene la tensión sin repetir imagen (encaja con «plano-es-imagen-nueva»).
+  [75 k vistas](https://www.youtube.com/shorts/cQWaB06iyGY)

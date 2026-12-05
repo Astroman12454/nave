@@ -31,3 +31,7 @@ Luis actúa como director técnico; ChatGPT (subjefe) escribe y produce, Claude 
 - 2026-12-05 · **El detalle delator + doble giro:** un objeto visible (venda, cicatriz) resuelve quién es quién; el
   espectador cree que debe elegir entre A y B y la respuesta es C, que tampoco está a salvo.
   [4,8 M vistas](https://www.youtube.com/shorts/hDHiFtHgLYc)
+- 2026-12-05 · **Glitch en el golpe, no gore:** en el instante del ataque la imagen se rompe (distorsión, negativo rojo,
+  temblor) en vez de enseñar la violencia; da más miedo y evita retiradas. [1,2 M vistas](https://www.youtube.com/shorts/Qj0OSXDROx8)
+- 2026-12-05 · **Ya había perdido:** el protagonista cree que escapa y el último plano revela que algo suyo (su cara,
+  su voz) se quedó atrapado en el lugar. [611 k vistas](https://www.youtube.com/shorts/TONqhoTHVj4)
