@@ -18,6 +18,12 @@ Luis actúa como director técnico; ChatGPT (subjefe) escribe y produce, Claude 
 
 - Vídeos de crímenes reales con el estilo 3D de investigación de Mayday Atlas, hechos por ChatGPT.
 
+## Pruebas en marcha (Claude, 5-12-2026)
+
+- Nunca 3 episodios seguidos con el mismo formato ni la misma familia de miedo.
+- A/B del gancho fijo arriba: episodios alternos con y sin titular arriba (`tools/gancho_fijo.py` del repo ORYNAX); se registra `hookHeader` en publicacion.json.
+- Cada publicación lleva `buffer_post_ids` en publicacion.json para que sus cifras entren en el histórico.
+
 ## Por confirmar con Luis
 
 - Idioma del canal.

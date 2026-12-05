@@ -19,8 +19,8 @@ Público objetivo: **Estados Unidos**.
 
 ## Estilo vigente
 
-- **Todos los vídeos nuevos en estilo 3D de investigación** (escenas 3D low-poly, pantallas de «pruebas», titular rojo) hasta que Luis diga basta.
-- Otros estilos del motor, en pausa: corte transversal con personajes de dibujo animado, e infografía.
+- **Norma de Luis (5-12-2026):** el estilo depende de cada vídeo (corte transversal, infografía o 3D de investigación) y cada vídeo prueba algo distinto.
+  **Nunca 3 vídeos seguidos del mismo tema (pilar) ni del mismo estilo.** Claude decide el estilo. Cada episodio dice qué prueba (`experiment`).
 - Narración a ritmo intermedio: **~3 palabras por segundo**.
 
 ## Las 3 reglas de historia (fijas)
@@ -41,7 +41,7 @@ Público objetivo: **Estados Unidos**.
 - YouTube visitas: corte transversal 1.235 · infografía 124 · 3D 114 (n=2).
 - Instagram % visto: corte 34 % · infografía 32 % · 3D 23 % (n=2).
 - Lo que despega: caso famoso en EE. UU. + suceso físico enorme + personas atrapadas o rescatadas, y título con el suceso + las personas.
-- El estilo de cada vídeo lo decide Luis (orden vigente: 3D).
+- Fuente de cifras: Buffer.
 
 ## Ideas aplazadas
 
