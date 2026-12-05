@@ -38,6 +38,16 @@ panel/       estado.md — estado de cada bot y vídeos esperando el «publica»
 - Tres fallos seguidos de un bot = el bot se apaga y lo marca en el panel.
 - **Interruptor general:** si existe un archivo llamado `PARAR` en la raíz del repo, toda la nave se detiene.
 
+## Subjefe en el Mac
+
+Instalación (una vez, en el Terminal del Mac):
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/Astroman12454/nave/main/mac/instalar.sh)
+```
+
+Pasadas a las 10:30, 15:30, 20:30 y 23:30 (si el Mac está dormido, se hace al despertar). Registros en `~/Library/Logs/nave/`.
+
 ## Repos de los canales
 
 - Mayday Atlas: [disaster-shorts-lab/disaster-autopilot](https://github.com/disaster-shorts-lab/disaster-autopilot)
@@ -46,8 +56,8 @@ panel/       estado.md — estado de cada bot y vídeos esperando el «publica»
 ## Fases
 
 1. **Esqueleto** ✓
-2. **Explorador + Analista** ← en curso (solo lectura, 1 semana de prueba)
-3. Guionista Mayday Atlas + revisiones programadas de Claude
-4. ChatGPT subjefe + ORYNAX dentro de la nave
+2. **Explorador + Analista** ✓ (en prueba)
+3. **Guionista Mayday Atlas + revisiones de Claude** ✓ (en prueba)
+4. **ChatGPT subjefe + ORYNAX** ← en curso
 5. Unión con los motores: Productor y Revisor de calidad
 6. Estadístico y ciclo de mejora
