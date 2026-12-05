@@ -1,0 +1,213 @@
+{
+  "case": "Qantas Flight 32",
+  "title": "A380 Engine Explodes Mid-Air",
+  "pillar": "air",
+  "hook": {
+    "type": "in_media_res",
+    "line": "Four minutes after takeoff, a violent explosion tore through the massive Airbus A380."
+  },
+  "protagonist": {
+    "name": "Captain Richard de Crespigny",
+    "goal": "Land the heavily damaged superjumbo safely back at Singapore Changi Airport."
+  },
+  "promise": {
+    "line": "Could the crew land the world's largest airliner with over fifty critical failures?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_atsb_ao2010089",
+      "title": "ATSB Transport Safety Report AO-2010-089: In-flight uncontained engine failure, Airbus A380 VH-OQA",
+      "url": "https://www.atsb.gov.au/publications/investigation_reports/2010/aair/ao-2010-089"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Four minutes after takeoff from Singapore, an uncontained failure of the number 2 engine occurred.",
+      "source_ids": [
+        "s_atsb_ao2010089"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "High-energy engine debris punctured fuel tanks, wiring harnesses, and wing structures.",
+      "source_ids": [
+        "s_atsb_ao2010089"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Captain Richard de Crespigny was the pilot in command.",
+      "source_ids": [
+        "s_atsb_ao2010089"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Over fifty ECAM fault messages flashed in the cockpit.",
+      "source_ids": [
+        "s_atsb_ao2010089"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Wing flight controls were severely degraded and fuel was leaking rapidly.",
+      "source_ids": [
+        "s_atsb_ao2010089"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "The aircraft successfully executed an overweight landing at Singapore Changi Airport with zero injuries.",
+      "source_ids": [
+        "s_atsb_ao2010089"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "Four minutes after takeoff, a violent explosion tore through the massive Airbus A380.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "3D view of the Qantas A380 climbing when engine number two disintegrates in mid-air."
+    },
+    {
+      "id": "s2",
+      "narration": "Shrapnel sliced through the wing, severing hydraulic lines and puncturing fuel tanks.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "3D cutaway investigation diagram showing high-speed metal fragments piercing wing components."
+    },
+    {
+      "id": "s3",
+      "narration": "Inside the cockpit, Captain Richard de Crespigny felt the entire superjumbo shake violently.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Close-up 3D shot of Captain Richard de Crespigny holding the side-stick amidst glowing warning lights."
+    },
+    {
+      "id": "s4",
+      "narration": "His goal was clear: get four hundred sixty-nine people back to the ground alive.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "3D wide view of the passenger cabin low-poly models reacting as oxygen masks hang."
+    },
+    {
+      "id": "s5",
+      "narration": "Within seconds, over fifty system failure warnings flooded the central cockpit screens.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "fast",
+      "plano": "3D evidence display showing dozens of red alert lines filling the ECAM flight screen."
+    },
+    {
+      "id": "s6",
+      "narration": "Left wing controls were crippled, and landing weight calculations became highly critical.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Exterior 3D tracking shot of the damaged wing leaking white fuel trails into the sky."
+    },
+    {
+      "id": "s7",
+      "narration": "With fuel pouring from the wing, turning back to Singapore was their only chance.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "3D radar map screen showing the aircraft's flight track executing a steep turn."
+    },
+    {
+      "id": "s8",
+      "narration": "Richard systematically tested flight control responsiveness before attempting the approach.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Close-up 3D view of the pilot's hands adjusting thrust levers on the center console."
+    },
+    {
+      "id": "s9",
+      "narration": "The damaged landing gear dropped down manually, locking into position just in time.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Underneath 3D perspective of the heavy landing gear deploying under the fuselage."
+    },
+    {
+      "id": "s10",
+      "narration": "Coming in fast and severely overweight, Richard lined up with Changi’s main runway.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "3D cockpit windshield view pointing directly at the glowing runway lights ahead."
+    },
+    {
+      "id": "s11",
+      "narration": "Tires screeched and four main wheels blew out during intense emergency braking.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "Low-angle 3D shot of the landing gear tires slamming onto the tarmac with smoke."
+    },
+    {
+      "id": "s12",
+      "narration": "Against all odds, the giant jet brought everyone safely to a complete standstill.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "Wide 3D exterior scene of the motionless A380 surrounded by red fire engines."
+    },
+    {
+      "id": "s13",
+      "narration": "Was this legendary landing pure pilot skill, or extreme good luck?",
+      "claim_ids": [],
+      "pace": "slow",
+      "plano": "3D investigation screen featuring Captain Richard de Crespigny with a prominent final question overlay."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "A380 Engine Explodes Mid-Air: Qantas 32 #Shorts",
+    "question": "Was this legendary landing pure pilot skill, or extreme good luck?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_nave": {
+    "fecha": "2026-12-05",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Qantas 32 – A380 engine failure",
+      "year": 2010,
+      "pillar": "air",
+      "angle": "An A380 engine explodes and 100 failures appear on screen",
+      "official_source": "ATSB AO-2010-089",
+      "parts": 1,
+      "cross_section": "motor reventado, ala dañada",
+      "status": "pending",
+      "date": "2010-11-04"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "propuesto"
+  }
+}
