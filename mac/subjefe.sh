@@ -10,7 +10,7 @@ echo "=== $(date '+%F %T') pasada del subjefe ==="
 export PATH="/usr/local/bin:/opt/homebrew/bin:$HOME/.npm-global/bin:$PATH"
 # launchd no carga el perfil del Terminal: Node y Codex instalados con nvm hay que cargarlos a mano.
 export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh" >/dev/null 2>&1
+set +u; [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh" >/dev/null 2>&1; set -u
 
 cd "$NAVE" || { echo "No existe $NAVE"; exit 1; }
 git config core.fileMode false
