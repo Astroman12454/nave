@@ -32,3 +32,9 @@ Público objetivo: **Estados Unidos**.
 ## Ideas aplazadas
 
 - Serie recopilatoria tipo «Every Way…»: aplazada, primero se amplía el motor.
+
+## Aprendizajes de virales
+
+- 2026-12-05 · **Cierre con pregunta que divide** (¿habilidad o suerte?, ¿tú qué habrías hecho?) para disparar
+  comentarios; visto en [Juliane Koepcke, 75 k vistas](https://www.youtube.com/shorts/77dCz78u8mM) y en terror
+  ([doppelganger, 694 k](https://www.youtube.com/shorts/Qj0OSXDROx8)). La pregunta sale después de la respuesta, nunca la sustituye.

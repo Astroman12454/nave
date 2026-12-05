@@ -59,7 +59,10 @@ Devuelve SOLO un bloque ```json con esta forma exacta:
 
 SIN_BUSQUEDA = """
 (Hoy no tienes búsqueda web. Usa solo datos que conozcas con seguridad y cita como fuentes los informes
-oficiales o artículos de referencia reales del caso. Claude comprobará cada dato antes de aprobarlo.)
+oficiales o artículos de referencia reales del caso. Claude comprobará cada dato antes de aprobarlo.
+No inventes detalles: ni cifras (distancias, pesos, viento, minutos) ni lo que hizo o sintió el protagonista
+si no lo sabes con seguridad. Si no conoces un testimonio documentado de un pasajero, elige como protagonista
+a alguien cuyas decisiones estén en el informe oficial (capitán, piloto, oficial de guardia).)
 """
 
 
@@ -163,6 +166,8 @@ def revisar(g: dict) -> list[str]:
             fallos.append(f"{s.get('id')} cita afirmaciones que no existen")
     if not (g.get("metadata") or {}).get("question"):
         fallos.append("sin pregunta final para los comentarios")
+    if g.get("_con_busqueda") is False:  # control fuentes-comprobadas (reglas.yaml)
+        fallos.append("escrito sin búsqueda web: datos y fuentes sin comprobar")
     return fallos
 
 
@@ -205,7 +210,8 @@ def run() -> str:
     if ok == 0:
         raise RuntimeError("Ningún guion escrito: " + "; ".join(problemas)[:400])
     escribir_informe("guionista-mayday-atlas", {
-        "Hecho": [f"- {ok} borradores de guion escritos con investigación web."],
+        "Hecho": [f"- {ok} borradores de guion escritos "
+                  f"({sum(1 for l in encontrado if 'con búsqueda web' in l)} con búsqueda web)."],
         "Encontrado": encontrado,
         "Propongo": ["- Claude comprueba los datos contra las fuentes y completa el plano a plano del motor."],
         "Problemas": problemas,

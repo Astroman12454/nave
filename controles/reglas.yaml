@@ -39,3 +39,9 @@ orynax:
   - id: miedo-por-plano
     descripcion: Cada plano debe aportar tensión o inquietud
     aplica_a: [guion]
+  - id: fuentes-comprobadas
+    descripcion: >
+      Cada afirmación se comprueba abriendo su fuente; ninguna cifra (distancia, peso, viento, minutos)
+      ni acción del protagonista sin fuente leída. Un guion escrito sin búsqueda web no pasa el revisor.
+    origen: "Claude 2026-12-05: los 2 guiones del día salieron sin búsqueda, con fuentes que no abrían y datos inventados"
+    aplica_a: [guion]

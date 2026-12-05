@@ -23,3 +23,11 @@ Luis actúa como director técnico; ChatGPT (subjefe) escribe y produce, Claude 
 - Idioma del canal.
 - Horas de publicación y número de vídeos al día.
 - Si los renders de ORYNAX se mueven a un repo público (el actual es privado y gasta minutos de Actions).
+
+## Aprendizajes de virales
+
+- 2026-12-05 · **La regla violada:** una norma sencilla («no abras», «no contestes si te llaman por tu nombre») que el
+  protagonista rompe y que atrae a la criatura. [1,85 M vistas](https://www.youtube.com/shorts/rstW1-_WmZE)
+- 2026-12-05 · **El detalle delator + doble giro:** un objeto visible (venda, cicatriz) resuelve quién es quién; el
+  espectador cree que debe elegir entre A y B y la respuesta es C, que tampoco está a salvo.
+  [4,8 M vistas](https://www.youtube.com/shorts/hDHiFtHgLYc)

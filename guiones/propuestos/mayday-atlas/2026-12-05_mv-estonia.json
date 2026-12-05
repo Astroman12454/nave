@@ -197,6 +197,18 @@
       "pasa": true,
       "fallos": []
     },
-    "estado": "propuesto"
+    "estado": "rechazado",
+    "claude": {
+      "fecha": "2026-12-05",
+      "revision": "mañana",
+      "motivo": [
+        "La historia del protagonista no se puede comprobar: que Kent Härstedt se despertara por un golpe, trepara por los pasamanos, saltara al mar, se agarrara a una balsa volcada y lo rescatara un helicóptero al amanecer no aparece en ninguna fuente abierta (ERR 2014 y TV4 2020 solo dicen que tenía 29 años, volvía de un curso y estuvo en el agua mientras moría gente alrededor). Como la regla 2 descansa en él, el guion no se sostiene.",
+        "La única fuente (estonia-ferry.com/jaic-report) no se pudo abrir ni comprobar.",
+        "'Vientos de 50 nudos' no comprobado; la fuente leída (Irish Times sobre el informe JAIC) habla de olas de 6 m.",
+        "Incoherencia: c4 dice 'within 40 minutes' y la narración '35 minutes'.",
+        "Gancho: 'a massive wave tears off the bow visor' simplifica en exceso (el JAIC habla de cargas de impacto de las olas que rompieron los cierres).",
+        "Para rehacerlo: usar el informe final de la SHK (dic. 2025, incluye capítulo de entrevistas a supervivientes) como fuente y elegir un protagonista cuyas acciones estén documentadas ahí."
+      ]
+    }
   }
 }

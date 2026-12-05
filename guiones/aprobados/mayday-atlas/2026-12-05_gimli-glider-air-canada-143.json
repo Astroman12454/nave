@@ -1,0 +1,261 @@
+{
+  "case": "Air Canada Flight 143 (Gimli Glider)",
+  "title": "The Boeing 767 That Ran Out of Fuel at 41,000 Feet",
+  "pillar": "air",
+  "hook": {
+    "type": "in_media_res",
+    "line": "At forty-one thousand feet, a Boeing 767 loses one engine. Then the other."
+  },
+  "protagonist": {
+    "name": "Captain Robert Pearson",
+    "goal": "Land a fuel-starved airliner safely without engine power"
+  },
+  "promise": {
+    "line": "Can a glider pilot land a dead 767 on an abandoned airfield?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_a",
+      "title": "AOPA Pilot — The Gimli Glider (Bruce Frazer, July 2000)",
+      "url": "https://www.aopa.org/news-and-media/all-news/2000/july/pilot/the-gimli-glider"
+    },
+    {
+      "id": "s_b",
+      "title": "CBC Archives — When a metric mix-up led to the 'Gimli Glider' emergency",
+      "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On July 23, 1983, Air Canada Flight 143, cruising at 41,000 feet, lost its left engine and then its right engine.",
+      "source_ids": [
+        "s_a"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The Boeing 767 was commanded by Captain Robert Pearson, with First Officer Maurice Quintal.",
+      "source_ids": [
+        "s_a",
+        "s_b"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Fuel was calculated with 1.77 pounds per litre instead of 0.8 kg per litre; the plane had half the fuel it needed.",
+      "source_ids": [
+        "s_b"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Every electronic device stopped working; only standby instruments (compass, artificial horizon, airspeed, altimeter) remained, and the ram air turbine powered the primary controls.",
+      "source_ids": [
+        "s_a"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "The crew headed for a largely abandoned Royal Canadian Air Force field at Gimli.",
+      "source_ids": [
+        "s_a"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "Pearson, an experienced glider pilot, sideslipped the jet to lose altitude on the approach.",
+      "source_ids": [
+        "s_a",
+        "s_b"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "The old runway was being used by the Winnipeg Sports Car Club for a Family Day race; spectators and racers had to scatter.",
+      "source_ids": [
+        "s_a",
+        "s_b"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "The nose gear only partially deployed; the 767 slid about 4,000 feet on its nose, throwing sparks.",
+      "source_ids": [
+        "s_a",
+        "s_b"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "The jet stopped about 500 feet from racers and their families; none of the 61 passengers and 8 crew died or was seriously hurt.",
+      "source_ids": [
+        "s_a"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "At forty-one thousand feet, a Boeing 767 loses one engine. Then the other.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "3D low-poly aerial view of a Boeing 767 gliding above cloud layer, red flashing engine failure graphic overlay."
+    },
+    {
+      "id": "s2",
+      "narration": "Captain Robert Pearson now flies a powerless jet with sixty-nine people aboard.",
+      "claim_ids": [
+        "c2",
+        "c9"
+      ],
+      "pace": "fast",
+      "plano": "3D low-poly cockpit interior showing Captain Pearson gripping control yoke as main flight screens go dark."
+    },
+    {
+      "id": "s3",
+      "narration": "The cause? A metric fuel mix-up. They took off with half the fuel they needed.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "3D investigation evidence screen showing fuel gauge diagrams, converting pounds to kilograms with red mathematical alert icons."
+    },
+    {
+      "id": "s4",
+      "narration": "Every screen goes dark. Only a few backup gauges and a tiny wind turbine keep the controls alive.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "3D close-up of dark cockpit screens; small standby gauges glow; cut to the ram air turbine dropping out under the fuselage."
+    },
+    {
+      "id": "s5",
+      "narration": "Pearson's only hope: an abandoned air force field at a town called Gimli.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "3D investigation map screen: glide line from Red Lake area to the old RCAF field at Gimli, red target marker pulsing."
+    },
+    {
+      "id": "s6",
+      "narration": "But on final approach, the jet is far too high and too fast to land.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "3D windshield view: runway ahead appears far below the nose too late, red 'TOO HIGH' altitude tape scrolling."
+    },
+    {
+      "id": "s7",
+      "narration": "Pearson is a glider pilot, so he tries a glider trick on a 767.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "3D side view of the Boeing 767 executing a sharp banking inclination in mid-air."
+    },
+    {
+      "id": "s8",
+      "narration": "He crosses the controls and slides the airliner sideways to dump altitude.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "3D dynamic camera angle tracking aircraft sliding sideways through air with drag airflows vector graphics."
+    },
+    {
+      "id": "s9",
+      "narration": "Below, the old runway is packed with race cars and families.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "normal",
+      "plano": "3D ground shot of runway with race cars, families and tents; camera tilts up to the silent 767 approaching."
+    },
+    {
+      "id": "s10",
+      "narration": "The main wheels slam down, but the nose gear never locks.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "fast",
+      "plano": "3D low-angle shot of main tires hitting tarmac, followed by nose gear folding backward."
+    },
+    {
+      "id": "s11",
+      "narration": "The nose hits the asphalt and grinds four thousand feet in a shower of sparks.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "fast",
+      "plano": "3D tracking shot of the fuselage nose grinding along the runway with glowing spark particles."
+    },
+    {
+      "id": "s12",
+      "narration": "It stops five hundred feet from the crowd. Nobody aboard dies.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "normal",
+      "plano": "3D wide aerial: stopped 767 with slides deployed, crowd in the distance, red '500 FT' distance marker."
+    },
+    {
+      "id": "s13",
+      "narration": "Was it Pearson's glider skill, or pure luck? What would you have done?",
+      "claim_ids": [
+        "c6",
+        "c9"
+      ],
+      "pace": "slow",
+      "plano": "3D investigation case board display with photo of plane, red header 'Gimli Glider', and comment prompt box."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Jet That Ran Out of Fuel at 41,000 Feet ✈️ #shorts #aviation #maydayatlas",
+    "question": "Was Captain Pearson's glider maneuver pure skill or extreme luck? Let us know below!"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_nave": {
+    "fecha": "2026-12-05",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Gimli Glider – Air Canada 143",
+      "year": 1983,
+      "pillar": "air",
+      "angle": "A 767 runs out of fuel at 41,000 ft and glides to a racetrack",
+      "official_source": "Canadian Board of Inquiry (Lockwood) report",
+      "parts": 1,
+      "cross_section": "planeo sin motores, pista con coches",
+      "status": "pending",
+      "date": "1983-07-23"
+    },
+    "revisor": {
+      "pasa": true,
+      "fallos": []
+    },
+    "estado": "aprobado",
+    "claude": {
+      "fecha": "2026-12-05",
+      "revision": "mañana",
+      "palabras": 173,
+      "segundos_aprox": 58,
+      "cambios": [
+        "Fuentes: las dos originales no se pudieron abrir; sustituidas por AOPA Pilot (2000) y CBC Archives, leídas y comprobadas.",
+        "Gancho: los motores no se pararon a la vez (primero el izquierdo, luego el derecho); quitado 'fully loaded' (iban 61 pasajeros).",
+        "Título: quitado '60-Ton' (peso no comprobado).",
+        "c3: 'tanks half empty' → 'half the fuel they needed' (CBC).",
+        "c5: quitado 'a 60 millas' (no comprobado; AOPA da 45 millas ya en planeo).",
+        "s6 estaba al revés: no caían 'demasiado rápido para llegar', llegaban demasiado altos; por eso el resbale.",
+        "c7/c11: quitado el guardarraíl (no está en las fuentes); el evento era el Family Day del Winnipeg Sports Car Club.",
+        "c12: 'feet away' → 'unos 500 pies' (AOPA); 'zero casualties' → nadie a bordo muere (hubo heridos leves en la evacuación)."
+      ]
+    }
+  }
+}
