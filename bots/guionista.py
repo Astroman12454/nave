@@ -41,12 +41,16 @@ Escribe UN guion de 40 a 60 segundos (unas 3 palabras por segundo, 120-180 palab
 - Un protagonista con nombre real y una meta.
 - La respuesta o el desenlace se guarda para las últimas escenas.
 - 10 a 15 escenas; cada una con una frase corta de narración y un plano visual concreto (qué se ve, dónde, quién).
-- Termina con una pregunta de opinión o dilema para los comentarios.
+- Termina con una pregunta de opinión o dilema para los comentarios, dicha en voz alta en la última escena.
+- La primera frase es el desastre ocurriendo, como mucho 10 palabras, nunca una pregunta.
+- «Gancho fijo arriba»: hook.header (blanco) + hook.header_hi (rojo), cada uno ≤24 caracteres, en mayúsculas,
+  con el suceso físico que se VE y las personas (p. ej. «A WAVE OF MOLASSES» + «HITS BOSTON»). Sin preguntas.
+  Cualquier cifra del titular tiene que estar en una afirmación.
 
 Devuelve SOLO un bloque ```json con esta forma exacta:
 {{
   "case": "...", "title": "...", "pillar": "{pilar}",
-  "hook": {{"type": "ending_first | in_media_res | question", "line": "..."}},
+  "hook": {{"type": "ending_first | contradiction | stakes", "line": "...", "header": "<=24 caracteres", "header_hi": "<=24 caracteres"}},
   "protagonist": {{"name": "...", "goal": "..."}},
   "promise": {{"line": "...", "payoff": "s<n>"}},
   "sources": [{{"id": "s_a", "title": "...", "url": "https://..."}}],
@@ -166,6 +170,23 @@ def revisar(g: dict) -> list[str]:
             fallos.append(f"{s.get('id')} cita afirmaciones que no existen")
     if not (g.get("metadata") or {}).get("question"):
         fallos.append("sin pregunta final para los comentarios")
+    if escenas and len(escenas[0].get("narration", "").split()) > 10:
+        fallos.append("la primera frase pasa de 10 palabras (el desastre tiene que oírse en 1-2 s)")
+    if escenas and escenas[0].get("narration", "").rstrip().endswith("?"):
+        fallos.append("la primera frase es una pregunta")
+    hook = g.get("hook") or {}
+    textos = " ".join(c.get("text", "") for c in g.get("claims", []))
+    for k in ("header", "header_hi"):
+        t = hook.get(k) or ""
+        if k == "header" and not t:
+            fallos.append("sin gancho fijo arriba (hook.header)")
+        if len(t) > 24:
+            fallos.append(f"hook.{k} pasa de 24 caracteres")
+        if t.rstrip().endswith("?"):
+            fallos.append(f"hook.{k} es una pregunta")
+        for num in re.findall(r"\d[\d,.]*", t):
+            if num.replace(",", "") not in textos.replace(",", ""):
+                fallos.append(f"hook.{k}: la cifra {num} no está en ninguna afirmación")
     if g.get("_con_busqueda") is False:  # control fuentes-comprobadas (reglas.yaml)
         fallos.append("escrito sin búsqueda web: datos y fuentes sin comprobar")
     return fallos

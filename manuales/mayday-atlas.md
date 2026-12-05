@@ -29,6 +29,20 @@ Público objetivo: **Estados Unidos**.
 2. Un **protagonista con nombre** y una meta.
 3. La **respuesta guardada hasta el final**.
 
+## Primer fotograma (5-12-2026)
+
+- TikTok: mediana ~4 s vistos en todos los estilos. El primer fotograma tiene que decir qué desastre es SIN sonido.
+- Corte transversal: **gancho fijo arriba** (`hook.header` + `hook.header_hi`, ≤24 caracteres cada uno) desde el fotograma 0 y todo el vídeo.
+- 3D: el titular del primer beat ya está entero en el fotograma 0.
+- La primera frase: el desastre ocurriendo, ≤10 palabras, nunca una pregunta. Última frase: la pregunta para comentarios, en voz alta.
+
+## Datos medidos (corregidos el 5-12-2026, medianas, ≥3 días de vida; muestras pequeñas)
+
+- YouTube visitas: corte transversal 1.235 · infografía 124 · 3D 114 (n=2).
+- Instagram % visto: corte 34 % · infografía 32 % · 3D 23 % (n=2).
+- Lo que despega: caso famoso en EE. UU. + suceso físico enorme + personas atrapadas o rescatadas, y título con el suceso + las personas.
+- El estilo de cada vídeo lo decide Luis (orden vigente: 3D).
+
 ## Ideas aplazadas
 
 - Serie recopilatoria tipo «Every Way…»: aplazada, primero se amplía el motor.
