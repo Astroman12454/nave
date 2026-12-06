@@ -4,10 +4,10 @@ Fase actual: **3 · Guionista + revisiones de Claude** (fase 2 en prueba)
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | En prueba (cada noche 03:17; filtro de tema) | 2026-12-05 11:42 ✓ (06-12 aún sin correr; cron con 7–9 h de retraso) |
-| Analista | En prueba (tras el Explorador) | 2026-12-05 11:43 ✓ |
-| Guionista Mayday Atlas | En prueba (07:17); ahora anota por qué falla la búsqueda y comprueba que las fuentes abren | 2026-12-05 16:43 ✓ (sin búsqueda web) |
-| ChatGPT · subjefe | ⚠️ Instalado 05-12 01:02; >30 h sin informe ni guiones — revisar el Mac | — (sin informes aún) |
+| Explorador | En prueba (cada noche 03:17; filtro de tema; ventana de 7 días si un canal sale a 0) | 2026-12-06 11:23 ✓ (Mayday Atlas 0 virales) |
+| Analista | En prueba (tras el Explorador) | 2026-12-06 11:24 ✓ (solo ORYNAX) |
+| Guionista Mayday Atlas | En prueba (07:17); ahora anota por qué falla la búsqueda y comprueba que las fuentes abren | 2026-12-05 16:43 ✓ (06-12 aún sin correr; cron con ~9 h de retraso) |
+| ChatGPT · subjefe | ⚠️ Instalado 05-12 01:02; >36 h sin informe ni commit — revisar el Mac (registros) | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
 | Estadístico | Pendiente (fase 6) | — |

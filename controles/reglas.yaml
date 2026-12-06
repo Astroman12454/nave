@@ -59,6 +59,13 @@ mayday-atlas:
       Listas en bots/config.json (debe_contener / excluir).
     origen: "Claude 2026-12-05: dos exploraciones seguidas con «virales» de manualidades, memes y clips de películas"
     aplica_a: [exploracion]
+  - id: explorador-sin-virales
+    descripcion: >
+      Si un canal se queda con 0 virales en la ventana normal (72 h), el Explorador repite la búsqueda con
+      ventana_ampliada_horas (168 h) y anota en el informe cuántos candidatos descartó y por qué
+      (duración, idioma, tema, pocas vistas), para saber si el filtro es demasiado estricto.
+    origen: "Claude 2026-12-06 tarde: Mayday Atlas con 0 virales el 06-12 y solo 2 el 05-12; el Analista se quedó sin vídeos del canal"
+    aplica_a: [exploracion]
 
 orynax:
   - id: miedo-por-plano

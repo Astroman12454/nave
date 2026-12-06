@@ -59,15 +59,25 @@ def _tema_ok(sn: dict, debe: list[str], excluir: list[str]) -> bool:
     return not debe or any(x in titulo for x in debe)
 
 
+def motivo_descarte(v: dict, idioma: str, dur_min: int,
+                    debe: list[str] | None = None, excluir: list[str] | None = None) -> str | None:
+    """Por qué se descarta un vídeo (None = pasa). Sirve para el diagnóstico del informe."""
+    sn = v.get("snippet", {})
+    dur = _duracion_s(v.get("contentDetails", {}).get("duration"))
+    if dur < dur_min or dur > 180:  # solo Shorts con historia, no memes de 6 s
+        return "duración"
+    if not _idioma_ok(sn, idioma):
+        return "idioma"
+    if not _tema_ok(sn, debe or [], excluir or []):
+        return "tema"
+    return None
+
+
 def puntuar(v: dict, ahora: dt.datetime, idioma: str, dur_min: int,
             debe: list[str] | None = None, excluir: list[str] | None = None) -> dict | None:
     est, sn = v.get("statistics", {}), v.get("snippet", {})
     dur = _duracion_s(v.get("contentDetails", {}).get("duration"))
-    if dur < dur_min or dur > 180:  # solo Shorts con historia, no memes de 6 s
-        return None
-    if not _idioma_ok(sn, idioma):
-        return None
-    if not _tema_ok(sn, debe or [], excluir or []):
+    if motivo_descarte(v, idioma, dur_min, debe, excluir):
         return None
     vistas = int(est.get("viewCount", 0))
     likes = int(est.get("likeCount", 0))
@@ -88,6 +98,26 @@ def puntuar(v: dict, ahora: dt.datetime, idioma: str, dur_min: int,
     }
 
 
+def _explorar_canal(c: dict, ex: dict, desde: str, ahora: dt.datetime, key: str) -> tuple[list[dict], dict]:
+    ids = []
+    for q in c["busquedas"]:
+        ids += buscar(q, c["region"], c["idioma"], desde, ex["resultados_por_busqueda"], key)
+    ids = list(dict.fromkeys(ids))
+    diag = {"candidatos": len(ids), "duración": 0, "idioma": 0, "tema": 0, "vistas": 0}
+    videos = []
+    for v in detalles(ids, key):
+        motivo = motivo_descarte(v, c["idioma"], ex["duracion_minima_s"], c.get("debe_contener"), c.get("excluir"))
+        if motivo:
+            diag[motivo] += 1
+            continue
+        p = puntuar(v, ahora, c["idioma"], ex["duracion_minima_s"], c.get("debe_contener"), c.get("excluir"))
+        if p["vistas"] < ex["minimo_vistas"]:
+            diag["vistas"] += 1
+            continue
+        videos.append(p)
+    return videos, diag
+
+
 def run() -> str:
     cfg = config()
     ex = cfg["explorador"]
@@ -97,18 +127,22 @@ def run() -> str:
 
     resultado, encontrado, total = {}, [], 0
     for canal, c in cfg["canales"].items():
-        ids = []
-        for q in c["busquedas"]:
-            ids += buscar(q, c["region"], c["idioma"], desde, ex["resultados_por_busqueda"], key)
-        ids = list(dict.fromkeys(ids))
-        videos = [p for v in detalles(ids, key) if (p := puntuar(v, ahora, c["idioma"], ex["duracion_minima_s"],
-                                                                       c.get("debe_contener"), c.get("excluir"))) and p["vistas"] >= ex["minimo_vistas"]]
+        videos, diag = _explorar_canal(c, ex, desde, ahora, key)
+        ventana = ex["horas_atras"]
+        amplia = ex.get("ventana_ampliada_horas")
+        if not videos and amplia and amplia > ventana:
+            # Control explorador-sin-virales (reglas.yaml): un canal a cero deja al Analista sin nada que estudiar.
+            desde_amplio = (ahora - dt.timedelta(hours=amplia)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            videos, diag = _explorar_canal(c, ex, desde_amplio, ahora, key)
+            ventana = amplia
         videos.sort(key=lambda p: p["vistas_por_hora"], reverse=True)
         top = videos[: ex["top_por_canal"]]
         resultado[canal] = top
         total += len(top)
 
-        encontrado.append(f"### {canal} — {len(top)} virales")
+        encontrado.append(f"### {canal} — {len(top)} virales" + (f" (ventana ampliada a {ventana} h)" if ventana != ex["horas_atras"] else ""))
+        encontrado.append(f"_Candidatos: {diag['candidatos']} · descartados por duración {diag['duración']}, "
+                          f"idioma {diag['idioma']}, tema {diag['tema']}, menos de {ex['minimo_vistas']:,} vistas {diag['vistas']}_")
         if top:
             encontrado += ["", "| # | Vídeo | Canal | Vistas | Vistas/h | Likes/1000 | Duración |",
                            "| --- | --- | --- | --- | --- | --- | --- |"]

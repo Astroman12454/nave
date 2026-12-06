@@ -76,6 +76,7 @@
   },
   "explorador": {
     "horas_atras": 72,
+    "ventana_ampliada_horas": 168,
     "resultados_por_busqueda": 25,
     "minimo_vistas": 50000,
     "top_por_canal": 10,

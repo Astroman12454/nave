@@ -41,3 +41,9 @@ Luis actúa como director técnico; ChatGPT (subjefe) escribe y produce, Claude 
   temblor) en vez de enseñar la violencia; da más miedo y evita retiradas. [1,2 M vistas](https://www.youtube.com/shorts/Qj0OSXDROx8)
 - 2026-12-05 · **Ya había perdido:** el protagonista cree que escapa y el último plano revela que algo suyo (su cara,
   su voz) se quedó atrapado en el lugar. [611 k vistas](https://www.youtube.com/shorts/TONqhoTHVj4)
+- 2026-12-06 · **Daño en el cuerpo sin sangre:** al protagonista le falta algo (las orejas, un dedo, su reflejo) y no le
+  duele; el mal rollo viene de lo imposible, no del gore. [120 k vistas, 13,5 k/h](https://www.youtube.com/shorts/qnUkVSkC77k)
+- 2026-12-06 · **Capas que se abren:** un objeto cotidiano o infantil que se abre y dentro hay otro, cada uno más turbio
+  (caja → joyero → un diente); mejor si se une a la regla violada («no abras el tercero»). El mismo canal metió dos
+  vídeos así en el top del día. [325 k vistas](https://www.youtube.com/shorts/tqo9yzNxyjI) ·
+  [124 k vistas](https://www.youtube.com/shorts/MF5QfTiGAxQ)
