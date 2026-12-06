@@ -1,0 +1,240 @@
+{
+  "case": "Japan Airlines Flight 123",
+  "title": "32 Minutes Without Control",
+  "pillar": "air",
+  "hook": {
+    "type": "stakes",
+    "line": "A loud explosion rips the tail off Flight 123.",
+    "header": "747 LOSES TAIL FIN",
+    "header_hi": "524 ABOARD FIGHT TO LIVE"
+  },
+  "protagonist": {
+    "name": "Captain Masami Takahama",
+    "goal": "Keep the unsteerable 747 in the air using only engine power and return to Tokyo."
+  },
+  "promise": {
+    "line": "Could a crew control a massive jumbo jet without any hydraulics?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_jtsb",
+      "title": "JTSB Japan Airlines Flight 123 Accident Investigation Report",
+      "url": "https://www.mlit.go.jp/jtsb/eng-air_accidents/62-2-JA8119.html",
+      "_http": 404
+    },
+    {
+      "id": "s_asn",
+      "title": "Aviation Safety Network Record - Boeing 747SR-46 JA8119",
+      "url": "https://aviation-safety.net/database/record.php?id=19850812-1",
+      "_http": 403
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Japan Airlines Flight 123 suffered explosive decompression that destroyed its vertical stabilizer.",
+      "source_ids": [
+        "s_jtsb",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "All four hydraulic systems were severed, disabling all flight control surfaces.",
+      "source_ids": [
+        "s_jtsb"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Captain Masami Takahama commanded the flight with 524 people aboard.",
+      "source_ids": [
+        "s_jtsb",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The failure was caused by an improper repair on the rear pressure bulkhead performed seven years earlier.",
+      "source_ids": [
+        "s_jtsb"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "The crew kept the damaged Boeing 747 airborne for 32 minutes using differential engine thrust.",
+      "source_ids": [
+        "s_jtsb",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "The plane crashed near Mount Takamagahara, leaving four survivors in the severed tail section.",
+      "source_ids": [
+        "s_jtsb",
+        "s_asn"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A loud explosion rips the tail off Flight 123.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Extreme close-up of the Boeing 747 vertical tail fin shattering violently mid-air."
+    },
+    {
+      "id": "s2",
+      "narration": "At 24,000 feet, all four hydraulic systems drop to zero pressure.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Cockpit instruments shot showing hydraulic fluid pressure gauges dropping to zero while red warnings flash."
+    },
+    {
+      "id": "s3",
+      "narration": "Captain Masami Takahama pulls the control wheel, but the plane does not respond.",
+      "claim_ids": [
+        "c2",
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Medium shot inside the cockpit as Captain Takahama strainingly tugs on the useless control yoke."
+    },
+    {
+      "id": "s4",
+      "narration": "With no rudder or ailerons, the jumbo jet begins wild phugoid oscillations.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Wide exterior tracking shot of the tail-less 747 pitching violently up and down against storm clouds."
+    },
+    {
+      "id": "s5",
+      "narration": "Takahama realizes his only option is using thrust from the four engines.",
+      "claim_ids": [
+        "c3",
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Close-up on Captain Takahama's hand adjusting individual engine throttle levers independently."
+    },
+    {
+      "id": "s6",
+      "narration": "Pushing left throttles forward turns the massive plane right, struggling back toward Tokyo.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Animated flight map view showing the erratic, zig-zagging trajectory trying to steer toward Tokyo Haneda."
+    },
+    {
+      "id": "s7",
+      "narration": "Inside the cabin, oxygen masks drop as pressure plummets.",
+      "claim_ids": [
+        "c1",
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Passenger cabin interior with yellow oxygen masks dangling as terrified passengers grip their seats."
+    },
+    {
+      "id": "s8",
+      "narration": "Investigators later found a faulty bulkhead repair from 1978 caused the failure.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "slow",
+      "plano": "Cutaway 3D structural diagram showing the aft pressure bulkhead cracking under cabin altitude stress."
+    },
+    {
+      "id": "s9",
+      "narration": "For 32 agonizing minutes, Takahama keeps 524 people in the air by raw engine power.",
+      "claim_ids": [
+        "c3",
+        "c5"
+      ],
+      "pace": "slow",
+      "plano": "High-angle exterior view of the damaged 747 flying low above dense green mountain ridges."
+    },
+    {
+      "id": "s10",
+      "narration": "The crew lowers the landing gear to stabilize their pitch, but control slips away.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Under-wing camera view showing main landing gear extending into the slipstream as mountains loom close."
+    },
+    {
+      "id": "s11",
+      "narration": "The 747 rolls upside down and impacts Mount Takamagahara.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "Silhouette of the airliner banking steeply beyond ninety degrees toward the forested mountain ridge."
+    },
+    {
+      "id": "s12",
+      "narration": "Miraculously, rescuers found four survivors clinging to life in the severed tail section.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "slow",
+      "plano": "Ground rescue shot on the slope displaying smoke-covered wreckage with highlighted intact tail section."
+    },
+    {
+      "id": "s13",
+      "narration": "Would you have managed to keep a crippled airliner flying for 32 minutes?",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "slow",
+      "plano": "Dramatic wide shot of the mountain flight path graphics with a glowing comment prompt overlay."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "747 Loses Tail at 24,000 Feet: JAL 123 Survival Flight",
+    "question": "Would you have managed to keep a crippled airliner flying for 32 minutes?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-2.5-flash: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
+  ],
+  "_nave": {
+    "fecha": "2026-12-06",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Japan Airlines 123",
+      "year": 1985,
+      "pillar": "air",
+      "angle": "A 747 loses its tail fin and flies 32 minutes without control",
+      "official_source": "Aircraft Accident Investigation Commission (Japan) report",
+      "parts": 2,
+      "cross_section": "cola rota, montaña",
+      "status": "pending",
+      "date": "1985-08-12"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s_jtsb: la URL no abre (HTTP 404)",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "propuesto"
+  }
+}

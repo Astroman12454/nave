@@ -1,0 +1,222 @@
+{
+  "case": "Kursk submarine disaster (2000)",
+  "title": "Trapped at the Bottom of the Barents Sea",
+  "pillar": "sea",
+  "hook": {
+    "type": "ending_first",
+    "line": "A massive underwater explosion rips open a nuclear submarine.",
+    "header": "EXPLOSION SINKS SUBMARINE",
+    "header_hi": "23 SURVIVORS TRAPPED"
+  },
+  "protagonist": {
+    "name": "Dmitry Kolesnikov",
+    "goal": "Keep twenty-three surviving sailors alive until rescue arrives"
+  },
+  "promise": {
+    "line": "Twenty-three sailors survived the initial blast, but could rescue reach them in time?",
+    "payoff": "s11"
+  },
+  "sources": [
+    {
+      "id": "s_bbc",
+      "title": "Official Kursk report published",
+      "url": "https://news.bbc.co.uk/2/hi/europe/2153579.stm",
+      "_http": 404
+    },
+    {
+      "id": "s_guardian",
+      "title": "Kursk note reveals 23 survived blast",
+      "url": "https://www.theguardian.com/world/2000/oct/27/russia.ianblack",
+      "_http": 404
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Faulty torpedo hydrogen peroxide leak caused massive explosions sinking Kursk in Barents Sea.",
+      "source_ids": [
+        "s_bbc"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "118 crew members were aboard; 23 sailors survived the initial blasts in Compartment 9.",
+      "source_ids": [
+        "s_bbc",
+        "s_guardian"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Captain-Lieutenant Dmitry Kolesnikov took command of survivors in Compartment 9.",
+      "source_ids": [
+        "s_guardian"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Kolesnikov wrote a note in total darkness documenting survivor names and situation.",
+      "source_ids": [
+        "s_guardian"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Russian rescue sub failed to dock; Norwegian divers opened compartment nine days later to find all dead.",
+      "source_ids": [
+        "s_bbc",
+        "s_guardian"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A massive underwater explosion rips open a nuclear submarine.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Wide underwater exterior shot of Kursk hull rupturing with a violent shockwave."
+    },
+    {
+      "id": "s2",
+      "narration": "In the Barents Sea, two torpedo explosions blast the Kursk to the ocean floor.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Cross-section animation showing submarine sinking 108 meters to the seabed."
+    },
+    {
+      "id": "s3",
+      "narration": "Most of the one hundred eighteen crew members die instantly in the blast.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Interior flooded compartment filled with destroyed consoles, smoke, and rushing water."
+    },
+    {
+      "id": "s4",
+      "narration": "Inside flooded compartment nine, Captain-Lieutenant Dmitry Kolesnikov assumes command.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Close-up on Dmitry Kolesnikov shining an emergency flashlight through thick smoke."
+    },
+    {
+      "id": "s5",
+      "narration": "His goal is simple: keep twenty-three surviving sailors alive until rescue arrives.",
+      "claim_ids": [
+        "c2",
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Medium shot of twenty-three cold sailors crowded together inside dark sealed stern compartment."
+    },
+    {
+      "id": "s6",
+      "narration": "Trapped one hundred eight meters underwater, the men face rising pressure and freezing darkness.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Close-up of a frosted pressure gauge indicator ticking upwards near leaking bulkhead door."
+    },
+    {
+      "id": "s7",
+      "narration": "Dmitry organises emergency air cartridges to keep toxic carbon dioxide from choking them.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Hands in thick gloves mounting potassium superoxide oxygen cartridges onto bulkhead frame."
+    },
+    {
+      "id": "s8",
+      "narration": "In total darkness, he pulls out a paper note to record their names.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "Close-up of trembling hands holding pencil and small paper pocket notebook."
+    },
+    {
+      "id": "s9",
+      "narration": "He writes: It is dark here to write, but I will try by touch.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "Infographic graphic showing English translation overlay on Kolesnikov handwritten Russian note."
+    },
+    {
+      "id": "s10",
+      "narration": "Hours pass while surface rescue mini-subs repeatedly fail to attach to escape hatch.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Exterior underwater view of Russian AS-34 mini-sub slipping off damaged Kursk docking ring."
+    },
+    {
+      "id": "s11",
+      "narration": "When divers finally open compartment nine days later, all twenty-three men have perished.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "slow",
+      "plano": "Wide underwater shot of deep-sea divers illuminating flooded compartment nine hatch."
+    },
+    {
+      "id": "s12",
+      "narration": "Dmitry's note in his pocket revealed they survived for hours. Should international rescue have been accepted immediately?",
+      "claim_ids": [
+        "c4",
+        "c5"
+      ],
+      "pace": "slow",
+      "plano": "Close-up shot of recovered waterproof note pocket alongside submarine crest, with question text overlay."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "23 Men Trapped Inside a Sunken Submarine | Kursk Disaster",
+    "question": "Should international rescue have been accepted immediately?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-2.5-flash: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
+  ],
+  "_nave": {
+    "fecha": "2026-12-06",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Kursk submarine",
+      "year": 2000,
+      "pillar": "sea",
+      "angle": "Explosions sink a Russian submarine; survivors wait in the dark",
+      "official_source": "Russian Prosecutor General's investigation (2002)",
+      "parts": 2,
+      "cross_section": "submarino seccionado en el fondo",
+      "status": "pending",
+      "date": "2000-08-12"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s_bbc: la URL no abre (HTTP 404)",
+        "fuente s_guardian: la URL no abre (HTTP 404)",
+        "hook.header pasa de 24 caracteres",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "propuesto"
+  }
+}
