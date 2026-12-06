@@ -1,0 +1,298 @@
+{
+  "case": "Costa Concordia disaster (2012)",
+  "title": "The Cruise Ship That Hit Rocks With 4,229 On Board",
+  "pillar": "sea",
+  "hook": {
+    "type": "in_media_res",
+    "line": "At 9:45 PM, a cruise ship hits rocks.",
+    "header": "A CRUISE SHIP HITS ROCKS",
+    "header_hi": "4,229 PEOPLE ON BOARD"
+  },
+  "protagonist": {
+    "name": "Captain Francesco Schettino",
+    "goal": "Pass close to Giglio Island in a sail-by salute."
+  },
+  "promise": {
+    "line": "With his ship sinking, will the captain stay until everyone is off?",
+    "payoff": "s14"
+  },
+  "sources": [
+    {
+      "id": "s_mit",
+      "title": "Marine Casualties Investigative Body (MIT, Italia) — Report on the safety technical investigation, Costa Concordia (2013)",
+      "url": "https://www.sintef.no/globalassets/project/hfc/documents/costa_concordia_-_full_investigation_report.pdf"
+    },
+    {
+      "id": "s_brit",
+      "title": "Britannica — Costa Concordia disaster",
+      "url": "https://www.britannica.com/event/Costa-Concordia-disaster"
+    },
+    {
+      "id": "s_wiki",
+      "title": "Wikipedia — Costa Concordia disaster",
+      "url": "https://en.wikipedia.org/wiki/Costa_Concordia_disaster"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On 13 January 2012 at 21:45 the Costa Concordia struck the Scole rocks off Giglio, at night and at high speed (MIT: 15.5 kts at impact; 'high speed (16 kts) in night conditions').",
+      "source_ids": [
+        "s_mit",
+        "s_brit"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Captain Francesco Schettino had deviated close to Giglio to perform a sail-by salute.",
+      "source_ids": [
+        "s_wiki",
+        "s_brit"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "The breach was 53 metres long and flooded five watertight compartments, including the diesel generator rooms.",
+      "source_ids": [
+        "s_mit",
+        "s_brit"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The ship immediately lost propulsion and blacked out.",
+      "source_ids": [
+        "s_mit"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Schettino first told the coast guard only of a blackout; abandon ship was ordered only at 22:54, more than an hour after the impact.",
+      "source_ids": [
+        "s_brit",
+        "s_wiki",
+        "s_mit"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "There were 4,229 people on board (3,206 passengers, 1,023 crew).",
+      "source_ids": [
+        "s_mit",
+        "s_brit"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "The ship drifted and grounded near Giglio's port, heeling to about 70 degrees (MIT: up to 80 during rescue).",
+      "source_ids": [
+        "s_wiki",
+        "s_mit"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "The list made lifeboats difficult to release, forcing many to use ladders.",
+      "source_ids": [
+        "s_brit",
+        "s_wiki"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Thirty-two people died.",
+      "source_ids": [
+        "s_brit",
+        "s_wiki"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "Schettino abandoned ship before the evacuation ended and was convicted of manslaughter, causing the wreck and abandoning ship: more than 16 years in prison.",
+      "source_ids": [
+        "s_brit",
+        "s_wiki"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "At 9:45 PM, a cruise ship hits rocks.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Corte transversal bajo la línea de flotación: la roca entra en el casco iluminado de noche."
+    },
+    {
+      "id": "s2",
+      "narration": "Captain Francesco Schettino had steered close to Giglio Island.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Puente de mando: Schettino ante los ventanales, las luces de la isla muy cerca."
+    },
+    {
+      "id": "s3",
+      "narration": "His goal: a sail-by salute, at high speed, at night.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Plano general aéreo: el barco iluminado pegado a la costa oscura, estela blanca."
+    },
+    {
+      "id": "s4",
+      "narration": "The rocks rip a fifty-three meter gash in the hull.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "Corte lateral del casco: una línea roja de 53 m se abre a lo largo del costado de babor."
+    },
+    {
+      "id": "s5",
+      "narration": "Water floods five compartments, including the generator rooms.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Corte transversal: cinco compartimentos llenándose de agua uno tras otro, generadores sumergidos."
+    },
+    {
+      "id": "s6",
+      "narration": "Propulsion dies. The whole ship goes dark.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "fast",
+      "plano": "Exterior: las cubiertas iluminadas se apagan de golpe, de proa a popa."
+    },
+    {
+      "id": "s7",
+      "narration": "Over four thousand people are on board.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "Interior: pasillo con pasajeros a la luz de emergencia, el suelo empezando a inclinarse."
+    },
+    {
+      "id": "s8",
+      "narration": "Schettino tells the coast guard it's only a blackout.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Primer plano de la radio del puente; onda de audio y hora 22:14 en pantalla (sin voz inventada)."
+    },
+    {
+      "id": "s9",
+      "narration": "The crippled ship drifts and grounds near Giglio's harbor.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "normal",
+      "plano": "Mapa táctico: la trayectoria del barco gira y se detiene junto al puerto de Giglio."
+    },
+    {
+      "id": "s10",
+      "narration": "Then it rolls until it's lying almost on its side.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "normal",
+      "plano": "Corte transversal: el casco escorando de 20° a 70°, el agua subiendo por dentro."
+    },
+    {
+      "id": "s11",
+      "narration": "The tilt makes lifeboats hard to launch; many climb down ladders.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "Costado alto del barco: botes salvavidas colgando torcidos; personas bajando por escalas."
+    },
+    {
+      "id": "s12",
+      "narration": "Abandon ship comes more than an hour after the impact.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Reloj del puente saltando de 21:45 a 22:54 mientras el barco se tumba."
+    },
+    {
+      "id": "s13",
+      "narration": "Thirty-two people die.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "slow",
+      "plano": "Plano general nocturno del casco tumbado con luces de rescate en el agua."
+    },
+    {
+      "id": "s14",
+      "narration": "And the captain? He left before everyone was off. Sixteen years in prison.",
+      "claim_ids": [
+        "c10"
+      ],
+      "pace": "slow",
+      "plano": "Bote salvavidas alejándose del casco; ficha de investigación con la condena."
+    },
+    {
+      "id": "s15",
+      "narration": "Should a captain ever leave his ship before his passengers?",
+      "claim_ids": [],
+      "pace": "slow",
+      "plano": "Puente vacío y escorado con la pregunta en pantalla."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Cruise Ship That Hit Rocks With 4,229 On Board #shorts",
+    "question": "Should a captain ever leave his ship before his passengers?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_nave": {
+    "fecha": "2026-12-05",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Costa Concordia",
+      "year": 2012,
+      "pillar": "sea",
+      "angle": "A cruise ship sails too close to an island",
+      "official_source": "Italian Marine Casualties Investigative Body report (2013)",
+      "parts": 2,
+      "cross_section": "roca rasgando el casco, escora",
+      "status": "pending",
+      "date": "2012-01-13"
+    },
+    "revisor": {
+      "pasa": true,
+      "fallos": [],
+      "nota": "Escrito sin búsqueda; cada afirmación comprobada por Claude contra las fuentes listadas (06-12 mañana)."
+    },
+    "estado": "aprobado",
+    "estilo": "corte-transversal",
+    "claude": {
+      "fecha": "2026-12-06",
+      "revision": "mañana",
+      "palabras": 134,
+      "segundos_aprox": 45,
+      "cambios": [
+        "Fuente: el enlace de mit.gov.it no lleva al informe; sustituido por el informe MIT (copia SINTEF), Britannica y Wikipedia, leídos.",
+        "Quitado 'unapproved' (ninguna fuente dice si Costa lo autorizó) y 'gira demasiado tarde' (no comprobado).",
+        "Velocidad: 'alta velocidad, de noche' (MIT da 15,5 nudos al chocar y 16 en las causas); no se dice la cifra en voz.",
+        "'50 minutos diciendo que era un generador' era falso: dijo que era un apagón; el abandono se ordenó a las 22:54, más de una hora después.",
+        "Escora: 'casi de costado' (Wikipedia 70°, MIT hasta 80°); botes 'difíciles de arriar, muchos bajan por escalas' (Britannica), no 'atascados'.",
+        "Añadido gancho fijo arriba (A CRUISE SHIP HITS ROCKS / 4,229 PEOPLE ON BOARD) y 4.229 a bordo (MIT). Promesa y respuesta final: el capitán se fue antes que todos.",
+        "Estilo asignado: corte transversal. Pregunta final: dilema moral."
+      ]
+    }
+  },
+  "experiment": "Corte transversal con gancho fijo arriba y título con suceso + personas (lo que despega en EE. UU.); la pregunta final es un dilema moral, no habilidad/suerte."
+}

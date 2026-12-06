@@ -222,6 +222,16 @@
         "escrito sin búsqueda web: datos y fuentes sin comprobar"
       ]
     },
-    "estado": "propuesto"
+    "estado": "rechazado",
+    "claude": {
+      "fecha": "2026-12-06",
+      "revision": "mañana",
+      "motivo": [
+        "Gancho falso: '193 PASSENGERS TRAPPED' (las víctimas incluyen tripulación; Sheen da 188 muertos y el MAIB 193).",
+        "'Volcó en menos de 90 segundos' no está en el informe Sheen: volcó unos 4 minutos después de pasar el espigón. 'Banco de arena' → aguas poco profundas. 18 nudos 'posibles', no confirmados.",
+        "Protagonista débil: Mark Stanley solo duerme. Para rehacer, el informe Sheen sí documenta su arco: se despertó, rompió una ventana y volvió a entrar en el casco para sacar pasajeros. Buen protagonista con meta.",
+        "El enlace de la fuente tenía un espacio y no abría; el informe Sheen está en assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf"
+      ]
+    }
   }
 }

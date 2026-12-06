@@ -10,6 +10,7 @@
 import json
 import re
 import time
+import urllib.error
 import urllib.request
 
 from comun import RAIZ, clave, config, ejecutar, escribir_informe, hoy, http_json
@@ -33,7 +34,8 @@ LO QUE FUNCIONA AHORA EN SHORTS VIRALES (informe del Analista, puede estar vací
 ---
 CASO A ESCRIBIR: {caso} ({anio}). Pilar: {pilar}. Ángulo propuesto: {angulo}. Fuente oficial orientativa: {fuente}.
 
-Investiga el caso con la búsqueda. Usa SOLO datos que aparezcan en fuentes que hayas encontrado; si no puedes
+Investiga el caso con la búsqueda. Cada URL de "sources" tiene que ser exactamente la de una página que hayas
+abierto (sin espacios, sin inventar rutas): el revisor la abre y, si no carga, el guion no pasa. Usa SOLO datos que aparezcan en fuentes que hayas encontrado; si no puedes
 comprobar un dato, no lo uses. Nada de audio de torre o cabina inventado.
 
 Escribe UN guion de 40 a 60 segundos (unas 3 palabras por segundo, 120-180 palabras de narración en total):
@@ -129,10 +131,29 @@ def escribir(caso: dict, modelos: list[str], key: str, cfg: dict) -> tuple[dict,
             web = r["candidates"][0].get("groundingMetadata", {}).get("groundingChunks", [])
             guion["_busquedas"] = [c["web"].get("title", "") for c in web if "web" in c][:15]
             guion["_con_busqueda"] = "tools" in cuerpo
+            if not guion["_con_busqueda"]:
+                # Por qué falló la búsqueda (sin la URL: http_json nunca la muestra porque lleva la clave).
+                guion["_errores_busqueda"] = errores[: len(modelos)]
             return guion, modelo
         except Exception as exc:  # siguiente modelo
             errores.append(f"{modelo}: {str(exc)[:150]}")
     raise RuntimeError("Ningún modelo devolvió un guion válido — " + " | ".join(errores))
+
+
+def comprobar_fuentes(g: dict) -> None:
+    """Abre cada URL de fuente y anota el código HTTP en _http (control fuente-abre)."""
+    for s in g.get("sources", []):
+        url = s.get("url", "")
+        if not re.fullmatch(r"https?://\S+", url):
+            continue
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (nave guionista)"})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                s["_http"] = r.status
+        except urllib.error.HTTPError as exc:
+            s["_http"] = exc.code
+        except Exception:
+            s["_http"] = 0
 
 
 def revisar(g: dict) -> list[str]:
@@ -157,6 +178,12 @@ def revisar(g: dict) -> list[str]:
     elif ids.index(payoff) < len(ids) * 0.66:
         fallos.append("la respuesta llega demasiado pronto (antes del último tercio)")
     fuentes = {s.get("id") for s in g.get("sources", [])}
+    for s in g.get("sources", []):  # control fuente-abre (reglas.yaml)
+        url = s.get("url", "")
+        if not re.fullmatch(r"https?://\S+", url):
+            fallos.append(f"fuente {s.get('id')}: URL mal formada ({url[:60]!r})")
+        elif s.get("_http") not in (None, 200, 403, 429):  # 403/429: la web bloquea bots, lo mira Claude
+            fallos.append(f"fuente {s.get('id')}: la URL no abre (HTTP {s.get('_http')})")
     if not fuentes:
         fallos.append("sin fuentes")
     for c in g.get("claims", []):
@@ -211,9 +238,12 @@ def run() -> str:
         except RuntimeError as exc:
             problemas.append(f"- {caso['case']}: {exc}")
             continue
+        comprobar_fuentes(guion)
         fallos = revisar(guion)
         guion["_nave"] = {"fecha": hoy(), "modelo": modelo, "caso_banco": caso,
                           "revisor": {"pasa": not fallos, "fallos": fallos}, "estado": "propuesto"}
+        if guion.get("_errores_busqueda"):
+            problemas.append(f"- {caso['case']}: búsqueda web fallida → " + " | ".join(guion["_errores_busqueda"])[:450])
         archivo = destino / f"{hoy()}_{_slug(caso['case'])}.json"
         archivo.write_text(json.dumps(guion, indent=2, ensure_ascii=False), encoding="utf-8")
         ok += 1

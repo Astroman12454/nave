@@ -1,0 +1,282 @@
+{
+  "case": "Air Transat Flight 236 (2001)",
+  "title": "The Airbus That Ran Out of Fuel Over the Atlantic",
+  "pillar": "air",
+  "hook": {
+    "type": "stakes",
+    "line": "Over the Atlantic, an Airbus runs out of fuel.",
+    "header": "AN AIRBUS RUNS DRY",
+    "header_hi": "306 LIVES OVER THE SEA"
+  },
+  "protagonist": {
+    "name": "Captain Robert Piché",
+    "goal": "Glide the powerless Airbus A330 to Lajes, a runway on an island in the Azores."
+  },
+  "promise": {
+    "line": "Can a dead airliner reach a tiny island runway in the dark?",
+    "payoff": "s14"
+  },
+  "sources": [
+    {
+      "id": "s_gpiaa",
+      "title": "GPIAA Final Investigation Report 22/ACCID/2001, Airbus A330-243 C-GITS (copia en FAA)",
+      "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/AirTransat236_AccidentReport.pdf"
+    },
+    {
+      "id": "s_wiki",
+      "title": "Wikipedia — Air Transat Flight 236",
+      "url": "https://en.wikipedia.org/wiki/Air_Transat_Flight_236"
+    },
+    {
+      "id": "s_aopa",
+      "title": "AOPA Pilot — Dead-stick night landing (Nov 2005)",
+      "url": "https://www.aopa.org/news-and-media/all-news/2005/november/pilot/dead-stick-night-landing"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On 24 August 2001 the right engine flamed out at FL390 (39,000 ft) and, 13 minutes later (06:13→06:26), the left at about FL345, from fuel starvation.",
+      "source_ids": [
+        "s_gpiaa",
+        "s_wiki"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "An incorrect part fitted in maintenance let a hydraulic line chafe against a fuel line until the fuel line ruptured.",
+      "source_ids": [
+        "s_wiki",
+        "s_aopa"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Captain Robert Piché was flying; the crew diverted to Lajes Air Base, Terceira, Azores.",
+      "source_ids": [
+        "s_wiki",
+        "s_gpiaa"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The aircraft glided about 19 minutes (AOPA) and nearly 65 nautical miles (GPIAA: left engine out 65 nm from Lajes).",
+      "source_ids": [
+        "s_aopa",
+        "s_gpiaa",
+        "s_wiki"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "To lose height the captain flew one 360-degree turn and then S-turns on final.",
+      "source_ids": [
+        "s_gpiaa",
+        "s_wiki"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "It crossed the threshold at about 200 knots, touched down hard and bounced back into the air before touching down again.",
+      "source_ids": [
+        "s_gpiaa"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "With anti-skid inoperative, the eight main wheels locked and the tires abraded and fully deflated.",
+      "source_ids": [
+        "s_wiki"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "All 306 on board (293 passengers, 13 crew) survived; the landing was at night in good visual weather.",
+      "source_ids": [
+        "s_gpiaa",
+        "s_wiki"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "Over the Atlantic, an Airbus runs out of fuel.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Exterior nocturno: A330 sobre el océano negro, el motor derecho escupe una última llama y se apaga."
+    },
+    {
+      "id": "s2",
+      "narration": "At thirty-nine thousand feet, the right engine goes silent.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Primer plano del indicador del motor 2 cayendo a cero, aguja girando."
+    },
+    {
+      "id": "s3",
+      "narration": "Captain Robert Piché has three hundred six lives behind him.",
+      "claim_ids": [
+        "c3",
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "Cabina: Piché en la palanca lateral; contra-plano a la cabina de pasajeros a oscuras."
+    },
+    {
+      "id": "s4",
+      "narration": "His goal: Lajes, a runway on a tiny Azores island.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Mapa infográfico: el punto rojo del avión y la isla de Terceira, línea de rumbo que se dibuja."
+    },
+    {
+      "id": "s5",
+      "narration": "Thirteen minutes later, the left engine dies too.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Exterior: motor izquierdo apagándose; las luces de cabina parpadean."
+    },
+    {
+      "id": "s6",
+      "narration": "A wrong part had let a fuel line rub a hydraulic line.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Corte del motor: el tubo hidráulico vibra y roza el tubo de combustible; zoom al roce."
+    },
+    {
+      "id": "s7",
+      "narration": "The line cracked, and their fuel poured into the ocean.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "El tubo se agrieta; chorro de combustible cayendo al mar desde el ala."
+    },
+    {
+      "id": "s8",
+      "narration": "Now it's a glider, sixty-five nautical miles from land.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "Infografía: contador de distancia 65 NM bajando y altímetro bajando a la vez."
+    },
+    {
+      "id": "s9",
+      "narration": "In the dark, Piché glides for nineteen minutes.",
+      "claim_ids": [
+        "c4",
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "Plano general en silencio: el avión planeando sobre el mar bajo la luna; reloj 19:00 corriendo."
+    },
+    {
+      "id": "s10",
+      "narration": "Too high near the island, he flies a full circle, then S-turns.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Vista cenital: la trayectoria dibuja un círculo de 360° y luego eses sobre la isla."
+    },
+    {
+      "id": "s11",
+      "narration": "He crosses the runway threshold at about two hundred knots.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "Vista desde la cabina: luces de pista acercándose rápido; velocímetro en 200."
+    },
+    {
+      "id": "s12",
+      "narration": "The jet slams down, bounces, and slams down again.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "Plano bajo lateral: el tren golpea, el avión rebota en el aire y vuelve a caer."
+    },
+    {
+      "id": "s13",
+      "narration": "No anti-skid: all eight main tires lock and scrape flat.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "fast",
+      "plano": "Primer plano de las ruedas bloqueadas raspando el asfalto entre humo y chispas."
+    },
+    {
+      "id": "s14",
+      "narration": "The plane stops. All three hundred six people survive.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "slow",
+      "plano": "Exterior: el avión detenido en la pista, toboganes desplegados, vehículos de emergencia llegando."
+    },
+    {
+      "id": "s15",
+      "narration": "Could you glide a jet for nineteen minutes in the dark?",
+      "claim_ids": [],
+      "pace": "slow",
+      "plano": "Mapa final con la trayectoria completa del planeo y la pregunta en pantalla."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Airbus That Ran Out of Fuel Over the Atlantic #shorts",
+    "question": "Could you glide a jet for nineteen minutes in the dark?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_nave": {
+    "fecha": "2026-12-05",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Air Transat 236",
+      "year": 2001,
+      "pillar": "air",
+      "angle": "An Airbus glides 19 minutes over the Atlantic to the Azores",
+      "official_source": "GPIAA (Portugal) final report",
+      "parts": 1,
+      "cross_section": "planeo sobre el mar hacia la isla",
+      "status": "pending",
+      "date": "2001-08-24"
+    },
+    "revisor": {
+      "pasa": true,
+      "fallos": [],
+      "nota": "Escrito sin búsqueda; cada afirmación comprobada por Claude contra las fuentes listadas (06-12 mañana)."
+    },
+    "estado": "aprobado",
+    "estilo": "infografia",
+    "claude": {
+      "fecha": "2026-12-06",
+      "revision": "mañana",
+      "palabras": 146,
+      "segundos_aprox": 49,
+      "cambios": [
+        "Fuente: el enlace de aviation-safety.net no era el informe; sustituido por el informe GPIAA (copia FAA), Wikipedia y AOPA 2005, leídos.",
+        "Motores: no se pararon a la vez ni a 33.000 ft; el derecho a FL390 y el izquierdo 13 min después a ~FL345.",
+        "Quitado 'sin hidráulica principal ni resistencia de motor' (s7) y la niebla (s10): no están en las fuentes; aterrizó de noche con buena visibilidad.",
+        "'360-degree turns' → un círculo completo y luego eses (GPIAA).",
+        "Ruedas: no 'explotan' ni 'frenos firmes'; sin anti-skid las 8 ruedas se bloquearon y se desinflaron por abrasión. Añadido el rebote (GPIAA).",
+        "Gancho fijo arriba nuevo (AN AIRBUS RUNS DRY / 306 LIVES OVER THE SEA); primera frase ≤10 palabras.",
+        "Pregunta final cambiada: Gimli ya usa '¿habilidad o suerte?'. Estilo asignado: infografía (Gimli y Air Transat son casi el mismo caso: no publicarlos seguidos)."
+      ]
+    }
+  },
+  "experiment": "Infografía con cuenta atrás en pantalla (distancia 65 NM y altitud bajando) para sostener la tensión; distinto estilo y pregunta que Gimli."
+}

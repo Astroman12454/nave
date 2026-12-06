@@ -208,6 +208,16 @@
         "escrito sin búsqueda web: datos y fuentes sin comprobar"
       ]
     },
-    "estado": "propuesto"
+    "estado": "rechazado",
+    "claude": {
+      "fecha": "2026-12-06",
+      "revision": "mañana",
+      "motivo": [
+        "Las páginas del ATSB que se pudieron abrir no confirman casi nada del guion: ni los 4 minutos, ni las 'más de 50' alertas ECAM, ni el tren bajado por gravedad, ni las 4 ruedas reventadas, ni el nombre del capitán. Solo confirman 469 a bordo, motor 2 a 7.000 ft y cero heridos.",
+        "Sin gancho fijo arriba (hook.header).",
+        "Sería el tercer guion de aviación seguido en la cola (Gimli, Air Transat): la norma de Luis lo impide.",
+        "Para rehacer: con el informe final del ATSB en PDF y sin frases inventadas ('sintió temblar', 'justo a tiempo')."
+      ]
+    }
   }
 }

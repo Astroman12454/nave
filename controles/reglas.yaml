@@ -31,8 +31,13 @@ mayday-atlas:
     palabras_por_segundo: {min: 2.6, max: 3.4}
     aplica_a: [video]
   - id: estilo-vigente
-    descripcion: Estilo 3D de investigación hasta nueva orden
-    estilo: investigacion-3d
+    descripcion: >
+      El estilo depende de cada vídeo (corte transversal, infografía o 3D de investigación) y lo decide Claude;
+      nunca 3 vídeos seguidos del mismo estilo ni del mismo pilar. Cada guion aprobado lleva _nave.estilo y experiment.
+    estilos: [corte-transversal, infografia, investigacion-3d]
+    max_seguidos_mismo_estilo: 2
+    max_seguidos_mismo_pilar: 2
+    origen: "Norma de Luis 2026-12-05 (sustituye a «3D de investigación hasta nueva orden»; actualizado por Claude 06-12)"
     aplica_a: [guion]
   - id: fuentes-comprobadas
     descripcion: >
@@ -40,7 +45,13 @@ mayday-atlas:
       ni acción del protagonista sin fuente leída. Un guion escrito sin búsqueda web no pasa el revisor.
     origen: "Claude 2026-12-05: los 2 guiones del día salieron sin búsqueda, con fuentes que no abrían y datos inventados"
     aplica_a: [guion]
-    # Movido aquí desde «orynax» en la revisión del 05-12 tarde (estaba en el canal equivocado).
+  - id: fuente-abre
+    descripcion: >
+      Cada URL de fuente es una página real que abre (sin espacios ni rutas inventadas). El Guionista abre cada
+      URL y anota el código HTTP; 404, 5xx o sin conexión = el guion no pasa.
+    origen: "Claude 2026-12-06: Gimli (05-12) y los 4 guiones del 05-12 traían enlaces que no abrían (rutas inventadas, un espacio en la URL)"
+    aplica_a: [guion]
+  # Movido aquí desde «orynax» en la revisión del 05-12 tarde (estaba en el canal equivocado).
   - id: tema-del-canal
     descripcion: >
       El Explorador solo guarda virales del nicho: el título lleva una palabra del tema (crash, survived, sinking…)
