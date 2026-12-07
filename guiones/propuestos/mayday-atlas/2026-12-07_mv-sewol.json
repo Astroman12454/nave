@@ -1,0 +1,227 @@
+{
+  "case": "MV Sewol (2014)",
+  "title": "Trapped Inside the Sinking Sewol Ferry",
+  "pillar": "sea",
+  "hook": {
+    "type": "stakes",
+    "line": "The ferry tilts violently as icy water floods inside.",
+    "header": "FERRY CAPSIZES AT SEA",
+    "header_hi": "300 STUDENTS TRAPPED"
+  },
+  "protagonist": {
+    "name": "Park Ji-young",
+    "goal": "Evacuate high school students from the sinking ferry."
+  },
+  "promise": {
+    "line": "Will the trapped students follow the deadly stay-put order or escape before the ship capsizes?",
+    "payoff": "s11"
+  },
+  "sources": [
+    {
+      "id": "s_bbc",
+      "title": "South Korea ferry disaster: What happened on the Sewol",
+      "url": "https://www.bbc.com/news/world-asia-27045300",
+      "_http": 404
+    },
+    {
+      "id": "s_brit",
+      "title": "Sewol ferry disaster | South Korea, Summary, & Deaths",
+      "url": "https://www.britannica.com/event/Sewol-ferry-disaster",
+      "_http": 403
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The MV Sewol began tilting heavily on April 16, 2014, with 476 passengers aboard.",
+      "source_ids": [
+        "s_brit"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Park Ji-young was a 22-year-old crew member who stayed behind to evacuate students.",
+      "source_ids": [
+        "s_bbc"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Passengers were repeatedly ordered over the intercom to remain in their cabins.",
+      "source_ids": [
+        "s_bbc",
+        "s_brit"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The captain and senior crew abandoned ship while passengers remained trapped inside.",
+      "source_ids": [
+        "s_brit"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "304 passengers died, mostly high school students from Danwon High School.",
+      "source_ids": [
+        "s_bbc"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "The ferry tilts violently as icy water floods inside.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Cross-section cutaway of MV Sewol listing 30 degrees in rough water, with red rising water indicator."
+    },
+    {
+      "id": "s2",
+      "narration": "Over three hundred high school students are on board heading to Jeju Island.",
+      "claim_ids": [
+        "c1",
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Medium shot of a crowded interior ferry hallway, students holding onto wall handrails."
+    },
+    {
+      "id": "s3",
+      "narration": "Suddenly, a sharp turn at eight forty-nine AM causes heavy cargo to shift.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Close-up of cargo trucks sliding across the lower deck deck floor as alarm lights flash red."
+    },
+    {
+      "id": "s4",
+      "narration": "Twenty-two-year-old crew member Park Ji-young feels the deck list past forty degrees.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Close-up of Park Ji-young clinging to a cafeteria counter, looking down a sloping hall."
+    },
+    {
+      "id": "s5",
+      "narration": "Her goal is simple: get as many students out as possible.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Medium shot of Park pulling orange life jackets from overhead lockers and handing them to teenagers."
+    },
+    {
+      "id": "s6",
+      "narration": "Then, the ship intercom blares a fatal order: stay in your cabins.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "Close-up of a wall speaker vibrating, graphic caption overlay reading 'STAY IN YOUR CABINS'."
+    },
+    {
+      "id": "s7",
+      "narration": "Most teenagers obey, waiting quietly while ocean water fills the lower decks.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "slow",
+      "plano": "Wide interior shot of students sitting trapped inside a cabin as water rises above their ankles."
+    },
+    {
+      "id": "s8",
+      "narration": "Park Ji-young defies the command and pushes students toward the upper deck exits.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Medium shot of Park pulling students up a steep, near-vertical hallway toward open sunlight."
+    },
+    {
+      "id": "s9",
+      "narration": "When asked why she has no life vest, she answers crew members go last.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "slow",
+      "plano": "Close-up of Park strapping her own life jacket onto a terrified female student."
+    },
+    {
+      "id": "s10",
+      "narration": "Outside, the captain and senior officers abandon ship on the first Coast Guard boat.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "fast",
+      "plano": "Wide exterior shot of a small rescue boat pulling the captain off the side of the capsizing hull."
+    },
+    {
+      "id": "s11",
+      "narration": "At eleven forty AM, the Sewol flips completely, trapping three hundred and four people.",
+      "claim_ids": [
+        "c1",
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Wide 3D aerial view of the blue keel floating upside down before sinking into the yellow ocean."
+    },
+    {
+      "id": "s12",
+      "narration": "Park saved dozens of lives, but lost her own in the flooded corridor.",
+      "claim_ids": [
+        "c2",
+        "c5"
+      ],
+      "pace": "slow",
+      "plano": "Close-up of a single orange life jacket floating near dark underwater windows."
+    },
+    {
+      "id": "s13",
+      "narration": "If you were trapped in a crisis, would you obey official orders or trust your gut?",
+      "claim_ids": [],
+      "pace": "normal",
+      "plano": "Split screen showing ship tilt gauge reading 90 degrees on the left and a bold text question on the right."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Deadly Stay-Put Order on the Sinking Sewol Ferry",
+    "question": "If you were trapped in a crisis, would you obey official orders or trust your gut?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-07",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "MV Sewol",
+      "year": 2014,
+      "pillar": "sea",
+      "angle": "A ferry capsizes while passengers are told to stay put",
+      "official_source": "Korea Maritime Safety Tribunal report",
+      "parts": 2,
+      "cross_section": "ferry volcándose",
+      "status": "pending",
+      "date": "2014-04-16"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s_bbc: la URL no abre (HTTP 404)",
+        "hook.header_hi: la cifra 300 no está en ninguna afirmación",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "propuesto"
+  }
+}

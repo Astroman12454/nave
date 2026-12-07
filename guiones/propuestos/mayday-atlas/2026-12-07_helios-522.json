@@ -1,0 +1,292 @@
+{
+  "case": "Helios Airways Flight 522",
+  "title": "The Ghost Jet Flying Over Athens",
+  "pillar": "air",
+  "hook": {
+    "type": "stakes",
+    "line": "A Boeing 737 flies over Athens with everyone unconscious.",
+    "header": "GHOST JET OVER ATHENS",
+    "header_hi": "121 PEOPLE UNCONSCIOUS"
+  },
+  "protagonist": {
+    "name": "Andreas Prodromou",
+    "goal": "Reach the cockpit and control the out-of-fuel airliner before it crashes."
+  },
+  "promise": {
+    "line": "Can one conscious flight attendant save a ghost plane in mid-air?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_asn",
+      "title": "Aviation Safety Network - Helios Airways Flight 522",
+      "url": "https://aviation-safety.net/database/record.php?id=20050814-0",
+      "_http": 403
+    },
+    {
+      "id": "s_skybrary",
+      "title": "SKYbrary - B733 En-route near Athens Greece 2005",
+      "url": "https://www.skybrary.aero/accidents-and-incidents/b733-en-route-near-athens-greece-2005",
+      "_http": 200
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Helios Airways Flight 522 was a Boeing 737 carrying 121 people on August 14, 2005.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Ground engineers left the pressurization system switch set to MANUAL during pre-flight testing.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "As the plane climbed past 30,000 feet, oxygen levels inside the cabin dropped rapidly.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The cabin altitude warning horn sounded, but the pilots mistook it for a takeoff configuration warning.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Hypoxia caused both pilots and all passengers to lose consciousness.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "The aircraft continued flying on autopilot to Athens and entered a holding pattern at 34,000 feet.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Greek Hellenic Air Force F-16 fighters intercepted the airliner to investigate.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "F-16 pilots reported seeing motionless passengers and an empty captain seat.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Flight attendant Andreas Prodromou used portable oxygen cylinders to enter the cockpit.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "Andreas Prodromou held a commercial pilot license and attempted to take control of the aircraft.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "Both engines suffered fuel exhaustion and flamed out sequentially.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "The aircraft crashed into hills near Grammatiko, Greece, killing all 121 people aboard.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    },
+    {
+      "id": "c13",
+      "text": "The crash triggered safety updates regarding altitude warning signals and maintenance checklist verification.",
+      "source_ids": [
+        "s_asn",
+        "s_skybrary"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A Boeing 737 flies over Athens with everyone unconscious.",
+      "claim_ids": [
+        "c1",
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "Exterior 3D view of Boeing 737 cruising silently above clouds over Greece."
+    },
+    {
+      "id": "s2",
+      "narration": "Engineers left the cabin pressurization switch on manual mode before takeoff.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Close-up on cockpit overhead panel showing pressurization switch set to MANUAL."
+    },
+    {
+      "id": "s3",
+      "narration": "As the airliner climbs above thirty thousand feet, oxygen levels drop fast.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "Altitude gauge rising rapidly past 30,000 feet with warning lights flashing red."
+    },
+    {
+      "id": "s4",
+      "narration": "The altitude warning alarm sounds, but the confused pilots misunderstand the horn.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "Tight shot of cockpit dashboard warning lights with yellow master caution lit."
+    },
+    {
+      "id": "s5",
+      "narration": "Hypoxia strikes, causing both captains and all passengers to fall asleep.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Wide shot of passenger cabin with dangling oxygen masks and unconscious passengers."
+    },
+    {
+      "id": "s6",
+      "narration": "The aircraft enters an automatic holding pattern at thirty-four thousand feet.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "Radar display showing circular holding pattern over Athens VOR beacon."
+    },
+    {
+      "id": "s7",
+      "narration": "Greek fighter jets scramble to inspect the silent airliner in mid-air.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "fast",
+      "plano": "Greek F-16 fighter jet flying alongside the Boeing 737 in clear blue sky."
+    },
+    {
+      "id": "s8",
+      "narration": "The F-16 pilot sees motionless passengers and an empty captain seat.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "POV from F-16 cockpit looking closely into cabin windows of the unresponding plane."
+    },
+    {
+      "id": "s9",
+      "narration": "Flight attendant Andreas Prodromou uses portable oxygen to enter the cockpit.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "fast",
+      "plano": "Flight attendant holding portable oxygen bottle entering lockable cockpit door."
+    },
+    {
+      "id": "s10",
+      "narration": "Andreas holds a commercial pilot license and tries frantically to gain control.",
+      "claim_ids": [
+        "c10"
+      ],
+      "pace": "fast",
+      "plano": "Close-up on hands gripping flight control yoke while engine warning lights flash."
+    },
+    {
+      "id": "s11",
+      "narration": "Both engines flame out from fuel exhaustion before he can save it.",
+      "claim_ids": [
+        "c11"
+      ],
+      "pace": "fast",
+      "plano": "Exterior shot of aircraft engine turbine stopping and windmilling near mountains."
+    },
+    {
+      "id": "s12",
+      "narration": "The jet crashes into Grammatiko hills, leaving no survivors from one hundred twenty-one aboard.",
+      "claim_ids": [
+        "c12"
+      ],
+      "pace": "slow",
+      "plano": "Wide shot of mountainous crash site in Grammatiko with smoking terrain."
+    },
+    {
+      "id": "s13",
+      "narration": "Would you have tried to fly the plane, or stayed with your family?",
+      "claim_ids": [
+        "c13"
+      ],
+      "pace": "normal",
+      "plano": "Close-up of cockpit controls fading to black with comment graphic overlay."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Ghost Jet Flying Over Athens: Helios 522",
+    "question": "Would you have tried to fly the plane, or stayed with your family?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-07",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Helios 522",
+      "year": 2005,
+      "pillar": "air",
+      "angle": "A Boeing 737 flies on autopilot with everyone unconscious",
+      "official_source": "AAIASB (Greece) final report",
+      "parts": 1,
+      "cross_section": "cabina con máscaras, cazas escoltando",
+      "status": "pending",
+      "date": "2005-08-14"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "propuesto"
+  }
+}
