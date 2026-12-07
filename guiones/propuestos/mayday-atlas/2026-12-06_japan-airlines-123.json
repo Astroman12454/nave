@@ -26,6 +26,11 @@
       "id": "s_asn",
       "title": "Aviation Safety Network · Accident Boeing 747SR-46 JA8119, 12 August 1985",
       "url": "https://aviation-safety.net/wikibase/327151"
+    },
+    {
+      "id": "s_informe",
+      "title": "Aircraft Accident Investigation Commission (Japón) · informe JA8119, copia en faa.gov",
+      "url": "https://www.faa.gov/sites/faa.gov/files/JAL123_Acc_Report.pdf"
     }
   ],
   "claims": [
@@ -34,14 +39,16 @@
       "text": "Japan Airlines Flight 123 suffered explosive decompression that destroyed its vertical stabilizer.",
       "source_ids": [
         "s_jtsb",
-        "s_asn"
+        "s_asn",
+        "s_informe"
       ]
     },
     {
       "id": "c2",
       "text": "All four hydraulic systems were severed, disabling all flight control surfaces.",
       "source_ids": [
-        "s_jtsb"
+        "s_jtsb",
+        "s_informe"
       ]
     },
     {
@@ -49,14 +56,16 @@
       "text": "Captain Masami Takahama commanded the flight with 524 people aboard.",
       "source_ids": [
         "s_jtsb",
-        "s_asn"
+        "s_asn",
+        "s_informe"
       ]
     },
     {
       "id": "c4",
       "text": "The failure was caused by an improper repair on the rear pressure bulkhead performed seven years earlier.",
       "source_ids": [
-        "s_jtsb"
+        "s_jtsb",
+        "s_informe"
       ]
     },
     {
@@ -64,7 +73,8 @@
       "text": "The crew kept the damaged Boeing 747 airborne for 32 minutes using differential engine thrust.",
       "source_ids": [
         "s_jtsb",
-        "s_asn"
+        "s_asn",
+        "s_informe"
       ]
     },
     {
@@ -72,7 +82,8 @@
       "text": "The plane crashed near Mount Takamagahara, leaving four survivors in the severed tail section.",
       "source_ids": [
         "s_jtsb",
-        "s_asn"
+        "s_asn",
+        "s_informe"
       ]
     }
   ],
@@ -97,13 +108,12 @@
     },
     {
       "id": "s3",
-      "narration": "Captain Masami Takahama pulls the control wheel, but the plane does not respond.",
+      "narration": "The crew pulls back on the controls, but the jet barely responds.",
       "claim_ids": [
-        "c2",
-        "c3"
+        "c2"
       ],
       "pace": "normal",
-      "plano": "Medium shot inside the cockpit as Captain Takahama strainingly tugs on the useless control yoke."
+      "plano": "Medium shot inside the cockpit: two pilots straining on control columns that no longer move the plane."
     },
     {
       "id": "s4",
@@ -127,7 +137,7 @@
     },
     {
       "id": "s6",
-      "narration": "Pushing left throttles forward turns the massive plane right, struggling back toward Tokyo.",
+      "narration": "Steering with engine power alone, they fight to turn back toward Tokyo.",
       "claim_ids": [
         "c5"
       ],
@@ -248,6 +258,19 @@
         "s11 «rolls upside down»: comprobar que el informe dice que impactó invertido; si no, «banks steeply and hits the ridge».",
         "s12: los 4 supervivientes iban en las filas traseras de la cabina (sección trasera que se desprendió), comprobar la palabra «tail section».",
         "Pilar: aire. Orden: Gimli → Costa → Air Transat → Kursk (mar) → JAL 123, para no poner 3 de aviación seguidos."
+      ]
+    },
+    "claude_tarde": {
+      "fecha": "2026-12-07 tarde",
+      "estado": "pendiente de verificación",
+      "cambios": [
+        "s3: quitado «Captain Takahama pulls the control wheel» (el que pilotaba era, según lo que recuerdo, el primer oficial Sasaki; no se pudo comprobar) → «The crew pulls back on the controls…».",
+        "s6: quitado «Pushing left throttles forward turns the plane right» (detalle técnico sin fuente leída) → «Steering with engine power alone…».",
+        "Fuentes: añadido el informe oficial (PDF en faa.gov). Las 3 URL aparecen en búsqueda web como páginas reales."
+      ],
+      "pendiente": [
+        "Abrir las fuentes: en esta revisión la lectura de páginas volvió a fallar (permiso sin responder en ejecución programada) y la red del entorno no llega a faa.gov.",
+        "Sin cambios en lo pendiente de la mañana: s2 «24,000 feet», s10 tren bajado, s11 impacto invertido, s12 «tail section»."
       ]
     }
   }

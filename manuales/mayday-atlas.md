@@ -55,3 +55,6 @@ Público objetivo: **Estados Unidos**.
 - 2026-12-05 · **Alternar plano cerrado y plano general:** mandos, caras o instrumentos en peligro ↔ el avión o barco
   visto desde fuera, cambiando cada 1–2 s; mantiene la tensión sin repetir imagen (encaja con «plano-es-imagen-nueva»).
   [75 k vistas](https://www.youtube.com/shorts/cQWaB06iyGY)
+- 2026-12-07 · **Contador en pantalla para el tiempo que se agota:** un reloj o medidor grande que avanza
+  (12 h → 60 h → 127 h; minutos en el aire; combustible u oxígeno) marca la escalada sin gastar narración. Solo con
+  cifras comprobadas en la fuente. [The Canyon Boulder Disaster, 51 k vistas](https://www.youtube.com/shorts/GGakB5AhPKs)

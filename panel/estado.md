@@ -4,10 +4,10 @@ Fase actual: **3 · Guionista + revisiones de Claude** (fase 2 en prueba)
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | En prueba (cada noche 03:17; filtro de tema; ventana de 7 días si un canal sale a 0) | 2026-12-06 11:23 ✓ (Mayday Atlas 0 virales) |
-| Analista | En prueba (tras el Explorador) | 2026-12-06 11:24 ✓ (solo ORYNAX) |
+| Explorador | En prueba (cada noche 03:17; filtro de tema; ventana de 7 días si un canal sale a 0) | 2026-12-07 12:33 ✓ (MA 1 · ORYNAX 8) |
+| Analista | En prueba (tras el Explorador) | 2026-12-07 12:41 ✓ (4 vídeos) |
 | Guionista Mayday Atlas | En prueba (07:17); ⚠️ la búsqueda de Gemini da 429 (cuota) y escribe sin ella | 2026-12-06 16:46 ✓ (2 guiones, ninguno pasa el revisor) |
-| ChatGPT · subjefe | ⚠️ Instalado 05-12 01:02; ~55 h sin informe ni commit — revisar el Mac (registros) | — (sin informes aún) |
+| ChatGPT · subjefe | ⚠️ Instalado 05-12 01:02; ~60 h sin informe ni commit — revisar el Mac (registros) | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
 | Estadístico | Pendiente (fase 6) | — |
@@ -25,7 +25,7 @@ Cada día a las 08:40 y 13:40 (Madrid), con aviso al móvil.
 
 ## Pendientes de verificación
 
-- Mayday Atlas · 32 Minutes Without Control (JAL 123) — fuentes corregidas, falta abrirlas (revisión 07-12 tarde)
+- Mayday Atlas · 32 Minutes Without Control (JAL 123) — s3 y s6 corregidas, 3 fuentes reales; falta abrirlas (la lectura web está bloqueada en las revisiones programadas)
 
 ## Guiones rechazados (para rehacer)
 
