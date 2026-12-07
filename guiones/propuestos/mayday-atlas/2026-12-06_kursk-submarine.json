@@ -217,6 +217,17 @@
         "escrito sin búsqueda web: datos y fuentes sin comprobar"
       ]
     },
-    "estado": "propuesto"
+    "estado": "rechazado",
+    "claude": {
+      "fecha": "2026-12-07 mañana",
+      "motivo": [
+        "Las 2 fuentes son URLs inventadas (404) y el guion se escribió sin búsqueda web (cuota de Gemini agotada).",
+        "Historia que no cuadra con los hechos conocidos: los 23 del compartimento 9 murieron a las pocas horas, y los minisubmarinos de rescate no empezaron a intentarlo hasta el día siguiente; «Hours pass while mini-subs fail» y la pregunta «¿había que aceptar ayuda extranjera antes?» dan a entender que se les podía salvar. Hay que contarlo con lo que dicen las fuentes.",
+        "Acciones del protagonista sin fuente: que Kolesnikov «asume el mando» y «organiza los cartuchos de aire». La nota solo prueba que escribió la lista y el «está oscuro para escribir»; las horas (13:15 y 15:15) deben salir de la fuente.",
+        "s6: «rising pressure» y el manómetro subiendo no tienen base.",
+        "hook.header «EXPLOSION SINKS SUBMARINE» tiene 25 caracteres (máx. 24).",
+        "Para rehacer: fuentes reales (Wikipedia «Kursk submarine disaster», crónicas de 2000 sobre la nota en Heraldnet/Irish Times), gancho fijo ≤24 car. (p. ej. «SUB SINKS · 23 ALIVE»), estilo corte transversal (submarino seccionado en el fondo)."
+      ]
+    }
   }
 }

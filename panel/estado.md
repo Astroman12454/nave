@@ -6,8 +6,8 @@ Fase actual: **3 · Guionista + revisiones de Claude** (fase 2 en prueba)
 | --- | --- | --- |
 | Explorador | En prueba (cada noche 03:17; filtro de tema; ventana de 7 días si un canal sale a 0) | 2026-12-06 11:23 ✓ (Mayday Atlas 0 virales) |
 | Analista | En prueba (tras el Explorador) | 2026-12-06 11:24 ✓ (solo ORYNAX) |
-| Guionista Mayday Atlas | En prueba (07:17); ahora anota por qué falla la búsqueda y comprueba que las fuentes abren | 2026-12-05 16:43 ✓ (06-12 aún sin correr; cron con ~9 h de retraso) |
-| ChatGPT · subjefe | ⚠️ Instalado 05-12 01:02; >36 h sin informe ni commit — revisar el Mac (registros) | — (sin informes aún) |
+| Guionista Mayday Atlas | En prueba (07:17); ⚠️ la búsqueda de Gemini da 429 (cuota) y escribe sin ella | 2026-12-06 16:46 ✓ (2 guiones, ninguno pasa el revisor) |
+| ChatGPT · subjefe | ⚠️ Instalado 05-12 01:02; ~55 h sin informe ni commit — revisar el Mac (registros) | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
 | Estadístico | Pendiente (fase 6) | — |
@@ -23,11 +23,16 @@ Cada día a las 08:40 y 13:40 (Madrid), con aviso al móvil.
 - Mayday Atlas · The Airbus That Ran Out of Fuel Over the Atlantic (Air Transat 236) — aprobado 06-12, infografía
 - Orden propuesto: Gimli → Costa Concordia → Air Transat (no dos planeos seguidos)
 
+## Pendientes de verificación
+
+- Mayday Atlas · 32 Minutes Without Control (JAL 123) — fuentes corregidas, falta abrirlas (revisión 07-12 tarde)
+
 ## Guiones rechazados (para rehacer)
 
 - Mayday Atlas · The 35-Minute Ferry Disaster (MV Estonia) — historia del protagonista sin fuente
 - Mayday Atlas · Qantas 32 — cifras sin confirmar en el ATSB, sin gancho fijo, 3.º de aviación seguido
 - Mayday Atlas · Herald of Free Enterprise — titular y «90 s» falsos; rehacer con el rescate de Mark Stanley
+- Mayday Atlas · Kursk — fuentes inventadas, rescate contado como si llegara a tiempo, header de 25 car.
 
 ## Esperando el «publica»
 

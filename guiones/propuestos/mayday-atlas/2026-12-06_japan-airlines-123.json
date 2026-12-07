@@ -6,7 +6,7 @@
     "type": "stakes",
     "line": "A loud explosion rips the tail off Flight 123.",
     "header": "747 LOSES TAIL FIN",
-    "header_hi": "524 ABOARD FIGHT TO LIVE"
+    "header_hi": "524 ON BOARD"
   },
   "protagonist": {
     "name": "Captain Masami Takahama",
@@ -19,15 +19,13 @@
   "sources": [
     {
       "id": "s_jtsb",
-      "title": "JTSB Japan Airlines Flight 123 Accident Investigation Report",
-      "url": "https://www.mlit.go.jp/jtsb/eng-air_accidents/62-2-JA8119.html",
-      "_http": 404
+      "title": "FAA Lessons Learned · Japan Air Lines Flight 123, Boeing 747SR-100 JA8119 (resume el informe de la comisión japonesa)",
+      "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/JA8119"
     },
     {
       "id": "s_asn",
-      "title": "Aviation Safety Network Record - Boeing 747SR-46 JA8119",
-      "url": "https://aviation-safety.net/database/record.php?id=19850812-1",
-      "_http": 403
+      "title": "Aviation Safety Network · Accident Boeing 747SR-46 JA8119, 12 August 1985",
+      "url": "https://aviation-safety.net/wikibase/327151"
     }
   ],
   "claims": [
@@ -235,6 +233,22 @@
         "escrito sin búsqueda web: datos y fuentes sin comprobar"
       ]
     },
-    "estado": "propuesto"
+    "estado": "propuesto",
+    "estilo": "investigacion-3d",
+    "claude": {
+      "fecha": "2026-12-07 mañana",
+      "estado": "pendiente de verificación",
+      "cambios": [
+        "Fuentes: la URL inventada de la JTSB (404) cambiada por la página de la FAA Lessons Learned y la ficha ASN real (aparecen en búsqueda web; quedan por abrir).",
+        "header_hi: «524 ABOARD FIGHT TO LIVE» (23 car., pero vago) → «524 ON BOARD».",
+        "Estilo propuesto: investigación 3D (va después de Costa = corte e Air Transat = infografía)."
+      ],
+      "pendiente": [
+        "Abrir las 2 fuentes y comprobar c1–c6 (no se pudo hoy: la comprobación de seguridad de la herramienta web falló en todos los intentos).",
+        "s11 «rolls upside down»: comprobar que el informe dice que impactó invertido; si no, «banks steeply and hits the ridge».",
+        "s12: los 4 supervivientes iban en las filas traseras de la cabina (sección trasera que se desprendió), comprobar la palabra «tail section».",
+        "Pilar: aire. Orden: Gimli → Costa → Air Transat → Kursk (mar) → JAL 123, para no poner 3 de aviación seguidos."
+      ]
+    }
   }
 }
