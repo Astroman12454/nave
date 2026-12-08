@@ -1,1 +1,1 @@
-2026-12-04T23:46:12Z
+2026-12-08T13:45 (Madrid) · relanzado por Claude, revisión 08-12 tarde: el cron de 03:17 no se ha disparado (10 h de retraso, más que nunca)
