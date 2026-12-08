@@ -48,6 +48,8 @@ Escribe UN guion de 40 a 60 segundos (unas 3 palabras por segundo, 120-180 palab
 - «Gancho fijo arriba»: hook.header (blanco) + hook.header_hi (rojo), cada uno ≤24 caracteres, en mayúsculas,
   con el suceso físico que se VE y las personas (p. ej. «A WAVE OF MOLASSES» + «HITS BOSTON»). Sin preguntas.
   Cualquier cifra del titular tiene que estar en una afirmación.
+- Cada cifra que se dice (horas, grados, distancias, número de personas) tiene que estar escrita en una afirmación.
+  No redondees al alza ni pongas horas o ángulos que no estén en la fuente. Nada de adjetivos sin fuente («icy»).
 
 Devuelve SOLO un bloque ```json con esta forma exacta:
 {{
@@ -156,6 +158,63 @@ def comprobar_fuentes(g: dict) -> None:
             s["_http"] = 0
 
 
+_UNIDADES = {w: i for i, w in enumerate(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
+    "sixteen seventeen eighteen nineteen".split())}
+_DECENAS = {w: 10 * i for i, w in enumerate(
+    "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()) if w != "_"}
+_ESCALAS = {"hundred": 100, "thousand": 1000, "million": 1000000}
+
+
+def cifras(texto: str) -> set[str]:
+    """Cifras de un texto, en dígitos o en palabras inglesas («forty-one thousand» → 41000).
+    Ignora one/two… sueltos (≤ 10) porque suelen ser palabras normales («one engine»)."""
+    t = texto.lower().replace(",", "")
+    nums = {n.rstrip(".") for n in re.findall(r"\d+(?:\.\d+)?", t)}
+    for h, _m in re.findall(r"\b(\d{1,2}):(\d{2})\s*p\.?m\b", t):
+        nums.discard(h); nums.add(str(int(h) % 12 + 12))
+    total = actual = 0
+    visto = False
+
+    def cerrar():
+        nonlocal total, actual, visto
+        n = total + actual
+        if visto and n > 10:
+            nums.add(str(n))
+        total = actual = 0
+        visto = False
+
+    for w in re.findall(r"[a-z]+", t.replace("-", " ")):
+        if w in _UNIDADES:
+            actual += _UNIDADES[w]; visto = True
+        elif w in _DECENAS:
+            actual += _DECENAS[w]; visto = True
+        elif w in _ESCALAS and visto:
+            if w == "hundred":
+                actual *= 100
+            else:
+                total += actual * _ESCALAS[w]; actual = 0
+        elif w == "and" and visto:
+            continue
+        else:
+            cerrar()
+    cerrar()
+    return nums
+
+
+def _cifra_respaldada(n: str, respaldo: set[str]) -> bool:
+    """La cifra está en alguna afirmación; las ≥ 1000 se aceptan redondeadas (±6 %: «over 4,000» ↔ 4,229)."""
+    if n in respaldo:
+        return True
+    try:
+        v = float(n)
+    except ValueError:
+        return False
+    if v < 1000:
+        return False
+    return any(abs(float(r) - v) <= 0.06 * float(r) for r in respaldo if r.replace(".", "", 1).isdigit())
+
+
 def revisar(g: dict) -> list[str]:
     """Revisor de calidad (texto). Devuelve la lista de fallos; vacía = pasa."""
     fallos = []
@@ -190,11 +249,17 @@ def revisar(g: dict) -> list[str]:
         if not set(c.get("source_ids", [])) & fuentes:
             fallos.append(f"afirmación {c.get('id')} sin fuente válida")
     afirmaciones = {c.get("id") for c in g.get("claims", [])}
+    respaldo = cifras(" ".join([g.get("case", ""), g.get("title", "")] + [c.get("text", "") for c in g.get("claims", [])]))
+    respaldo |= {str(x) for x in (g.get("_nave") or {}).get("cifras_comprobadas", [])}
     for s in escenas:
         if not s.get("plano"):
             fallos.append(f"{s.get('id')} sin plano visual")
         if s.get("claim_ids") and not set(s["claim_ids"]) <= afirmaciones:
             fallos.append(f"{s.get('id')} cita afirmaciones que no existen")
+        # control cifra-con-fuente (reglas.yaml)
+        sobran = {n for n in cifras(s.get("narration", "")) if not _cifra_respaldada(n, respaldo)}
+        if sobran:
+            fallos.append(f"{s.get('id')}: la cifra {', '.join(sorted(sobran))} no está en ninguna afirmación")
     if not (g.get("metadata") or {}).get("question"):
         fallos.append("sin pregunta final para los comentarios")
     if escenas and len(escenas[0].get("narration", "").split()) > 10:

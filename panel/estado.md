@@ -6,8 +6,8 @@ Fase actual: **3 · Guionista + revisiones de Claude** (fase 2 en prueba)
 | --- | --- | --- |
 | Explorador | En prueba (cada noche 03:17; filtro de tema; ventana de 7 días si un canal sale a 0) | 2026-12-07 12:33 ✓ (MA 1 · ORYNAX 8) |
 | Analista | En prueba (tras el Explorador) | 2026-12-07 12:41 ✓ (4 vídeos) |
-| Guionista Mayday Atlas | En prueba (07:17); ⚠️ la búsqueda de Gemini da 429 (cuota) y escribe sin ella | 2026-12-06 16:46 ✓ (2 guiones, ninguno pasa el revisor) |
-| ChatGPT · subjefe | ⚠️ Instalado 05-12 01:02; ~60 h sin informe ni commit — revisar el Mac (registros) | — (sin informes aún) |
+| Guionista Mayday Atlas | En prueba (07:17); ⚠️ la búsqueda de Gemini da 429 (cuota) y escribe sin ella; revisor con control nuevo cifra-con-fuente | 2026-12-07 20:44 ✓ (Helios 522 y Sewol; aprobados por Claude tras corregirlos) |
+| ChatGPT · subjefe | ⚠️ Instalado 05-12 01:02; más de 3 días sin informe ni commit — revisar el Mac (registros) | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
 | Estadístico | Pendiente (fase 6) | — |
@@ -18,14 +18,13 @@ Cada día a las 08:40 y 13:40 (Madrid), con aviso al móvil.
 
 ## Guiones aprobados esperando a Luis
 
-- Mayday Atlas · The Boeing 767 That Ran Out of Fuel at 41,000 Feet (Gimli Glider) — aprobado 05-12 (producción en pausa)
+- Mayday Atlas · The Boeing 767 That Ran Out of Fuel at 41,000 Feet (Gimli Glider) — aprobado 05-12, corte transversal (gancho fijo añadido 08-12)
 - Mayday Atlas · The Cruise Ship That Hit Rocks With 4,229 On Board (Costa Concordia) — aprobado 06-12, corte transversal
 - Mayday Atlas · The Airbus That Ran Out of Fuel Over the Atlantic (Air Transat 236) — aprobado 06-12, infografía
-- Orden propuesto: Gimli → Costa Concordia → Air Transat (no dos planeos seguidos)
-
-## Pendientes de verificación
-
-- Mayday Atlas · 32 Minutes Without Control (JAL 123) — s3 y s6 corregidas, 3 fuentes reales; falta abrirlas (la lectura web está bloqueada en las revisiones programadas)
+- Mayday Atlas · 325 Students Were Told to Stay Put on a Sinking Ferry (MV Sewol) — aprobado 08-12, corte transversal
+- Mayday Atlas · 32 Minutes Without Control (JAL 123) — aprobado 08-12, investigación 3D
+- Mayday Atlas · The Ghost Jet Over Greece With 121 On Board (Helios 522) — aprobado 08-12, infografía
+- Orden propuesto: Gimli → Costa Concordia → Air Transat → Sewol → JAL 123 → Helios (producción en pausa)
 
 ## Guiones rechazados (para rehacer)
 

@@ -1,0 +1,297 @@
+{
+  "case": "Japan Airlines Flight 123",
+  "title": "32 Minutes Without Control",
+  "pillar": "air",
+  "hook": {
+    "type": "stakes",
+    "line": "A blast rips the tail fin off Flight 123.",
+    "header": "747 LOSES TAIL FIN",
+    "header_hi": "524 ON BOARD"
+  },
+  "protagonist": {
+    "name": "Captain Masami Takahama",
+    "goal": "Keep the unsteerable 747 in the air using only engine power and return to Tokyo."
+  },
+  "promise": {
+    "line": "Could a crew control a massive jumbo jet without any hydraulics?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_faa",
+      "title": "FAA Lessons Learned · Japan Air Lines Flight 123, Boeing 747SR-100 JA8119",
+      "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/JA8119",
+      "_http": 200
+    },
+    {
+      "id": "s_asn",
+      "title": "Aviation Safety Network · Accident Boeing 747SR-46 JA8119, 12 August 1985",
+      "url": "https://aviation-safety.net/wikibase/327151",
+      "_http": 200
+    },
+    {
+      "id": "s_time",
+      "title": "TIME (1985) · Disasters: Last Minutes of JAL 123",
+      "url": "https://time.com/archive/6673322/disasters-last-minutes-of-jal-123",
+      "_http": 200
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A decompression at 24,000 ft tore away a large portion of the Boeing 747's vertical stabilizer; the fin separated.",
+      "source_ids": [
+        "s_faa",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "All four hydraulic lines were severed, with complete hydraulic pressure loss.",
+      "source_ids": [
+        "s_faa"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Captain Masami Takahama was at the controls; 524 people were aboard.",
+      "source_ids": [
+        "s_time",
+        "s_faa",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The cause was an improper repair of the aft pressure bulkhead after a 1978 tail strike, more than seven years earlier.",
+      "source_ids": [
+        "s_faa",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Steering and pitch were controlled with thrust changes; the jet struck the mountains 32 minutes after the decompression.",
+      "source_ids": [
+        "s_faa",
+        "s_time"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "The jet went into phugoid and dutch-roll oscillations.",
+      "source_ids": [
+        "s_faa",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "The captain requested a return to Tokyo.",
+      "source_ids": [
+        "s_faa"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "The main landing gear was extended and the dutch roll increased in severity.",
+      "source_ids": [
+        "s_faa"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "The jet struck the Osutaka Ridge; four people survived, found near the tail section that had broken away. 520 died.",
+      "source_ids": [
+        "s_asn",
+        "s_faa"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A blast rips the tail fin off Flight 123.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Extreme close-up of the Boeing 747 vertical tail fin shattering mid-air; fixed header on top."
+    },
+    {
+      "id": "s2",
+      "narration": "At 24,000 feet, all four hydraulic systems drop to zero.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Cockpit instruments: four hydraulic pressure gauges falling to zero, red warnings flashing."
+    },
+    {
+      "id": "s3",
+      "narration": "The crew pulls on the controls, but nothing answers.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Two pilots straining on control columns that no longer move the plane."
+    },
+    {
+      "id": "s4",
+      "narration": "The jumbo starts pitching and rolling wildly through the sky.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "Wide exterior: the fin-less 747 porpoising and yawing against clouds."
+    },
+    {
+      "id": "s5",
+      "narration": "Captain Masami Takahama steers with the only thing left: engine power.",
+      "claim_ids": [
+        "c3",
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Close-up: hand pushing the four throttle levers to different positions."
+    },
+    {
+      "id": "s6",
+      "narration": "He asks to turn back toward Tokyo.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "normal",
+      "plano": "Animated map: zig-zag flight track bending back toward Tokyo."
+    },
+    {
+      "id": "s7",
+      "narration": "The cause, found later: a bad bulkhead repair from 1978.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "3D cutaway of the rear pressure bulkhead, a crack spreading along the repair."
+    },
+    {
+      "id": "s8",
+      "narration": "For 32 minutes, Takahama keeps 524 people in the air on thrust alone.",
+      "claim_ids": [
+        "c3",
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "High-angle exterior: the damaged 747 low over green mountain ridges; timer counting up."
+    },
+    {
+      "id": "s9",
+      "narration": "The crew lowers the landing gear, but the rolling only gets worse.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "fast",
+      "plano": "Under-wing view: main gear extending into the slipstream as the wing dips hard."
+    },
+    {
+      "id": "s10",
+      "narration": "The 747 slams into the Osutaka Ridge.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "fast",
+      "plano": "Silhouette of the airliner banking toward a forested ridge; cut to black."
+    },
+    {
+      "id": "s11",
+      "narration": "520 people die.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "slow",
+      "plano": "Smoke rising from the ridge at dusk."
+    },
+    {
+      "id": "s12",
+      "narration": "But rescuers find four survivors near the tail section that broke away.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "slow",
+      "plano": "Ground rescue on the slope, the separated tail section highlighted."
+    },
+    {
+      "id": "s13",
+      "narration": "Would you have kept a crippled jumbo flying for 32 minutes?",
+      "claim_ids": [],
+      "pace": "normal",
+      "plano": "Mountain flight-path graphic with a glowing comment prompt."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "747 Loses Tail at 24,000 Feet: JAL 123 Survival Flight",
+    "question": "Would you have kept a crippled jumbo flying for 32 minutes?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-2.5-flash: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your c"
+  ],
+  "_nave": {
+    "fecha": "2026-12-06",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Japan Airlines 123",
+      "year": 1985,
+      "pillar": "air",
+      "angle": "A 747 loses its tail fin and flies 32 minutes without control",
+      "official_source": "Aircraft Accident Investigation Commission (Japan) report",
+      "parts": 2,
+      "cross_section": "cola rota, montaña",
+      "status": "pending",
+      "date": "1985-08-12"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s_jtsb: la URL no abre (HTTP 404)",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ],
+      "nota": "Escrito sin búsqueda; cada afirmación comprobada por Claude contra las fuentes listadas (08-12 mañana)."
+    },
+    "estado": "aprobado",
+    "estilo": "investigacion-3d",
+    "claude": {
+      "fecha": "2026-12-08",
+      "revision": "mañana",
+      "palabras": 124,
+      "segundos_aprox": 41,
+      "cambios": [
+        "Fuentes abiertas por fin: FAA Lessons Learned y ASN; añadida TIME 1985 (nombra al capitán Takahama, que no sale en la FAA). Quitado el PDF del informe (no abre).",
+        "s4: 'no rudder or ailerons… phugoid' → cabeceo y balanceo (phugoid y dutch roll, FAA).",
+        "s7 de máscaras de oxígeno eliminada (sin fuente leída).",
+        "Tren de aterrizaje: no 'para estabilizar'; la FAA dice que al sacarlo el balanceo empeoró.",
+        "Impacto: 'rolls upside down… Mount Takamagahara' → 'Osutaka Ridge' (ASN); invertido solo lo dice un blog.",
+        "Supervivientes: 'cerca de la sección de cola que se desprendió' (FAA). Añadido '520 people die'.",
+        "Estilo: investigación 3D (va tras Sewol = corte y Air Transat = infografía)."
+      ]
+    },
+    "claude_tarde": {
+      "fecha": "2026-12-07 tarde",
+      "estado": "pendiente de verificación",
+      "cambios": [
+        "s3: quitado «Captain Takahama pulls the control wheel» (el que pilotaba era, según lo que recuerdo, el primer oficial Sasaki; no se pudo comprobar) → «The crew pulls back on the controls…».",
+        "s6: quitado «Pushing left throttles forward turns the plane right» (detalle técnico sin fuente leída) → «Steering with engine power alone…».",
+        "Fuentes: añadido el informe oficial (PDF en faa.gov). Las 3 URL aparecen en búsqueda web como páginas reales."
+      ],
+      "pendiente": [
+        "Abrir las fuentes: en esta revisión la lectura de páginas volvió a fallar (permiso sin responder en ejecución programada) y la red del entorno no llega a faa.gov.",
+        "Sin cambios en lo pendiente de la mañana: s2 «24,000 feet», s10 tren bajado, s11 impacto invertido, s12 «tail section»."
+      ]
+    }
+  },
+  "experiment": "Investigación 3D con contador de tiempo en el aire (0 → 32 min) y la causa revelada a mitad; prueba el gancho de daño físico enorme en aviación."
+}

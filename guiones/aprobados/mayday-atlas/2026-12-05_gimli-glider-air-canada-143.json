@@ -4,7 +4,9 @@
   "pillar": "air",
   "hook": {
     "type": "in_media_res",
-    "line": "At forty-one thousand feet, a Boeing 767 loses one engine. Then the other."
+    "line": "At 41,000 feet, a Boeing 767 loses both engines.",
+    "header": "767 LOSES BOTH ENGINES",
+    "header_hi": "AT 41,000 FEET"
   },
   "protagonist": {
     "name": "Captain Robert Pearson",
@@ -98,7 +100,7 @@
   "scenes": [
     {
       "id": "s1",
-      "narration": "At forty-one thousand feet, a Boeing 767 loses one engine. Then the other.",
+      "narration": "At 41,000 feet, a Boeing 767 loses both engines.",
       "claim_ids": [
         "c1"
       ],
@@ -254,8 +256,14 @@
         "c5: quitado 'a 60 millas' (no comprobado; AOPA da 45 millas ya en planeo).",
         "s6 estaba al revés: no caían 'demasiado rápido para llegar', llegaban demasiado altos; por eso el resbale.",
         "c7/c11: quitado el guardarraíl (no está en las fuentes); el evento era el Family Day del Winnipeg Sports Car Club.",
-        "c12: 'feet away' → 'unos 500 pies' (AOPA); 'zero casualties' → nadie a bordo muere (hubo heridos leves en la evacuación)."
+        "c12: 'feet away' → 'unos 500 pies' (AOPA); 'zero casualties' → nadie a bordo muere (hubo heridos leves en la evacuación).",
+        "08-12 mañana: añadido el gancho fijo arriba (767 LOSES BOTH ENGINES / AT 41,000 FEET) y primera frase ≤10 palabras, que faltaban por ser anterior a la norma del primer fotograma."
       ]
-    }
-  }
+    },
+    "estilo": "corte-transversal",
+    "cifras_comprobadas": [
+      69
+    ]
+  },
+  "experiment": "Corte transversal del planeo sin motores con gancho fijo arriba; primer caso de la serie y referencia para comparar los demás estilos."
 }

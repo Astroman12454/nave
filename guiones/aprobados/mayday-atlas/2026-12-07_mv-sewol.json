@@ -1,0 +1,307 @@
+{
+  "case": "MV Sewol (2014)",
+  "title": "Trapped Inside the Sinking Sewol Ferry",
+  "pillar": "sea",
+  "hook": {
+    "type": "stakes",
+    "line": "A ferry carrying 325 students suddenly lurches and tilts.",
+    "header": "FERRY CAPSIZES AT SEA",
+    "header_hi": "325 STUDENTS ON BOARD"
+  },
+  "protagonist": {
+    "name": "Park Ji-young",
+    "goal": "Get as many students off the tilting ferry as she can."
+  },
+  "promise": {
+    "line": "Will Park get the students out before the ship goes under?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_wiki",
+      "title": "Wikipedia · Sinking of MV Sewol",
+      "url": "https://en.wikipedia.org/wiki/Sinking_of_MV_Sewol",
+      "_http": 200
+    },
+    {
+      "id": "s_cbs",
+      "title": "CBS News (AP) · South Korea ferry crew not all 'cowards'",
+      "url": "https://www.cbsnews.com/amp/news/south-korea-ferry-crew-not-all-cowards",
+      "_http": 200
+    },
+    {
+      "id": "s_npr",
+      "title": "NPR · As Korean ferry sank, some crew members fought to save lives",
+      "url": "https://www.npr.org/sections/thetwo-way/2014/04/22/305830690/as-korean-ferry-sank-some-crew-members-fought-to-save-lives",
+      "_http": 200
+    },
+    {
+      "id": "s_time",
+      "title": "TIME · As hope for ferry survivors fades, stories of heroism emerge",
+      "url": "https://time.com/74351/as-hope-for-ferry-survivors-fades-stories-of-heroism-emerge/",
+      "_http": 200
+    },
+    {
+      "id": "s_sbs",
+      "title": "SBS News · Timeline: South Korea ferry disaster",
+      "url": "https://www.sbs.com.au/news/article/timeline-south-korea-ferry-disaster/ddw53nox1",
+      "_http": 200
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "MV Sewol carried 476 passengers and crew on 16 April 2014, including 325 students and 14 teachers.",
+      "source_ids": [
+        "s_wiki",
+        "s_npr",
+        "s_cbs"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "A turn was ordered at 8:48 a.m.; the ship listed and cargo fell to one side.",
+      "source_ids": [
+        "s_wiki",
+        "s_sbs"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Park Ji-young, 22, was a crew member who helped students evacuate until the last minute.",
+      "source_ids": [
+        "s_cbs",
+        "s_time"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Passengers were told over the intercom not to move and to stay where they were.",
+      "source_ids": [
+        "s_wiki",
+        "s_cbs",
+        "s_sbs"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Park Ji-young handed out life jackets; she was not wearing one when she was found.",
+      "source_ids": [
+        "s_time"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "She said the crew should be the last to leave the ship.",
+      "source_ids": [
+        "s_npr",
+        "s_cbs"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Captain Lee Joon-seok and most of his crew abandoned the ship while passengers were inside.",
+      "source_ids": [
+        "s_wiki",
+        "s_cbs"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "The ship heeled more than fifty degrees, then inverted completely and sank.",
+      "source_ids": [
+        "s_wiki",
+        "s_sbs"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Park Ji-young was one of the first bodies recovered.",
+      "source_ids": [
+        "s_cbs"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "304 people died, including around 250 students from Danwon High School.",
+      "source_ids": [
+        "s_wiki"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A ferry carrying 325 students suddenly lurches and tilts.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Cross-section of MV Sewol: decks full of tiny figures, the hull rolling to port; fixed header on top."
+    },
+    {
+      "id": "s2",
+      "narration": "476 people are aboard. Most of them are high school students.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "normal",
+      "plano": "Cross-section close-up: cabins packed with students in school uniforms, counter '476'."
+    },
+    {
+      "id": "s3",
+      "narration": "At 8:48 a.m., a turn. The cargo slides to one side.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Lower car deck in cut-away: trucks and containers sliding to port, red arrow."
+    },
+    {
+      "id": "s4",
+      "narration": "Crew member Park Ji-young, 22, feels the floor tilt beneath her.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Close-up: a young crew member grabbing a counter as a corridor slopes away."
+    },
+    {
+      "id": "s5",
+      "narration": "Her goal is simple: get as many students out as she can.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Park pulling orange life jackets from a locker and passing them along a line of teenagers."
+    },
+    {
+      "id": "s6",
+      "narration": "Then the intercom gives a deadly order: stay where you are.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "fast",
+      "plano": "Wall speaker vibrating, text on screen 'DO NOT MOVE'."
+    },
+    {
+      "id": "s7",
+      "narration": "Many students obey and wait inside as the ship leans further.",
+      "claim_ids": [
+        "c4",
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "Cross-section: cabins full of seated students while the tilt gauge creeps past 50°."
+    },
+    {
+      "id": "s8",
+      "narration": "Park keeps handing out life jackets and steering students out.",
+      "claim_ids": [
+        "c3",
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Park guiding students up a steep sloping corridor toward daylight."
+    },
+    {
+      "id": "s9",
+      "narration": "She has no life jacket herself. The crew, she says, leaves last.",
+      "claim_ids": [
+        "c5",
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "Close-up: Park without a vest, buckling one onto a student."
+    },
+    {
+      "id": "s10",
+      "narration": "Meanwhile, Captain Lee and most of his crew abandon the ship.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "fast",
+      "plano": "Exterior: a small rescue boat alongside the listing hull, officers climbing down."
+    },
+    {
+      "id": "s11",
+      "narration": "The Sewol rolls over completely and slips beneath the sea.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "Cross-section: the hull turning keel-up, water filling every deck, then sinking."
+    },
+    {
+      "id": "s12",
+      "narration": "Park is one of the first found dead. 304 people die, around 250 of them students.",
+      "claim_ids": [
+        "c9",
+        "c10"
+      ],
+      "pace": "slow",
+      "plano": "A single orange life jacket floating on grey water; counter '304'."
+    },
+    {
+      "id": "s13",
+      "narration": "Trapped in a crisis, would you obey the order or trust your gut?",
+      "claim_ids": [],
+      "pace": "normal",
+      "plano": "Split screen: speaker 'STAY WHERE YOU ARE' vs. an open door; comment prompt."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "325 Students Were Told to Stay Put on a Sinking Ferry",
+    "question": "Trapped in a crisis, would you obey the order or trust your gut?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-07",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "MV Sewol",
+      "year": 2014,
+      "pillar": "sea",
+      "angle": "A ferry capsizes while passengers are told to stay put",
+      "official_source": "Korea Maritime Safety Tribunal report",
+      "parts": 2,
+      "cross_section": "ferry volcándose",
+      "status": "pending",
+      "date": "2014-04-16"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s_bbc: la URL no abre (HTTP 404)",
+        "hook.header_hi: la cifra 300 no está en ninguna afirmación",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ],
+      "nota": "Escrito sin búsqueda; cada afirmación comprobada por Claude contra las fuentes listadas (08-12 mañana)."
+    },
+    "estado": "aprobado",
+    "estilo": "corte-transversal",
+    "claude": {
+      "fecha": "2026-12-08",
+      "revision": "mañana",
+      "palabras": 148,
+      "segundos_aprox": 49,
+      "cambios": [
+        "Fuentes: fuera BBC (404) y Britannica (403, sin leer); puestas Wikipedia, CBS/AP, NPR, TIME y SBS, leídas.",
+        "header_hi '300 STUDENTS TRAPPED' era falso → '325 STUDENTS ON BOARD' (Wikipedia: 325 alumnos).",
+        "Quitado 'icy water' (ninguna fuente), 'past forty degrees', '8:49' → 8:48 (orden de giro), '11:40 AM flips' (sin hora en fuentes) y 'trapping 304'.",
+        "Park: quitado 'empuja hacia la cubierta superior' y 'murió en el pasillo inundado' (sin fuente); queda lo comprobado: repartía chalecos, no llevaba el suyo, 'la tripulación sale la última', de los primeros cuerpos encontrados.",
+        "Capitán: 'en el primer barco de guardacostas' → 'abandona el barco con casi toda la tripulación' (Wikipedia).",
+        "La respuesta (s12) ahora está al final: antes la promesa se resolvía en s11.",
+        "Título con suceso + personas. Estilo: corte transversal."
+      ]
+    }
+  },
+  "experiment": "Corte transversal de un ferry con contador de escora; prueba un caso con protagonista heroína y dilema de obediencia (no habilidad/suerte)."
+}

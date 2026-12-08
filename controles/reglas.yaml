@@ -51,6 +51,15 @@ mayday-atlas:
       URL y anota el código HTTP; 404, 5xx o sin conexión = el guion no pasa.
     origen: "Claude 2026-12-06: Gimli (05-12) y los 4 guiones del 05-12 traían enlaces que no abrían (rutas inventadas, un espacio en la URL)"
     aplica_a: [guion]
+  - id: cifra-con-fuente
+    descripcion: >
+      Cada cifra que se dice o se ve (titular, hora, ángulo, número de personas, altitud) está escrita en una
+      afirmación con fuente. Las ≥ 1000 pueden ir redondeadas (±6 %). Una cifra derivada que Claude haya
+      comprobado (61 + 8 = 69) se anota en _nave.cifras_comprobadas. Lo comprueba revisar() en bots/guionista.py.
+    origen: >
+      Claude 2026-12-08: error repetido en 4 días — Herald «90 s» (05-12), Kursk (06-12), Sewol «300 students
+      trapped», «8:49», «40 degrees», «11:40» (07-12): cifras inventadas o infladas en titular y narración.
+    aplica_a: [guion]
   # Movido aquí desde «orynax» en la revisión del 05-12 tarde (estaba en el canal equivocado).
   - id: tema-del-canal
     descripcion: >

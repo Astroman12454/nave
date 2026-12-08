@@ -1,0 +1,312 @@
+{
+  "case": "Helios Airways Flight 522",
+  "title": "The Ghost Jet Over Greece With 121 On Board",
+  "pillar": "air",
+  "hook": {
+    "type": "stakes",
+    "line": "A silent Boeing 737 circles Greece with its pilots unconscious.",
+    "header": "GHOST JET OVER GREECE",
+    "header_hi": "121 ABOARD, NO ANSWER"
+  },
+  "protagonist": {
+    "name": "Andreas Prodromou",
+    "goal": "Reach the cockpit and fly the jet before its fuel runs out."
+  },
+  "promise": {
+    "line": "Can one flight attendant who trained as a pilot save a ghost plane?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_aaiasb",
+      "title": "AAIASB (Greece) · Aircraft Accident Report Helios Airways 5B-DBY (copia en faa.gov)",
+      "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/Helios737_AccidentReport.pdf",
+      "_http": 200
+    },
+    {
+      "id": "s_asn",
+      "title": "Aviation Safety Network · Boeing 737-31S 5B-DBY, 14 Aug 2005",
+      "url": "https://cdn.aviation-safety.net/wikibase/322354",
+      "_http": 200
+    },
+    {
+      "id": "s_cym",
+      "title": "Cyprus Mail · The downing of Flight 522",
+      "url": "https://archive.cyprus-mail.com/?p=59365",
+      "_http": 200
+    },
+    {
+      "id": "s_proto",
+      "title": "Protothema · Helios: 20 years since the plane crash that claimed 121 lives",
+      "url": "https://en.protothema.gr/2025/08/14/helios-20-years-since-the-plane-crash-that-claimed-121-lives-and-shook-greece-and-cyprus/",
+      "_http": 200
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Helios Airways Flight 522, a Boeing 737, carried 115 passengers and 6 crew (121 people) on 14 August 2005.",
+      "source_ids": [
+        "s_aaiasb",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "After a cabin pressurization leak check, the pressurization mode selector was left in MAN (manual) instead of AUTO.",
+      "source_ids": [
+        "s_aaiasb",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "The cabin was not pressurizing; at 12,040 ft the cabin altitude warning horn sounded.",
+      "source_ids": [
+        "s_aaiasb"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The captain reported 'take-off configuration warning on'; the warning was not identified (the sound is identical).",
+      "source_ids": [
+        "s_aaiasb",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "The flight crew was incapacitated by hypoxia; the passenger oxygen masks deployed.",
+      "source_ids": [
+        "s_aaiasb"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "On the flight management computer and autopilot the aircraft levelled at FL340 (34,000 ft) and entered the KEA VOR holding pattern (about 28 nm south of Athens airport).",
+      "source_ids": [
+        "s_aaiasb",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Two Greek F-16s intercepted the airliner.",
+      "source_ids": [
+        "s_cym",
+        "s_proto"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "The F-16 pilot saw the captain's seat vacant, the first officer slumped over the controls and passenger oxygen masks dangling.",
+      "source_ids": [
+        "s_aaiasb",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Flight attendant and trainee pilot Andreas Prodromou, 25, entered the cockpit using portable oxygen and took the captain's seat.",
+      "source_ids": [
+        "s_cym",
+        "s_proto",
+        "s_aaiasb"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "Prodromou was trying to save the plane; when the F-16 pilot signalled him, he pointed downward.",
+      "source_ids": [
+        "s_cym"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "The left engine flamed out due to fuel depletion, then the right engine at about 7,100 ft.",
+      "source_ids": [
+        "s_aaiasb",
+        "s_asn"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "The aircraft hit hilly terrain near Grammatiko; all 121 people on board were killed.",
+      "source_ids": [
+        "s_aaiasb",
+        "s_asn"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A silent Boeing 737 circles Greece with its pilots unconscious.",
+      "claim_ids": [
+        "c6",
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Exterior 3D: the Helios 737 banking slowly in a racetrack holding pattern over the Aegean, fixed header on top."
+    },
+    {
+      "id": "s2",
+      "narration": "Hours earlier, after a leak check, one switch is left on manual.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Close-up: overhead panel, pressurization mode selector clicking to MAN; red ring highlights it."
+    },
+    {
+      "id": "s3",
+      "narration": "As the jet climbs, the air inside quietly thins out.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "Infographic: aircraft altitude counter climbing while a second 'cabin altitude' counter climbs with it."
+    },
+    {
+      "id": "s4",
+      "narration": "At twelve thousand feet a horn blares. The crew takes it for a takeoff warning.",
+      "claim_ids": [
+        "c3",
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "Cockpit instrument panel: warning light flashing, label 'TAKEOFF CONFIG?' crossed out by 'CABIN ALTITUDE'."
+    },
+    {
+      "id": "s5",
+      "narration": "Hypoxia knocks out both pilots. In the cabin, oxygen masks dangle.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Wide cabin shot: yellow masks swinging above rows of seats, then cut to empty cockpit headsets."
+    },
+    {
+      "id": "s6",
+      "narration": "On autopilot, the jet circles near Athens at thirty-four thousand feet.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "Map infographic: loop pattern around the KEA beacon south of Athens, altitude tag FL340."
+    },
+    {
+      "id": "s7",
+      "narration": "Two Greek F-16s scramble to find out why it won't answer.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "fast",
+      "plano": "Two F-16s pulling alongside the 737 against bright blue sky."
+    },
+    {
+      "id": "s8",
+      "narration": "The pilot sees an empty captain's seat and the co-pilot slumped over.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "POV from the F-16 canopy looking into the 737 cockpit windows."
+    },
+    {
+      "id": "s9",
+      "narration": "Then flight attendant Andreas Prodromou walks in, breathing portable oxygen.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "fast",
+      "plano": "Cockpit door opening; a man with a small oxygen bottle steps into the dim cockpit."
+    },
+    {
+      "id": "s10",
+      "narration": "Andreas, a trainee pilot, takes the captain's seat and tries to save the jet.",
+      "claim_ids": [
+        "c9",
+        "c10"
+      ],
+      "pace": "fast",
+      "plano": "Close-up: hands on the yoke; fuel gauge needles near empty."
+    },
+    {
+      "id": "s11",
+      "narration": "But the fuel is gone. The left engine dies, then the right.",
+      "claim_ids": [
+        "c11"
+      ],
+      "pace": "fast",
+      "plano": "Engine fan spinning down and windmilling; fuel counter hits zero."
+    },
+    {
+      "id": "s12",
+      "narration": "The jet hits the hills near Grammatiko. All 121 aboard are killed.",
+      "claim_ids": [
+        "c12"
+      ],
+      "pace": "slow",
+      "plano": "Wide shot of the hills near Grammatiko with a thin column of smoke."
+    },
+    {
+      "id": "s13",
+      "narration": "Would you have walked into that cockpit, knowing you might not land it?",
+      "claim_ids": [],
+      "pace": "normal",
+      "plano": "Empty captain's seat, slow push-in, comment prompt on screen."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Ghost Jet Over Greece With 121 On Board: Helios 522",
+    "question": "Would you have walked into that cockpit, knowing you might not land it?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-07",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Helios 522",
+      "year": 2005,
+      "pillar": "air",
+      "angle": "A Boeing 737 flies on autopilot with everyone unconscious",
+      "official_source": "AAIASB (Greece) final report",
+      "parts": 1,
+      "cross_section": "cabina con máscaras, cazas escoltando",
+      "status": "pending",
+      "date": "2005-08-14"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ],
+      "nota": "Escrito sin búsqueda; cada afirmación comprobada por Claude contra las fuentes listadas (08-12 mañana)."
+    },
+    "estado": "aprobado",
+    "estilo": "infografia",
+    "claude": {
+      "fecha": "2026-12-08",
+      "revision": "mañana",
+      "palabras": 153,
+      "segundos_aprox": 51,
+      "cambios": [
+        "Fuentes: fuera SKYbrary (no se pudo abrir) y la ficha ASN que daba 403; puestos el informe oficial AAIASB (copia FAA), la ficha ASN que abre, Cyprus Mail y Protothema, leídos.",
+        "Gancho: no volaba 'sobre Atenas' sino en espera sobre KEA, ~28 nm al sur; 'everyone unconscious' sin comprobar para los pasajeros → 'pilots unconscious'. header_hi '121 PEOPLE UNCONSCIOUS' → '121 ABOARD, NO ANSWER'.",
+        "Prodromou: el 'commercial pilot license' no está en ninguna fuente → 'trainee pilot' (Cyprus Mail). Su meta ya no habla de 'out-of-fuel' antes de tiempo.",
+        "Bocina: sonó a 12.040 ft (AAIASB); 'both captains' → 'both pilots'; 'falls asleep' fuera.",
+        "F-16: el asiento del comandante vacío y el copiloto desplomado (AAIASB), no 'pasajeros inmóviles'.",
+        "Quitada la afirmación c13 (cambios de seguridad, sin fuente leída). Pregunta final nueva: la de la familia daba por hecho algo no comprobado.",
+        "Título con suceso + personas (lo que despega en EE. UU.). Estilo: infografía."
+      ]
+    }
+  },
+  "experiment": "Infografía con dos contadores (altitud del avión vs altitud de cabina) y combustible bajando a cero; prueba el aprendizaje del contador en pantalla en aviación."
+}
