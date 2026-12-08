@@ -1,0 +1,234 @@
+{
+  "case": "Stanislav Petrov 1983 Soviet nuclear false alarm",
+  "title": "The Man Who Saved the World",
+  "pillar": "coldwar",
+  "hook": {
+    "type": "stakes",
+    "line": "Five nuclear missiles are heading toward the Soviet Union.",
+    "header": "5 US MISSILES DETECTED",
+    "header_hi": "PETROV’S DEADLY CHOICE"
+  },
+  "protagonist": {
+    "name": "Stanislav Petrov",
+    "goal": "Determine if the incoming nuclear strike is a false alarm before the USSR retaliates."
+  },
+  "promise": {
+    "line": "One man stands between humanity and total nuclear annihilation.",
+    "payoff": "s14"
+  },
+  "sources": [
+    {
+      "id": "s_bbc",
+      "title": "Stanislav Petrov: The man who may have saved the world",
+      "url": "https://www.bbc.com/news/world-europe-24280831",
+      "_http": 200
+    },
+    {
+      "id": "s_arms",
+      "title": "The 1983 Nuclear Crisis - Stanislav Petrov",
+      "url": "https://www.armscontrol.org/act/2017-10/news-briefs/stanislav-petrov-dead-77",
+      "_http": 404
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The event occurred on September 26, 1983, at the Serpukhov-15 bunker.",
+      "source_ids": [
+        "s_bbc"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The Oko satellite system reported 5 Minuteman intercontinental ballistic missiles launched from the US.",
+      "source_ids": [
+        "s_arms"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Petrov was the duty officer responsible for reporting the strike to the Soviet high command.",
+      "source_ids": [
+        "s_bbc"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The alarm was caused by sunlight reflecting off high-altitude clouds interpreted by satellites as launches.",
+      "source_ids": [
+        "s_arms"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "Five nuclear missiles are heading toward the Soviet Union.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Close-up of a flashing red 'LAUNCH DETECTED' warning on a retro 1980s computer screen."
+    },
+    {
+      "id": "s2",
+      "narration": "It is September 26, 1983, inside a secret bunker near Moscow.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "normal",
+      "plano": "Wide shot of a dark, smoke-filled Soviet command center with glowing green radars."
+    },
+    {
+      "id": "s3",
+      "narration": "Lieutenant Colonel Stanislav Petrov sees the main screens flashing blood red.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Medium shot of Petrov in Soviet uniform, staring at the screen with intense sweat on his brow."
+    },
+    {
+      "id": "s4",
+      "narration": "The Oko satellite system just confirmed a Minuteman missile launch from the U.S.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "3D animation of a Soviet satellite in orbit with a red sensor beam hitting the Earth."
+    },
+    {
+      "id": "s5",
+      "narration": "Then a second launch appears. Then a third, fourth, and fifth.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Close-up of five distinct blips appearing on a tactical map moving toward the USSR."
+    },
+    {
+      "id": "s6",
+      "narration": "Petrov’s duty is clear: report the attack to Soviet high command immediately.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Close-up of a red telephone on the desk, Petrov's hand hovering over it, trembling."
+    },
+    {
+      "id": "s7",
+      "narration": "If he makes that call, a full-scale nuclear retaliatory strike is certain.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "3D shot of hundreds of Soviet ICBM silos opening simultaneously in the snow."
+    },
+    {
+      "id": "s8",
+      "narration": "But Petrov hesitates as the sirens scream around him.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Wide shot showing panicked subordinates looking at Petrov for a command."
+    },
+    {
+      "id": "s9",
+      "narration": "He knows the Oko system is new and potentially glitchy.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "Close-up of internal computer circuitry with a digital 'ERROR' overlay."
+    },
+    {
+      "id": "s10",
+      "narration": "He reasons that a real American first strike would involve hundreds of missiles, not five.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Medium shot of Petrov shaking his head, looking at the display with doubt."
+    },
+    {
+      "id": "s11",
+      "narration": "With 15 minutes left before impact, he tells his superiors it is a false alarm.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "Close-up of a circular countdown clock ticking down from 15:00 toward zero."
+    },
+    {
+      "id": "s12",
+      "narration": "Ground-based radar eventually confirms he was right: it was just sunlight reflecting on clouds.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "3D shot of the sun hitting high-altitude clouds above the United States."
+    },
+    {
+      "id": "s13",
+      "narration": "The blips disappear. The world is safe for another day.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "normal",
+      "plano": "Wide shot of a peaceful city skyline at dawn with no explosions."
+    },
+    {
+      "id": "s14",
+      "narration": "Petrov stayed silent and saved the world from nuclear winter.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "slow",
+      "plano": "Historical photo of the real Stanislav Petrov in his later years."
+    },
+    {
+      "id": "s15",
+      "narration": "Would you have trusted your gut or the computer?",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Split screen: The red phone on the left, Petrov's eyes on the right."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Man Who Saved the World: Stanislav Petrov 1983",
+    "question": "Would you have trusted your gut or the computer?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-08",
+    "modelo": "gemini-3-flash-preview",
+    "caso_banco": {
+      "case": "Stanislav Petrov – 1983 false alarm",
+      "year": 1983,
+      "pillar": "coldwar",
+      "angle": "A satellite reports 5 US missiles; one officer decides not to report it",
+      "official_source": "Declassified accounts and Petrov interviews",
+      "parts": 1,
+      "cross_section": "búnker, pantalla, mapa",
+      "status": "pending",
+      "date": "1983-09-26"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s_arms: la URL no abre (HTTP 404)",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "propuesto"
+  }
+}

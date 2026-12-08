@@ -1,0 +1,214 @@
+{
+  "case": "Chernobyl Reactor 4 Explosion",
+  "title": "Nuclear Core Explodes: Chernobyl 1986",
+  "pillar": "land",
+  "hook": {
+    "type": "stakes",
+    "line": "Reactor four is surging out of control in Chernobyl.",
+    "header": "NUCLEAR CORE EXPLODES",
+    "header_hi": "CHERNOBYL DISASTER"
+  },
+  "protagonist": {
+    "name": "Anatoly Dyatlov",
+    "goal": "to finish a turbine safety test at any cost"
+  },
+  "promise": {
+    "line": "A safety button meant to stop the disaster actually triggers it.",
+    "payoff": "s11"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "IAEA INSAG-7: The Chernobyl Accident - Updating of INSAG-1",
+      "url": "https://www-pub.iaea.org/MTCD/publications/PDF/Pub913_e.pdf",
+      "_http": 404
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The power plummeted to 30 MWt before the test began.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The AZ-5 button was pressed at 01:23:40.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Control rods had graphite tips that caused a positive reactivity surge.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The Upper Biological Shield (lid) weighed 2000 tons and was blown through the roof.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "The explosion occurred approximately 7 seconds after AZ-5 was pressed.",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "Reactor four is surging out of control in Chernobyl.",
+      "claim_ids": [],
+      "pace": "fast",
+      "plano": "3D wide shot of the Chernobyl Nuclear Power Plant at night, smoke starting to hiss."
+    },
+    {
+      "id": "s2",
+      "narration": "Anatoly Dyatlov is determined to finish a safety test at any cost.",
+      "claim_ids": [],
+      "pace": "normal",
+      "plano": "Close-up of Dyatlov in the control room, looking sternly at the panels."
+    },
+    {
+      "id": "s3",
+      "narration": "It is one twenty-three A-M on April twenty-sixth.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Close-up of a digital clock showing 01:23:00, ticking forward."
+    },
+    {
+      "id": "s4",
+      "narration": "The reactor’s power has plummeted to a dangerous thirty megawatts.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "3D zoom into a power gauge dropping rapidly toward a red '30 MWt' marker."
+    },
+    {
+      "id": "s5",
+      "narration": "To keep the experiment alive, operators pull out almost all control rods.",
+      "claim_ids": [],
+      "pace": "fast",
+      "plano": "Close-up of hands pulling switches; 3D view of rods rising out of the reactor core."
+    },
+    {
+      "id": "s6",
+      "narration": "Suddenly, the thermal power spikes uncontrollably.",
+      "claim_ids": [],
+      "pace": "fast",
+      "plano": "The gauge from scene 4 suddenly shakes and slams past the maximum limit."
+    },
+    {
+      "id": "s7",
+      "narration": "Dyatlov orders an immediate emergency shutdown.",
+      "claim_ids": [],
+      "pace": "normal",
+      "plano": "Mid-shot of Dyatlov shouting to his operators in the control room."
+    },
+    {
+      "id": "s8",
+      "narration": "Alexander Akimov presses the A-Z-five button to drop the rods back in.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Extreme close-up of a finger pressing the 'AZ-5' button under a glass cover."
+    },
+    {
+      "id": "s9",
+      "narration": "But these rods have graphite tips.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "3D diagram showing the rod; the bottom part glows bright yellow to highlight the graphite tip."
+    },
+    {
+      "id": "s10",
+      "narration": "Instead of cooling the core, they displace water and trigger a massive power surge.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "3D animation of the tips entering the water channels, causing a bright white flash inside the core."
+    },
+    {
+      "id": "s11",
+      "narration": "In just seven seconds, the two-thousand-ton reactor lid blasts through the roof.",
+      "claim_ids": [
+        "c4",
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "3D wide shot: the massive circular lid flies upward as a blue and orange explosion erupts."
+    },
+    {
+      "id": "s12",
+      "narration": "Radioactive fire erupts into the night sky.",
+      "claim_ids": [],
+      "pace": "normal",
+      "plano": "Static shot of the destroyed Reactor 4 with a pillar of glowing fire reaching the clouds."
+    },
+    {
+      "id": "s13",
+      "narration": "The core is exposed, yet Dyatlov refuses to believe the evidence.",
+      "claim_ids": [],
+      "pace": "slow",
+      "plano": "Close-up of Dyatlov looking out a window, his face pale and sweating."
+    },
+    {
+      "id": "s14",
+      "narration": "Was this disaster caused by human ego or a fatal design flaw?",
+      "claim_ids": [],
+      "pace": "normal",
+      "plano": "Split screen: Dyatlov’s face on the left, the 3D diagram of the faulty rod on the right."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "Chernobyl Reactor 4 Explodes: The 7-Second Countdown",
+    "question": "Was this catastrophe caused by human ego or a fatal design flaw?",
+    "experiment": "investigacion-3d"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-08",
+    "modelo": "gemini-3-flash-preview",
+    "caso_banco": {
+      "case": "Chernobyl reactor 4",
+      "year": 1986,
+      "pillar": "land",
+      "angle": "A safety test destroys a nuclear reactor",
+      "official_source": "IAEA INSAG-7 (1992)",
+      "parts": 2,
+      "cross_section": "corte del reactor, tapa volando",
+      "status": "pending",
+      "note": "reducido a 2 partes (norma 25-11-2026)",
+      "date": "1986-04-26"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s1: la URL no abre (HTTP 404)",
+        "s3: la cifra 20, 24 no está en ninguna afirmación",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "propuesto"
+  }
+}
