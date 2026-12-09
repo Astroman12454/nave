@@ -60,6 +60,15 @@ mayday-atlas:
       Claude 2026-12-08: error repetido en 4 días — Herald «90 s» (05-12), Kursk (06-12), Sewol «300 students
       trapped», «8:49», «40 degrees», «11:40» (07-12): cifras inventadas o infladas en titular y narración.
     aplica_a: [guion]
+  - id: accion-con-fuente
+    descripcion: >
+      Toda escena que nombra al protagonista (lo que hace, ordena, piensa o siente) lleva claim_ids con fuente;
+      nunca se le atribuye lo que hizo otra persona. Ningún plano pide una foto real de una persona (siempre recreación).
+      Lo comprueba revisar() en bots/guionista.py (salvo la pregunta final).
+    origen: >
+      Claude 2026-12-09: error repetido — Helios (licencia de Prodromou, 07-12), Chernobyl (Akimov en vez de Toptunov,
+      «Dyatlov ordena el AZ-5» y «se niega a creerlo» sin fuente, 08-12), Petrov («se quedó callado», foto real, 08-12).
+    aplica_a: [guion]
   # Movido aquí desde «orynax» en la revisión del 05-12 tarde (estaba en el canal equivocado).
   - id: tema-del-canal
     descripcion: >

@@ -1,0 +1,303 @@
+{
+  "case": "Chernobyl Reactor 4 Explosion",
+  "title": "The Button That Blew Up Chernobyl Reactor 4",
+  "pillar": "land",
+  "hook": {
+    "type": "stakes",
+    "line": "Reactor Four's power is surging out of control.",
+    "header": "REACTOR 4 IS SURGING",
+    "header_hi": "CHERNOBYL, APRIL 1986"
+  },
+  "protagonist": {
+    "name": "Anatoly Dyatlov",
+    "goal": "finish the long-overdue safety test on Reactor 4"
+  },
+  "promise": {
+    "line": "The button meant to stop the reactor is what makes it explode.",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_insag7",
+      "title": "IAEA INSAG-7 (1992): The Chernobyl Accident: Updating of INSAG-1",
+      "url": "https://pub.iaea.org/MTCD/publications/PDF/Pub913e_web.pdf",
+      "_http": 200
+    },
+    {
+      "id": "s_history",
+      "title": "History.com (Adam Higginbotham): Chernobyl Nuclear Disaster: 7 People Who Played a Crucial Role",
+      "url": "https://www.history.com/news/chernobyl-nuclear-disaster-7-people-who-played-crucial-role",
+      "_http": 200
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The accident happened at Chernobyl Unit 4 on 26 April 1986.",
+      "source_ids": [
+        "s_insag7"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Anatoly Dyatlov, deputy chief engineer for operations, was overseeing the long-overdue safety test on Reactor No. 4 that night.",
+      "source_ids": [
+        "s_history",
+        "s_insag7"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "After the 00:28 transfer of power control, reactor power fell to about 30 MW(th).",
+      "source_ids": [
+        "s_insag7"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Toptunov's training suggested he shut the reactor down; Dyatlov insisted on continuing and forced him to raise the power toward the test level.",
+      "source_ids": [
+        "s_history"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "At 01:22:30 the operating reactivity margin was equal to 8 manual control rods; the lower limit was 15 equivalent rods.",
+      "source_ids": [
+        "s_insag7"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "The test started at 01:23:04 at a power of 200 MW(th), well below the level prescribed in the test procedures.",
+      "source_ids": [
+        "s_insag7"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "At 01:23:40 the senior reactor control engineer (Leonid Toptunov) pressed the emergency stop button; the test lasted just 36 seconds.",
+      "source_ids": [
+        "s_insag7",
+        "s_history"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "Each control rod has a graphite displacer; on insertion it forces water out of the lower part of the channel, a local insertion of positive reactivity in the lower core (positive scram).",
+      "source_ids": [
+        "s_insag7"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "At 01:23:43, 3 seconds after the button, power exceeded 530 MW(th); within about 5 s it rose several tens of times.",
+      "source_ids": [
+        "s_insag7"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "A pair of explosions blew the massive lid (a 2000 tonne cover plate) off the reactor and destroyed the roof.",
+      "source_ids": [
+        "s_history",
+        "s_insag7"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "Reactor Four's power is surging out of control.",
+      "claim_ids": [],
+      "pace": "fast",
+      "plano": "Frame 0, 3D: cutaway of the reactor core glowing white-hot, the header already complete on screen; a power gauge needle slams right."
+    },
+    {
+      "id": "s2",
+      "narration": "Anatoly Dyatlov is overseeing a long-overdue safety test.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "3D control room of Unit 4 at night, slow push-in on Dyatlov standing behind the operators' desk."
+    },
+    {
+      "id": "s3",
+      "narration": "Earlier, the reactor's power had crashed to thirty megawatts.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "3D power graph on a dark panel: the line plunges to a red '30 MW' marker, counter '00:28' in the corner."
+    },
+    {
+      "id": "s4",
+      "narration": "Toptunov's training says: shut it down.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "Close-up 3D of a young operator's hand hovering over the shutdown panel, light flickering on the keys."
+    },
+    {
+      "id": "s5",
+      "narration": "Dyatlov insists. Raise the power. Keep going.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "fast",
+      "plano": "Over-the-shoulder 3D shot: Dyatlov pointing at the gauges, operators turning knobs."
+    },
+    {
+      "id": "s6",
+      "narration": "Rods come out until only eight remain in reserve. The minimum is fifteen.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "3D cutaway of the core from above: control rods lifting out one by one, an on-screen counter dropping 15 → 8 in red."
+    },
+    {
+      "id": "s7",
+      "narration": "At 1:23:04, the test begins, at just 200 megawatts.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "3D turbine hall: steam valves slamming shut, clock overlay 01:23:04 ticking."
+    },
+    {
+      "id": "s8",
+      "narration": "Thirty-six seconds later, Toptunov hits the emergency shutdown.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "fast",
+      "plano": "Extreme close-up 3D: a finger presses the AZ-5 button; clock overlay jumps to 01:23:40."
+    },
+    {
+      "id": "s9",
+      "narration": "Every rod starts falling back into the core.",
+      "claim_ids": [
+        "c7",
+        "c8"
+      ],
+      "pace": "fast",
+      "plano": "3D cutaway of the reactor: dozens of rods sliding down into the channels at once."
+    },
+    {
+      "id": "s10",
+      "narration": "But under each rod hangs a graphite tip.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "3D x-ray diagram of one rod: the graphite displacer at its lower end highlighted in yellow."
+    },
+    {
+      "id": "s11",
+      "narration": "Going in, it pushes the water out of the bottom of the core.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "fast",
+      "plano": "3D macro inside a channel: the graphite tip shoving the blue water column down and out."
+    },
+    {
+      "id": "s12",
+      "narration": "The button meant to stop the reactor makes it hotter.",
+      "claim_ids": [
+        "c8",
+        "c9"
+      ],
+      "pace": "fast",
+      "plano": "3D core seen from below: the bottom layer flashes from orange to blinding white."
+    },
+    {
+      "id": "s13",
+      "narration": "Three seconds later, power passes 530 megawatts.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "fast",
+      "plano": "The power graph from s3 returns and the line shoots vertically off the top of the frame."
+    },
+    {
+      "id": "s14",
+      "narration": "Two explosions blow the 2,000-ton lid off the reactor.",
+      "claim_ids": [
+        "c10"
+      ],
+      "pace": "fast",
+      "plano": "3D exterior of the building at night: the circular lid flips upward through the shattering roof, fire beneath."
+    },
+    {
+      "id": "s15",
+      "narration": "Dyatlov's pressure, or a fatal design flaw: what really destroyed Reactor Four?",
+      "claim_ids": [],
+      "pace": "normal",
+      "plano": "Split screen 3D: Dyatlov's silhouette in the control room left, the glowing graphite tip right."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Button That Blew Up Chernobyl: 36 Seconds Inside Reactor 4",
+    "question": "Dyatlov's pressure, or a fatal design flaw: what really destroyed Reactor Four?",
+    "experiment": "investigacion-3d"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-08",
+    "modelo": "gemini-3-flash-preview",
+    "caso_banco": {
+      "case": "Chernobyl reactor 4",
+      "year": 1986,
+      "pillar": "land",
+      "angle": "A safety test destroys a nuclear reactor",
+      "official_source": "IAEA INSAG-7 (1992)",
+      "parts": 2,
+      "cross_section": "corte del reactor, tapa volando",
+      "status": "pending",
+      "note": "reducido a 2 partes (norma 25-11-2026)",
+      "date": "1986-04-26"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s1: la URL no abre (HTTP 404)",
+        "s3: la cifra 20, 24 no está en ninguna afirmación",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ],
+      "nota": "Escrito sin búsqueda (429); reescrito por Claude y cada afirmación comprobada en INSAG-7 (leído) y History.com (leído), 09-12 mañana."
+    },
+    "estado": "aprobado",
+    "cifras_comprobadas": [
+      "1",
+      "4",
+      "23",
+      "04"
+    ],
+    "estilo": "investigacion-3d",
+    "claude": {
+      "fecha": "2026-12-09",
+      "revision": "mañana",
+      "cambios": [
+        "Fuente: la URL de INSAG-7 daba 404 → la buena (pub.iaea.org/…/Pub913e_web.pdf), leída; añadida History.com (Higginbotham) para Dyatlov y Toptunov.",
+        "Errores de hecho corregidos: a la 01:23 la potencia no era 30 MW sino 200 MW (los 30 MW fueron a las 00:28); el botón no lo pulsó Akimov sino el ingeniero jefe de control del reactor, Toptunov; no hay fuente de que Dyatlov ordenara el AZ-5 ni de que 'se negara a creerlo' → fuera.",
+        "'Siete segundos' sin fuente → '3 segundos después la potencia pasa de 530 MW' (INSAG-7, tabla I-I). La tapa de 2000 t: INSAG-7 + History ('blew the massive concrete lid off').",
+        "Añadido el conflicto con nombre y meta: Dyatlov insiste en seguir pese a la formación de Toptunov; reserva de barras 8 con mínimo 15.",
+        "Plano s12 estático ('static shot') → cambiado; todos los planos son imágenes nuevas. Gancho fijo y titular completos en el fotograma 0.",
+        "Pregunta final sin 'ego' (juicio sin fuente) → 'la presión de Dyatlov o un fallo de diseño'."
+      ],
+      "palabras": 135,
+      "segundos_aprox": 45
+    }
+  },
+  "experiment": "3D de investigación en tierra con reloj en pantalla (00:28 → 01:23:04 → 01:23:40 → +3 s) y contador de barras de reserva 15 → 8; prueba el aprendizaje del contador fuera de aviación y supervivencia."
+}

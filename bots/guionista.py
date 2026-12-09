@@ -50,6 +50,9 @@ Escribe UN guion de 40 a 60 segundos (unas 3 palabras por segundo, 120-180 palab
   Cualquier cifra del titular tiene que estar en una afirmación.
 - Cada cifra que se dice (horas, grados, distancias, número de personas) tiene que estar escrita en una afirmación.
   No redondees al alza ni pongas horas o ángulos que no estén en la fuente. Nada de adjetivos sin fuente («icy»).
+- Cada escena que nombra al protagonista (lo que hace, ordena, piensa o siente) lleva claim_ids con una afirmación
+  de la fuente. Nunca atribuyas a una persona lo que hizo otra ni le pongas pensamientos que la fuente no cuenta.
+- Ningún plano pide una foto real de una persona: siempre recreación.
 
 Devuelve SOLO un bloque ```json con esta forma exacta:
 {{
@@ -260,6 +263,11 @@ def revisar(g: dict) -> list[str]:
         sobran = {n for n in cifras(s.get("narration", "")) if not _cifra_respaldada(n, respaldo)}
         if sobran:
             fallos.append(f"{s.get('id')}: la cifra {', '.join(sorted(sobran))} no está en ninguna afirmación")
+    # control accion-con-fuente (reglas.yaml): lo que hace el protagonista va con afirmación (salvo la pregunta final)
+    partes = [p.lower() for p in nombre.split() if len(p) > 2]
+    for s in escenas[:-1]:
+        if partes and not s.get("claim_ids") and any(p in s.get("narration", "").lower() for p in partes):
+            fallos.append(f"{s.get('id')}: nombra a {nombre} sin afirmación con fuente")
     if not (g.get("metadata") or {}).get("question"):
         fallos.append("sin pregunta final para los comentarios")
     if escenas and len(escenas[0].get("narration", "").split()) > 10:

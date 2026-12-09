@@ -1,0 +1,331 @@
+{
+  "case": "Stanislav Petrov 1983 Soviet nuclear false alarm",
+  "title": "5 US Missiles on the Screen, and One Soviet Officer Had to Answer",
+  "pillar": "coldwar",
+  "hook": {
+    "type": "stakes",
+    "line": "Soviet sirens scream: an American missile is launched.",
+    "header": "5 US MISSILES INBOUND",
+    "header_hi": "ONE MAN MUST ANSWER"
+  },
+  "protagonist": {
+    "name": "Stanislav Petrov",
+    "goal": "decide whether to pass the missile warning up the chain of command"
+  },
+  "promise": {
+    "line": "What were the satellites really seeing?",
+    "payoff": "s13"
+  },
+  "sources": [
+    {
+      "id": "s_britannica",
+      "title": "Britannica: Stanislav Petrov",
+      "url": "https://www.britannica.com/biography/Stanislav-Petrov",
+      "_http": 200
+    },
+    {
+      "id": "s_rferl",
+      "title": "RFE/RL (2013): Soviet colonel who averted nuclear war",
+      "url": "https://www.rferl.org/a/soviet-colonel-averted-nuclear-war/25118749.html",
+      "_http": 200
+    },
+    {
+      "id": "s_aps",
+      "title": "APS News (2026): 1983: averting potential nuclear war",
+      "url": "https://www.aps.org/apsnews/2026/09/1983-averting-potential-nuclear-war",
+      "_http": 200
+    },
+    {
+      "id": "s_globalsecurity",
+      "title": "GlobalSecurity: C3I false alarm 1983",
+      "url": "https://www.globalsecurity.org/wmd/world/russia/c3i-false-alarm-1983.htm",
+      "_http": 200
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On the night of September 26, 1983 (about a quarter past midnight), a siren sounded and Petrov's main screen went red: a launch from the US.",
+      "source_ids": [
+        "s_britannica",
+        "s_aps"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Stanislav Petrov, a lieutenant colonel, was on duty at Serpukhov-15, south of Moscow.",
+      "source_ids": [
+        "s_britannica",
+        "s_rferl",
+        "s_aps"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "The Oko satellites reported one missile, then alerts for four more: five in total.",
+      "source_ids": [
+        "s_britannica",
+        "s_aps",
+        "s_rferl"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "His orders were to pass the warning up the chain of command.",
+      "source_ids": [
+        "s_rferl"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "The Soviet leadership would have had less than a quarter of an hour to decide on a return launch.",
+      "source_ids": [
+        "s_globalsecurity"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "He calculated the odds that the strike was real at about 50 percent.",
+      "source_ids": [
+        "s_britannica"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "He reasoned a real US strike would come as hundreds of missiles, not five.",
+      "source_ids": [
+        "s_aps",
+        "s_britannica",
+        "s_rferl"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "Ground-based radars were failing to corroborate the launches, even minutes later.",
+      "source_ids": [
+        "s_rferl",
+        "s_aps"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "He sat with the decision for about five minutes, then reported to headquarters that the computer system had malfunctioned.",
+      "source_ids": [
+        "s_britannica",
+        "s_aps",
+        "s_globalsecurity"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "After about 25 minutes his report was proven right.",
+      "source_ids": [
+        "s_aps"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "The satellites had mistaken sunlight on high-altitude clouds for missile engine exhaust.",
+      "source_ids": [
+        "s_britannica",
+        "s_rferl"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "He was reprimanded for failing to record the event / over the paperwork, and reassigned.",
+      "source_ids": [
+        "s_britannica",
+        "s_rferl",
+        "s_aps"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "Soviet sirens scream: an American missile is launched.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Cross-section of an underground bunker, frame 0: red light floods every level, the main screen flashes LAUNCH; fixed header on top."
+    },
+    {
+      "id": "s2",
+      "narration": "Lieutenant Colonel Stanislav Petrov is on duty, south of Moscow.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Cross-section zoom into the command level: Petrov in the duty chair, face lit red."
+    },
+    {
+      "id": "s3",
+      "narration": "It's just past midnight, September 26, 1983.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "normal",
+      "plano": "Snowless autumn forest above the bunker at night, the cutaway revealing the lit levels below; date stamp on screen."
+    },
+    {
+      "id": "s4",
+      "narration": "Then the satellites report a second launch. A third. Five.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "Orbit view: an Oko satellite over the US; five red markers pop onto a world map one after another, counter 1 → 5."
+    },
+    {
+      "id": "s5",
+      "narration": "His orders: pass the warning up the chain.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "Close-up: the direct-line phone on Petrov's desk, the cutaway line running up to command."
+    },
+    {
+      "id": "s6",
+      "narration": "Moscow would have under fifteen minutes to decide on firing back.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Cross-section of a missile silo in the snow, hatch beginning to slide; a 15:00 timer overlay starts running."
+    },
+    {
+      "id": "s7",
+      "narration": "Petrov puts the odds at 50 percent.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "Split gauge graphic: a needle swinging between REAL and FALSE, stopping in the middle."
+    },
+    {
+      "id": "s8",
+      "narration": "But a real first strike would be hundreds of missiles, not five.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "fast",
+      "plano": "Map graphic: hundreds of arcs fill the sky, then collapse back to just five lonely lines."
+    },
+    {
+      "id": "s9",
+      "narration": "And the ground radars still show nothing.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "Cross-section of a radar station: the sweep circles an empty green screen."
+    },
+    {
+      "id": "s10",
+      "narration": "After about five minutes, he picks up the phone.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "fast",
+      "plano": "Extreme close-up: Petrov's hand closing on the receiver, the red light still pulsing."
+    },
+    {
+      "id": "s11",
+      "narration": "His report: the computer has malfunctioned.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "normal",
+      "plano": "Cutaway: the call travels up through the bunker levels as a white line to headquarters."
+    },
+    {
+      "id": "s12",
+      "narration": "Twenty-five minutes later, no missile has landed. He was right.",
+      "claim_ids": [
+        "c10"
+      ],
+      "pace": "slow",
+      "plano": "Wide cross-section: the bunker lights fade from red to normal; the timer overlay freezes."
+    },
+    {
+      "id": "s13",
+      "narration": "The satellites had mistaken sunlight on high clouds for rocket engines.",
+      "claim_ids": [
+        "c11"
+      ],
+      "pace": "fast",
+      "plano": "Orbit view: the sun glinting off bright clouds over the US, the satellite's sensor beam locking on the glare."
+    },
+    {
+      "id": "s14",
+      "narration": "His reward? A reprimand, over his paperwork.",
+      "claim_ids": [
+        "c12"
+      ],
+      "pace": "normal",
+      "plano": "Close-up: an open logbook with an empty line, a stamp slamming down beside it."
+    },
+    {
+      "id": "s15",
+      "narration": "Would you have trusted your gut, or the computer?",
+      "claim_ids": [],
+      "pace": "normal",
+      "plano": "Split screen: the glowing LAUNCH screen left, Petrov's face in shadow right."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "5 US Missiles on the Screen: The Soviet Officer Who Didn't Report Them (1983)",
+    "question": "Would you have trusted your gut, or the computer?",
+    "experiment": "corte-transversal"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-08",
+    "modelo": "gemini-3-flash-preview",
+    "caso_banco": {
+      "case": "Stanislav Petrov – 1983 false alarm",
+      "year": 1983,
+      "pillar": "coldwar",
+      "angle": "A satellite reports 5 US missiles; one officer decides not to report it",
+      "official_source": "Declassified accounts and Petrov interviews",
+      "parts": 1,
+      "cross_section": "búnker, pantalla, mapa",
+      "status": "pending",
+      "date": "1983-09-26"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s_arms: la URL no abre (HTTP 404)",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ],
+      "nota": "Escrito sin búsqueda (429); reescrito por Claude y cada afirmación comprobada en Britannica, RFE/RL, APS News y GlobalSecurity (leídas), 09-12 mañana."
+    },
+    "estado": "aprobado",
+    "cifras_comprobadas": [],
+    "estilo": "corte-transversal",
+    "claude": {
+      "fecha": "2026-12-09",
+      "revision": "mañana",
+      "cambios": [
+        "Fuentes: la de Arms Control daba 404 y la BBC no se pudo leer → Britannica, RFE/RL, APS News y GlobalSecurity, leídas.",
+        "'Minuteman' no está en ninguna fuente leída → fuera. 'Con 15 minutos para el impacto' falso → 'Moscú tendría menos de 15 minutos para decidir responder' (GlobalSecurity).",
+        "'El radar de tierra confirmó que era la luz del sol' mezclaba dos cosas: los radares no veían nada (RFE/RL) y la causa se supo meses después → separado.",
+        "'Petrov se quedó callado' falso: informó de un fallo del ordenador (APS, GlobalSecurity). Añadido: 50 % de probabilidad (Britannica), ~5 minutos decidiendo, comprobado ~25 min después (APS), y la reprimenda por el papeleo.",
+        "Plano final con 'foto real de Petrov' → recreación (no usamos fotos reales de personas). Título con suceso + personas. Estilo: corte transversal con gancho fijo."
+      ],
+      "palabras": 132,
+      "segundos_aprox": 44
+    }
+  },
+  "experiment": "Corte transversal del búnker (niveles iluminados en rojo) con contadores 1 → 5 misiles y temporizador; primer guion del pilar Guerra Fría, prueba si el pilar funciona en EE. UU."
+}
