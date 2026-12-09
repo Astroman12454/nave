@@ -189,8 +189,12 @@ def cifras(texto: str) -> set[str]:
 
     for w in re.findall(r"[a-z]+", t.replace("-", " ")):
         if w in _UNIDADES:
+            if visto and (actual % 10 or 10 <= actual % 100 < 20):
+                cerrar()  # «one two» son dos cifras, no 3
             actual += _UNIDADES[w]; visto = True
         elif w in _DECENAS:
+            if visto and actual % 100:
+                cerrar()  # «fifty-fifty» son dos 50, no 100
             actual += _DECENAS[w]; visto = True
         elif w in _ESCALAS and visto:
             if w == "hundred":

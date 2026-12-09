@@ -4,10 +4,10 @@ Fase actual: **3 · Guionista + revisiones de Claude** (fase 2 en prueba)
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | En prueba (cada noche 03:17; filtro de tema; ventana de 7 días si un canal sale a 0) | 2026-12-08 14:14 ✓ (MA 1 · ORYNAX 7; el cron llegó con 11 h de retraso) · 09-12 08:40: aún no ha corrido |
+| Explorador | En prueba (cada noche 03:17; filtro de tema; ventana de 7 días si un canal sale a 0) | 2026-12-08 14:14 ✓ (MA 1 · ORYNAX 7; el cron llegó con 11 h de retraso) · 09-12 13:40: el cron aún no ha llegado (no relanzo para no gastar doble cuota) |
 | Analista | En prueba (tras el Explorador) | 2026-12-08 14:14 ⚠️ 1 de 4 vídeos (Gemini 503/429 en los otros 3) |
 | Guionista Mayday Atlas | En prueba (07:17); ⚠️ 4.º día con la búsqueda de Gemini en 429 (cuota): escribe sin ella; revisor con control nuevo accion-con-fuente (09-12) | 2026-12-08 19:37 ✓ (Chernobyl y Petrov; aprobados por Claude tras reescribirlos) |
-| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; sin informe ni commit en más de 4 días (comprobado 09-12 08:40) — revisar el Mac (registros) | — (sin informes aún) |
+| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; sin informe ni commit en más de 4 días (comprobado 09-12 13:40) — revisar el Mac (registros) | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
 | Estadístico | Pendiente (fase 6) | — |
