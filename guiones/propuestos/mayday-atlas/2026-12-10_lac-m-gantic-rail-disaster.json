@@ -1,0 +1,254 @@
+{
+  "case": "Lac-Mégantic rail disaster (2013)",
+  "title": "Unattended Oil Train Rolls Downhill Into Town",
+  "pillar": "land",
+  "hook": {
+    "type": "stakes",
+    "line": "A ten-thousand-ton oil train is rolling downhill toward town.",
+    "header": "UNATTENDED OIL TRAIN",
+    "header_hi": "ROLLS INTO TOWN"
+  },
+  "protagonist": {
+    "name": "Tom Harding",
+    "goal": "Uncouple remaining unburned oil cars to prevent further explosions."
+  },
+  "promise": {
+    "line": "Can engineer Tom Harding pull remaining oil cars away before the town incinerates?",
+    "payoff": "s11"
+  },
+  "sources": [
+    {
+      "id": "s_tsb",
+      "title": "TSB Canada Railway Investigation Report R13D0054",
+      "url": "https://www.tsb.gc.ca/eng/rapports-reports/rail/2013/r13d0054/r13d0054.html",
+      "_http": 403
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On July 6, 2013, an unattended 72-car crude oil train rolled downhill from Nantes toward Lac-Mégantic, Quebec.",
+      "source_ids": [
+        "s_tsb"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The train weighed over 10,000 metric tons and reached 105 km/h on a 1.2 percent downhill grade.",
+      "source_ids": [
+        "s_tsb"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Engineer Tom Harding parked train MMA-02 at Nantes and set seven handbrakes on the lead locomotives and buffer car.",
+      "source_ids": [
+        "s_tsb"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Firefighters extinguished an engine fire on lead locomotive 5017 and shut down its engine, stopping the air compressor.",
+      "source_ids": [
+        "s_tsb"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "With the engine off, air brake pressure bled away, leaving insufficient handbrakes to hold the train.",
+      "source_ids": [
+        "s_tsb"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "At 1:14 AM, the runaway train derailed in downtown Lac-Mégantic, rupturing tank cars and triggering massive fires.",
+      "source_ids": [
+        "s_tsb"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Upon hearing of the blast, engineer Tom Harding returned to the derailment site to help emergency responders.",
+      "source_ids": [
+        "s_tsb"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "Working near raging fires, Tom Harding manually uncoupled nine unburned oil tank cars from the tail of the train.",
+      "source_ids": [
+        "s_tsb"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Tom Harding used a functioning locomotive to pull the uncoupled tank cars away from the fire zone.",
+      "source_ids": [
+        "s_tsb"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "The disaster resulted in 47 fatalities and destroyed more than 30 buildings in the town center.",
+      "source_ids": [
+        "s_tsb"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A ten-thousand-ton oil train is rolling downhill toward town.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "3D visualization of an unmanned 72-car freight train picking up speed down a dark railway slope."
+    },
+    {
+      "id": "s2",
+      "narration": "With no driver inside, seventy-two crude oil tank cars reach sixty-five miles per hour.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Infographic speed gauge accelerating to 105 km/h on a 1.2 percent downhill grade indicator."
+    },
+    {
+      "id": "s3",
+      "narration": "Hours earlier, engineer Tom Harding parked the train at a nearby siding.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Recreation of engineer Tom Harding securing handbrakes on lead locomotives at Nantes siding."
+    },
+    {
+      "id": "s4",
+      "narration": "A small engine fire broke out, prompting firefighters to shut down the lead locomotive.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "Cutaway graphic of the locomotive control panel as the diesel engine is switched off."
+    },
+    {
+      "id": "s5",
+      "narration": "Without the engine running, air brake pressure bled away, leaving only handbrakes holding the load.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Animated pressure gauge dropping from green to red while brake pads slip under immense weight."
+    },
+    {
+      "id": "s6",
+      "narration": "At one fourteen AM, the runaway train slammed into downtown Lac-Mégantic.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "3D exterior view of the train derailing at high speed near the center of town."
+    },
+    {
+      "id": "s7",
+      "narration": "Multiple crude oil tank cars ruptured, turning the streets into a blazing inferno.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "Recreation of ruptured tank cars igniting large fireballs in the town center."
+    },
+    {
+      "id": "s8",
+      "narration": "Woken by the blast, Tom Harding rushed directly toward the burning disaster zone.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "normal",
+      "plano": "Recreation of Tom Harding arriving at the smoky rail area alongside emergency crews."
+    },
+    {
+      "id": "s9",
+      "narration": "His goal was to uncouple intact oil cars before flames reached them.",
+      "claim_ids": [
+        "c7",
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "Close-up recreation of a hand pulling a heavy metal pin lever on a train coupler."
+    },
+    {
+      "id": "s10",
+      "narration": "Working in heat and toxic smoke, Harding uncoupled nine unburned oil tank cars.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "Medium shot of Tom Harding disconnecting rail cars while thick smoke billows nearby."
+    },
+    {
+      "id": "s11",
+      "narration": "He backed up a working locomotive and towed the dangerous cars to safety.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "normal",
+      "plano": "Low-angle view of a locomotive pulling nine intact tank cars away from the flames."
+    },
+    {
+      "id": "s12",
+      "narration": "The catastrophe claimed forty-seven lives and destroyed fifty buildings.",
+      "claim_ids": [
+        "c10"
+      ],
+      "pace": "slow",
+      "plano": "Wide map infographic showing the destroyed downtown zone and casualty count."
+    },
+    {
+      "id": "s13",
+      "narration": "Was this disaster caused by corporate negligence or human error? What do you think?",
+      "claim_ids": [],
+      "pace": "slow",
+      "plano": "Graphic display of the official TSB investigation report title page over a dark background."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Runaway Oil Train That Wiped Out a Town 🚂💥",
+    "question": "Was this disaster caused by corporate negligence or human error? What do you think?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-10",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Lac-Mégantic rail disaster",
+      "year": 2013,
+      "pillar": "land",
+      "angle": "An unattended oil train rolls downhill into a town",
+      "official_source": "TSB Canada R13D0054",
+      "parts": 1,
+      "cross_section": "tren cuesta abajo, explosión",
+      "status": "pending",
+      "date": "2013-07-06"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "s2: la cifra 65 no está en ninguna afirmación",
+        "s12: la cifra 50 no está en ninguna afirmación",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "propuesto"
+  }
+}
