@@ -58,3 +58,6 @@ Público objetivo: **Estados Unidos**.
 - 2026-12-07 · **Contador en pantalla para el tiempo que se agota:** un reloj o medidor grande que avanza
   (12 h → 60 h → 127 h; minutos en el aire; combustible u oxígeno) marca la escalada sin gastar narración. Solo con
   cifras comprobadas en la fuente. [The Canyon Boulder Disaster, 51 k vistas](https://www.youtube.com/shorts/GGakB5AhPKs)
+- 2026-12-10 · **Señal que marca la trampa:** un círculo o resplandor amarillo sobre el punto exacto del peligro
+  (el brazo atrapado, la válvula, el mando) mantiene la mirada donde está la tensión sin gastar narración; solo sobre
+  lo que cuenta la fuente. [The Canyon Boulder Disaster, 51 k vistas](https://www.youtube.com/shorts/GGakB5AhPKs)

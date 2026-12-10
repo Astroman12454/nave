@@ -1,0 +1,320 @@
+{
+  "case": "Fukushima Daiichi Nuclear Disaster (2011)",
+  "title": "He Was Ordered to Stop Cooling a Melting Reactor",
+  "pillar": "land",
+  "hook": {
+    "type": "stakes",
+    "line": "A tsunami floods a nuclear plant's backup generators.",
+    "header": "TSUNAMI KILLS THE POWER",
+    "header_hi": "3 REACTORS LOSE COOLING"
+  },
+  "protagonist": {
+    "name": "Masao Yoshida",
+    "goal": "keep seawater flowing into the overheating reactors"
+  },
+  "promise": {
+    "line": "Did the pumping really stop?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_env",
+      "title": "Japan Ministry of the Environment: Overview of the Fukushima Daiichi accident (2022)",
+      "url": "https://www.env.go.jp/en/chemi/rhm/basic-info/2022/pdf/basic-1st-06-01.pdf",
+      "_http": 200
+    },
+    {
+      "id": "s_wiki",
+      "title": "Wikipedia: Masao Yoshida (nuclear engineer)",
+      "url": "https://en.wikipedia.org/wiki/Masao_Yoshida_(nuclear_engineer)",
+      "_http": 200
+    },
+    {
+      "id": "s_nippon",
+      "title": "Nippon.com (2013): Homage to Yoshida Masao, the Man Who Saved Japan",
+      "url": "https://www.nippon.com/en/currents/d00093/homage-to-yoshida-masao-the-man-who-saved-japan.html",
+      "_http": 200
+    },
+    {
+      "id": "s_jt",
+      "title": "Japan Times (01-12-2011): Disregard Tepco order, boss told plant workers",
+      "url": "https://japantimes.co.jp/news/2011/12/01/national/disregard-tepco-order-boss-told-plant-workers",
+      "_http": 200
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "At 14:46 on March 11, 2011, a magnitude 9.0 earthquake struck; Units 1, 2 and 3 of Fukushima Daiichi, in operation, shut down automatically.",
+      "source_ids": [
+        "s_env"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Off-site power was lost when transmission towers collapsed; the emergency diesel generators started automatically.",
+      "source_ids": [
+        "s_env"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "The tsunami hit at 3:37 pm and flooded the emergency diesel generators and switchboards; all units except Unit 6 lost all AC power.",
+      "source_ids": [
+        "s_env",
+        "s_wiki"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Units 1, 2 and 3 lost the means to cool their cores and the reactors went into meltdown.",
+      "source_ids": [
+        "s_env"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Masao Yoshida was plant manager of Fukushima Daiichi.",
+      "source_ids": [
+        "s_wiki"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "Unit 1 suffered a hydrogen explosion on March 12 that blew off its roof and upper walls.",
+      "source_ids": [
+        "s_env",
+        "s_wiki"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Yoshida called on the Self-Defense Forces to send fire engines and had workers set up lines to pump seawater into the reactor.",
+      "source_ids": [
+        "s_nippon"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "An order came to stop the seawater injection into Unit 1, driven by pressure from the prime minister's office (TEPCO ordered the stop at 7:25 pm).",
+      "source_ids": [
+        "s_wiki",
+        "s_nippon"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Before the teleconference Yoshida told the foreman: 'During the teleconference, I'll tell you to stop. But you don't need to follow the orders. Keep pumping water.' He then ordered the stop on the call.",
+      "source_ids": [
+        "s_nippon",
+        "s_jt"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "In May 2011 Yoshida publicly acknowledged that the seawater injection had never stopped; TEPCO reprimanded him.",
+      "source_ids": [
+        "s_wiki"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "Others have said he kept the crisis from growing even worse.",
+      "source_ids": [
+        "s_jt",
+        "s_wiki"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A tsunami floods a nuclear plant's backup generators.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "Infographic cross-section, frame 0: a wall of seawater pours through a basement door onto a row of diesel generators; fixed header on top; POWER bar drops to 0."
+    },
+    {
+      "id": "s2",
+      "narration": "Fukushima Daiichi, Japan. March 11, 2011.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Map of Japan's east coast snaps to a pin on the plant; date stamp types on; waves ripple across the map."
+    },
+    {
+      "id": "s3",
+      "narration": "Before it, a huge earthquake shut down three reactors.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Three reactor icons shake; control-rod bars slam up into each core, labels UNIT 1-2-3 flash SHUTDOWN."
+    },
+    {
+      "id": "s4",
+      "narration": "The backup diesels kicked in. Now they're underwater.",
+      "claim_ids": [
+        "c2",
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "Generator icon spins up green → water level line rises over it → icon flickers and dies."
+    },
+    {
+      "id": "s5",
+      "narration": "No power. No cooling. The cores start to melt.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "fast",
+      "plano": "Three core diagrams side by side: water level falling, temperature gauges climbing into red."
+    },
+    {
+      "id": "s6",
+      "narration": "Plant manager Masao Yoshida takes charge.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Recreation: Yoshida at the emergency desk, screens lit by battery lamps; name tag graphic slides in."
+    },
+    {
+      "id": "s7",
+      "narration": "On March 12, hydrogen blows the roof off Unit 1.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "Unit 1 building schematic: roof panels burst outward in a white flash; debris arcs across the frame."
+    },
+    {
+      "id": "s8",
+      "narration": "Yoshida's plan: fire engines, pumping seawater into the reactor.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "fast",
+      "plano": "Top-down plant map: red fire-engine icons roll in, blue hose lines draw from the sea to Unit 1."
+    },
+    {
+      "id": "s9",
+      "narration": "Then an order arrives: stop the seawater.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "fast",
+      "plano": "Phone line graphic from Tokyo to the plant, STOP stamp slams onto the blue hose line."
+    },
+    {
+      "id": "s10",
+      "narration": "The prime minister's office is worried.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "Cutaway: an office building in Tokyo, a red pulse traveling down the line toward the plant."
+    },
+    {
+      "id": "s11",
+      "narration": "On the video call, Yoshida gives the order: stop.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "fast",
+      "plano": "Recreation: split screen video conference, headquarters on the left, Yoshida on the right saying STOP (caption)."
+    },
+    {
+      "id": "s12",
+      "narration": "But before the call, he'd told the foreman: I'll say stop. Ignore me. Keep pumping.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "slow",
+      "plano": "Flashback tint: Yoshida leaning in to a foreman by the pump; the blue hose line on the map keeps flowing, never breaks."
+    },
+    {
+      "id": "s13",
+      "narration": "Headquarters only learned in May. The water never stopped.",
+      "claim_ids": [
+        "c10"
+      ],
+      "pace": "normal",
+      "plano": "Calendar flips from March to May; a document stamped REPRIMAND slides onto a desk."
+    },
+    {
+      "id": "s14",
+      "narration": "Three reactors still melted down. Many say he stopped it getting worse.",
+      "claim_ids": [
+        "c4",
+        "c11"
+      ],
+      "pace": "slow",
+      "plano": "Wide infographic of the plant: three cores marked MELTDOWN, the blue seawater line still running into Unit 1."
+    },
+    {
+      "id": "s15",
+      "narration": "Would you have disobeyed your bosses to keep pumping?",
+      "claim_ids": [],
+      "pace": "slow",
+      "plano": "Split screen: the STOP stamp on the left, the flowing blue hose on the right; question on screen."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "Fukushima: The Plant Boss Told to Stop Cooling a Melting Reactor (2011)",
+    "question": "Would you have disobeyed your bosses to keep pumping?",
+    "experiment": "infografia"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-09",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Fukushima Daiichi",
+      "year": 2011,
+      "pillar": "land",
+      "angle": "A 14-metre tsunami knocks out the cooling of 3 reactors",
+      "official_source": "IAEA Director General report (2015)",
+      "parts": 2,
+      "cross_section": "ola sobre el dique, edificios",
+      "status": "pending",
+      "date": "2011-03-11"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ],
+      "nota": "Escrito sin búsqueda (429); reescrito por Claude y cada afirmación comprobada en env.go.jp (PDF del Ministerio de Medio Ambiente), Wikipedia, Nippon.com y Japan Times (leídas), 10-12 mañana.",
+      "fallos_tras_claude": [
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "aprobado",
+    "estilo": "infografia",
+    "cifras_comprobadas": [],
+    "claude": {
+      "fecha": "2026-12-10",
+      "revision": "mañana",
+      "cambios": [
+        "«Tsunami de 14 m» no está en ninguna fuente leída (la de World Nuclear Association no se pudo abrir; Wikipedia solo da 15,7 m como estimación previa) → fuera del gancho y del titular.",
+        "El desenlace «el agua de mar evitó el fallo total de la contención» es falso o no está en la fuente: los 3 núcleos se fundieron (env.go.jp) → dicho tal cual, con «muchos dicen que evitó algo peor» (Japan Times, Wikipedia).",
+        "«Yoshida se niega a parar» era impreciso: fingió obedecer en la videoconferencia tras avisar al capataz de que no le hiciera caso (Nippon.com, Japan Times). Esa es ahora la respuesta guardada al final.",
+        "Orden de los hechos corregido: la explosión de la Unidad 1 (12-03) es antes de la inyección de agua de mar, no después. «Miles de litros» sin fuente → fuera.",
+        "Fuente IAEA (403, no leída) cambiada por el PDF del Ministerio de Medio Ambiente de Japón. Estilo: infografía (Chernobyl fue 3D y Petrov corte transversal)."
+      ],
+      "palabras": 132,
+      "segundos_aprox": 44
+    }
+  },
+  "experiment": "Infografía con línea de agua azul que nunca se corta y giro humano guardado al final (la orden fingida), en vez de una cifra; prueba si el giro de desobediencia funciona en el pilar tierra."
+}

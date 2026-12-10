@@ -53,6 +53,8 @@ Escribe UN guion de 40 a 60 segundos (unas 3 palabras por segundo, 120-180 palab
 - Cada escena que nombra al protagonista (lo que hace, ordena, piensa o siente) lleva claim_ids con una afirmación
   de la fuente. Nunca atribuyas a una persona lo que hizo otra ni le pongas pensamientos que la fuente no cuenta.
 - Ningún plano pide una foto real de una persona: siempre recreación.
+- El desenlace dice lo que pasó de verdad según la fuente (muertos, fusión, rescate tarde): nunca lo maquilles.
+  Nada de detalles populares que la fuente no recoge.
 
 Devuelve SOLO un bloque ```json con esta forma exacta:
 {{

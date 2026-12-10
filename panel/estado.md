@@ -4,10 +4,10 @@ Fase actual: **3 · Guionista + revisiones de Claude** (fase 2 en prueba)
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | En prueba (cada noche 03:17; filtro de tema; ventana de 7 días si un canal sale a 0) | 2026-12-08 14:14 ✓ (MA 1 · ORYNAX 7; el cron llegó con 11 h de retraso) · 09-12 13:40: el cron aún no ha llegado (no relanzo para no gastar doble cuota) |
-| Analista | En prueba (tras el Explorador) | 2026-12-08 14:14 ⚠️ 1 de 4 vídeos (Gemini 503/429 en los otros 3) |
-| Guionista Mayday Atlas | En prueba (07:17); ⚠️ 4.º día con la búsqueda de Gemini en 429 (cuota): escribe sin ella; revisor con control nuevo accion-con-fuente (09-12) | 2026-12-08 19:37 ✓ (Chernobyl y Petrov; aprobados por Claude tras reescribirlos) |
-| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; sin informe ni commit en más de 4 días (comprobado 09-12 13:40) — revisar el Mac (registros) | — (sin informes aún) |
+| Explorador | En prueba (cada noche 03:17; filtro de tema; ventana de 7 días si un canal sale a 0) | 2026-12-09 15:52 ✓ (MA 4, 2 fuera del nicho · ORYNAX 6; el cron sigue llegando con ~12 h de retraso) |
+| Analista | En prueba (tras el Explorador) | 2026-12-09 15:55 ✓ (6 vídeos) |
+| Guionista Mayday Atlas | En prueba (07:17); ⚠️ 5.º día con la búsqueda de Gemini en 429: escribe sin ella; control nuevo desenlace-fiel (10-12) | 2026-12-09 22:12 ✓ (Fukushima y Arkhipov; aprobados por Claude tras reescribirlos) |
+| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; sin informe ni commit en más de 5 días (comprobado 10-12 08:40) — revisar el Mac (registros) | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
 | Estadístico | Pendiente (fase 6) | — |
@@ -26,7 +26,9 @@ Cada día a las 08:40 y 13:40 (Madrid), con aviso al móvil.
 - Mayday Atlas · The Ghost Jet Over Greece With 121 On Board (Helios 522) — aprobado 08-12, infografía
 - Mayday Atlas · The Button That Blew Up Chernobyl Reactor 4 — aprobado 09-12, investigación 3D
 - Mayday Atlas · 5 US Missiles on the Screen, and One Soviet Officer Had to Answer (Petrov 1983) — aprobado 09-12, corte transversal
-- Orden propuesto: Gimli → Costa Concordia → Air Transat → Sewol → JAL 123 → Helios → Chernobyl → Petrov (producción en pausa)
+- Mayday Atlas · He Was Ordered to Stop Cooling a Melting Reactor (Fukushima Daiichi) — aprobado 10-12, infografía
+- Mayday Atlas · One Soviet Officer Said No to a Nuclear Torpedo (Arkhipov, B-59) — aprobado 10-12, corte transversal
+- Orden propuesto: Gimli → Costa Concordia → Air Transat → Sewol → JAL 123 → Helios → Chernobyl → Petrov → Fukushima → Arkhipov (producción en pausa)
 
 ## Guiones rechazados (para rehacer)
 

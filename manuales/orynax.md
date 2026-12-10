@@ -47,3 +47,9 @@ Luis actúa como director técnico; ChatGPT (subjefe) escribe y produce, Claude 
   (caja → joyero → un diente); mejor si se une a la regla violada («no abras el tercero»). El mismo canal metió dos
   vídeos así en el top del día. [325 k vistas](https://www.youtube.com/shorts/tqo9yzNxyjI) ·
   [124 k vistas](https://www.youtube.com/shorts/MF5QfTiGAxQ)
+- 2026-12-10 · **Firma sonora de la criatura:** la amenaza tiene un sonido propio que se repite y sube según se acerca
+  (un cántico, campanas que tintinean); el espectador la oye antes de verla. Visto en dos virales del mismo día.
+  [671 k vistas](https://www.youtube.com/shorts/kGGRz4E7Y1s) · [388 k vistas](https://www.youtube.com/shorts/agkMzT3G030)
+- 2026-12-10 · **Multiplicar lo imposible:** una cosa imposible (un cadáver con tu cara) y en el plano siguiente una
+  fila entera de ellas; el miedo sube sin gore. Encaja con «Ya había perdido».
+  [514 k vistas](https://www.youtube.com/shorts/pt2liFJxPhg)

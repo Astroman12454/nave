@@ -1,0 +1,296 @@
+{
+  "case": "Vasily Arkhipov and Soviet Submarine B-59 (1962)",
+  "title": "One Soviet Officer Said No to a Nuclear Torpedo",
+  "pillar": "coldwar",
+  "hook": {
+    "type": "stakes",
+    "line": "Explosions rock a Soviet submarine carrying a nuclear torpedo.",
+    "header": "NUCLEAR SUB TRAPPED",
+    "header_hi": "1 VOTE FROM LAUNCH"
+  },
+  "protagonist": {
+    "name": "Vasily Arkhipov",
+    "goal": "decide whether to give the third and final yes to fire the nuclear torpedo"
+  },
+  "promise": {
+    "line": "Will the third officer say yes?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_usni",
+      "title": "USNI Naval History (Oct 2026): One Dark Night in the Sargasso Sea",
+      "url": "https://www.usni.org/magazines/naval-history/2026/october/one-dark-night-sargasso-sea",
+      "_http": 200
+    },
+    {
+      "id": "s_natgeo",
+      "title": "National Geographic (2016): You (and almost everyone you know) owe your life to this man",
+      "url": "https://www.nationalgeographic.com/culture/article/you-and-almost-everyone-you-know-owe-your-life-to-this-man",
+      "_http": 200
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On the night of October 27, 1962, during the Cuban Missile Crisis, the batteries of Soviet submarine B-59 were nearly depleted; destroyers of the USS Randolph antisubmarine group tracked it and dropped practice depth charges to get it to surface.",
+      "source_ids": [
+        "s_usni",
+        "s_natgeo"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The temperature in the after compartments had risen past 50 degrees Celsius (122 °F); carbon dioxide was rising and men began fainting.",
+      "source_ids": [
+        "s_usni"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "B-59 was armed with a nuclear-tipped torpedo, roughly the power of the Hiroshima bomb.",
+      "source_ids": [
+        "s_usni",
+        "s_natgeo"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Moscow hadn't communicated with its sub for days.",
+      "source_ids": [
+        "s_natgeo"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Captain Valentin Savitsky, convinced hostilities had begun (\"Maybe the war has already started\"), ordered the weapon assembled to battle readiness: \"we will sink them all\" (per Vadim Orlov's account).",
+      "source_ids": [
+        "s_usni",
+        "s_natgeo"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "Launching needed the consent of all three senior officers on board: Savitsky, political officer Ivan Maslennikov and Vasily Arkhipov, the embarked chief of staff of the 69th Brigade.",
+      "source_ids": [
+        "s_natgeo",
+        "s_usni"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Savitsky gave the order and got one supporting vote, but Arkhipov balked.",
+      "source_ids": [
+        "s_natgeo"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "Arkhipov argued this was not an attack: the explosions were signals telling them to come up (as reconstructed by Mozgovoi, Orlov and others).",
+      "source_ids": [
+        "s_natgeo"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Savitsky did not order the torpedo fired and ordered the submarine to surface, where US destroyers met it; it later headed north, home.",
+      "source_ids": [
+        "s_usni",
+        "s_natgeo"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "Explosions rock a Soviet submarine carrying a nuclear torpedo.",
+      "claim_ids": [
+        "c1",
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "Cross-section of B-59 underwater, frame 0: shockwave rings hit the hull, every compartment lit red; the nuclear torpedo glows in its tube; fixed header on top."
+    },
+    {
+      "id": "s2",
+      "narration": "October 27, 1962. The Cuban Missile Crisis.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Map: Cuba with a ring of ship icons; date stamp types on."
+    },
+    {
+      "id": "s3",
+      "narration": "American destroyers circle above, dropping depth charges to force B-59 up.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Surface level of the cutaway: destroyer hulls passing overhead, small charges sinking and bursting beside the sub."
+    },
+    {
+      "id": "s4",
+      "narration": "Inside, it's over 50 degrees Celsius. Men are fainting.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Zoom into the aft compartment of the cutaway: thermometer climbing past 50 °C, a sailor slumping against a bulkhead (recreation)."
+    },
+    {
+      "id": "s5",
+      "narration": "Batteries nearly dead. No word from Moscow for days.",
+      "claim_ids": [
+        "c1",
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "Battery gauge draining to a sliver; radio room level with a silent, blinking receiver."
+    },
+    {
+      "id": "s6",
+      "narration": "Captain Valentin Savitsky thinks the war has already started.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Control-room level: Savitsky (recreation) slamming the chart table as another charge flashes outside the hull."
+    },
+    {
+      "id": "s7",
+      "narration": "He orders the nuclear torpedo made ready: we'll sink them all.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Torpedo-room level: crew sliding the nuclear torpedo toward the tube, warning lights pulsing."
+    },
+    {
+      "id": "s8",
+      "narration": "But firing it needs a yes from three officers.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "Three empty officer silhouettes light up one by one across the cutaway levels; a 0/3 counter appears."
+    },
+    {
+      "id": "s9",
+      "narration": "The captain has one yes.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "fast",
+      "plano": "Counter ticks to 2/3: the captain's and one more silhouette turn red."
+    },
+    {
+      "id": "s10",
+      "narration": "The last vote belongs to Vasily Arkhipov.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "slow",
+      "plano": "Close-up recreation: Arkhipov in the red light, the third silhouette still grey."
+    },
+    {
+      "id": "s11",
+      "narration": "Those blasts are signals, Arkhipov argues. They want us up, not dead.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "The cutaway shows sonar rings from the destroyers turning into simple dashes: SURFACE."
+    },
+    {
+      "id": "s12",
+      "narration": "Arkhipov says no.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "slow",
+      "plano": "The third silhouette turns white; counter stops at 2/3; the torpedo room lights go from red to normal."
+    },
+    {
+      "id": "s13",
+      "narration": "B-59 surfaces among the American ships. No torpedo is fired.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "normal",
+      "plano": "Full cross-section: the sub rises and breaks the surface at night, destroyer searchlights sweeping its hull."
+    },
+    {
+      "id": "s14",
+      "narration": "Then it turns north, for home.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "normal",
+      "plano": "Map: B-59 icon turning away from Cuba and heading north, the ring of ships left behind."
+    },
+    {
+      "id": "s15",
+      "narration": "Did Arkhipov save the world, or just do his job?",
+      "claim_ids": [],
+      "pace": "slow",
+      "plano": "Split screen: the torpedo in its tube on the left, Arkhipov's silhouette on the right; question on screen."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Soviet Officer Who Said No to Firing a Nuclear Torpedo (B-59, 1962)",
+    "question": "Did Arkhipov save the world, or just do his job?",
+    "experiment": "corte-transversal"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-09",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Vasily Arkhipov – submarine B-59",
+      "year": 1962,
+      "pillar": "coldwar",
+      "angle": "A nuclear torpedo is one vote away from launch",
+      "official_source": "National Security Archive (George Washington Univ.)",
+      "parts": 2,
+      "cross_section": "submarino bajo cargas de profundidad",
+      "status": "pending",
+      "date": "1962-10-27"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s2: la URL no abre (HTTP 404)",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ],
+      "nota": "Escrito sin búsqueda (429); reescrito por Claude y cada afirmación comprobada en USNI Naval History y National Geographic (leídas), 10-12 mañana. Las páginas del National Security Archive y Wikipedia no se pudieron leer.",
+      "fallos_tras_claude": [
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "aprobado",
+    "estilo": "corte-transversal",
+    "cifras_comprobadas": [],
+    "claude": {
+      "fecha": "2026-12-10",
+      "revision": "mañana",
+      "cambios": [
+        "Fuentes: s2 daba 404 y la del National Security Archive no se pudo leer → USNI Naval History y National Geographic, leídas.",
+        "«15 kilotones» sin fuente leída → «más o menos la bomba de Hiroshima» (NatGeo), solo en las afirmaciones.",
+        "«Tres llaves» y «el capitán y el oficial político giran sus llaves» es un mito: las fuentes hablan de consentimiento/votos y no dicen quién dio el segundo sí → «el capitán tiene un sí».",
+        "«Sube y contacta con Moscú» no está en las fuentes (Moscú llevaba días sin comunicarse) → sube entre los destructores y vuelve hacia el norte.",
+        "Añadidos con fuente: >50 °C, CO2 y desmayos, baterías casi agotadas (USNI). La respuesta (el no de Arkhipov) pasa a la escena 12. Gancho fijo ≤24 car. Estilo: corte transversal."
+      ],
+      "aviso": "USNI y NatGeo dicen que los detalles se discuten (algunos dan el mérito a Maslennikov o al propio Savitsky); el guion cuenta la versión más citada.",
+      "palabras": 127,
+      "segundos_aprox": 42
+    }
+  },
+  "experiment": "Corte transversal del submarino con contador de votos 0/3 → 2/3 que se detiene; prueba un contador de decisiones (no de tiempo) en Guerra Fría."
+}

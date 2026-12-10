@@ -69,6 +69,14 @@ mayday-atlas:
       Claude 2026-12-09: error repetido — Helios (licencia de Prodromou, 07-12), Chernobyl (Akimov en vez de Toptunov,
       «Dyatlov ordena el AZ-5» y «se niega a creerlo» sin fuente, 08-12), Petrov («se quedó callado», foto real, 08-12).
     aplica_a: [guion]
+  - id: desenlace-fiel
+    descripcion: >
+      El desenlace no promete más éxito que la fuente: si hubo muertos, fusión o el rescate llegó tarde, se dice.
+      Nada de mitos populares que la fuente no recoge (las «tres llaves» del B-59). Lo revisa Claude.
+    origen: >
+      Claude 2026-12-10: error repetido — Kursk «rescate a tiempo» (06-12), Fukushima «el agua de mar evitó el fallo
+      de la contención» cuando se fundieron 3 núcleos, Arkhipov «tres llaves» y «contacta con Moscú» (09-12).
+    aplica_a: [guion]
   # Movido aquí desde «orynax» en la revisión del 05-12 tarde (estaba en el canal equivocado).
   - id: tema-del-canal
     descripcion: >
