@@ -249,6 +249,16 @@
         "escrito sin búsqueda web: datos y fuentes sin comprobar"
       ]
     },
-    "estado": "propuesto"
+    "estado": "rechazado",
+    "claude": {
+      "fecha": "2026-12-11",
+      "revision": "mañana",
+      "motivo": [
+        "La hazaña del protagonista (desenganchar 9 vagones y alejarlos) no está en el informe del TSB leído: el TSB solo dice que los 9 últimos vagones no descarrilaron; tampoco nombra al maquinista.",
+        "Presentarlo como héroe choca con desenlace-fiel: el TSB dice que los 7 frenos de mano que puso eran insuficientes (hacían falta 17-26) y que no hizo una prueba válida; fue juzgado y absuelto en 2018. Persona real: no se puede contar a medias.",
+        "Cifras: «fifty buildings» es falso (TSB: 40 edificios); pendiente 1,2 % → TSB 0,94 % de media, 1,32 % máx.; 01:14 → «hacia las 01:15».",
+        "Rehacer con un protagonista con fuente (bomberos o vecinos con nombre en una fuente fiable) o contarlo como cadena de fallos (infografía) sin héroe falso. Datos que sí están en el TSB: 72 cisternas, ~10 290 t, 7,2 millas, 65 mph, 63 cisternas descarriladas, 47 muertos, 40 edificios, ~6 M litros."
+      ]
+    }
   }
 }

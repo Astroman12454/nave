@@ -1,0 +1,294 @@
+{
+  "case": "Endurance (1915)",
+  "title": "28 Men Trapped in Antarctic Ice",
+  "pillar": "survival",
+  "experiment": "corte-transversal: casco atrapado en el hielo + contador de meses en pantalla",
+  "_nave": {
+    "fecha": "2026-12-10",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Shackleton's Endurance",
+      "year": 1915,
+      "pillar": "survival",
+      "angle": "Ship crushed by ice; 28 men survive 2 years in Antarctica",
+      "official_source": "Shackleton's 'South' (1919) and Royal Geographical Society records",
+      "parts": 2,
+      "cross_section": "barco atrapado en hielo, bote salvavidas",
+      "status": "pending",
+      "note": "reducido a 2 partes (norma 25-11-2026)",
+      "date": "1915-11-21"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s_rmg: la URL no abre (HTTP 404)",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ],
+      "nota": "Escrito sin búsqueda (429); reescrito por Claude 11-12 mañana con cada afirmación comprobada en RGS (cronología), RMG y Burke Museum (leídas). Gutenberg (South) no se leyó entero: se quita como fuente.",
+      "fallos_tras_claude": [
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "aprobado",
+    "cifras_comprobadas": [
+      "10",
+      "6",
+      "4"
+    ],
+    "estilo": "corte-transversal",
+    "claude": {
+      "fecha": "2026-12-11",
+      "revision": "mañana",
+      "cambios": [
+        "Fuentes: RMG daba 404 y Gutenberg no se comprobó → cronología de la RGS, artículo de RMG (2022) y Burke Museum, leídos.",
+        "«Captain Ernest Shackleton» es falso (era jefe de la expedición; el capitán era otro) → «Expedition leader».",
+        "«Sobrevivir dos años atrapados en el hielo» exagera → la promesa pregunta si salen vivos; 10 meses en el barco + 6 en el hielo, con fuente.",
+        "«No rescue will ever come there» y «dwindling food / sub-zero» sin cifra en la fuente → «uninhabited and far from any shipping lane» (RGS) y 6 meses en tiendas (RMG).",
+        "«Ocean storms» → «seventy-foot waves» (Burke). Rescate: cuarto intento (3 fallidos, RGS/Burke; RMG dice quinto: se avisa).",
+        "Gancho fijo y titular de YouTube sin destripar el final. Estilo: corte transversal (Fukushima infografía → Arkhipov corte → Shackleton corte: 2 seguidos, permitido; pilar survival)."
+      ],
+      "aviso": "RMG data el atrapamiento a finales de febrero de 1915 y el rescate en el quinto intento; el guion sigue la cronología de la RGS (18-01-1915; 3 intentos fallidos).",
+      "palabras": 142,
+      "segundos_aprox": 47
+    }
+  },
+  "hook": {
+    "type": "stakes",
+    "line": "Antarctic ice is crushing a ship with twenty-eight men aboard.",
+    "header": "ANTARCTIC ICE CRUSHES",
+    "header_hi": "SHIP WITH 28 MEN"
+  },
+  "protagonist": {
+    "name": "Ernest Shackleton",
+    "goal": "get all 28 men out of the Antarctic alive after the ice destroys their ship"
+  },
+  "promise": {
+    "line": "Can 28 men with no ship get out of the Antarctic alive?",
+    "payoff": "s13"
+  },
+  "sources": [
+    {
+      "id": "s_rgs",
+      "title": "Royal Geographical Society: Shackleton's Endurance expedition timeline (PDF)",
+      "url": "https://www.rgs.org/media/ev4lehtv/wseshackletonexpeditiontimeline.pdf",
+      "_http": 200
+    },
+    {
+      "id": "s_rmg",
+      "title": "Royal Museums Greenwich (2022): What the Endurance shipwreck discovery tells us about the ship's final moments",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/curatorial/what-endurance-shipwreck-discovery-tells-us-about-ships-final",
+      "_http": 200
+    },
+    {
+      "id": "s_burke",
+      "title": "Burke Museum: Endurance – The Expedition (archived exhibit)",
+      "url": "https://www.burkemuseum.org/static/endurance/expedition2.html",
+      "_http": 200
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On January 18, 1915 the Endurance became immobilized in the Weddell Sea ice; Shackleton's team was 28 men.",
+      "source_ids": [
+        "s_rgs",
+        "s_rmg"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Frozen fast for ten months, the Endurance was crushed by ice pressure; on 27 October 1915 Shackleton ordered his men to abandon the ship.",
+      "source_ids": [
+        "s_rmg",
+        "s_burke",
+        "s_rgs"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "The 28 men lived on the ice for six months in tents, in camps on ice floes (Ocean Camp, Patience Camp).",
+      "source_ids": [
+        "s_rmg",
+        "s_rgs"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The Endurance sank on November 21, 1915.",
+      "source_ids": [
+        "s_rgs"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "On April 9, 1916 the three boats were launched and on April 15 they landed on Elephant Island, a remote uninhabited island far from shipping lanes.",
+      "source_ids": [
+        "s_rgs"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "On April 24, 1916 Shackleton and five men set out in the 22-foot James Caird on an 800-mile boat journey to South Georgia, braving 70-foot waves.",
+      "source_ids": [
+        "s_rmg",
+        "s_burke",
+        "s_rgs"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Shackleton, Worsley and Crean crossed South Georgia's uncharted mountains in 36 hours and reached Stromness whaling station on May 20, 1916.",
+      "source_ids": [
+        "s_rgs",
+        "s_burke"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "After three failed attempts, on August 30, 1916 Shackleton, aboard the Yelcho, rescued the 22 men on Elephant Island; all 28 men survived.",
+      "source_ids": [
+        "s_rgs",
+        "s_burke"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "Antarctic ice is crushing a ship with twenty-eight men aboard.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Corte transversal 3D: the wooden hull of the Endurance squeezed between moving slabs of pack ice, planks bending, under a dark polar sky."
+    },
+    {
+      "id": "s2",
+      "narration": "In January 1915 the Endurance freezes solid in the Weddell Sea.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "normal",
+      "plano": "Mapa infográfico: Antarctica and the Weddell Sea, a red marker locking onto the ship's position as white ice spreads around it."
+    },
+    {
+      "id": "s3",
+      "narration": "For ten months the ice squeezes her wooden hull.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Plano detalle: hull beams cracking inside the cutaway, yellow glow on the break point; on-screen counter 1 → 10 months."
+    },
+    {
+      "id": "s4",
+      "narration": "Expedition leader Ernest Shackleton orders everyone off the ship.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Plano medio, recreación 3D (no foto real): Shackleton on deck pointing to the ice while men pass crates over the rail."
+    },
+    {
+      "id": "s5",
+      "narration": "Twenty-eight men now live in tents on drifting ice.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Gran plano general cenital: a cluster of canvas tents on a cracked floe, the floe slowly rotating in black water."
+    },
+    {
+      "id": "s6",
+      "narration": "In November 1915 the Endurance slips under the ice.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "fast",
+      "plano": "Plano general: the stern rising and sinking through a gap in the ice, men watching from the floe in the foreground."
+    },
+    {
+      "id": "s7",
+      "narration": "For six months they drift, waiting for the ice to open.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Contador en pantalla: months on the ice counting up to 6 over a time-lapse of the floe drifting on the map."
+    },
+    {
+      "id": "s8",
+      "narration": "In April 1916 they launch three small boats.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Plano general: three open wooden boats rowing between icebergs in rough black water."
+    },
+    {
+      "id": "s9",
+      "narration": "They reach Elephant Island, uninhabited and far from any shipping lane.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Gran plano general: bare rock cliffs and a narrow beach, the boats pulled up on the shore; map shows the island far from shipping routes."
+    },
+    {
+      "id": "s10",
+      "narration": "So Shackleton takes five men in a twenty-two-foot boat.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "normal",
+      "plano": "Corte transversal 3D: the 22-foot James Caird with its improvised deck, six figures squeezed inside."
+    },
+    {
+      "id": "s11",
+      "narration": "They brave seventy-foot waves for eight hundred miles to South Georgia.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "Plano general bajo: a giant wave towering over the tiny boat; distance counter 0 → 800 miles."
+    },
+    {
+      "id": "s12",
+      "narration": "Then Shackleton and two men cross the island's uncharted mountains on foot.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "normal",
+      "plano": "Plano general: three roped figures crossing a snow ridge, then sliding down a glacier toward a whaling station."
+    },
+    {
+      "id": "s13",
+      "narration": "On his fourth try, he reaches Elephant Island. All twenty-eight men survived.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "slow",
+      "plano": "Plano medio: the small steamer Yelcho approaching the beach, men waving; counter reads 28 / 28 ALIVE."
+    },
+    {
+      "id": "s14",
+      "narration": "Was it Shackleton's leadership or pure luck? What do you think?",
+      "claim_ids": [],
+      "pace": "slow",
+      "plano": "Mapa final: the whole route (ice drift, boats, James Caird, mountains) drawn in one line, Shackleton recreated in silhouette."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "Antarctic Ice Crushed Their Ship. 28 Men Had No Way Home (Endurance, 1915)",
+    "question": "Was it Shackleton's leadership or pure luck? What do you think?",
+    "experiment": "corte-transversal"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ]
+}

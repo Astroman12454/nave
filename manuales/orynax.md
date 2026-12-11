@@ -53,3 +53,10 @@ Luis actúa como director técnico; ChatGPT (subjefe) escribe y produce, Claude 
 - 2026-12-10 · **Multiplicar lo imposible:** una cosa imposible (un cadáver con tu cara) y en el plano siguiente una
   fila entera de ellas; el miedo sube sin gore. Encaja con «Ya había perdido».
   [514 k vistas](https://www.youtube.com/shorts/pt2liFJxPhg)
+- 2026-12-11 · **Escala en el gancho:** el primer plano pone al humano al lado de la criatura u objeto imposible
+  (silueta pequeña frente a algo gigante con cara humana); se entiende la amenaza sin sonido. La misma serie metió dos
+  capítulos en el top del día. [739 k vistas](https://www.youtube.com/shorts/kGGRz4E7Y1s) ·
+  [184 k vistas](https://www.youtube.com/shorts/CfEBzNIxvKM)
+- 2026-12-11 · **El impostor al lado:** el protagonista huye con un compañero y descubre que, si el compañero está a
+  su lado, lo que le persigue (o lo que tiene al lado) es otra cosa; paranoia sin gore. Une con «El detalle delator» y
+  termina en glitch o «Ya había perdido», nunca en broma. [677 k vistas](https://www.youtube.com/shorts/Cof1ddvh9-4)
