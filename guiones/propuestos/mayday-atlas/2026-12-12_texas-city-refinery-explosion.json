@@ -1,0 +1,267 @@
+{
+  "case": "Texas City refinery explosion (2005)",
+  "title": "The 170-Foot Tower Explosion",
+  "pillar": "land",
+  "hook": {
+    "type": "stakes",
+    "line": "A tower fills with volatile fuel and erupts.",
+    "header": "170-FT TOWER OVERFLOWS",
+    "header_hi": "15 WORKERS TRAPPED"
+  },
+  "protagonist": {
+    "name": "Don Holmstrom",
+    "goal": "Expose how a 170-foot refinery tower overfilled and killed 15 workers."
+  },
+  "promise": {
+    "line": "The investigation revealed why temporary trailers were placed in the hazard zone.",
+    "payoff": "s13"
+  },
+  "sources": [
+    {
+      "id": "s_csb",
+      "title": "CSB Investigation Report 2005-04-I-TX: BP America Refinery Explosion",
+      "url": "https://www.csb.gov/bp-america-refinery-explosion/",
+      "_http": 200
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On March 23, 2005, a 170-foot raffinate splitter tower at the BP Texas City refinery was overfilled with liquid hydrocarbons during startup.",
+      "source_ids": [
+        "s_csb"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "The high-level alarm failed to trigger, and a faulty transmitter showed liquid levels dropping when the tower was actually filling.",
+      "source_ids": [
+        "s_csb"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Liquid hydrocarbons rose over 138 feet inside the tower, filling it to the top.",
+      "source_ids": [
+        "s_csb"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Excess flammable liquid poured into an atmospheric blowdown drum and erupted from its stack.",
+      "source_ids": [
+        "s_csb"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "A 113-foot blowdown stack spewed flammable liquid and vapor into the air, creating a massive ground-level vapor cloud.",
+      "source_ids": [
+        "s_csb"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "An idling pickup truck parked nearby ignited the flammable vapor cloud at 1:20 p.m.",
+      "source_ids": [
+        "s_csb"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "The massive blast killed 15 workers and injured more than 180 people.",
+      "source_ids": [
+        "s_csb"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "Lead investigator Don Holmstrom and the CSB found that all 15 victims were inside temporary contractor trailers located just 121 feet from the blowdown stack.",
+      "source_ids": [
+        "s_csb"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "The CSB investigation concluded that BP failed to fix known safety hazards and placed trailers dangerously close to hazardous units.",
+      "source_ids": [
+        "s_csb"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A tower fills with volatile fuel and erupts.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "3D cutaway animation showing liquid rising rapidly inside a tall industrial refinery tower as red warning indicators glow."
+    },
+    {
+      "id": "s2",
+      "narration": "On March twenty-third, two thousand five, liquid hydrocarbons overfill a hundred-and-seventy-foot tower at Texas City.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Wide 3D model of the BP Texas City refinery ISOM unit, highlighting the 170-foot raffinate splitter column."
+    },
+    {
+      "id": "s3",
+      "narration": "Inside the control room, instruments fail to warn the operators.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Close-up 3D graphic of control panel monitors displaying erroneous sensor readings and unlit alarm indicators."
+    },
+    {
+      "id": "s4",
+      "narration": "A faulty gauge shows fluid levels falling while fuel actually surges to the top.",
+      "claim_ids": [
+        "c2",
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Split-screen infographic: left shows a digital gauge pointing down, right shows 3D fluid climbing up the vessel."
+    },
+    {
+      "id": "s5",
+      "narration": "Fuel fills over a hundred thirty-eight feet of vertical steel inside the vessel.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "Cutaway diagram of the splitter tower with a height measurement callout reaching 138 feet as liquid overflows the top pipe."
+    },
+    {
+      "id": "s6",
+      "narration": "Pressure forces superheated liquid out of the relief valves into a blowdown drum.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "fast",
+      "plano": "3D animation following high-pressure fluid rushing through heavy overhead pipes toward an external vertical blowdown drum."
+    },
+    {
+      "id": "s7",
+      "narration": "A hundred-and-thirteen-foot stack erupts, spouting a geyser of flammable liquid.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Low-angle 3D shot looking up at the 113-foot stack as liquid fuel fountains out into the open sky."
+    },
+    {
+      "id": "s8",
+      "narration": "Heavy fuel vapor cascades down, pooling silently across the refinery yard.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "normal",
+      "plano": "Ground-level 3D render showing dense fog-like fuel vapor creeping between plant structures and parked vehicles."
+    },
+    {
+      "id": "s9",
+      "narration": "Just yards away, an idling pickup truck engine ignites the invisible cloud.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "fast",
+      "plano": "Close-up 3D recreation of an idling diesel pickup truck exhaust pipe surrounded by highlighted yellow vapor sparks."
+    },
+    {
+      "id": "s10",
+      "narration": "A massive explosion detonates at one twenty p.m., tearing through the facility.",
+      "claim_ids": [
+        "c6",
+        "c7"
+      ],
+      "pace": "fast",
+      "plano": "Wide aerial 3D simulation of a violent shockwave and fireball expanding across the refinery complex."
+    },
+    {
+      "id": "s11",
+      "narration": "Fifteen workers die and over one hundred eighty are injured in the blast.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "slow",
+      "plano": "3D overhead view of destroyed refinery structures with orange highlight zones marking the destruction radius."
+    },
+    {
+      "id": "s12",
+      "narration": "Lead investigator Don Holmstrom uncovers why the disaster became so deadly.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "3D schematic visualization of investigator Don Holmstrom analyzing site layout maps and blast vector lines."
+    },
+    {
+      "id": "s13",
+      "narration": "All fifteen victims were inside wooden office trailers parked just one hundred twenty-one feet from the stack.",
+      "claim_ids": [
+        "c8",
+        "c9"
+      ],
+      "pace": "normal",
+      "plano": "Detailed 3D site map displaying a glowing distance marker of 121 feet between the blowdown stack and temporary contractor trailers."
+    },
+    {
+      "id": "s14",
+      "narration": "Holmstrom’s inquiry forces industry changes, banning weak trailers near high-risk plant units.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "normal",
+      "plano": "3D graphic displaying safety perimeter boundary lines established around chemical processing units."
+    },
+    {
+      "id": "s15",
+      "narration": "Was this tragedy pure corporate negligence, or a failure of basic plant safety design?",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "slow",
+      "plano": "Final dramatic tilt-up render of the refinery tower against a dark sky with a prominent question mark overlay."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "The Refinery Tower That Overfilled | Texas City Disaster",
+    "question": "Was this tragedy pure corporate negligence, or a failure of basic plant safety design?"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-12",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Texas City refinery explosion",
+      "year": 2005,
+      "pillar": "land",
+      "angle": "A tower overfills and a vapour cloud explodes",
+      "official_source": "CSB report 2005-04-I-TX",
+      "parts": 1,
+      "cross_section": "torre desbordando, explosión",
+      "status": "pending",
+      "date": "2005-03-23"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "s2: la cifra 70 no está en ninguna afirmación",
+        "s5: la cifra 38 no está en ninguna afirmación",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "propuesto"
+  }
+}
