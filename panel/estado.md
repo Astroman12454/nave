@@ -7,7 +7,7 @@ Fase actual: **3 · Guionista + revisiones de Claude** (fase 2 en prueba)
 | Explorador | En prueba (cada noche 03:17; filtro de tema, exclusiones ampliadas 10-12; ventana de 7 días si un canal sale a 0) | 2026-12-10 17:52 ✓ (MA 1, fuera del nicho · ORYNAX 6; el cron llega con ~14 h de retraso) |
 | Analista | En prueba (tras el Explorador) | 2026-12-10 17:54 ✓ (4 vídeos) |
 | Guionista Mayday Atlas | En prueba (07:17); ⚠️ 6.º día con la búsqueda de Gemini en 429: escribe sin ella; control nuevo desenlace-fiel (10-12) | 2026-12-10 23:54 ✓ (Shackleton aprobado tras reescribirlo; Lac-Mégantic rechazado) |
-| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; sin informe ni commit en 6 días (comprobado 11-12 08:40) — revisar el Mac (registros) | — (sin informes aún) |
+| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; sin informe ni commit en 6 días (comprobado 11-12 13:40) — revisar el Mac (registros) | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
 | Estadístico | Pendiente (fase 6) | — |
