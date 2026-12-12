@@ -2,16 +2,16 @@
   "explorador": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-11 19:11",
+    "ultima": "2026-12-12 17:54",
     "ok": true,
-    "nota": "9 virales guardados"
+    "nota": "7 virales guardados"
   },
   "analista": {
-    "fallos_seguidos": 1,
+    "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-11 19:11",
-    "ok": false,
-    "nota": "No se pudo analizar ningún vídeo: - https://www.youtube.com/shorts/bQT_-2Qk1Gg: Ningún modelo respondió — gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Resource has been "
+    "ultima": "2026-12-12 17:56",
+    "ok": true,
+    "nota": "4 vídeos analizados"
   },
   "guionista-mayday-atlas": {
     "fallos_seguidos": 0,
