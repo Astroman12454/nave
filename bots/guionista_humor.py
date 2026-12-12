@@ -159,13 +159,18 @@ def validar(ep: dict, sets_nuevos: list[str]) -> list[str]:
             if not (" no existe" in e and any(f"'{s}'" in e for s in nuevos))] + comprobar_fuentes(ep)
 
 
-def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intentos: int = 3) -> dict:
+def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intentos: int = 2) -> dict:
     correcciones, ultimo = "", None
     for intento in range(1, intentos + 1):
         texto = PROMPT_GUION.format(idea=json.dumps(idea, ensure_ascii=False), estilo=normas["estilo"][:3500], usados=", ".join(usados) or "(ninguno)",
                                     poses=POSES, moods=MOODS, cams=CAMS, ejemplo=json.dumps(ejemplo, ensure_ascii=False)[:9000],
                                     correcciones=correcciones, fecha=hoy())
-        salida, modelo, _ = ia.preguntar(texto, buscar=True, solo=ESCRITORES)
+        print(f"  guionista · intento {intento} · {idea.get('title')}", flush=True)
+        try:
+            salida, modelo, _ = ia.preguntar(texto, buscar=True, solo=ESCRITORES, timeout=180)
+        except RuntimeError as e:
+            ultimo = {"episode": None, "sets_nuevos": [], "errores": [f"IA: {str(e)[:300]}"], "modelo": "-", "intentos": intento}
+            continue
         try:
             datos = _json(salida)
             ep, sets = datos["episode"], datos.get("sets_nuevos", [])
@@ -182,7 +187,7 @@ def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intento
 def revisar(ep: dict, normas: dict) -> dict:
     narr = "\n".join(f"{s.get('id')}: {s.get('narration', '')}" for s in ep.get("scenes", []))
     try:
-        salida, modelo, _ = ia.preguntar(PROMPT_REVISOR.format(gustos=normas["gustos"][:3000], narracion=narr), solo=REVISORES)
+        salida, modelo, _ = ia.preguntar(PROMPT_REVISOR.format(gustos=normas["gustos"][:3000], narracion=narr), solo=REVISORES, timeout=120)
         r = _json(salida)
         r["modelo"] = modelo
         return r
@@ -202,6 +207,7 @@ def run() -> str:
     usados = sorted({b.get("bg") for ep in previos for s in ep.get("scenes", []) for b in s.get("visual", {}).get("beats", []) if str(b.get("bg", "")).startswith("toon_")})
 
     lista = "\n".join(f"{n}. {i.get('title')} — {i.get('premise', '')}" for n, i in enumerate(ideas, 1))
+    print(f"juez · {len(ideas)} premisas", flush=True)
     salida, modelo_juez, _ = ia.preguntar(PROMPT_JUEZ.format(gustos=normas["gustos"], ideas=lista, n=cfg["guiones_por_dia"]), solo=REVISORES)
     juicio = _json(salida)
     elegidas = [e for e in juicio.get("elegidas", []) if 1 <= int(e.get("n", 0)) <= len(ideas)][: cfg["guiones_por_dia"]]
@@ -212,6 +218,7 @@ def run() -> str:
     for e in elegidas:
         idea = ideas[int(e["n"]) - 1]
         b = escribir(idea, normas, usados, previos[0])
+        print(f"  revisor · {idea.get('title')} · {len(b['errores'])} errores", flush=True)
         rev = revisar(b["episode"], normas) if b["episode"] else {"nota": None, "problemas": ["sin episodio"], "arreglos": []}
         nota_ok = isinstance(rev.get("nota"), (int, float)) and rev["nota"] >= cfg["nota_minima"]
         estado = "listo para Claude" if not b["errores"] and nota_ok else ("revisar humor" if not b["errores"] else "con errores")

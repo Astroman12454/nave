@@ -15,6 +15,7 @@ Lista de referencia de planes gratuitos: https://github.com/cheahjs/free-llm-api
 """
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import re
@@ -66,6 +67,8 @@ def _peticion(url: str, cuerpo: dict | None, cabeceras: dict, timeout: int) -> d
         if e.code in (402, 429):
             raise SinCuota(f"HTTP {e.code}: {detalle}") from None
         raise RuntimeError(f"HTTP {e.code}: {detalle}") from None   # nunca la URL: puede llevar la clave
+    except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError, OSError) as e:
+        raise RuntimeError(f"conexión: {type(e).__name__}: {str(e)[:120]}") from None   # caída o corte: se pasa a la siguiente IA
 
 
 def _modelos(p: str) -> list[str]:
