@@ -60,6 +60,14 @@ def episodios_humor(n: int = 3) -> list[dict]:
     return out
 
 
+def ejemplos_tono(n: int = 5) -> str:
+    """Narración de los últimos vídeos de Earl que hizo Claude y aprobó Luis: el nivel de humor que se busca."""
+    out = []
+    for ep in episodios_humor(n):
+        out.append(f"- {ep.get('title')}: " + " ".join(s.get("narration", "") for s in ep.get("scenes", [])))
+    return "\n".join(out)
+
+
 def _json(salida: str) -> dict:
     m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
     if not m:
@@ -88,6 +96,9 @@ PROMPT_GUION = """Eres el guionista de Earl en «Mayday Atlas». Escribe UN epis
 
 PREMISA ELEGIDA:
 {idea}
+
+NIVEL DE HUMOR QUE BUSCAMOS (narraciones de vídeos de Earl ya aprobados; iguala o supera este nivel, sin copiar sus chistes):
+{tono}
 
 ESTILO DEL HUMOR (normas del motor, obligatorias):
 {estilo}
@@ -121,6 +132,9 @@ PROMPT_REVISOR = """Eres el revisor de humor de «Mayday Atlas» (EARL, paleto e
 Gustos de Luis:
 {gustos}
 
+Así suenan los vídeos de Earl ya aprobados (el listón):
+{tono}
+
 Narración del borrador (escena por escena):
 {narracion}
 
@@ -128,31 +142,50 @@ Puntúa de 1 a 10 si es gracioso, si hay remate en cada frase, si la consecuenci
 con los gustos de Luis. Devuelve SOLO JSON: {{"nota": 7, "problemas": ["…"], "arreglos": ["…"]}}"""
 
 
+_PAGINAS: dict[str, str] = {}
+
+
+def _pagina(url: str) -> str:
+    if url not in _PAGINAS:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                crudo = r.read(3_000_000).decode("utf-8", "replace")
+            crudo = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", crudo)
+            plano = html.unescape(re.sub(r"<[^>]+>", " ", crudo))
+            _PAGINAS[url] = re.sub(r"\s+", " ", plano).replace("’", "'").replace("“", '"').replace("”", '"')
+        except Exception:   # noqa: BLE001
+            _PAGINAS[url] = ""
+    return _PAGINAS[url]
+
+
+def reparar_fuentes(ep: dict) -> int:
+    """Si un claim está casi igual en su fuente, se sustituye por la frase EXACTA de la página (el motor exige el texto tal cual)."""
+    import difflib
+    urls, arreglados = {s.get("id"): s.get("url", "") for s in ep.get("sources", [])}, 0
+    for c in ep.get("claims", []):
+        texto = re.sub(r"\s+", " ", c.get("text", "")).strip()
+        for sid in c.get("source_ids", []):
+            pag = _pagina(urls.get(sid, ""))
+            if not pag or texto.lower() in pag.lower():
+                continue
+            frases = [f.strip() for f in re.split(r"(?<=[.!?])\s+", pag) if 30 <= len(f.strip()) <= 400]
+            mejor = max(frases, key=lambda f: difflib.SequenceMatcher(None, f.lower(), texto.lower()).ratio(), default="")
+            if mejor and difflib.SequenceMatcher(None, mejor.lower(), texto.lower()).ratio() >= 0.6:
+                c["text"], arreglados = mejor, arreglados + 1
+                break
+    return arreglados
+
+
 def comprobar_fuentes(ep: dict) -> list[str]:
     """Cada claim tiene que estar tal cual en la página de su fuente (como exige el motor)."""
-    errs, paginas = [], {}
+    errs = []
     urls = {s.get("id"): s.get("url", "") for s in ep.get("sources", [])}
     for c in ep.get("claims", []):
-        aguja = re.sub(r"\s+", " ", c.get("text", "")).strip().lower()
+        aguja = re.sub(r"\s+", " ", c.get("text", "")).strip().lower().replace("’", "'")
         if not aguja:
             errs.append(f"claim {c.get('id')}: sin texto")
-            continue
-        vista = False
-        for sid in c.get("source_ids", []):
-            url = urls.get(sid, "")
-            if url not in paginas:
-                try:
-                    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-                    with urllib.request.urlopen(req, timeout=30) as r:
-                        crudo = r.read(3_000_000).decode("utf-8", "replace")
-                    plano = html.unescape(re.sub(r"<[^>]+>", " ", crudo))
-                    paginas[url] = re.sub(r"\s+", " ", plano).lower().replace("’", "'").replace("“", '"').replace("”", '"')
-                except Exception:   # noqa: BLE001 — una fuente caída es un error del borrador, no del bot
-                    paginas[url] = ""
-            if aguja.replace("’", "'") in paginas[url]:
-                vista = True
-                break
-        if not vista:
+        elif not any(aguja in _pagina(urls.get(sid, "")).lower() for sid in c.get("source_ids", [])):
             errs.append(f"claim {c.get('id')}: el texto no aparece tal cual en su fuente (o la fuente no abre)")
     return errs
 
@@ -188,7 +221,7 @@ def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intento
     correcciones, ultimo = "", None
     for intento in range(1, intentos + 1):
         texto = PROMPT_GUION.format(idea=json.dumps(idea, ensure_ascii=False), estilo=normas["estilo"][:3500], usados=", ".join(usados) or "(ninguno)",
-                                    poses=POSES, moods=MOODS, cams=CAMS, ejemplo=json.dumps(ejemplo, ensure_ascii=False)[:9000],
+                                    poses=POSES, moods=MOODS, cams=CAMS, tono=ejemplos_tono(), ejemplo=json.dumps(ejemplo, ensure_ascii=False)[:9000],
                                     correcciones=correcciones, fecha=hoy())
         print(f"  guionista · intento {intento} · {idea.get('title')}", flush=True)
         try:
@@ -199,6 +232,7 @@ def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intento
         try:
             datos = _json(salida)
             ep, sets = arreglar(datos["episode"]), datos.get("sets_nuevos", [])
+            reparar_fuentes(ep)
             errs = validar(ep, [s.get("id", "") for s in sets])
         except (ValueError, KeyError, TypeError) as e:
             ep, sets, errs = None, [], [f"formato: {e}"]
@@ -212,7 +246,7 @@ def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intento
 def revisar(ep: dict, normas: dict) -> dict:
     narr = "\n".join(f"{s.get('id')}: {s.get('narration', '')}" for s in ep.get("scenes", []))
     try:
-        salida, modelo, _ = ia.preguntar(PROMPT_REVISOR.format(gustos=normas["gustos"][:3000], narracion=narr), solo=REVISORES, timeout=120)
+        salida, modelo, _ = ia.preguntar(PROMPT_REVISOR.format(gustos=normas["gustos"][:3000], tono=ejemplos_tono(3), narracion=narr), solo=REVISORES, timeout=120)
         r = _json(salida)
         r["modelo"] = modelo
         return r

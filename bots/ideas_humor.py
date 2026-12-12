@@ -82,7 +82,7 @@ def run() -> str:
         previas += [i.get("title", "") for i in json.loads(p.read_text(encoding="utf-8")).get("ideas", [])]
     texto = PROMPT.format(eventos="\n".join(proximos_eventos()) or "(ninguna en 10 días)", virales="\n".join(ultimos_virales()) or "(sin datos)",
                           hechos="\n".join(f"- {t}" for t in previas) or "(ninguno)", n=cfg["ideas_por_dia"])
-    salida, modelo, _ = ia.preguntar(texto)
+    salida, modelo, _ = ia.preguntar(texto, solo=["groq", "openrouter", "nvidia", "gemini"])   # guarda la cuota de Gemini para el guionista (busca fuentes)
     m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
     ideas = json.loads(m.group(1))["ideas"]
     ideas = [i for i in ideas if i.get("title") and i["title"] not in previas]

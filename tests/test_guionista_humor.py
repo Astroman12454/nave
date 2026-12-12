@@ -36,6 +36,7 @@ def test_escenarios_nuevos_se_aceptan_y_lo_demas_lo_juzga_el_motor(monkeypatch):
 def test_el_guionista_corrige_con_los_errores_del_validador(monkeypatch):
     import guionista_humor as gh
     monkeypatch.setattr(gh, "comprobar_fuentes", lambda ep: [])
+    monkeypatch.setattr(gh, "_pagina", lambda url: "")
     bueno, nuevos = _episodio_nuevo(gh)
     malo = json.loads(json.dumps(bueno)); malo["captions_style"] = "plain"; malo["scenes"][0]["narration"] = "Earl runs."
     prompts = []
@@ -55,3 +56,13 @@ def test_los_campos_fijos_del_humor_se_arreglan_solos():
                       "scenes": [{"id": "s1", "visual": {"transition": "fade"}}, {"id": "s2"}]})
     assert ep["music"] == "pursuit" and ep["captions_style"] == "karaoke" and ep["scenes"][1]["reveal"] is True
     assert all(s["visual"]["transition"] == "cut" for s in ep["scenes"])
+
+
+def test_reparar_fuentes_copia_la_frase_exacta_de_la_pagina(monkeypatch):
+    import guionista_humor as gh
+    pagina = "Intro text here. Nine out of 10 people surveyed reported feeling panic when their battery dropped under 20 percent. More text follows."
+    monkeypatch.setattr(gh, "_pagina", lambda url: pagina)
+    ep = {"sources": [{"id": "a", "url": "https://x"}],
+          "claims": [{"id": "c1", "text": "nine out of ten people surveyed felt panic when their battery dropped under 20 percent", "source_ids": ["a"]}]}
+    assert gh.reparar_fuentes(ep) == 1
+    assert ep["claims"][0]["text"] == "Nine out of 10 people surveyed reported feeling panic when their battery dropped under 20 percent."
