@@ -37,7 +37,7 @@ def test_el_guionista_corrige_con_los_errores_del_validador(monkeypatch):
     import guionista_humor as gh
     monkeypatch.setattr(gh, "comprobar_fuentes", lambda ep: [])
     bueno, nuevos = _episodio_nuevo(gh)
-    malo = json.loads(json.dumps(bueno)); malo["captions_style"] = "plain"
+    malo = json.loads(json.dumps(bueno)); malo["captions_style"] = "plain"; malo["scenes"][0]["narration"] = "Earl runs."
     prompts = []
 
     def falsa(texto, **kw):
@@ -46,4 +46,12 @@ def test_el_guionista_corrige_con_los_errores_del_validador(monkeypatch):
         return "```json\n" + json.dumps({"episode": ep, "sets_nuevos": [{"id": n, "descripcion": "x"} for n in nuevos]}) + "\n```", "groq/x", {}
     monkeypatch.setattr(gh.ia, "preguntar", falsa)
     r = gh.escribir({"title": "What if"}, {"estilo": "", "gustos": ""}, [], bueno)
-    assert r["errores"] == [] and r["intentos"] == 2 and "karaoke" in prompts[1]
+    assert r["errores"] == [] and r["intentos"] == 2 and "de tú" in prompts[1] and "karaoke" not in prompts[1].split("FALLÓ")[1]
+
+
+def test_los_campos_fijos_del_humor_se_arreglan_solos():
+    import guionista_humor as gh
+    ep = gh.arreglar({"music": "country", "captions_style": "plain", "promise": {"payoff": "s2"},
+                      "scenes": [{"id": "s1", "visual": {"transition": "fade"}}, {"id": "s2"}]})
+    assert ep["music"] == "pursuit" and ep["captions_style"] == "karaoke" and ep["scenes"][1]["reveal"] is True
+    assert all(s["visual"]["transition"] == "cut" for s in ep["scenes"])

@@ -34,7 +34,7 @@ ORDEN = ["gemini", "groq", "nvidia", "cerebras", "openrouter", "mistral"]
 # Preferencias por proveedor: el primer modelo disponible cuyo id contenga alguno de estos textos, en este orden.
 PREFIERE = {
     "groq": ["llama-3.3-70b", "llama-4", "qwen", "gpt-oss-120b", "70b"],
-    "nvidia": ["llama-3.3-70b", "deepseek", "qwen", "nemotron", "70b"],
+    "nvidia": ["llama-3.3-70b", "nemotron-3-ultra", "deepseek-v3", "qwen3-235b", "qwen", "70b"],
     "cerebras": ["gpt-oss-120b", "qwen-3", "llama-3.3-70b", "llama"],
     "openrouter": ["deepseek", "llama-3.3-70b", "qwen", "gemma"],
     "mistral": ["mistral-large", "mistral-medium", "mistral-small"],
@@ -86,6 +86,8 @@ def _modelos(p: str) -> list[str]:
                 continue
         if re.search(r"whisper|tts|embed|guard|vision-only|audio|image|rerank|safety|parse|reward|clip|vila|-vl|ocr", mid, re.I):
             continue
+        if p == "nvidia" and re.search(r"(^|[-/_.])([1-9]b|1[0-4]b|e\d+b|mini|nano|tiny|bolt)([-_.]|$)", mid.lower()):
+            continue   # modelos pequeños: escriben peor (12-12-2026, guion con nemotron-bolt-e4b)
         ids.append(mid)
     orden = []
     for pref in PREFIERE.get(p, []):

@@ -27,7 +27,7 @@ CARPETA = RAIZ / "guiones" / "propuestos" / "mayday-atlas-humor"
 POSES = "tread panic point think cheer shrug facepalm talk run stand cross_arms wave sit look flex walk punch fall"
 MOODS = "smug shock happy scared angry fear pain"
 CAMS = "whip orbit spin track crane dutch vertigo (crash y push solo en beats con \"insert\")"
-ESCRITORES = ["gemini", "groq", "nvidia", "openrouter"]      # Gemini primero: es el único que busca fuentes en Google
+ESCRITORES = ["gemini", "groq", "openrouter", "nvidia"]      # Gemini primero: es el único que busca fuentes en Google
 REVISORES = ["groq", "nvidia", "openrouter", "gemini"]      # otra IA distinta revisa
 
 
@@ -101,6 +101,13 @@ REGLAS QUE EL VALIDADOR COMPRUEBA (si fallas una, el guion se rechaza):
 - Datos REALES solo con fuente: cada claim es una frase COPIADA TAL CUAL de la página de su fuente (url real que se pueda abrir). Los chistes son inventados; los datos no.
 - Escenarios: todos NUEVOS y de esta historia, con nombre "toon_<sitio>" (y variantes "toon_<sitio>_<algo>"). No uses ninguno de estos ya usados: {usados}.
   Describe cada escenario nuevo COMPLETO en 3D (las 4 paredes, techo y lo que se ve por las ventanas; exteriores en todas direcciones).
+- LISTA EXACTA (cada punto lo mira el validador):
+  1. Primera frase: ≤10 palabras, con «you/your», y ya es el momento más loco.
+  2. «Earl» aparece en la narración de las escenas 1 y 2 y en la de las 2 últimas.
+  3. promise.line aparece TAL CUAL dentro de la narración de la escena 1 o 2.
+  4. El claim c1 va en la escena 1 y en las últimas; la escena del desenlace (promise.payoff) lleva "reveal": true y un claim NUEVO (c2) que no salió antes.
+  5. Cada ≤11 palabras de narración cambia el titular (un beat nuevo); cada beat menos el primero lleva "on": la palabra de la narración donde empieza, en orden.
+  6. La última frase del vídeo es una pregunta al espectador dicha en voz alta (p. ej. "Would you have done it too?"), nunca de dos opciones.
 - Beats: "head" y "hi" en MAYÚSCULAS (≤14 caracteres cada uno), "graphic": {{"type": "mascot", "who": "earl", "pose": …, "mood": …, "x": 0.36}}, "bg", "cam".
   Poses: {poses}. Moods: {moods}. Cámaras (varía en cada beat): {cams}. Un plano nuevo cambia de escenario u objeto, no solo de cámara.
 
@@ -150,6 +157,24 @@ def comprobar_fuentes(ep: dict) -> list[str]:
     return errs
 
 
+MUSICA = ["pursuit", "tension_v2", "mystery", "conspiracy", "dread", "cold_case"]
+
+
+def arreglar(ep: dict) -> dict:
+    """Campos fijos del humor que no dependen de la IA: se ponen bien siempre (menos errores tontos, menos reintentos)."""
+    ep.update({"format": "humor", "pillar": "comedy", "style": "infographic", "captions_style": "karaoke", "loop": False,
+               "part": 1, "parts": 1, "hook": {"type": "ending_first"}, "characters": [],
+               "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"})
+    if ep.get("music") not in MUSICA:
+        ep["music"] = "pursuit"
+    pago = (ep.get("promise") or {}).get("payoff")
+    for i, sc in enumerate(ep.get("scenes", [])):
+        sc.setdefault("visual", {})["transition"] = "cut"
+        if sc.get("id") == pago:
+            sc["reveal"] = True
+    return ep
+
+
 def validar(ep: dict, sets_nuevos: list[str]) -> list[str]:
     """Validador real del motor. Los escenarios nuevos aún no existen en el motor: ese aviso se acepta (los construye Claude)."""
     sys.path.insert(0, str(MOTOR))
@@ -167,13 +192,13 @@ def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intento
                                     correcciones=correcciones, fecha=hoy())
         print(f"  guionista · intento {intento} · {idea.get('title')}", flush=True)
         try:
-            salida, modelo, _ = ia.preguntar(texto, buscar=True, solo=ESCRITORES, timeout=180)
+            salida, modelo, _ = ia.preguntar(texto, buscar=True, solo=ESCRITORES, timeout=150)
         except RuntimeError as e:
             ultimo = {"episode": None, "sets_nuevos": [], "errores": [f"IA: {str(e)[:300]}"], "modelo": "-", "intentos": intento}
             continue
         try:
             datos = _json(salida)
-            ep, sets = datos["episode"], datos.get("sets_nuevos", [])
+            ep, sets = arreglar(datos["episode"]), datos.get("sets_nuevos", [])
             errs = validar(ep, [s.get("id", "") for s in sets])
         except (ValueError, KeyError, TypeError) as e:
             ep, sets, errs = None, [], [f"formato: {e}"]
@@ -221,7 +246,8 @@ def run() -> str:
         print(f"  revisor · {idea.get('title')} · {len(b['errores'])} errores", flush=True)
         rev = revisar(b["episode"], normas) if b["episode"] else {"nota": None, "problemas": ["sin episodio"], "arreglos": []}
         nota_ok = isinstance(rev.get("nota"), (int, float)) and rev["nota"] >= cfg["nota_minima"]
-        estado = "listo para Claude" if not b["errores"] and nota_ok else ("revisar humor" if not b["errores"] else "con errores")
+        solo_fuentes = bool(b["errores"]) and all(e.startswith("claim ") or "claim" in e and "fuente" in e for e in b["errores"])
+        estado = ("listo para Claude" if nota_ok else "revisar humor") if not b["errores"] else ("falta fuente" if solo_fuentes else "con errores")
         listos += estado == "listo para Claude"
         b.update({"idea": idea, "por_que": e.get("por_que", ""), "revisor": rev, "estado": estado})
         (destino / f"{_slug(idea.get('title', 'earl'))}.json").write_text(json.dumps(b, ensure_ascii=False, indent=2), encoding="utf-8")
