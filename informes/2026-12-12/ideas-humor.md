@@ -1,17 +1,17 @@
 # ideas-humor · 2026-12-12
 
-_Generado: 2026-12-12 18:00 (Madrid)_
+_Generado: 2026-12-12 18:59 (Madrid)_
 
 ## Hecho
 - 6 premisas para Earl (gemini/gemini-3.5-flash).
 
 ## Encontrado
-- What if the Moon Was Made of Cheddar? — Earl builds a homemade space rocket to mine cheap nacho cheese from orbit after a fake news report.
-- What if You Dropped an Egg from Orbit? — Earl attempts the ultimate extreme drop test by dropping a chicken egg from the International Space Station into his skillet.
-- What if Jupiter Incident Hit My Barn? — Earl accidentally triggers a cosmic horror anomaly inside his barn while trying to hotwire his lawnmower with dark matter.
-- What if AI Controlled the Local DMV? — The government replaces DMV clerks with ruthless killer AI robots, and Earl tries to renew his license using a bucket of lard.
-- What if Theme Parks Never Closed in 2035? — Earl refuses to evacuate an apocalyptic, broken theme park in 2035 because his season pass was non-refundable.
-- What if Mosquitoes Were Helicopter-Sized? — A summer heatwave mutates swamp mosquitoes into giant bloodthirsty attack helicopters, sparking Earl's personal war.
+- What If Amazon Prime Delivered via ICBM Missile? — Amazon upgrades to military-grade ballistic missiles to guarantee sub-ten-second deliveries across the US.
+- What If Your Lawn Mower Gained Dark Necromancy? — A modified riding lawn mower starts reviving chopped grass blades as an army of aggressive undead yard pests.
+- What If You Swallowed a Micro Black Hole at a Diner? — A rogue particle from a nearby physics lab ends up inside a diner maple syrup bottle, collapsing Earl's belly into infinite density.
+- What If the NFL Drafted Real Bigfoot Clones? — The NFL legalizes genetic cryptid players to boost game ratings, turning football into pure monster mayhem.
+- What If You Were Trapped in a Running 90s Microwave? — A freak electrical surge shrinks Earl down and locks him inside a vintage microwave set to high power.
+- What If the Grand Canyon Filled with Nacho Cheese? — A snack food factory pipeline burst turns one of America's greatest landmarks into a giant dip reservoir.
 
 ## Propongo
 Nada.
