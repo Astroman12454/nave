@@ -1,0 +1,98 @@
+"""Ideas de humor: propone cada día premisas para los vídeos de Earl en Mayday Atlas (Luis, 12-12-2026: solo humor con Earl).
+
+Mezcla tres fuentes: los Shorts virales que guardó el Explorador, el calendario de EE. UU. (fiestas y eventos de los
+próximos días) y las normas del humor del motor. Deja las propuestas en guiones/propuestos/mayday-atlas-humor/<fecha>.json;
+la producción (Claude) elige de ahí. Nunca renderiza ni publica.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import re
+
+import ia
+from comun import MADRID, RAIZ, config, ejecutar, escribir_informe, hoy
+
+# Fechas fijas de EE. UU. que dan para humor (las móviles se calculan abajo). Mes, día, nombre.
+FIJAS = [(1, 1, "New Year's Day"), (2, 2, "Groundhog Day"), (2, 14, "Valentine's Day"), (3, 17, "St. Patrick's Day"),
+         (4, 1, "April Fools' Day"), (4, 15, "Tax Day"), (7, 4, "Fourth of July"), (10, 31, "Halloween"),
+         (12, 24, "Christmas Eve"), (12, 25, "Christmas"), (12, 31, "New Year's Eve")]
+
+
+def _nth(year: int, month: int, weekday: int, n: int) -> dt.date:
+    d = dt.date(year, month, 1)
+    d += dt.timedelta(days=(weekday - d.weekday()) % 7)
+    return d + dt.timedelta(weeks=n - 1)
+
+
+def proximos_eventos(dias: int = 10) -> list[str]:
+    hoy_d = dt.datetime.now(MADRID).date()
+    out = []
+    for y in (hoy_d.year, hoy_d.year + 1):
+        ev = [(dt.date(y, m, d), n) for m, d, n in FIJAS]
+        ev += [(_nth(y, 2, 6, 2), "Super Bowl Sunday"), (_nth(y, 5, 0, 5) if _nth(y, 5, 0, 5).month == 5 else _nth(y, 5, 0, 4), "Memorial Day"),
+               (_nth(y, 9, 0, 1), "Labor Day"), (_nth(y, 11, 3, 4), "Thanksgiving"), (_nth(y, 11, 3, 4) + dt.timedelta(days=1), "Black Friday")]
+        out += [f"{d.isoformat()} {n}" for d, n in ev if 0 <= (d - hoy_d).days <= dias]
+    return sorted(set(out))
+
+
+def ultimos_virales(n: int = 12) -> list[str]:
+    archivos = sorted((RAIZ / "datos" / "virales").glob("*.json"))[-3:]
+    vistos, out = set(), []
+    for a in reversed(archivos):
+        for canal, vids in json.loads(a.read_text(encoding="utf-8")).items():
+            for v in vids:
+                if v["id"] not in vistos:
+                    vistos.add(v["id"]); out.append(f"- «{v['titulo']}» ({v['vistas']:,} vistas, {v.get('vistas_por_hora', 0):,}/h)")
+    return out[:n]
+
+
+PROMPT = """Eres el guionista de humor del canal de YouTube Shorts «Mayday Atlas» (en inglés, público de EE. UU.).
+Protagonista fijo: EARL, caricatura de paleto estadounidense, narrador malhablado (sin insultos fuertes ni nada ofensivo
+contra grupos), exagerado, que habla de tú al espectador con un remate en cada frase. Formato principal: «What if…»
+(¿qué pasaría si…?) llevando una situación absurda al extremo. Vídeos de 55–100 palabras, voz rápida, cortes secos.
+
+NORMAS FIJAS DE LUIS:
+- Empezar por el momento más loco (el clímax en el primer fotograma) y luego volver al principio.
+- Cada vídeo con escenarios PROPIOS de su historia (no repetir casa, Casa Blanca, salón… de vídeos anteriores).
+- Gag que irrumpe cada pocos segundos cuando encaje. Temas de actualidad de EE. UU. bienvenidos.
+- Nada de pregunta final de dos opciones.
+
+PRÓXIMAS FECHAS EN EE. UU.:
+{eventos}
+
+SHORTS VIRALES RECIENTES (para inspirarte en lo que engancha, no para copiarlos):
+{virales}
+
+VÍDEOS DE EARL YA HECHOS (no repetir premisa):
+{hechos}
+
+Propón {n} premisas NUEVAS. Devuelve SOLO un JSON:
+```json
+{{"ideas": [{{"title": "What if… (≤70 caracteres)", "premise": "una frase", "cold_open": "el momento más loco del fotograma 0",
+  "beats": ["5–7 beats con el remate de cada uno"], "sets": ["2–5 escenarios 3D concretos que habría que construir"],
+  "topical": "fecha o tema de actualidad, o vacío", "why_viral": "por qué engancharía"}}]}}
+```"""
+
+
+def run() -> str:
+    cfg = config().get("ideas_humor", {"ideas_por_dia": 6})
+    previas = []
+    for p in sorted((RAIZ / "guiones" / "propuestos" / "mayday-atlas-humor").glob("*.json"))[-5:]:
+        previas += [i.get("title", "") for i in json.loads(p.read_text(encoding="utf-8")).get("ideas", [])]
+    texto = PROMPT.format(eventos="\n".join(proximos_eventos()) or "(ninguna en 10 días)", virales="\n".join(ultimos_virales()) or "(sin datos)",
+                          hechos="\n".join(f"- {t}" for t in previas) or "(ninguno)", n=cfg["ideas_por_dia"])
+    salida, modelo, _ = ia.preguntar(texto)
+    m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
+    ideas = json.loads(m.group(1))["ideas"]
+    ideas = [i for i in ideas if i.get("title") and i["title"] not in previas]
+    carpeta = RAIZ / "guiones" / "propuestos" / "mayday-atlas-humor"
+    carpeta.mkdir(parents=True, exist_ok=True)
+    (carpeta / f"{hoy()}.json").write_text(json.dumps({"fecha": hoy(), "modelo": modelo, "ideas": ideas}, ensure_ascii=False, indent=2), encoding="utf-8")
+    escribir_informe("ideas-humor", {"Hecho": [f"- {len(ideas)} premisas para Earl ({modelo})."],
+                                     "Encontrado": [f"- {i['title']} — {i.get('premise', '')}" for i in ideas]})
+    return f"{len(ideas)} ideas ({modelo})"
+
+
+if __name__ == "__main__":
+    ejecutar("ideas-humor", run)

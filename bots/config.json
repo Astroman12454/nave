@@ -72,7 +72,8 @@
         "#horror",
         "egg drop",
         "dropped eggs"
-      ]
+      ],
+      "handle": "@MaydayAtlasHQ"
     },
     "orynax": {
       "manual": "manuales/orynax.md",
@@ -83,7 +84,8 @@
         "scary pov horror story",
         "horror animation short",
         "dont open the door horror"
-      ]
+      ],
+      "handle": null
     }
   },
   "explorador": {
@@ -109,6 +111,23 @@
       "gemini-3.5-flash",
       "gemini-3-flash-preview",
       "gemini-3.5-flash-lite"
-    ]
+    ],
+    "activo": false,
+    "nota": "Pausado 12-12-2026: Mayday Atlas solo hace humor con Earl (norma de Luis); las ideas salen de ideas_humor.py"
+  },
+  "objetivos": {
+    "mayday-atlas": {
+      "suscriptores": 1000,
+      "visitas": 100000,
+      "siguiente_x": 10
+    },
+    "orynax": {
+      "suscriptores": 1000,
+      "visitas": 100000,
+      "siguiente_x": 10
+    }
+  },
+  "ideas_humor": {
+    "ideas_por_dia": 6
   }
 }

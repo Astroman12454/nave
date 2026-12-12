@@ -1,0 +1,54 @@
+name: Diario (Estadístico + Ideas de humor)
+
+on:
+  schedule:
+    - cron: "23 5 * * *"   # 06:23 en Madrid (invierno): objetivos y ánimo antes de las revisiones y producciones
+  workflow_dispatch: {}
+  push:
+    paths:
+      - "bots/lanzar/diario.txt"   # Claude escribe aquí para lanzarlo a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nave-informes
+  cancel-in-progress: false
+
+jobs:
+  diario:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar interruptor PARAR
+        id: parar
+        run: if [ -f PARAR ]; then echo "parada=1" >> "$GITHUB_OUTPUT"; echo "Nave detenida."; fi
+      - uses: actions/setup-python@v5
+        if: steps.parar.outputs.parada != '1'
+        with:
+          python-version: "3.12"
+      - name: Estadístico (objetivos y ánimo)
+        if: steps.parar.outputs.parada != '1'
+        continue-on-error: true
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python bots/estadistico.py
+      - name: Ideas de humor (Earl)
+        if: steps.parar.outputs.parada != '1'
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+        run: python bots/ideas_humor.py
+      - name: Guardar
+        if: always() && steps.parar.outputs.parada != '1'
+        run: |
+          git config user.name "nave-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for p in informes datos panel guiones bots/estado.json bots/config.json; do [ -e "$p" ] && git add "$p"; done
+          git diff --cached --quiet || git commit -m "Diario $(TZ=Europe/Madrid date +%F)"
+          git pull --rebase --autostash && git push

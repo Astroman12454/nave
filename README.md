@@ -2,7 +2,7 @@
 
 Centro de operaciones de los canales **Mayday Atlas** y **ORYNAX**.
 Los bots trabajan 24 h, ChatGPT hace de subjefe y Claude supervisa 1–2 veces al día.
-Ningún vídeo se publica sin el «publica» de Luis.
+Mayday Atlas en automático desde el 12-12-2026: cada vídeo se programa y avisa a Luis; sale salvo que diga «no».
 
 ## Jerarquía
 
@@ -11,7 +11,7 @@ Ningún vídeo se publica sin el «publica» de Luis.
 | 1 | Luis | Aprobación final («publica» / «rechaza») desde el móvil |
 | 2 | Claude | Cerebro: revisa informes, aprueba guiones, mantiene `manuales/` y `controles/` |
 | 3 | ChatGPT (Codex, en el Mac) | Subjefe: reparte tareas, revisa a los bots entre revisiones de Claude, guiones de ORYNAX |
-| 4 | Bots | Explorador, Analista, Guionista Mayday Atlas, Revisor de calidad, Productor, Estadístico |
+| 4 | Bots | Explorador, Analista, Ideas de humor, Estadístico (objetivos y ánimo), Guionista Mayday Atlas (en pausa) |
 
 ## Estructura
 
@@ -34,7 +34,9 @@ panel/       estado.md — estado de cada bot y vídeos esperando el «publica»
 ## Seguridad
 
 - El repo es **público**: ninguna clave en el código. Las claves van en GitHub Secrets o en el llavero del Mac.
-- Ningún bot usa APIs de pago. Si se acaba el plan gratuito, el bot se para y lo anota.
+- Ningún bot usa APIs de pago. Las IAs van en cadena (`bots/ia.py`): Gemini → Groq → Cerebras → OpenRouter (solo gratis) → Mistral;
+  si una se queda sin cuota entra la siguiente. Cada una necesita su clave gratuita como secreto del repo (`GROQ_API_KEY`…);
+  sin clave, se salta.
 - Tres fallos seguidos de un bot = el bot se apaga y lo marca en el panel.
 - **Interruptor general:** si existe un archivo llamado `PARAR` en la raíz del repo, toda la nave se detiene.
 
@@ -59,5 +61,6 @@ Pasadas a las 10:30, 15:30, 20:30 y 23:30 (si el Mac está dormido, se hace al d
 2. **Explorador + Analista** ✓ (en prueba)
 3. **Guionista Mayday Atlas + revisiones de Claude** ✓ (en prueba)
 4. **ChatGPT subjefe + ORYNAX** ← en curso
-5. Unión con los motores: Productor y Revisor de calidad
-6. Estadístico y ciclo de mejora
+5. **Mayday Atlas en automático** ✓ (12-12): 3 vídeos de humor al día, producción de Claude, aprobación por defecto
+6. **Estadístico, objetivos y ánimo** ✓ (12-12): `panel/objetivos.md` — 1.000 suscriptores y 100.000 visitas por canal
+7. ORYNAX producido por la nave ← siguiente

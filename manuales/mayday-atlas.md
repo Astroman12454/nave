@@ -9,15 +9,15 @@ Público objetivo: **Estados Unidos**.
 - Publicación por Buffer (cuenta gratuita propia del canal)
 - Motor: [disaster-shorts-lab/disaster-autopilot](https://github.com/disaster-shorts-lab/disaster-autopilot)
 
-## Calendario
+## Calendario (Luis, 12-12-2026: máquina en automático)
 
-- Publicaciones: **19:00 y 00:00** (hora de Madrid).
-- Producción: una hora antes de cada publicación (18:00 y 23:00).
-- **PAUSA vigente (Luis, 30-11-2026): la producción automática está desactivada.** Nada se renderiza ni se publica
-  hasta que Luis lo pida. Los bots solo investigan y proponen guiones.
-- Cada vídeo sale solo tras el «publica».
+- **Solo humor con Earl** hasta nuevo aviso. **3 vídeos al día**, salidas a las **19:00, 21:30 y 00:00** (Madrid).
+- Producción: la hace Claude (tareas programadas «Mayday Atlas – humor»), ~2 h 30 min antes de cada salida, partiendo de las ideas de
+  `guiones/propuestos/mayday-atlas-humor/` y con escenarios 3D nuevos para cada historia.
+- **Aprobación por defecto:** cada vídeo se programa a su hora y se avisa a Luis al móvil; si responde «no» antes de la hora, no sale.
+- YouTube: Buffer gratis sube 2 Shorts al día; el 3.º va por la API de YouTube (privado hasta que Google audite el proyecto).
 
-## Estilo vigente
+## Estilo vigente (casos reales, en pausa mientras dure «solo humor»)
 
 - **Norma de Luis (5-12-2026):** el estilo depende de cada vídeo (corte transversal, infografía o 3D de investigación) y cada vídeo prueba algo distinto.
   **Nunca 3 vídeos seguidos del mismo tema (pilar) ni del mismo estilo.** Claude decide el estilo. Cada episodio dice qué prueba (`experiment`).

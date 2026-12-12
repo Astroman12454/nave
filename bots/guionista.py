@@ -13,7 +13,8 @@ import time
 import urllib.error
 import urllib.request
 
-from comun import RAIZ, clave, config, ejecutar, escribir_informe, hoy, http_json
+import ia
+from comun import RAIZ, config, ejecutar, escribir_informe, hoy
 
 API = "https://generativelanguage.googleapis.com/v1beta/models"
 MOTOR = "https://raw.githubusercontent.com/disaster-shorts-lab/disaster-autopilot/main/episodes"
@@ -117,7 +118,7 @@ def _ultimo_analisis() -> str:
     return informes[-1].read_text(encoding="utf-8")[:8000] if informes else ""
 
 
-def escribir(caso: dict, modelos: list[str], key: str, cfg: dict) -> tuple[dict, str]:
+def escribir(caso: dict, modelos: list[str], cfg: dict) -> tuple[dict, str]:
     texto = PROMPT.format(
         manual=(RAIZ / cfg["canales"]["mayday-atlas"]["manual"]).read_text(encoding="utf-8"),
         controles=(RAIZ / "controles" / "reglas.yaml").read_text(encoding="utf-8"),
@@ -125,25 +126,22 @@ def escribir(caso: dict, modelos: list[str], key: str, cfg: dict) -> tuple[dict,
         caso=caso["case"], anio=caso.get("year", "?"), pilar=caso["pillar"],
         angulo=caso.get("angle", ""), fuente=caso.get("official_source", ""),
     )
-    con_busqueda = {"contents": [{"parts": [{"text": texto}]}], "tools": [{"google_search": {}}]}
-    sin_busqueda = {"contents": [{"parts": [{"text": texto + SIN_BUSQUEDA}]}]}
     errores = []
-    # Primero con búsqueda de Google; si el plan gratuito la agota (429), sin búsqueda: Claude verifica los datos.
-    for modelo, cuerpo in [(m, c) for c in (con_busqueda, sin_busqueda) for m in modelos]:
+    # 1) Gemini con búsqueda de Google; 2) cualquier IA gratuita de la cadena (bots/ia.py) sin búsqueda: Claude verifica los datos.
+    for buscar in (True, False):
         try:
-            r = http_json(f"{API}/{modelo}:generateContent?key={key}", cuerpo, timeout=300)
-            salida = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
+            salida, modelo, crudo = ia.preguntar(texto if buscar else texto + SIN_BUSQUEDA, gemini_modelos=modelos,
+                                                 buscar=buscar, solo=["gemini"] if buscar else None)
             m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
             guion = json.loads(m.group(1))
-            web = r["candidates"][0].get("groundingMetadata", {}).get("groundingChunks", [])
+            web = crudo.get("groundingMetadata", {}).get("groundingChunks", []) if isinstance(crudo, dict) else []
             guion["_busquedas"] = [c["web"].get("title", "") for c in web if "web" in c][:15]
-            guion["_con_busqueda"] = "tools" in cuerpo
-            if not guion["_con_busqueda"]:
-                # Por qué falló la búsqueda (sin la URL: http_json nunca la muestra porque lleva la clave).
-                guion["_errores_busqueda"] = errores[: len(modelos)]
+            guion["_con_busqueda"] = buscar
+            if not buscar:
+                guion["_errores_busqueda"] = errores[:2]
             return guion, modelo
-        except Exception as exc:  # siguiente modelo
-            errores.append(f"{modelo}: {str(exc)[:150]}")
+        except Exception as exc:  # noqa: BLE001 — siguiente intento
+            errores.append(str(exc)[:300])
     raise RuntimeError("Ningún modelo devolvió un guion válido — " + " | ".join(errores))
 
 
@@ -301,7 +299,8 @@ def revisar(g: dict) -> list[str]:
 def run() -> str:
     cfg = config()
     gcfg = cfg["guionista"]
-    key = clave("GEMINI_API_KEY")
+    if not gcfg.get("activo", True):
+        return "pausado: " + gcfg.get("nota", "")
     casos = elegir_casos(gcfg["guiones_por_dia"])
     if not casos:
         raise RuntimeError("No quedan casos pendientes en el banco del motor")
@@ -313,7 +312,7 @@ def run() -> str:
         if n:
             time.sleep(40)  # margen para el límite por minuto del plan gratuito
         try:
-            guion, modelo = escribir(caso, gcfg["modelos"], key, cfg)
+            guion, modelo = escribir(caso, gcfg["modelos"], cfg)
         except RuntimeError as exc:
             problemas.append(f"- {caso['case']}: {exc}")
             continue

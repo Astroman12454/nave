@@ -1,0 +1,40 @@
+"""La cadena de IAs gratuitas pasa a la siguiente cuando una se queda sin cuota, y nunca usa modelos de pago."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "bots"))
+import ia  # noqa: E402
+
+
+def test_salta_a_la_siguiente_ia_si_gemini_no_tiene_cuota(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "x"); monkeypatch.setenv("GROQ_API_KEY", "y")
+    for v in ("CEREBRAS_API_KEY", "OPENROUTER_API_KEY", "MISTRAL_API_KEY"):
+        monkeypatch.delenv(v, raising=False)
+    ia._cache_modelos.clear()
+
+    def falsa(url, cuerpo, cab, timeout):
+        if "generativelanguage" in url:
+            raise ia.SinCuota("HTTP 429")
+        if url.endswith("/models"):
+            return {"data": [{"id": "whisper-large"}, {"id": "llama-3.3-70b-versatile"}]}
+        return {"choices": [{"message": {"content": "hola"}}]}
+    monkeypatch.setattr(ia, "_peticion", falsa)
+    texto, modelo, _ = ia.preguntar("prueba")
+    assert texto == "hola" and modelo == "groq/llama-3.3-70b-versatile"
+
+
+def test_openrouter_solo_modelos_gratis(monkeypatch):
+    monkeypatch.setenv("OPENROUTER_API_KEY", "z"); ia._cache_modelos.clear()
+    monkeypatch.setattr(ia, "_peticion", lambda *a: {"data": [
+        {"id": "openai/gpt-5", "pricing": {"prompt": "0.00001", "completion": "0.00003"}},
+        {"id": "deepseek/deepseek-chat:free", "pricing": {"prompt": "0", "completion": "0"}}]})
+    assert ia._modelos("openrouter") == ["deepseek/deepseek-chat:free"]
+
+
+def test_sin_claves_lo_dice_claro(monkeypatch):
+    for v in ("GEMINI_API_KEY", "GROQ_API_KEY", "CEREBRAS_API_KEY", "OPENROUTER_API_KEY", "MISTRAL_API_KEY"):
+        monkeypatch.delenv(v, raising=False)
+    try:
+        ia.preguntar("x"); assert False
+    except RuntimeError as e:
+        assert "No hay ninguna IA configurada" in str(e)
