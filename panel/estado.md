@@ -12,6 +12,7 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 | Productor | Pendiente (fase 5) | — |
 | Estadístico | Nuevo 12-12 (cada día 06:23): objetivos, ánimo y días virales | — |
 | Ideas de humor | Nuevo 12-12 (cada día 06:23): 6 premisas para Earl | — |
+| Sala de guionistas (Earl) | Nueva 12-12 (cada día tras Ideas): juez + guionista + revisor con IAs gratis; valida con el motor real. 1.ª prueba: 2 de 3 guiones cumplen todas las normas menos las fuentes; humor flojo (nota 4/10) → Claude pule | 2026-12-12 20:0x ✓ (0 listos, 2 «falta fuente») |
 
 ## Revisiones de Claude
 
