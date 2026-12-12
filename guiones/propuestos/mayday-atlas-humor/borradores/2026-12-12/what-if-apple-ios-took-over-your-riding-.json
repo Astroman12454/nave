@@ -1,0 +1,495 @@
+{
+  "episode": {
+    "episode_id": "2026-12-12-ios-lawnmower-glitter-01-en",
+    "title": "What if Apple iOS took over your riding lawnmower?",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "ending_first glitter climax + iOS subscription gags + repair reveal",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "cut his front lawn before the mower locks him out"
+    },
+    "promise": {
+      "line": "Will Earl cut his lawn?",
+      "payoff": "s7"
+    },
+    "characters": [],
+    "sources": [
+      {
+        "id": "ios",
+        "title": "Wikipedia — iOS",
+        "url": "https://en.wikipedia.org/wiki/IOS"
+      },
+      {
+        "id": "repair",
+        "title": "Wikipedia — Right to repair",
+        "url": "https://en.wikipedia.org/wiki/Right_to_repair"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "It is the world’s second-most widely installed mobile operating system, after Android.",
+        "source_ids": [
+          "ios"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "Right to repair is a regulatory concept, originating in the United States, that requires original equipment manufacturers (OEMs) to provide consumers, independent repair businesses, and other interested parties with the necessary information and resources to fix products themselves.",
+        "source_ids": [
+          "repair"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "Your mower exploded pink glitter! Earl refused the update. Will Earl cut his lawn?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_iosmower_lawn_glitter",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PINK GLITTER",
+              "hi": "EXPLOSION",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_lawn_glitter",
+              "cam": "whip"
+            },
+            {
+              "on": "refused",
+              "head": "REFUSED",
+              "hi": "UPDATE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_lawn_glitter",
+              "cam": "vertigo",
+              "shake": true
+            },
+            {
+              "on": "will",
+              "head": "WILL EARL",
+              "hi": "CUT IT?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_lawn_glitter",
+              "cam": "spin"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl tries his front yard. The wheel demands Face ID for reverse!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_iosmower_lawn",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "FRONT YARD",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_lawn",
+              "cam": "track"
+            },
+            {
+              "on": "wheel",
+              "head": "FACE ID",
+              "hi": "FOR REVERSE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_lawn",
+              "cam": "orbit"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s3",
+        "narration": "Earl stops before a mud hole. Lawnmower OS eighteen point four is installing!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_iosmower_cockpit",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "MUD HOLE",
+              "hi": "FULL STOP",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_cockpit",
+              "cam": "dutch"
+            },
+            {
+              "on": "lawnmower",
+              "head": "LAWNMOWER OS",
+              "hi": "INSTALLING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_cockpit",
+              "cam": "crane"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s4",
+        "narration": "Turning left costs four dollars monthly. The wheel shows a paywall!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_iosmower_lawn",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "TURN LEFT",
+              "hi": "MONTHLY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_lawn",
+              "cam": "whip"
+            },
+            {
+              "on": "wheel",
+              "head": "THE WHEEL",
+              "hi": "PAYWALL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_lawn",
+              "cam": "vertigo"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s5",
+        "narration": "In his garage, grass looks blurred. Pro Max blades cost extra!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_iosmower_garage",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "BLURRED GRASS",
+              "hi": "NOT CUT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_garage",
+              "cam": "spin"
+            },
+            {
+              "on": "pro",
+              "head": "PRO MAX",
+              "hi": "BLADES COST",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_garage",
+              "cam": "track"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s6",
+        "narration": "Earl pours cheap gasoline in. The cap detonates pink glitter everywhere!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_iosmower_lawn_glitter",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "CHEAP GASOLINE",
+              "hi": "IN TANK",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_lawn_glitter",
+              "cam": "orbit"
+            },
+            {
+              "on": "cap",
+              "head": "GAS CAP",
+              "hi": "DETONATES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_lawn_glitter",
+              "cam": "dutch",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s7",
+        "narration": "Real fact: owners need repair manuals and parts. Earl just wanted cut grass.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_iosmower_garage",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL FACT",
+              "hi": "REPAIR",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_garage",
+              "cam": "crane"
+            },
+            {
+              "on": "owners",
+              "head": "MANUALS",
+              "hi": "AND PARTS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_garage",
+              "cam": "whip"
+            },
+            {
+              "on": "earl",
+              "head": "EARL",
+              "hi": "WANTED GRASS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_garage",
+              "cam": "spin"
+            }
+          ]
+        },
+        "reveal": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s8",
+        "narration": "Earl got glittered instead. Would you pay monthly to turn left?",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_iosmower_lawn_glitter",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "GLITTERED",
+              "hi": "INSTEAD",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_lawn_glitter",
+              "cam": "track"
+            },
+            {
+              "on": "would",
+              "head": "WOULD YOU",
+              "hi": "PAY MONTHLY?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_iosmower_lawn_glitter",
+              "cam": "orbit"
+            }
+          ]
+        },
+        "pace": "fast"
+      }
+    ],
+    "metadata": {
+      "youtube_title": "What If Apple iOS Took Over My Lawnmower?",
+      "hashtags": [
+        "#Apple",
+        "#RightToRepair",
+        "#Funny",
+        "#Lawnmower"
+      ]
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_iosmower_lawn",
+      "descripcion": "Exterior 3D clay completo en las cuatro direcciones: al norte la pared de una casa suburbana de dos plantas con porche, puerta y ventanas con luz cálida que miran al jardín; al sur valla blanca baja, acera, calle y casas vecinas; al este y al oeste setos, árboles, vallas de vecinos y patios laterales; techo de cielo azul despejado con nubes suaves. Césped delantero alto e irregular, una cortadora verde futurista a escala real con pantalla táctil grande, volante, asiento 3D acolchado, cajones y juntas visibles, un gran charco de barro a la derecha, manguera enrollada, macetas y buzón. Sombreado suave tipo plástico, biseles proporcionales, cavity en cantos y contorno fino."
+    },
+    {
+      "id": "toon_iosmower_lawn_glitter",
+      "descripcion": "Exterior 3D clay completo en las cuatro direcciones: al norte la pared de la casa con porche, puerta y ventanas encendidas mirando al jardín; al sur valla blanca, acera, calle y casas vecinas; al este y al oeste setos, árboles y vallas; techo de cielo con reflejos rosas. En el centro la cortadora futurista parada con las cuchillas bloqueadas y la pantalla en error rojo, una nube de purpurina rosa brillante suspendida en el aire y cayendo sobre el césped alto, el volante y el suelo, charco de barro cercano, bidón de gasolina volcado y herramientas tiradas. Piezas a escala real, sombreado suave, biseles, cavity y contorno fino."
+    },
+    {
+      "id": "toon_iosmower_cockpit",
+      "descripcion": "Set interior 3D clay de la cabina abierta de la cortadora construido completo a escala real: delante el parabrisas bajo como ventana principal hacia el jardín y el charco de barro, salpicadero con pantalla táctil brillante mostrando errores rojos de actualización y escaneo Face ID, volante grande central; paredes laterales del cockpit con palancas, botones, cajones pequeños y juntas; asiento 3D acolchado con reposabrazos detrás del salpicadero; detrás se ve el jardín, la casa a un lado, la valla y la calle al otro y los árboles al fondo; techo abierto de cielo azul sobre la cabina. Todo con biseles proporcionales, sombreado suave tipo plástico, cavity en huecos y contorno fino."
+    },
+    {
+      "id": "toon_iosmower_garage",
+      "descripcion": "Interior 3D clay de garaje-taller minimalista estilo Apple completo: cuatro paredes blancas lisas con juntas y zócalos; techo blanco con paneles LED y vigas; suelo gris pulido con líneas. Pared norte con banco de trabajo blanco, cajones con tiradores, herramientas ordenadas y pantalla; pared sur con puerta seccional de garaje con ventanas pequeñas que miran a la calle y a las casas vecinas; pared este con estanterías blancas, cajas, bidón de gasolina genérico y piezas de recambio; pared oeste con ventana grande que mira al jardín delantero, los setos y los árboles. En el centro la cortadora futurista sobre una alfombrilla, cables y caja de herramientas. Luz suave, biseles a escala real, cavity y contorno fino."
+    }
+  ],
+  "errores": [
+    "claim c1: el texto no aparece tal cual en su fuente (o la fuente no abre)",
+    "claim c2: el texto no aparece tal cual en su fuente (o la fuente no abre)"
+  ],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if Apple iOS took over your riding lawnmower?",
+    "premise": "What if outdoor power equipment was forced to run on smartphone operating systems with mandatory paid updates?",
+    "cold_open": "My John Deere locked its blades mid-lawn because I didn't accept the ninety-page privacy policy!",
+    "beats": [
+      "You try to cut the front yard, but the steering wheel demands Face-ID scan just to shift into reverse!",
+      "It shuts down right in front of a giant mud hole to install Lawnmower OS 18 point four!",
+      "If you want to turn left, that's a four-dollar-a-month subscription feature on your Apple ID!",
+      "The grass isn't even cut, it's just digitally blurred out unless you buy the Pro Max blades!",
+      "And don't try using generic gasoline or the gas cap detonates into glowing pink glitter!"
+    ],
+    "sets": [
+      "Overgrown Suburban Lawn with futuristic sleek Mower",
+      "Minimalist Apple-style Garage Workshop",
+      "Lawnmower cockpit UI with glowing touchscreen errors"
+    ],
+    "topical": "Tech subscription fatigue and Right-to-Repair debates",
+    "why_viral": "Hilarious contrast between traditional suburban yard work and absurd corporate tech greed."
+  },
+  "por_que": "Cortacésped con iOS (tecnología doméstica rebelada) fuerza actualizaciones de pago mid-corte, bricking y suscripción 'Pro' para girar a la izquierda; mecánica distinta: paywall físico en tiempo real.",
+  "revisor": {
+    "nota": 4,
+    "problemas": [
+      "Mecánica idéntica a 'Nevera inteligente', 'Tesla', 'Alexa literal' y 'Timbre Ring' (objeto IoT con paywall/bloqueo que impide la función básica); Luis exige 'mecánica de chiste distinta' por vídeo.",
+      "La escena 7 ('Real fact...') rompe la cuarta pared y la absurdidad, frena la escalada y suena a video educativo, no a Mayday Atlas.",
+      "El final (purpurina por echar gasolina barata) es físico pero arbitrario: no nace de la escalada de suscripciones ni de la negación de la actualización.",
+      "Estructura 'in media res + rewind' (s1-s2) pasaiva; la gracia de Earl está en ver la escalada lineal en tiempo real."
+    ],
+    "arreglos": [
+      "Cambiar el objeto/mecánica central: nada de 'suscripciones en electrodoméstico'. Ej.: Earl prueba un 'life hack' viral (cortacésped con motor de coche, cabras 'eco', fuego controlado) y la naturaleza/objeto se rebela sin tecnología de por medio.",
+      "Eliminar s7. Mantener la locura diegética hasta el último segundo.",
+      "Escalar consecuencia física coherente: niega actualización -> cortadora desarrolla 'personalidad' -> secuestra a Earl -> acabado en torneo de demolition derby o cavando túnel a México.",
+      "Reescribir lineal: Earl arranca -> obstáculo absurdo -> intento de fix -> catástrofe mayor -> final visual bestia (ej. su casa ahora tiene un moño de césped de 5 metros)."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "falta fuente"
+}

@@ -23,22 +23,22 @@
   "estadistico": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-12 19:07",
+    "ultima": "2026-12-12 19:44",
     "ok": true,
     "nota": "ánimo 🙂 (10.6 %)"
   },
   "ideas-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-12 19:08",
+    "ultima": "2026-12-12 19:45",
     "ok": true,
     "nota": "6 ideas (gemini/gemini-3.5-flash)"
   },
   "guionista-humor": {
-    "fallos_seguidos": 1,
+    "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-12 19:07",
-    "ok": false,
-    "nota": "Remote end closed connection without response"
+    "ultima": "2026-12-12 19:59",
+    "ok": true,
+    "nota": "0/3 borradores listos"
   }
 }

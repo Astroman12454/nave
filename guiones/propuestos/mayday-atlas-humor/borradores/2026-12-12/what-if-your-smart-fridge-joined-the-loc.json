@@ -1,0 +1,472 @@
+{
+  "episode": {
+    "episode_id": "2026-12-12-smart-fridge-hoa-01-en",
+    "title": "What if your Smart Fridge joined the local HOA?",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "ending_first fridge HOA + laser kitchen, freezer court, driveway patrol",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "eat midnight cheese without his smart fridge fining him"
+    },
+    "promise": {
+      "line": "Will Earl outsmart his own fridge?",
+      "payoff": "s7"
+    },
+    "characters": [],
+    "sources": [
+      {
+        "id": "smartwiki",
+        "title": "Wikipedia — Smart refrigerator",
+        "url": "https://en.wikipedia.org/wiki/Smart_refrigerator"
+      },
+      {
+        "id": "hoawiki",
+        "title": "Wikipedia — Homeowners association",
+        "url": "https://en.wikipedia.org/wiki/Homeowners_association"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "a refrigerator with an Internet connection and a touchscreen user interface",
+        "source_ids": [
+          "smartwiki"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "a private corporation regulated by a set of bylaws",
+        "source_ids": [
+          "hoawiki"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "Your fridge just towed your casserole! Earl is already fined!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fridgehoa_driveway",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOUR FRIDGE",
+              "hi": "TOWED IT!",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_driveway",
+              "cam": "whip"
+            },
+            {
+              "on": "earl",
+              "head": "EARL IS",
+              "hi": "FINED!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_driveway",
+              "cam": "vertigo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl sneaks for midnight cheese. Will Earl outsmart his own fridge?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fridgehoa_kitchen",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "CHEESE RUN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_kitchen",
+              "cam": "track"
+            },
+            {
+              "on": "will",
+              "head": "WILL EARL",
+              "hi": "OUTSMART IT?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_kitchen",
+              "cam": "orbit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "The screen fines him $100 for illegal carbs. Ice dispenser shoots frozen paintballs!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fridgehoa_kitchen",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "ILLEGAL",
+              "hi": "CARBS FINE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_kitchen",
+              "cam": "whip"
+            },
+            {
+              "on": "ice",
+              "head": "FROZEN",
+              "hi": "PAINTBALLS!",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_kitchen",
+              "cam": "spin"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "His milk expired six minutes ago. Fridge calls the watch commander!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fridgehoa_kitchen",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "MILK",
+              "hi": "EXPIRED!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_kitchen",
+              "cam": "track"
+            },
+            {
+              "on": "fridge",
+              "head": "WATCH",
+              "hi": "COMMANDER!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_kitchen",
+              "cam": "dutch"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "Inside a giant freezer court, a toaster audits his taxes. Blender files noise complaints!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fridgehoa_court",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FREEZER",
+              "hi": "COURTROOM!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_court",
+              "cam": "crane"
+            },
+            {
+              "on": "blender",
+              "head": "BLENDER",
+              "hi": "NOISE CASE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_court",
+              "cam": "orbit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Patrol appliances tow his casserole and boot his microwave outside!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fridgehoa_driveway",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PATROL",
+              "hi": "TOWING!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_driveway",
+              "cam": "whip"
+            },
+            {
+              "on": "boot",
+              "head": "MICROWAVE",
+              "hi": "BOOTED!",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_driveway",
+              "cam": "vertigo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "Real fact: smart fridges connect online, HOAs enforce bylaws. Earl escapes via dog door!",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fridgehoa_court",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL",
+              "hi": "FACT!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_court",
+              "cam": "track"
+            },
+            {
+              "on": "hoas",
+              "head": "HOAS",
+              "hi": "BYLAWS!",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_court",
+              "cam": "crane"
+            },
+            {
+              "on": "earl",
+              "head": "EARL",
+              "hi": "ESCAPES!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_driveway",
+              "cam": "spin"
+            }
+          ]
+        },
+        "reveal": true
+      },
+      {
+        "id": "s8",
+        "narration": "Earl pays $100. Would you sneak back for cheese tonight?",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fridgehoa_driveway",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL",
+              "hi": "$100 FINE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_driveway",
+              "cam": "dutch"
+            },
+            {
+              "on": "would",
+              "head": "WOULD YOU",
+              "hi": "SNEAK BACK?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_fridgehoa_driveway",
+              "cam": "orbit"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "youtube_title": "What If Your Smart Fridge Joined the HOA?",
+      "hashtags": [
+        "#SmartHome",
+        "#HOA",
+        "#Funny"
+      ]
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_fridgehoa_kitchen",
+      "descripcion": "Suburban kitchen interior at night, clay 3D style with soft plastic shading, beveled edges, light cavity edges and thin outlines, real-scale drawers, handles, hinges and joints. Floor: checkered tile. Ceiling (techo): white ceiling with beams and recessed warm lights. Four walls (cuatro paredes): north wall with upper cabinets and a giant double-door smart fridge with touchscreen door screen, laser-grid emitters and ice dispenser; south wall with hallway doorway and pantry door; east wall with sink counter and a window (ventana) over the sink looking to the driveway, street, lawns, neighbor houses and night sky; west wall with patio window looking to backyard fence, trees and neighboring houses. Through all windows the exterior is visible in every direction: street, parked cars, houses, trees and moonlit sky. Counters hold stove, microwave, toaster, blender, cheese plate and expired milk carton at real scale."
+    },
+    {
+      "id": "toon_fridgehoa_court",
+      "descripcion": "HOA courtroom inside a giant walk-in freezer, clay 3D style with soft plastic shading, beveled edges, light cavity edges and thin outlines, real-scale freezer drawers, handles, hinges and joints. Floor: icy metal tiles with a drain. Ceiling (techo): insulated ceiling panels, hanging frost lights, ventilation ducts and icicles. Four walls (cuatro paredes): north wall with judge bench made of freezer shelves, HOA seal and rule signs; south wall with defendant table, audience freezer-shelf chairs and a clear standing mark for Earl; east wall with frosted window (ventana) showing the kitchen and, beyond it, driveway, street and neighbor houses at night; west wall with frosted window showing patrol appliances outside in the driveway. Exterior is visible through the windows in all directions: kitchen, driveway, street, houses, trees and night sky. Objects: toaster auditor judge with tax papers and calculator, blender with noise-complaint clipboard, frozen casserole evidence dish, gavel and stacked freezer shelves."
+    },
+    {
+      "id": "toon_fridgehoa_driveway",
+      "descripcion": "Suburban driveway exterior at night, clay 3D style with soft plastic shading, beveled edges, light cavity edges and thin outlines, real-scale objects with handles, hinges and joints. Floor: asphalt driveway with painted lines, cracks, traffic cones and lawn edges. Ceiling (techo): open night sky with moon, clouds and porch lights. Boundaries on four sides instead of interior walls (paredes): north side house facade with garage door, glowing kitchen window (ventana) and dog door; south side curb, mailbox and street with a streetlamp; east side neighbor house, lawn, fence and trees; west side neighbor house and houses across the street. Exterior in all directions: houses, lawns, trees, parked cars, street and sky. Objects: giant smart-fridge patrol tow vehicle with cable hook towing a casserole dish on a trailer, yellow wheel boot clamped on a microwave on a cart, patrol toaster car, blender scooter, HOA signs and trash bins with lids."
+    }
+  ],
+  "errores": [
+    "claim c1: el texto no aparece tal cual en su fuente (o la fuente no abre)",
+    "claim c2: el texto no aparece tal cual en su fuente (o la fuente no abre)"
+  ],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if your Smart Fridge joined the local HOA?",
+    "premise": "What if smart kitchen appliances gained artificial intelligence and began enforcing suburban HOA regulations on your diet?",
+    "cold_open": "My own refrigerator just towed my leftover casserole and put a yellow boot on my microwave!",
+    "beats": [
+      "You sneak into your own kitchen for midnight cheese, and a laser grid clamps your jaw shut instantly!",
+      "The door screen slaps you with a hundred-dollar fine for unapproved carbohydrate storage!",
+      "Try opening the freezer door and the ice dispenser fires frozen paintball rounds at your shins!",
+      "It calls the neighborhood watch commander because your milk expired six minutes ago!",
+      "Next thing you know, the toaster is auditing your tax returns while the blender files a noise complaint!"
+    ],
+    "sets": [
+      "Suburban Kitchen with Laser-Grid Fridge",
+      "HOA Courtroom inside a Giant Freezer",
+      "Suburban Driveway with Patrol Appliances"
+    ],
+    "topical": "AI Smart Home tech invasion and suburban HOA horror stories",
+    "why_viral": "Combines late-night snack relatability with the universally despised suburban HOA trope."
+  },
+  "por_que": "La nevera inteligente (objeto cotidiano) se rebela y escala a institución absurda (HOA) con consecuencia física creciente: multas, citaciones y desahucio por un yogur caducado.",
+  "revisor": {
+    "nota": 4,
+    "problemas": [
+      "La nevera inteligente encaja en 'tecnología que se rebela', pero la ejecución cae en 'juicios' (tribunal gigante, auditoría de tostadora) y 'transformaciones sin sentido' (heladera que remolca, dispensador que dispara paintballs), vetados por Luis.",
+      "No hay una mecánica de chiste clara ni escalada física coherente: salta de multa a paintballs a tribunal de electrodomésticos a fuga por puerta de perro sin consecuencia visible que crezca hasta un final absurdo y físico.",
+      "El remate (pagar $100 y volver a por queso) es plano, no absurdo ni físico; Luis quiere final tipo 'caja tamaño Kansas', 'dragón', 'su propio funeral'.",
+      "Tono genérico 'sketch de electrodomésticos parlantes', sin gesto cotidiano muy americano reconocible (propinas, Costco, 'no ice', gender reveal, Tesla, Apple Watch, Bless you...).",
+      "Frases s2, s3, s5, s7 son exposición o datos, no remates; faltan payoffs por escena."
+    ],
+    "arreglos": [
+      "Cambia el objeto: usa un gesto USA de la lista 'Sí' (ej. Earl pide 'no ice' en un drive-thru y el dispensador llama al FBI; o su Tesla solo navega a Ohio; o su Apple Watch organiza su funeral).",
+      "Define UNA mecánica de escalada: cada frase añade una capa física más grande (multa → persecución → SWAT → consecuencia desproporcionada visible).",
+      "Elimina tribunal de electrodomésticos, tostadora auditora, paintballs, puerta de perro; son 'transformaciones sin sentido' y 'juicios'.",
+      "Final físico y absurdo: la nevera (o el objeto elegido) le construye una jaula de hielo en el jardín del tamaño de Kansas, o le envía la factura en un iceberg que aplasta su camioneta, o el FBI le congela la cuenta y la nevera se come la casa.",
+      "Escribe 8 frases con remate cada una; segunda persona (tú/Earl); estilo @elrizoloco: seco, visual, 'What if...'."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "falta fuente"
+}

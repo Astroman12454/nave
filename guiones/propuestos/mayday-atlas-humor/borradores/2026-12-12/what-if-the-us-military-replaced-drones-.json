@@ -1,0 +1,490 @@
+{
+  "episode": {
+    "episode_id": "2026-12-12-tactical-geese-01-en",
+    "title": "What if the US Military replaced drones with angry Geese?",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "ending_first hook + military absurdity + high-dopamine camera shifts",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "survive the tactical goose apocalypse"
+    },
+    "promise": {
+      "line": "Can the world survive them?",
+      "payoff": "s7"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "sources": [
+      {
+        "id": "dod",
+        "title": "Department of Defense — Defense Budget",
+        "url": "https://comptroller.defense.gov/"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The Department of Defense budget for fiscal year 2025 is $849.8 billion.",
+        "source_ids": [
+          "dod"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "The Department of Defense budget for fiscal year 2025 is $849.8 billion.",
+        "source_ids": [
+          "dod"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "You surrender immediately. A goose in a helmet just took your tank.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_desert_battlefield",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOU",
+              "hi": "SURRENDER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "bg": "toon_desert_battlefield",
+              "cam": "whip"
+            },
+            {
+              "on": "tank",
+              "head": "A GOOSE",
+              "hi": "TOOK YOUR TANK",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_desert_battlefield",
+              "cam": "vertigo",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl thinks the Pentagon spent too much. Can the world survive them?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_pentagon_warroom",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_pentagon_warroom",
+              "cam": "spin"
+            },
+            {
+              "on": "spent",
+              "head": "SPENT",
+              "hi": "TOO MUCH",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_pentagon_warroom",
+              "cam": "track"
+            },
+            {
+              "on": "survive",
+              "head": "CAN THE WORLD",
+              "hi": "SURVIVE THEM?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_pentagon_warroom",
+              "cam": "orbit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "They scrapped stealth jets for tactical honkers. Now they fly in chaos!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cargo_plane_bay",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SCRAPPED",
+              "hi": "STEALTH JETS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_cargo_plane_bay",
+              "cam": "whip"
+            },
+            {
+              "on": "chaos",
+              "head": "FLY IN",
+              "hi": "CHAOS",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_cargo_plane_bay",
+              "cam": "dutch"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s4",
+        "narration": "Forget generals. Now a redneck drops breadcrumbs from a C-130 plane!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cargo_plane_bay",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FORGET",
+              "hi": "GENERALS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_cargo_plane_bay",
+              "cam": "crane"
+            },
+            {
+              "on": "breadcrumbs",
+              "head": "DROPS",
+              "hi": "BREADCRUMBS",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_cargo_plane_bay",
+              "insert": "breadcrumb",
+              "cam": "crash"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s5",
+        "narration": "They don't use bombs. They just hiss until battalions surrender in fear!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_desert_battlefield",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "NO",
+              "hi": "BOMBS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_desert_battlefield",
+              "cam": "orbit"
+            },
+            {
+              "on": "hiss",
+              "head": "THEY JUST",
+              "hi": "HISS",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shock",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "bg": "toon_desert_battlefield",
+              "cam": "track"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s6",
+        "narration": "Global peace happened fast. Nobody wants to fight a pissed-off goose!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_pentagon_warroom",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "GLOBAL",
+              "hi": "PEACE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_pentagon_warroom",
+              "cam": "spin"
+            },
+            {
+              "on": "goose",
+              "head": "PISSED-OFF",
+              "hi": "GOOSE",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_pentagon_warroom",
+              "cam": "whip"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s7",
+        "narration": "Real fact: The Department of Defense budget for fiscal year 2025 is $849.8 billion. Earl is out of a job.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_desert_battlefield",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL",
+              "hi": "FACT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_desert_battlefield",
+              "cam": "orbit"
+            },
+            {
+              "on": "budget",
+              "head": "DOD BUDGET",
+              "hi": "$849.8 BILLION",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shock",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_desert_battlefield",
+              "cam": "track"
+            },
+            {
+              "on": "job",
+              "head": "EARL IS",
+              "hi": "UNEMPLOYED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "bg": "toon_desert_battlefield",
+              "cam": "dutch"
+            }
+          ]
+        },
+        "reveal": true
+      },
+      {
+        "id": "s8",
+        "narration": "The geese now run the government. Would you let a goose lead your country?",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_pentagon_warroom",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "THE",
+              "hi": "GEESE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_pentagon_warroom",
+              "cam": "crane"
+            },
+            {
+              "on": "country",
+              "head": "WOULD YOU",
+              "hi": "LET THEM LEAD?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_pentagon_warroom",
+              "cam": "orbit"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "youtube_title": "Replacing Drones with Angry Geese",
+      "hashtags": [
+        "#Military",
+        "#CanadaGoose",
+        "#Absurdity"
+      ]
+    }
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_pentagon_warroom",
+      "descripcion": "A high-tech military war room. Four walls of dark grey matte metal with huge glowing blue holographic maps of the world. The ceiling is a grid of LED panels. Windows show a rainy DC skyline with the Washington Monument. The room is filled with tactical desks, but instead of officers, there are Canadian geese wearing tiny olive-drab military helmets sitting on the keyboards."
+    },
+    {
+      "id": "toon_cargo_plane_bay",
+      "descripcion": "The interior of a C-130 cargo bay. Ribbed metallic walls and floor with tie-down rings. The rear ramp is open, showing a bright blue sky with scattered clouds. The ceiling has yellow cargo rails and dim industrial lights. A redneck character in overalls is standing by the ramp, tossing breadcrumbs into the wind."
+    },
+    {
+      "id": "toon_desert_battlefield",
+      "descripcion": "An expansive sandy desert under a scorching yellow sun. 360-degree dunes. In the center, a massive olive-green tank is tilted sideways. The tank's hatch is open, and a goose with a tiny tactical vest is perched on the barrel. Hissing geese are swarming the sandy ground around the vehicle."
+    }
+  ],
+  "errores": [
+    "humor: 105 palabras; entre 55 y 100 (20–32 s como el Short de referencia)",
+    "scenes[6] (s7).visual: 13 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "scenes[7] (s8).visual: 13 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "claim c1: el texto no aparece tal cual en su fuente (o la fuente no abre)",
+    "claim c2: el texto no aparece tal cual en su fuente (o la fuente no abre)"
+  ],
+  "modelo": "openrouter/google/gemma-4-31b-it:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if the US Military replaced drones with angry Geese?",
+    "premise": "What if defense contractors scrapped billion-dollar stealth jets to deploy aggressive Canadian geese on foreign war zones?",
+    "cold_open": "A squadron of tactical geese in night-vision goggles just hijacked my riding mower and stole my wallet!",
+    "beats": [
+      "The Pentagon cut five hundred billion from radar research to breed tactical honkers with pure bad attitudes!",
+      "Enemy radar can't track them because they fly in a V-formation of absolute unspeakable chaos!",
+      "Air Force commanders got replaced by a redneck throwing stale breadcrumbs out the back of a C-130!",
+      "They don't drop bombs, they just hiss violently at enemy commanders until whole battalions surrender!",
+      "Global peace was achieved in three hours because nobody on earth wants to fight a pissed-off goose!"
+    ],
+    "sets": [
+      "Pentagon War Room swarming with geese in military helmets",
+      "Military Cargo Plane Bay dropping flock of geese",
+      "Desert Battlefield Tank surrounded by angry hissing geese"
+    ],
+    "topical": "US military spending debates vs famous Canada Goose aggression memes",
+    "why_viral": "Canadian geese are universally recognized internet menace animals; combining them with elite military operations creates peak absurdity."
+  },
+  "por_que": "Gansos canadenses (reacción desproporcionada/institucional) sustituyen drones militares; escalada visible: honk táctico, convoy de gansos, tratado de paz firmado con migas de pan.",
+  "revisor": {
+    "nota": 3,
+    "problemas": [
+      "No hay gesto cotidiano americano reconocible (empieza en el Pentágono, muy macro), no hay objeto/tecnología que se rebele contra Earl, no hay reacción desproporcionada de instituciones contra Earl (él solo observa), la consecuencia no crece desde lo personal hasta lo absurdo-físico (salto a 'paz mundial' y 'gansos gobiernan' sin escalada visual), Earl no sufre el chiste en carne propia (termina 'sin trabajo' en off), final en pregunta abstracta sin imagen física ni remate visual.",
+      "Estructura de 'hechos/lore' en vez de mecánica de chiste por frase: s1-s6 son exposición de mundo, s7 dato real, s8 pregunta al aire. No hay 'tú' real: el espectador no hace nada, solo ve gansos.",
+      "Tema 'animales influencers/gobierno' y 'transformación sin sentido' (gansos = ejército/gobierno) caen en 'No' de Luis. Falta la firma: Earl hace algo tonto → sistema le aplasta → caja tamaño Kansas / dragón / funeral."
+    ],
+    "arreglos": [
+      "Cambia el disparador: Earl hace un gesto cotidiano (p.ej. tira migas de pan en el parque / pone comedero 'táctico' / grita 'Bless you' a un ganso).",
+      "Que la tecnología/objeto se rebele: su nuevo timbre Ring / Alexa / nevera inteligente detecta 'amenaza aérea' y llama a la Guardia Nacional / FBI / drones.",
+      "Escala físico-visual por frases: 1 ganso con casco → 100 gansos en formación → C-130 tira pan → Earl en paracaídas perseguido por bandada → caja Amazon tamaño Kansas con granos para gansos → Earl vive en el ático y los gansos cobran el alquiler.",
+      "Remate final absurdo y físico: Earl firma el acta de rendición con el pico / le ponen anilla en la oreja / su casa es nido oficial del Pentágono.",
+      "Mantén 'tú' directo: 'Tiras una miga → un ganso te exige el 20 % de propina → el FBI te acusa de terrorismo aviar → acabas en el nido del Lincoln Memorial firmando la paz con pan rallado'."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "con errores"
+}
