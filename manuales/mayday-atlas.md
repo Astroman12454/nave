@@ -1,7 +1,11 @@
 # Manual · Mayday Atlas
 
-Shorts en **inglés** de desastres y supervivencias reales (aire, mar, tierra, supervivencia extrema, Guerra Fría).
-Público objetivo: **Estados Unidos**.
+Shorts en **inglés**. Público objetivo: **Estados Unidos**.
+
+> **Formato vigente (Luis, 12-12-2026): SOLO HUMOR con Earl**, caricatura de paleto estadounidense, en vídeos «What if…»
+> (p. ej. «What if you were born in Ohio?»): parodia exagerada y malhablada, animación de personaje al estilo de @elrizoloco.
+> Nada de desastres ni supervivencias reales hasta nuevo aviso. Los bots analizan y copian **humor animado y formatos «what if»**.
+> Lo de abajo sobre casos reales está en pausa.
 
 ## Cuentas
 
