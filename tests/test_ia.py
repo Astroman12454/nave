@@ -8,7 +8,7 @@ import ia  # noqa: E402
 
 def test_salta_a_la_siguiente_ia_si_gemini_no_tiene_cuota(monkeypatch):
     monkeypatch.setenv("GEMINI_API_KEY", "x"); monkeypatch.setenv("GROQ_API_KEY", "y")
-    for v in ("CEREBRAS_API_KEY", "OPENROUTER_API_KEY", "MISTRAL_API_KEY"):
+    for v in ("NVIDIA_API_KEY", "CEREBRAS_API_KEY", "OPENROUTER_API_KEY", "MISTRAL_API_KEY"):
         monkeypatch.delenv(v, raising=False)
     ia._cache_modelos.clear()
 
@@ -32,9 +32,23 @@ def test_openrouter_solo_modelos_gratis(monkeypatch):
 
 
 def test_sin_claves_lo_dice_claro(monkeypatch):
-    for v in ("GEMINI_API_KEY", "GROQ_API_KEY", "CEREBRAS_API_KEY", "OPENROUTER_API_KEY", "MISTRAL_API_KEY"):
+    for v in ("GEMINI_API_KEY", "GROQ_API_KEY", "NVIDIA_API_KEY", "CEREBRAS_API_KEY", "OPENROUTER_API_KEY", "MISTRAL_API_KEY"):
         monkeypatch.delenv(v, raising=False)
     try:
         ia.preguntar("x"); assert False
     except RuntimeError as e:
         assert "No hay ninguna IA configurada" in str(e)
+
+
+def test_nvidia_entra_en_la_cadena_tras_groq(monkeypatch):
+    for v in ("GEMINI_API_KEY", "GROQ_API_KEY", "CEREBRAS_API_KEY", "OPENROUTER_API_KEY", "MISTRAL_API_KEY"):
+        monkeypatch.delenv(v, raising=False)
+    monkeypatch.setenv("NVIDIA_API_KEY", "n"); ia._cache_modelos.clear()
+
+    def falsa(url, cuerpo, cab, timeout):
+        assert "integrate.api.nvidia.com" in url
+        if url.endswith("/models"):
+            return {"data": [{"id": "nvidia/nv-embedqa-e5-v5"}, {"id": "meta/llama-3.3-70b-instruct"}]}
+        return {"choices": [{"message": {"content": "ok"}}]}
+    monkeypatch.setattr(ia, "_peticion", falsa)
+    assert ia.preguntar("x")[1] == "nvidia/meta/llama-3.3-70b-instruct"

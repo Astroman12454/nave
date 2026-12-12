@@ -3,6 +3,7 @@
 Proveedores con plan gratuito y API de texto (solo librería estándar, sin dependencias):
   gemini      GEMINI_API_KEY      Google AI Studio. El único que puede «ver» un vídeo de YouTube por su URL.
   groq        GROQ_API_KEY        console.groq.com (modelos Llama/Qwen abiertos, muy rápido)
+  nvidia      NVIDIA_API_KEY      build.nvidia.com (NIM, plan gratuito; ~40 peticiones/min)
   cerebras    CEREBRAS_API_KEY    cloud.cerebras.ai
   openrouter  OPENROUTER_API_KEY  openrouter.ai (solo modelos con precio 0, «:free»)
   mistral     MISTRAL_API_KEY     console.mistral.ai (plan «Experiment», gratis)
@@ -23,14 +24,16 @@ import urllib.request
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models"
 OPENAI_COMPAT = {
     "groq": ("https://api.groq.com/openai/v1", "GROQ_API_KEY"),
+    "nvidia": ("https://integrate.api.nvidia.com/v1", "NVIDIA_API_KEY"),
     "cerebras": ("https://api.cerebras.ai/v1", "CEREBRAS_API_KEY"),
     "openrouter": ("https://openrouter.ai/api/v1", "OPENROUTER_API_KEY"),
     "mistral": ("https://api.mistral.ai/v1", "MISTRAL_API_KEY"),
 }
-ORDEN = ["gemini", "groq", "cerebras", "openrouter", "mistral"]
+ORDEN = ["gemini", "groq", "nvidia", "cerebras", "openrouter", "mistral"]
 # Preferencias por proveedor: el primer modelo disponible cuyo id contenga alguno de estos textos, en este orden.
 PREFIERE = {
     "groq": ["llama-3.3-70b", "llama-4", "qwen", "gpt-oss-120b", "70b"],
+    "nvidia": ["llama-3.3-70b", "deepseek", "qwen", "nemotron", "70b"],
     "cerebras": ["gpt-oss-120b", "qwen-3", "llama-3.3-70b", "llama"],
     "openrouter": ["deepseek", "llama-3.3-70b", "qwen", "gemma"],
     "mistral": ["mistral-large", "mistral-medium", "mistral-small"],
@@ -78,7 +81,7 @@ def _modelos(p: str) -> list[str]:
             pr = m.get("pricing", {})
             if not (mid.endswith(":free") or (str(pr.get("prompt")) in ("0", "0.0") and str(pr.get("completion")) in ("0", "0.0"))):
                 continue
-        if re.search(r"whisper|tts|embed|guard|vision-only|audio|image", mid, re.I):
+        if re.search(r"whisper|tts|embed|guard|vision-only|audio|image|rerank|safety|parse|reward|clip|vila|-vl|ocr", mid, re.I):
             continue
         ids.append(mid)
     orden = []
