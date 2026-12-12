@@ -7,7 +7,7 @@ Fase actual: **3 · Guionista + revisiones de Claude** (fase 2 en prueba)
 | Explorador | En prueba (cada noche 03:17; filtro de tema, exclusiones ampliadas 10-12 y 12-12 —terror de ficción, huevos—; ventana de 7 días si un canal sale a 0) | 2026-12-11 19:11 ✓ (MA 2, ambos fuera del nicho · ORYNAX 7; el cron llega con ~16 h de retraso) |
 | Analista | En prueba (tras el Explorador); ⚠️ 1 fallo: Gemini 429 (cuota agotada), no es del código | 2026-12-11 19:11 ✗ (0 vídeos analizados) |
 | Guionista Mayday Atlas | En prueba (07:17); ⚠️ 7.º día con la búsqueda de Gemini en 429: escribe sin ella y con fuentes inventadas | 2026-12-12 00:39 ✓ (Poon Lim y Texas City aprobados tras reescribirlos) |
-| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; sin informe ni commit en 7 días (comprobado 12-12 08:40) — revisar el Mac (registros) | — (sin informes aún) |
+| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; sin informe ni commit en 7 días (comprobado 12-12 13:40) — revisar el Mac (registros) | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
 | Estadístico | Pendiente (fase 6) | — |
