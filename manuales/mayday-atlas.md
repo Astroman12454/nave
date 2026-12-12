@@ -6,6 +6,10 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
 > (p. ej. «What if you were born in Ohio?»): parodia exagerada y malhablada, animación de personaje al estilo de @elrizoloco.
 > Nada de desastres ni supervivencias reales hasta nuevo aviso. Los bots analizan y copian **humor animado y formatos «what if»**.
 > Lo de abajo sobre casos reales está en pausa.
+>
+> **Norma de Luis (12-12-2026): copiar solo lo que encaja con NUESTRO estilo.** De un viral se copia una técnica cuando sirve a
+> los vídeos de Earl tal como los hacemos (gancho, ritmo, tipo de chiste, estructura), nunca un rasgo suelto solo porque
+> otro canal lo usa (p. ej. numerar episodios porque otro numera). Cada «Qué copiar» debe decir por qué encaja con Earl.
 
 ## Cuentas
 
