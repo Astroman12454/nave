@@ -107,5 +107,10 @@
   },
   "ideas_humor": {
     "ideas_por_dia": 6
+  },
+  "guionista_humor": {
+    "guiones_por_dia": 3,
+    "nota_minima": 7,
+    "nota": "Sala de guionistas de Earl (12-12-2026): juez + guionista + revisor con IAs gratuitas; valida con el motor real"
   }
 }

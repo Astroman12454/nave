@@ -131,9 +131,8 @@ def preguntar(texto: str, *, gemini_modelos: list[str] | None = None, video_url:
     """
     gm = gemini_modelos or ["gemini-3.5-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite"]
     errores = []
-    for p in disponibles():
-        if solo and p not in solo:
-            continue
+    hay = disponibles()
+    for p in ([x for x in solo if x in hay] if solo else hay):   # con «solo», en ese orden (p. ej. revisor distinto del guionista)
         try:
             if p == "gemini":
                 return _gemini(texto, gm, video_url, buscar, timeout)

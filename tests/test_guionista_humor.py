@@ -1,0 +1,49 @@
+"""Sala de guionistas de Earl: el validador real del motor decide, los escenarios nuevos se aceptan y los errores vuelven al guionista."""
+import json
+import os
+import sys
+from pathlib import Path
+
+import pytest
+
+MOTOR = Path(os.environ.get("MOTOR_DIR", Path(__file__).resolve().parents[1] / "motor"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "bots"))
+pytestmark = pytest.mark.skipif(not (MOTOR / "cutaway").exists(), reason="sin el motor descargado en ./motor")
+
+
+def _episodio_nuevo(gh):
+    ep = gh.episodios_humor(1)[0]
+    s = json.dumps(ep)
+    nombres = sorted({b["bg"] for sc in ep["scenes"] for b in sc["visual"]["beats"] if b.get("bg", "").startswith("toon_")}, key=len, reverse=True)
+    for i, n in enumerate(nombres):
+        s = s.replace(f'"{n}"', f'"toon_zz{i}"')
+    ep = json.loads(s)
+    ep["episode_id"] = "2099-01-01-test-earl-01-en"
+    return ep, [f"toon_zz{i}" for i in range(len(nombres))]
+
+
+def test_escenarios_nuevos_se_aceptan_y_lo_demas_lo_juzga_el_motor(monkeypatch):
+    monkeypatch.setenv("MOTOR_DIR", str(MOTOR))
+    import guionista_humor as gh
+    monkeypatch.setattr(gh, "comprobar_fuentes", lambda ep: [])
+    ep, nuevos = _episodio_nuevo(gh)
+    assert gh.validar(ep, nuevos) == []
+    ep["scenes"][0]["narration"] = "Earl runs."          # sin «you» y demasiado corto
+    errs = gh.validar(ep, nuevos)
+    assert any("de tú" in e for e in errs) and any("palabras" in e for e in errs)
+
+
+def test_el_guionista_corrige_con_los_errores_del_validador(monkeypatch):
+    import guionista_humor as gh
+    monkeypatch.setattr(gh, "comprobar_fuentes", lambda ep: [])
+    bueno, nuevos = _episodio_nuevo(gh)
+    malo = json.loads(json.dumps(bueno)); malo["captions_style"] = "plain"
+    prompts = []
+
+    def falsa(texto, **kw):
+        prompts.append(texto)
+        ep = malo if len(prompts) == 1 else bueno
+        return "```json\n" + json.dumps({"episode": ep, "sets_nuevos": [{"id": n, "descripcion": "x"} for n in nuevos]}) + "\n```", "groq/x", {}
+    monkeypatch.setattr(gh.ia, "preguntar", falsa)
+    r = gh.escribir({"title": "What if"}, {"estilo": "", "gustos": ""}, [], bueno)
+    assert r["errores"] == [] and r["intentos"] == 2 and "karaoke" in prompts[1]
