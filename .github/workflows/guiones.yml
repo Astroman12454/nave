@@ -41,4 +41,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for p in informes guiones bots/estado.json; do [ -e "$p" ] && git add "$p"; done
           git diff --cached --quiet || git commit -m "Guiones $(TZ=Europe/Madrid date +%F)"
-          git pull --rebase --autostash && git push
+          git pull --rebase --autostash -X theirs && git push
