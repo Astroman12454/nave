@@ -1,0 +1,389 @@
+{
+  "episode": {
+    "episode_id": "2026-12-12-waffle-jukebox-01-en",
+    "title": "What if Neuralink hooked you to a Waffle House jukebox?",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "country_upbeat",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "Combina IA/Tech con cultura sureña absurda; clímax primero + dilema final.",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "Silenciar el chip y sobrevivir a las cyborgs"
+    },
+    "promise": {
+      "line": "So if you see Earl twitching at the pump, don't call an ambulance—just tip my ears!",
+      "payoff": "s5"
+    },
+    "variety_exception": "Luis 11-12-2026 11:00/11:15: «Mantener ritmo rápido, cortes secos, voz sin pausas»",
+    "characters": [
+      {
+        "name": "CyberWaitress",
+        "description": "Cyborg de servicio, hostil y con apariencia de camarera de Waffle House."
+      }
+    ],
+    "sources": [],
+    "claims": [],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "Your ears are blasting syrup at high pressure because Earl's Neuralink auto-updated!",
+        "claim_ids": [],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_syrup_nebula_arena",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "BLASTING",
+              "hi": "SYRUP",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "punch",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "bg": "toon_syrup_nebula_arena",
+              "cam": "whip"
+            },
+            {
+              "on": "high",
+              "head": "PRESSURE",
+              "hi": "NOW",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "tread",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_syrup_nebula_arena",
+              "cam": "vertigo",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s2",
+        "narration": "Earl rewound three minutes trying a coat hanger for free Wi-Fi, but now his skull plays 'Free Bird' loud enough to shatter glass.",
+        "claim_ids": [],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_brain_scan_rv_den",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "THREE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_brain_scan_rv_den",
+              "cam": "spin"
+            },
+            {
+              "on": "free",
+              "head": "WIFI",
+              "hi": "FAIL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_brain_scan_rv_den",
+              "cam": "track"
+            },
+            {
+              "on": "shatter",
+              "head": "GLASS",
+              "hi": "FREEBIRD",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "bg": "toon_brain_scan_rv_den",
+              "cam": "dutch"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s3",
+        "narration": "The cyber-waitress tried to reboot Earl using a red-hot waffle iron in the Neon Cyber-Waffle Kitchen.",
+        "claim_ids": [],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_neon_cyber_waffle_kitchen",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WAITRESS",
+              "hi": "ATTACK",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_neon_cyber_waffle_kitchen",
+              "cam": "whip"
+            },
+            {
+              "on": "waffle",
+              "head": "IRON",
+              "hi": "HOT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "punch",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "bg": "toon_neon_cyber_waffle_kitchen",
+              "cam": "orbit"
+            },
+            {
+              "on": "reboot",
+              "head": "BRAIN",
+              "hi": "FAIL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_neon_cyber_waffle_kitchen",
+              "cam": "vertigo"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s4",
+        "narration": "Earl fights the cyborgs in the Syrup Nebula Arena, avoiding their attempts to fix his glitchy Neuralink.",
+        "claim_ids": [],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_syrup_nebula_arena",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FIGHTS",
+              "hi": "CYBORGS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_syrup_nebula_arena",
+              "cam": "track"
+            },
+            {
+              "on": "avoiding",
+              "head": "GLITCH",
+              "hi": "FIX",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "tread",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "bg": "toon_syrup_nebula_arena",
+              "cam": "dutch"
+            },
+            {
+              "on": "neuralink",
+              "head": "CHIP",
+              "hi": "FAIL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_syrup_nebula_arena",
+              "cam": "orbit"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s5",
+        "narration": "So if you see Earl twitching at the pump, don't call an ambulance—just tip my ears!",
+        "claim_ids": [],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_neon_cyber_waffle_kitchen_pump",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "TIP",
+              "hi": "MY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_neon_cyber_waffle_kitchen_pump",
+              "cam": "whip"
+            },
+            {
+              "on": "EARS",
+              "head": "DON'T",
+              "hi": "CALL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_neon_cyber_waffle_kitchen_pump",
+              "cam": "track"
+            },
+            {
+              "on": "AMBULANCE",
+              "head": "JUST",
+              "hi": "TIP",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_neon_cyber_waffle_kitchen_pump",
+              "cam": "crane"
+            }
+          ]
+        },
+        "pace": "fast"
+      }
+    ],
+    "sets_nuevos": [
+      {
+        "id": "toon_syrup_nebula_arena",
+        "descripcion": "Un coliseo futurista con paredes curvas de neón azul y rojo. El techo es un vórtice de vapor rosa y amarillo (Nebula), y el suelo es metal desgastado con manchas de jarabe espeso. Ventanas muestran estrellas artificiales."
+      },
+      {
+        "id": "toon_brain_scan_rv_den",
+        "descripcion": "Interior de una caravana tecnológica. Paredes revestidas de paneles de escaneo biométrico parpadeantes (verde/cian). El techo es un domo de visualización estelar simulada. Se ve un monitor central con ondas cerebrales distorsionadas y una ventana pequeña al desierto cibernético exterior."
+      },
+      {
+        "id": "toon_neon_cyber_waffle_kitchen",
+        "descripcion": "Cocina industrial hiper-neón (rosa, verde eléctrico). Superficies de acero pulido con salpicaduras de jarabe digitalizado. El techo tiene rejillas de ventilación con luces estroboscópicas. Ventanas muestran la ciudad futurista bajo lluvia ácida."
+      },
+      {
+        "id": "toon_neon_cyber_waffle_kitchen_pump",
+        "descripcion": "Una estación de servicio retro-futurista dentro de la cocina. Dispensadores de combustible reemplazados por dispensadores de jarabe. El suelo es de baldosas brillantes y el fondo muestra la silueta de la CyberWaitress en modo de espera. Ventanas reflejan el neón intenso."
+      }
+    ]
+  },
+  "sets_nuevos": [],
+  "errores": [
+    "hook ending_first: la escena 1 debe adelantar un hecho del desenlace (comparte un claim con las últimas escenas)",
+    "regla 3: promise.line debe estar, tal cual, en la narración de las 2 primeras escenas",
+    "regla 3: la escena de la respuesta debe llevar reveal: true",
+    "regla 3: la escena de la respuesta debe traer al menos un dato nuevo (un claim que no salga antes): no des la respuesta antes",
+    "viral a (TikTok, 1–2 s): la primera frase tiene 12 palabras; máximo 10 y tiene que ser el desastre pasando",
+    "viral b (comentarios): la última frase de la última escena debe ser una pregunta de opinión o dilema, dicha en voz alta",
+    "music 'country_upbeat' no existe (dread, mystery, pursuit, tension_v2, cold_case, conspiracy)",
+    "personaje None: color debe ser #RRGGBB",
+    "scenes[0] (s1): sin claim_ids (marca \"framing\": true solo si no afirma ningún hecho)",
+    "scenes[0] (s1).visual.bg 'toon_syrup_nebula_arena' no existe (navy, slate, night, dark, ice, dusk, fog, paper, storm, pink_burst, yellow_burst, red, green, sea, beach, purple, set_river, set_suburb, set_corn, set_airport, set_whitehouse, set_launch, set_nursery, set_living, set_highway, set_forest, toon_suburb, toon_river, toon_nursery, toon_corn, toon_airport, toon_whitehouse, toon_launch, toon_living, toon_highway, toon_forest, toon_liftoff, toon_driveway, toon_locked, toon_cornroad, toon_coffee, toon_suburb_tip, toon_living_tip, toon_airport_tip, toon_whitehouse_tip, toon_liftoff_tip, toon_suburb_bow, toon_corn_cult, toon_corn_temple, toon_corn_left, toon_highway_cult, toon_whitehouse_cult, toon_coffee_survey, toon_living_captcha, toon_living_robot, toon_suburb_bots, toon_whitehouse_bots, toon_whitehouse_ask, toon_whitehouse_study, toon_living_toast, toon_garage, toon_garage_captcha, toon_garage_robot, toon_trailer, toon_trailer_bots, toon_mall, toon_mall_bots, toon_oval, toon_oval_ask, toon_oval_study, toon_kitchen, toon_kitchen_toast, toon_gas, toon_gas_found, toon_bowling, toon_laundro, toon_rodeo, toon_rodeo_count, toon_rodeo_found, toon_xmasyard, toon_xmasyard_wrap, toon_xmasyard_on, toon_xmasyard_blackout, toon_xmasyard_prize, toon_hardware, toon_substation)",
+    "scenes[0] (s1).visual.beats[0].bg 'toon_syrup_nebula_arena' no existe",
+    "scenes[0] (s1).visual.beats[1].bg 'toon_syrup_nebula_arena' no existe",
+    "scenes[1] (s2): sin claim_ids (marca \"framing\": true solo si no afirma ningún hecho)",
+    "scenes[1] (s2).visual.bg 'toon_brain_scan_rv_den' no existe (navy, slate, night, dark, ice, dusk, fog, paper, storm, pink_burst, yellow_burst, red, green, sea, beach, purple, set_river, set_suburb, set_corn, set_airport, set_whitehouse, set_launch, set_nursery, set_living, set_highway, set_forest, toon_suburb, toon_river, toon_nursery, toon_corn, toon_airport, toon_whitehouse, toon_launch, toon_living, toon_highway, toon_forest, toon_liftoff, toon_driveway, toon_locked, toon_cornroad, toon_coffee, toon_suburb_tip, toon_living_tip, toon_airport_tip, toon_whitehouse_tip, toon_liftoff_tip, toon_suburb_bow, toon_corn_cult, toon_corn_temple, toon_corn_left, toon_highway_cult, toon_whitehouse_cult, toon_coffee_survey, toon_living_captcha, toon_living_robot, toon_suburb_bots, toon_whitehouse_bots, toon_whitehouse_ask, toon_whitehouse_study, toon_living_toast, toon_garage, toon_garage_captcha, toon_garage_robot, toon_trailer, toon_trailer_bots, toon_mall, toon_mall_bots, toon_oval, toon_oval_ask, toon_oval_study, toon_kitchen, toon_kitchen_toast, toon_gas, toon_gas_found, toon_bowling, toon_laundro, toon_rodeo, toon_rodeo_count, toon_rodeo_found, toon_xmasyard, toon_xmasyard_wrap, toon_xmasyard_on, toon_xmasyard_blackout, toon_xmasyard_prize, toon_hardware, toon_substation)",
+    "scenes[1] (s2).visual.beats[0].bg 'toon_brain_scan_rv_den' no existe",
+    "scenes[1] (s2).visual.beats[1].bg 'toon_brain_scan_rv_den' no existe",
+    "scenes[1] (s2).visual.beats[2].bg 'toon_brain_scan_rv_den' no existe",
+    "scenes[1] (s2).visual: 12 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "scenes[2] (s3): sin claim_ids (marca \"framing\": true solo si no afirma ningún hecho)",
+    "scenes[2] (s3).visual.bg 'toon_neon_cyber_waffle_kitchen' no existe (navy, slate, night, dark, ice, dusk, fog, paper, storm, pink_burst, yellow_burst, red, green, sea, beach, purple, set_river, set_suburb, set_corn, set_airport, set_whitehouse, set_launch, set_nursery, set_living, set_highway, set_forest, toon_suburb, toon_river, toon_nursery, toon_corn, toon_airport, toon_whitehouse, toon_launch, toon_living, toon_highway, toon_forest, toon_liftoff, toon_driveway, toon_locked, toon_cornroad, toon_coffee, toon_suburb_tip, toon_living_tip, toon_airport_tip, toon_whitehouse_tip, toon_liftoff_tip, toon_suburb_bow, toon_corn_cult, toon_corn_temple, toon_corn_left, toon_highway_cult, toon_whitehouse_cult, toon_coffee_survey, toon_living_captcha, toon_living_robot, toon_suburb_bots, toon_whitehouse_bots, toon_whitehouse_ask, toon_whitehouse_study, toon_living_toast, toon_garage, toon_garage_captcha, toon_garage_robot, toon_trailer, toon_trailer_bots, toon_mall, toon_mall_bots, toon_oval, toon_oval_ask, toon_oval_study, toon_kitchen, toon_kitchen_toast, toon_gas, toon_gas_found, toon_bowling, toon_laundro, toon_rodeo, toon_rodeo_count, toon_rodeo_found, toon_xmasyard, toon_xmasyard_wrap, toon_xmasyard_on, toon_xmasyard_blackout, toon_xmasyard_prize, toon_hardware, toon_substation)",
+    "scenes[2] (s3).visual.beats[0].bg 'toon_neon_cyber_waffle_kitchen' no existe",
+    "scenes[2] (s3).visual.beats[1].bg 'toon_neon_cyber_waffle_kitchen' no existe",
+    "scenes[2] (s3).visual.beats[2].on 'reboot' no aparece en la narración de la escena después del beat anterior",
+    "scenes[2] (s3).visual.beats[2].bg 'toon_neon_cyber_waffle_kitchen' no existe",
+    "scenes[3] (s4): sin claim_ids (marca \"framing\": true solo si no afirma ningún hecho)",
+    "scenes[3] (s4).visual.bg 'toon_syrup_nebula_arena' no existe (navy, slate, night, dark, ice, dusk, fog, paper, storm, pink_burst, yellow_burst, red, green, sea, beach, purple, set_river, set_suburb, set_corn, set_airport, set_whitehouse, set_launch, set_nursery, set_living, set_highway, set_forest, toon_suburb, toon_river, toon_nursery, toon_corn, toon_airport, toon_whitehouse, toon_launch, toon_living, toon_highway, toon_forest, toon_liftoff, toon_driveway, toon_locked, toon_cornroad, toon_coffee, toon_suburb_tip, toon_living_tip, toon_airport_tip, toon_whitehouse_tip, toon_liftoff_tip, toon_suburb_bow, toon_corn_cult, toon_corn_temple, toon_corn_left, toon_highway_cult, toon_whitehouse_cult, toon_coffee_survey, toon_living_captcha, toon_living_robot, toon_suburb_bots, toon_whitehouse_bots, toon_whitehouse_ask, toon_whitehouse_study, toon_living_toast, toon_garage, toon_garage_captcha, toon_garage_robot, toon_trailer, toon_trailer_bots, toon_mall, toon_mall_bots, toon_oval, toon_oval_ask, toon_oval_study, toon_kitchen, toon_kitchen_toast, toon_gas, toon_gas_found, toon_bowling, toon_laundro, toon_rodeo, toon_rodeo_count, toon_rodeo_found, toon_xmasyard, toon_xmasyard_wrap, toon_xmasyard_on, toon_xmasyard_blackout, toon_xmasyard_prize, toon_hardware, toon_substation)",
+    "scenes[3] (s4).visual.beats[0].bg 'toon_syrup_nebula_arena' no existe",
+    "scenes[3] (s4).visual.beats[1].bg 'toon_syrup_nebula_arena' no existe",
+    "scenes[3] (s4).visual.beats[2].bg 'toon_syrup_nebula_arena' no existe",
+    "scenes[4] (s5): sin claim_ids (marca \"framing\": true solo si no afirma ningún hecho)",
+    "scenes[4] (s5).visual.bg 'toon_neon_cyber_waffle_kitchen_pump' no existe (navy, slate, night, dark, ice, dusk, fog, paper, storm, pink_burst, yellow_burst, red, green, sea, beach, purple, set_river, set_suburb, set_corn, set_airport, set_whitehouse, set_launch, set_nursery, set_living, set_highway, set_forest, toon_suburb, toon_river, toon_nursery, toon_corn, toon_airport, toon_whitehouse, toon_launch, toon_living, toon_highway, toon_forest, toon_liftoff, toon_driveway, toon_locked, toon_cornroad, toon_coffee, toon_suburb_tip, toon_living_tip, toon_airport_tip, toon_whitehouse_tip, toon_liftoff_tip, toon_suburb_bow, toon_corn_cult, toon_corn_temple, toon_corn_left, toon_highway_cult, toon_whitehouse_cult, toon_coffee_survey, toon_living_captcha, toon_living_robot, toon_suburb_bots, toon_whitehouse_bots, toon_whitehouse_ask, toon_whitehouse_study, toon_living_toast, toon_garage, toon_garage_captcha, toon_garage_robot, toon_trailer, toon_trailer_bots, toon_mall, toon_mall_bots, toon_oval, toon_oval_ask, toon_oval_study, toon_kitchen, toon_kitchen_toast, toon_gas, toon_gas_found, toon_bowling, toon_laundro, toon_rodeo, toon_rodeo_count, toon_rodeo_found, toon_xmasyard, toon_xmasyard_wrap, toon_xmasyard_on, toon_xmasyard_blackout, toon_xmasyard_prize, toon_hardware, toon_substation)",
+    "scenes[4] (s5).visual.beats[0].bg 'toon_neon_cyber_waffle_kitchen_pump' no existe",
+    "scenes[4] (s5).visual.beats[1].bg 'toon_neon_cyber_waffle_kitchen_pump' no existe",
+    "scenes[4] (s5).visual.beats[2].on 'AMBULANCE' no aparece en la narración de la escena después del beat anterior",
+    "scenes[4] (s5).visual.beats[2].bg 'toon_neon_cyber_waffle_kitchen_pump' no existe",
+    "scenes[4] (s5).visual: 15 palabras sin cambiar de titular (máximo 11; añade un beat)"
+  ],
+  "modelo": "nvidia/nvidia/nemotron-3.5-bolt-e4b",
+  "intentos": 2,
+  "idea": {
+    "title": "What if Neuralink hooked you to a Waffle House jukebox?",
+    "premise": "A glitched brain chip forces Earl to broadcast country music at lethal volumes while fighting cybernetic waitresses.",
+    "cold_open": "Earl blasting maple syrup out of his ears at high pressure while fighting a cyborg waitress in deep space!",
+    "beats": [
+      "I'm currently shooting 200 PSI of maple syrup out my ears because Neuralink auto-updated!",
+      "Rewind three minutes when I tried to bypass my brain chip with a coat hanger for free Wi-Fi.",
+      "Now every time I think about my ex, my skull plays 'Free Bird' loud enough to shatter glass!",
+      "The cyber-waitress tried to reboot my brain using a red-hot waffle iron!",
+      "So if you see me twitching at the pump, don't call an ambulance—just tip my ears!"
+    ],
+    "sets": [
+      "Neon Cyber-Waffle Kitchen",
+      "Brain-Scan RV Den",
+      "Syrup Nebula Arena"
+    ],
+    "topical": "Neuralink / Tech upgrades",
+    "why_viral": "Combines high-tech AI fear with absurd southern staple food culture, high energy visual contrast."
+  },
+  "por_que": "glitch tecnológico produce música country a volumen letal y conflicto con camareras cibernéticas, creando una reacción desproporcionada y física absurda",
+  "revisor": {
+    "nota": 4,
+    "problemas": [
+      "poco o nulo punchline en cada frase",
+      "consecuencia no crece de forma absurdamente física",
+      "no incorpora los gustos específicos de Luis (p.ej. propina <20%, no ice, etc)",
+      "estructura de chiste poco clara"
+    ],
+    "arreglos": [
+      "añadir un remate claro al final de cada frase que implique una exageración física (caja del tamaño de Kansas, dragón, etc)",
+      "incluir ejemplos de gestos cotidianos americanos y reacciones desproporcionadas de instituciones",
+      "estructurar la narración como una serie de mini‑chistes con escalada creciente"
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "estado": "con errores"
+}

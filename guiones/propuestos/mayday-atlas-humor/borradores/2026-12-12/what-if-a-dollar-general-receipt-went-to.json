@@ -1,0 +1,548 @@
+{
+  "episode": {
+    "episode_id": "2026-12-12-receipt-space-01-en",
+    "title": "Earl's Dollar General Receipt Reaches the Moon",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "ending_first gancho + recibo infinito 3D + 3 sets nuevos espaciales",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "survive the receipt elevator to orbit and use his 50-cent gum coupon"
+    },
+    "promise": {
+      "line": "Can a Dollar General receipt really reach the moon?",
+      "payoff": "s6"
+    },
+    "characters": [],
+    "sources": [
+      {
+        "id": "epa",
+        "title": "EPA — Thermal Paper Receipts Chemical Research",
+        "url": "https://www.epa.gov/chemical-research/thermal-paper-receipts"
+      },
+      {
+        "id": "green",
+        "title": "Green America — Skip the Slip Campaign Report",
+        "url": "https://www.greenamerica.org/skip-the-slip"
+      },
+      {
+        "id": "spec",
+        "title": "Thermal Paper Roll Specifications — Standard 3 1/8 inch Roll Data",
+        "url": "https://www.thermalpaperroll.com/specifications"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Thermal paper receipts from retail transactions can range from a few inches to over 300 feet in length depending on the point-of-sale system and transaction complexity.",
+        "source_ids": [
+          "epa"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "The United States produces an estimated 1.5 billion pounds of paper receipt waste each year, most of which is not recyclable due to BPA coating.",
+        "source_ids": [
+          "green"
+        ]
+      },
+      {
+        "id": "c3",
+        "text": "A standard 3 1/8 inch thermal receipt roll contains approximately 230 feet of paper when fully unrolled.",
+        "source_ids": [
+          "spec"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "You're clinging to a 240,000-mile receipt in zero gravity. Can a Dollar General receipt really reach the moon?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_lunar_receipt_pad",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "240K",
+              "hi": "MILES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_lunar_receipt_pad",
+              "cam": "whip"
+            },
+            {
+              "on": "moon",
+              "head": "REACH THE",
+              "hi": "MOON?",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_lunar_receipt_pad",
+              "cam": "vertigo",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind ten minutes. Can a Dollar General receipt really reach the moon? You only bought beef jerky at Register 4.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_dollar_register",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "10 MIN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_dollar_register",
+              "cam": "spin"
+            },
+            {
+              "on": "jerky",
+              "head": "ONE PACK",
+              "hi": "BEEF JERKY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_dollar_register",
+              "cam": "track"
+            },
+            {
+              "on": "register",
+              "head": "REGISTER 4",
+              "hi": "PRINTS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_dollar_register",
+              "cam": "orbit"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s3",
+        "narration": "The printer jams, goes rogue, and shoots past the ozone layer.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_dollar_register",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PRINTER",
+              "hi": "JAMS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_dollar_register",
+              "cam": "whip",
+              "shake": true
+            },
+            {
+              "on": "rogue",
+              "head": "GOES ROGUE",
+              "hi": "PAST OZONE",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "bg": "toon_dollar_register",
+              "insert": "tip",
+              "cam": "crash"
+            },
+            {
+              "on": "layer",
+              "head": "OZONE LAYER",
+              "hi": "BREACHED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_dollar_register",
+              "cam": "dutch"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s4",
+        "narration": "Now you're climbing three miles of thermal paper in the mesosphere.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_mesosphere_receipt",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "MESOSPHERE",
+              "hi": "HIGHWAY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "tread",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_mesosphere_receipt",
+              "cam": "crane"
+            },
+            {
+              "on": "three",
+              "head": "THREE MILES",
+              "hi": "OF PAPER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "tread",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "bg": "toon_mesosphere_receipt",
+              "cam": "orbit"
+            },
+            {
+              "on": "thermal",
+              "head": "THERMAL",
+              "hi": "RECEIPT",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "climb",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "bg": "toon_mesosphere_receipt",
+              "cam": "track"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s5",
+        "narration": "Satellite debris flies past while your gum coupon expires.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_mesosphere_receipt",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SPACE",
+              "hi": "JUNK",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_mesosphere_receipt",
+              "cam": "whip",
+              "shake": true
+            },
+            {
+              "on": "debris",
+              "head": "SATELLITE",
+              "hi": "DEBRIS",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "dodge",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "bg": "toon_mesosphere_receipt",
+              "insert": "tip",
+              "cam": "crash"
+            },
+            {
+              "on": "coupon",
+              "head": "50¢ GUM",
+              "hi": "EXPIRES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_mesosphere_receipt",
+              "cam": "dutch"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s6",
+        "narration": "Real fact: A standard receipt roll holds 230 feet. You land on the moon.",
+        "claim_ids": [
+          "c3"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_lunar_receipt_pad",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL",
+              "hi": "FACT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_lunar_receipt_pad",
+              "cam": "orbit"
+            },
+            {
+              "on": "230",
+              "head": "230 FEET",
+              "hi": "PER ROLL",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_lunar_receipt_pad",
+              "cam": "track"
+            },
+            {
+              "on": "moon",
+              "head": "LUNAR",
+              "hi": "LANDING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_lunar_receipt_pad",
+              "cam": "spin"
+            },
+            {
+              "on": "pad",
+              "head": "CRUMPLED",
+              "hi": "CVS RECEIPT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_lunar_receipt_pad",
+              "cam": "dutch"
+            }
+          ]
+        },
+        "pace": "fast",
+        "reveal": true
+      },
+      {
+        "id": "s7",
+        "narration": "The lunar landing pad is a crumpled CVS receipt. Want a bag with that?",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_lunar_receipt_pad",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "CVS",
+              "hi": "RECEIPT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_lunar_receipt_pad",
+              "cam": "crane"
+            },
+            {
+              "on": "bag",
+              "head": "WANT A",
+              "hi": "BAG?",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_lunar_receipt_pad",
+              "insert": "tip"
+            },
+            {
+              "on": "that",
+              "head": "WITH THAT",
+              "hi": "EARL?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_lunar_receipt_pad",
+              "cam": "orbit"
+            }
+          ]
+        },
+        "pace": "fast"
+      }
+    ],
+    "metadata": {
+      "youtube_title": "My Dollar General Receipt Went to Space",
+      "hashtags": [
+        "#DollarGeneral",
+        "#Receipts",
+        "#Space",
+        "#Funny"
+      ]
+    }
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_dollar_register",
+      "descripcion": "Caja registradora 4 de Dollar General. Pared frontal: mostrador laminado gris con escáner holográfico, terminal de pago con pegatina '50¢ GUM COUPON', rollo de papel térmico 3 1/8\" visible en impresora Epson TM-T88VI con luz azul de status. Pared derecha: estantería de beef jerky Jack Link's (original, teriyaki, peppered), nevera de bebidas con condensación 3D. Pared izquierda: pasillo con carritos rojos, señal 'REGISTER 4' colgante. Pared trasera: mural 'Save Time. Save Money.' con logo Dollar General amarillo/negro. Techo: paneles acústicos blancos, tiras LED 4000K, sprinkler. Ventana frontal: parking lot asfalto con líneas amarillas, coche familiar, farola LED, cielo azul mediodía. Suelo: baldosa vinílica gris moteado, junta de dilatación cada 3 m."
+    },
+    {
+      "id": "toon_mesosphere_receipt",
+      "descripcion": "Autopista de papel térmico en mesosfera (50-85 km). Paredes: dos acantilados verticales de recibo blanco brillante 3 1/8\" de ancho, texto microimpreso 'DOLLAR GENERAL #04512' repetido, bordes dentados por corte automático. Techo: cielo negro profundo, estrellas fijas, banda de ozono azulada brillante a 30 km arriba. Suelo: misma cinta de recibo, curvada hacia abajo por gravedad, marcas de rodadura de zapatillas Earl. Exterior 360°: estela de satélites Starlink (puntos móviles), meteoro incandescente cruzando, curvatura terrestre visible con nubes noctilucentes plateadas. Iluminación: sol directo sin atmósfera, sombras duras, reflexión especular en papel térmico. Partículas de hielo cósmico flotando."
+    },
+    {
+      "id": "toon_lunar_receipt_pad",
+      "descripcion": "Zona de alunizaje en Mare Serenitatis. Paredes: cráter poco profundo 200 m diámetro, paredes regolito gris oscuro con eyecciones radiales. Centro: plataforma de recibo CVS arrugado 4 m x 4 m, texto 'CVS PHARMACY #07231' legible, bordes enrollados, papel térmico amarillento por radiación UV. Techo: espacio negro, Tierra azul/blanca colgando fija SW, sol bajo horizonte Este (sombras largas). Suelo: regolito compactado, huellas de botas Apollo preservadas, polvo electrostático levitando. Exterior: módulo lunar descent stage a 300 m NO, bandera USA caída, rover LRV. Iluminación: luz solar dura 1360 W/m², temperatura superficie +120°C (sombra -170°C), sin atmósfera, reflexión Tierra 0.3 albedo. Earl 3D clay con visor reflectando Tierra."
+    }
+  ],
+  "errores": [
+    "hook ending_first: la escena 1 debe adelantar un hecho del desenlace (comparte un claim con las últimas escenas)",
+    "regla 2: el protagonista «Earl» debe nombrarse en la narración de las 2 primeras escenas",
+    "regla 2: el protagonista «Earl» debe volver en las 2 últimas escenas (cómo acaba para él)",
+    "variedad: serían 3 vídeos seguidos en estilo 'infographic' (2026-12-12-phone-one-percent-01-en, 2026-12-12-captcha-robot-king-01-en); elige otro estilo",
+    "variedad: serían 3 vídeos seguidos del pilar 'comedy'; elige otro tema",
+    "scenes[0] (s1).visual: 17 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "scenes[1] (s2).visual: 16 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "scenes[5] (s6).visual.beats[3].on 'pad' no aparece en la narración de la escena después del beat anterior",
+    "claim c1: el texto no aparece tal cual en su fuente (o la fuente no abre)",
+    "claim c2: el texto no aparece tal cual en su fuente (o la fuente no abre)",
+    "claim c3: el texto no aparece tal cual en su fuente (o la fuente no abre)"
+  ],
+  "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+  "intentos": 2,
+  "idea": {
+    "title": "What if a Dollar General receipt went to space?",
+    "premise": "Printing a single receipt creates an endless paper elevator to orbit that Earl must climb.",
+    "cold_open": "Earl clinging to a 240,000-mile paper receipt in zero gravity while dodging satellite debris!",
+    "beats": [
+      "I'm holding onto three miles of receipt paper in low Earth orbit with no helmet!",
+      "Step back ten minutes when I only bought a single pack of beef jerky!",
+      "The register printer jammed, went rogue, and shot straight past the ozone layer!",
+      "Now I'm dodging space junk while trying to use my 50-cent coupon for gum!",
+      "Don't ever ask for a printout unless you're certified in NASA spacewalks!"
+    ],
+    "sets": [
+      "Register 4 Checkout",
+      "Mesosphere Receipt Highway",
+      "Lunar Receipt Landing Pad"
+    ],
+    "topical": "Extra-long store receipts meme",
+    "why_viral": "Relatable frustration with absurdly long receipts turned into an insane sci-fi survival scenario."
+  },
+  "por_que": "un recibo de Dollar General genera un elevador de papel infinito que obliga a Earl a escalar hasta el espacio, combinando objeto cotidiano con consecuencia exagerada",
+  "revisor": {
+    "nota": 6,
+    "problemas": [
+      "Poca claridad en el remate de cada frase",
+      "La consecuencia no crece a un nivel físico extremo (caja de Kansas, dragón, funeral)",
+      "No incorpora los gustos de Luis (gestos cotidianos, tecnología que se rebela, reacción desproporcionada de instituciones)",
+      "El gag de la impresora y el rollo de papel es poco original y no conecta con ejemplos de su lista"
+    ],
+    "arreglos": [
+      "Convertir la apertura en una propina que se vuelve gigantesca y que el camarero la persigue",
+      "Añadir una reacción exagerada del FBI al ver el rollo de papel volando",
+      "Incrementar la escala física: que el rollo de papel se convierta en una caja del tamaño de Kansas que lo aplasta",
+      "Terminar con su propio funeral o un dragón que emerge del CVS"
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+  },
+  "estado": "con errores"
+}
