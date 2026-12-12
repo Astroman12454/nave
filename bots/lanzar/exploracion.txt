@@ -1,2 +1,3 @@
 2026-12-08T13:45 (Madrid) · relanzado por Claude, revisión 08-12 tarde: el cron de 03:17 no se ha disparado (10 h de retraso, más que nunca)
 2026-12-12 18:45:12 prueba claves Groq/NVIDIA/OpenRouter
+2026-12-12 18:49:33 prueba filtro humor Earl
