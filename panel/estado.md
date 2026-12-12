@@ -4,10 +4,10 @@ Fase actual: **3 · Guionista + revisiones de Claude** (fase 2 en prueba)
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | En prueba (cada noche 03:17; filtro de tema, exclusiones ampliadas 10-12; ventana de 7 días si un canal sale a 0) | 2026-12-10 17:52 ✓ (MA 1, fuera del nicho · ORYNAX 6; el cron llega con ~14 h de retraso) |
-| Analista | En prueba (tras el Explorador) | 2026-12-10 17:54 ✓ (4 vídeos) |
-| Guionista Mayday Atlas | En prueba (07:17); ⚠️ 6.º día con la búsqueda de Gemini en 429: escribe sin ella; control nuevo desenlace-fiel (10-12) | 2026-12-10 23:54 ✓ (Shackleton aprobado tras reescribirlo; Lac-Mégantic rechazado) |
-| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; sin informe ni commit en 6 días (comprobado 11-12 13:40) — revisar el Mac (registros) | — (sin informes aún) |
+| Explorador | En prueba (cada noche 03:17; filtro de tema, exclusiones ampliadas 10-12 y 12-12 —terror de ficción, huevos—; ventana de 7 días si un canal sale a 0) | 2026-12-11 19:11 ✓ (MA 2, ambos fuera del nicho · ORYNAX 7; el cron llega con ~16 h de retraso) |
+| Analista | En prueba (tras el Explorador); ⚠️ 1 fallo: Gemini 429 (cuota agotada), no es del código | 2026-12-11 19:11 ✗ (0 vídeos analizados) |
+| Guionista Mayday Atlas | En prueba (07:17); ⚠️ 7.º día con la búsqueda de Gemini en 429: escribe sin ella y con fuentes inventadas | 2026-12-12 00:39 ✓ (Poon Lim y Texas City aprobados tras reescribirlos) |
+| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; sin informe ni commit en 7 días (comprobado 12-12 08:40) — revisar el Mac (registros) | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
 | Estadístico | Pendiente (fase 6) | — |
@@ -29,7 +29,9 @@ Cada día a las 08:40 y 13:40 (Madrid), con aviso al móvil.
 - Mayday Atlas · He Was Ordered to Stop Cooling a Melting Reactor (Fukushima Daiichi) — aprobado 10-12, infografía
 - Mayday Atlas · One Soviet Officer Said No to a Nuclear Torpedo (Arkhipov, B-59) — aprobado 10-12, corte transversal
 - Mayday Atlas · 28 Men Trapped in Antarctic Ice (Shackleton, Endurance) — aprobado 11-12, corte transversal
-- Orden propuesto: Gimli → Costa Concordia → Air Transat → Sewol → JAL 123 → Helios → Chernobyl → Petrov → Fukushima → Arkhipov → Shackleton (producción en pausa)
+- Mayday Atlas · Torpedoed, Alone on a Raft: How Long Can One Man Last? (Poon Lim) — aprobado 12-12, infografía
+- Mayday Atlas · 15 Workers Died. The Answer Was 121 Feet Away (Texas City 2005) — aprobado 12-12, investigación 3D
+- Orden propuesto: Gimli → Costa Concordia → Air Transat → Sewol → JAL 123 → Helios → Chernobyl → Petrov → Fukushima → Arkhipov → Shackleton → Poon Lim → Texas City (producción en pausa)
 
 ## Guiones rechazados (para rehacer)
 

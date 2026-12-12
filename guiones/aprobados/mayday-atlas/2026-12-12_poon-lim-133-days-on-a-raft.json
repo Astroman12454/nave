@@ -1,0 +1,327 @@
+{
+  "case": "Poon Lim – 133 days on a raft (1942)",
+  "title": "Torpedoed, Alone on a Raft: How Long Can One Man Last?",
+  "pillar": "survival",
+  "hook": {
+    "type": "stakes",
+    "line": "A torpedo rips into a cargo ship off Brazil.",
+    "header": "TORPEDOED IN 1942",
+    "header_hi": "ONE MAN, ONE RAFT"
+  },
+  "protagonist": {
+    "name": "Poon Lim",
+    "goal": "stay alive alone on a small raft until someone picks him up"
+  },
+  "promise": {
+    "line": "How long can one man survive alone on a raft?",
+    "payoff": "s12"
+  },
+  "sources": [
+    {
+      "id": "s_wp",
+      "title": "Wikipedia: Poon Lim (with references to 1943 press and US Navy records)",
+      "url": "https://en.wikipedia.org/wiki/Poon_Lim",
+      "_http": 200,
+      "_comprobado": "abierta y leída por Claude 12-12 (desde la nube el sandbox no llega a la web)"
+    },
+    {
+      "id": "s_gwr",
+      "title": "Guinness World Records: Longest time adrift at sea - alone",
+      "url": "https://www.guinnessworldrecords.com/world-records/longest-time-adrift-at-sea-alone",
+      "_http": 200,
+      "_comprobado": "abierta y leída por Claude 12-12 (desde la nube el sandbox no llega a la web)"
+    },
+    {
+      "id": "s_mq",
+      "title": "MaritimeQuest: 23 November - Poon Lim",
+      "url": "https://maritimequest.com/daily_event_archive/2006/nov/23_poon_lim.htm",
+      "_http": 200,
+      "_comprobado": "abierta y leída por Claude 12-12 (desde la nube el sandbox no llega a la web)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On 23 November 1942 U-172 hit the British cargo ship Benlomond with two torpedoes, about 250 miles off the Brazilian coast.",
+      "source_ids": [
+        "s_wp",
+        "s_mq",
+        "s_gwr"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Second Steward Poon Lim took his life jacket to his boat station and was washed overboard; the ship sank within about two minutes.",
+      "source_ids": [
+        "s_wp",
+        "s_gwr"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "After about two hours in the water he found and boarded an eight-foot wooden life raft.",
+      "source_ids": [
+        "s_wp"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "The raft carried a can of fresh water, hardtack, chocolate, flares, smoke pots and a flashlight.",
+      "source_ids": [
+        "s_wp"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "After around 55 days the food ran out.",
+      "source_ids": [
+        "s_wp"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "He collected rainwater in the canvas covering of his life jacket.",
+      "source_ids": [
+        "s_wp"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "He made a fish hook from the flashlight spring, then a stronger one from a nail dug out of the raft's boards.",
+      "source_ids": [
+        "s_wp"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "He caught fish and seabirds, and caught a shark using gull remains as bait.",
+      "source_ids": [
+        "s_wp"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Cargo ship crews saw him but did not pick him up; a US Navy patrol plane dropped a marker buoy, but a storm hit and he was lost again.",
+      "source_ids": [
+        "s_wp"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "By April 1943 the sea was no longer deep ocean blue, and he realized he was nearing land.",
+      "source_ids": [
+        "s_wp"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "On 5 April 1943 three Brazilian fishermen found him off the coast of Pará, near Salinópolis; he had lost 20 pounds and had to be lifted off the raft.",
+      "source_ids": [
+        "s_wp",
+        "s_gwr",
+        "s_mq"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "Poon Lim survived 133 days alone on a raft, the longest recorded survival alone on a raft (Guinness World Records).",
+      "source_ids": [
+        "s_gwr",
+        "s_wp",
+        "s_mq"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A torpedo rips into a cargo ship off Brazil.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "Infografía 3D: side view of a 1940s cargo ship, two torpedo tracks racing in and a flash at the hull; fixed header on top."
+    },
+    {
+      "id": "s2",
+      "narration": "November 1942. The Benlomond sinks in about two minutes.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Mapa infográfico of the Atlantic, red marker off Brazil; a ship icon sinking with an on-screen timer 0:00 → 2:00."
+    },
+    {
+      "id": "s3",
+      "narration": "Steward Poon Lim is washed overboard in his life jacket.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Recreation, no real faces: a figure in a kapok life jacket swept off a tilting deck into black water."
+    },
+    {
+      "id": "s4",
+      "narration": "After two hours in the water, he finds an eight-foot wooden raft.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Top-down infographic: a tiny raft with a yellow '8 ft' scale bar, waves moving around it; a swimmer reaching its edge."
+    },
+    {
+      "id": "s5",
+      "narration": "On board: water, hardtack, chocolate, flares and a flashlight.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "normal",
+      "plano": "Icon inventory that pops in item by item over the raft deck: water can, hardtack box, chocolate, flares, flashlight."
+    },
+    {
+      "id": "s6",
+      "narration": "His goal: stay alive until someone picks him up.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "normal",
+      "plano": "Wide drone-style shot pulling up and away: the raft shrinking to a dot in an empty ocean; day counter starts at 1."
+    },
+    {
+      "id": "s7",
+      "narration": "Around day fifty-five, the food runs out.",
+      "claim_ids": [
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Day counter spins 1 → 55; the inventory icons grey out one by one; empty tin rolling across wet planks."
+    },
+    {
+      "id": "s8",
+      "narration": "He catches rain in his life jacket's canvas and bends the flashlight spring into a hook.",
+      "claim_ids": [
+        "c6",
+        "c7"
+      ],
+      "pace": "normal",
+      "plano": "Close-up hands: canvas cupping rainwater, then a coiled spring bent into a hook; yellow glow ring on the hook."
+    },
+    {
+      "id": "s9",
+      "narration": "He catches fish, seabirds, even a shark baited with gull remains.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "fast",
+      "plano": "Fast cuts: fishing line going taut, a gull landing on the raft, a shark fin circling then hauled against the raft edge."
+    },
+    {
+      "id": "s10",
+      "narration": "Ships see him and sail on. A Navy plane drops a marker, then a storm hides him.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "fast",
+      "plano": "Map view: a freighter icon passing the raft dot without turning; a plane icon drops a buoy marker, then storm clouds wipe it."
+    },
+    {
+      "id": "s11",
+      "narration": "Then the sea is no longer deep blue. Land is near.",
+      "claim_ids": [
+        "c10"
+      ],
+      "pace": "normal",
+      "plano": "Aerial transition: deep navy water shifting to green-brown; the map zooms to the Brazilian coast at Pará."
+    },
+    {
+      "id": "s12",
+      "narration": "Three Brazilian fishermen pull Poon Lim aboard after one hundred thirty-three days alone.",
+      "claim_ids": [
+        "c11",
+        "c12"
+      ],
+      "pace": "slow",
+      "plano": "Recreation: a small fishing boat beside the weathered raft, men lifting a thin figure aboard; counter locks at 133."
+    },
+    {
+      "id": "s13",
+      "narration": "Still the longest recorded survival alone on a raft.",
+      "claim_ids": [
+        "c12"
+      ],
+      "pace": "slow",
+      "plano": "Infographic: full drift line drawn across the Atlantic from the sinking point to Pará, '133 DAYS' stamped over it."
+    },
+    {
+      "id": "s14",
+      "narration": "Was it skill or luck that kept him alive? Tell me below.",
+      "claim_ids": [],
+      "pace": "slow",
+      "plano": "The empty raft rocking on green water at dusk, slow push-in, then the channel logo."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "Torpedoed in 1942, One Man Drifted Alone on a Raft (Poon Lim)",
+    "question": "Was it skill or luck that kept him alive?",
+    "experiment": "infografia"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-12",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Poon Lim – 133 days on a raft",
+      "year": 1942,
+      "pillar": "survival",
+      "angle": "A sailor survives alone on a raft for 133 days",
+      "official_source": "US Navy interview records and contemporary press",
+      "parts": 1,
+      "cross_section": "balsa en el mar, peces, tormenta",
+      "status": "pending",
+      "date": "1942-11-23"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "fuente s_1: la URL no abre (HTTP 404)",
+        "fuente s_2: la URL no abre (HTTP 404)",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ],
+      "nota": "Escrito sin búsqueda (429); reescrito por Claude 12-12 mañana con cada afirmación comprobada en las fuentes leídas.",
+      "fallos_tras_claude": [
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "aprobado",
+    "cifras_comprobadas": [
+      "55",
+      "133",
+      "1942",
+      "2"
+    ],
+    "estilo": "infografia",
+    "claude": {
+      "fecha": "2026-12-12",
+      "revision": "mañana",
+      "cambios": [
+        "Fuentes: IWM y BBC daban 404 (inventadas) → Wikipedia (con referencias de prensa de 1943), Guinness y MaritimeQuest, leídas.",
+        "«Saltó por la borda» es falso: el mar lo arrastró desde su puesto de bote → «washed overboard».",
+        "Raft «eight-foot square» → «eight-foot» (no consta que fuera cuadrada). «Sugar» no estaba en la balsa → chocolate y hardtack.",
+        "«Weeks» → ~55 días (comida). Gancho de alambre → muelle de la linterna. Lluvia en la lona del chaleco.",
+        "«Cerca de Belém» → frente a Pará, cerca de Salinópolis (lo llevaron a Belém 3 días después). Pregunta abierta: la respuesta (133 días) se guarda al final.",
+        "Estilo infografía (Shackleton fue corte; dos cortes seguidos ya): mapa de la deriva + contador de días. Pilar survival (2.º seguido, permitido)."
+      ],
+      "aviso": "Wikipedia cita prensa de 1943 que daba «132 days»; Guinness y el resto dan 133. Guinness dice que nació en Hong Kong; Wikipedia, en Hainan (no se usa en el guion).",
+      "palabras": 154,
+      "segundos_aprox": 51
+    }
+  },
+  "experiment": "infografía: mapa de la deriva + contador de días en pantalla"
+}

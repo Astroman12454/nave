@@ -1,0 +1,321 @@
+{
+  "case": "Texas City refinery explosion (2005)",
+  "title": "15 Workers Died. The Answer Was 121 Feet Away",
+  "pillar": "land",
+  "hook": {
+    "type": "stakes",
+    "line": "Fuel is flooding a refinery tower. Nobody knows.",
+    "header": "TOWER FLOODS WITH FUEL",
+    "header_hi": "TEXAS CITY, 2005"
+  },
+  "protagonist": {
+    "name": "Don Holmstrom",
+    "goal": "find out why this blast killed 15 workers"
+  },
+  "promise": {
+    "line": "Why did 15 people die so far from the tower?",
+    "payoff": "s13"
+  },
+  "sources": [
+    {
+      "id": "s_final",
+      "title": "CSB (20-03-2007): final report release on the BP Texas City disaster",
+      "url": "https://www.csb.gov/u-s-chemical-safety-board-concludes-organizational-and-safety-deficiencies-at-all-levels-of-the-bp-corporation-caused-march-2005-texas-city-disaster-that-killed-15-injured-180/",
+      "_http": 200,
+      "_comprobado": "abierta y leída por Claude 12-12 (desde la nube el sandbox no llega a la web)"
+    },
+    {
+      "id": "s_digest",
+      "title": "CSB Investigation Digest: BP Texas City, 20 years later (2025, PDF)",
+      "url": "https://www.csb.gov/assets/1/6/CSB_BPTC_Investigation_Digest_v3_(004).pdf",
+      "_http": 200,
+      "_comprobado": "abierta y leída por Claude 12-12 (desde la nube el sandbox no llega a la web)"
+    },
+    {
+      "id": "s_prelim",
+      "title": "CSB (27-10-2005): preliminary findings in BP Texas City refinery accident",
+      "url": "https://csb.gov/csb-issues-preliminary-findings-in-bp-texas-city-refinery-accident-investigators-present-data-in-public-meeting",
+      "_http": 200,
+      "_comprobado": "abierta y leída por Claude 12-12 (desde la nube el sandbox no llega a la web)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On March 23, 2005, during startup, the raffinate splitter tower of the ISOM unit at BP Texas City was overfilled; a drain valve was left closed for over three hours.",
+      "source_ids": [
+        "s_final",
+        "s_prelim"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "A high-level alarm malfunctioned and the faulty level transmitter indicated the level was below nine feet and falling, while it was actually rising.",
+      "source_ids": [
+        "s_final"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "The liquid reached 158 feet by 1 p.m., twenty minutes before the explosion; the normal level was 6.5 feet.",
+      "source_ids": [
+        "s_final"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Liquid flowed to a blowdown drum that vented directly to the atmosphere, causing a geyser-like release of flammable liquid and vapor.",
+      "source_ids": [
+        "s_final",
+        "s_prelim"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "A vapor cloud blanketed the nearly five-acre ISOM unit; a diesel pickup truck idling nearby ignited it.",
+      "source_ids": [
+        "s_prelim",
+        "s_final"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "The explosion killed 15 workers and injured 180.",
+      "source_ids": [
+        "s_final",
+        "s_digest"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Don Holmstrom was the CSB's lead investigator on the Texas City explosion.",
+      "source_ids": [
+        "s_prelim",
+        "s_final"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "All 15 fatalities occurred in or near trailers sited as close as 121 feet from the blowdown drum.",
+      "source_ids": [
+        "s_final",
+        "s_digest"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "The CSB found the trailers were placed too close to the ISOM unit and that cost-cutting left the refinery vulnerable; Holmstrom: 'BP executives made spending cuts without assessing the safety impact'.",
+      "source_ids": [
+        "s_final"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "After a CSB recommendation, API issued RP 753, which keeps lightweight wooden trailers out of hazardous areas.",
+      "source_ids": [
+        "s_digest"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "Fuel is flooding a refinery tower. Nobody knows.",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "pace": "fast",
+      "plano": "Investigación 3D: X-ray cutaway of a tall distillation tower, orange liquid climbing fast inside; header fixed from frame 0."
+    },
+    {
+      "id": "s2",
+      "narration": "Texas City, March 2005. A drain valve stays shut for three hours.",
+      "claim_ids": [
+        "c1"
+      ],
+      "pace": "fast",
+      "plano": "3D refinery model at dawn, camera dives to a closed valve with a yellow glow ring; clock graphic 3 h ticking."
+    },
+    {
+      "id": "s3",
+      "narration": "In the control room, the gauge says below nine feet and falling.",
+      "claim_ids": [
+        "c2"
+      ],
+      "pace": "normal",
+      "plano": "Close-up of a control screen: level reading '< 9 ft' with a down arrow; a silent, unlit alarm lamp."
+    },
+    {
+      "id": "s4",
+      "narration": "The real level: one hundred fifty-eight feet. Normal is six and a half.",
+      "claim_ids": [
+        "c3"
+      ],
+      "pace": "fast",
+      "plano": "Split screen: gauge pointing down | cutaway liquid rising with a height ruler climbing to 158 ft."
+    },
+    {
+      "id": "s5",
+      "narration": "Liquid surges to a blowdown drum that vents straight into the open air.",
+      "claim_ids": [
+        "c4"
+      ],
+      "pace": "fast",
+      "plano": "3D camera rides the pipe from the tower top to a blowdown drum with an open stack, flow arrows pulsing."
+    },
+    {
+      "id": "s6",
+      "narration": "A geyser of fuel bursts out. A vapor cloud spreads over five acres.",
+      "claim_ids": [
+        "c4",
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Low angle: liquid fountains from the stack; cut to aerial view of a translucent cloud flowing over the whole unit."
+    },
+    {
+      "id": "s7",
+      "narration": "Twenty minutes later, an idling diesel pickup ignites it.",
+      "claim_ids": [
+        "c3",
+        "c5"
+      ],
+      "pace": "fast",
+      "plano": "Ground-level close-up: pickup truck exhaust inside the drifting vapor, yellow spark circle, then white flash."
+    },
+    {
+      "id": "s8",
+      "narration": "Fifteen workers die. One hundred eighty are hurt.",
+      "claim_ids": [
+        "c6"
+      ],
+      "pace": "slow",
+      "plano": "Aerial 3D: shockwave ring expanding across the refinery; counters 15 and 180 appear in red and white."
+    },
+    {
+      "id": "s9",
+      "narration": "CSB lead investigator Don Holmstrom asks one question.",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "normal",
+      "plano": "Recreation, no real face: an investigator's silhouette over a glowing site map table, blast lines being drawn."
+    },
+    {
+      "id": "s10",
+      "narration": "Why did so many die, when the tower held the fuel for hours?",
+      "claim_ids": [
+        "c7"
+      ],
+      "pace": "normal",
+      "plano": "3D map: tower highlighted, then camera slides outward across empty ground toward small boxes at the edge."
+    },
+    {
+      "id": "s11",
+      "narration": "The CSB finds cost cuts made without weighing safety.",
+      "claim_ids": [
+        "c9"
+      ],
+      "pace": "normal",
+      "plano": "Infographic overlay on the map: budget bar shrinking, staffing icons disappearing, warning triangles appearing."
+    },
+    {
+      "id": "s12",
+      "narration": "Then it measures where the dead were standing.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "normal",
+      "plano": "Top-down map: fifteen small markers appear in a cluster; a measuring line starts from the blowdown drum."
+    },
+    {
+      "id": "s13",
+      "narration": "All fifteen were in or near trailers, just one hundred twenty-one feet from the drum.",
+      "claim_ids": [
+        "c8"
+      ],
+      "pace": "slow",
+      "plano": "Measuring line locks at '121 ft' between the drum and a row of crushed wooden trailers, glowing yellow."
+    },
+    {
+      "id": "s14",
+      "narration": "Today, industry rules keep wooden trailers out of hazard zones.",
+      "claim_ids": [
+        "c10"
+      ],
+      "pace": "normal",
+      "plano": "3D safety perimeter ring drawn around the unit; trailers slide back outside the red zone."
+    },
+    {
+      "id": "s15",
+      "narration": "Who should answer for those fifteen lives? Tell me below.",
+      "claim_ids": [],
+      "pace": "slow",
+      "plano": "Slow tilt up the tower against a dark sky, then the channel logo."
+    }
+  ],
+  "metadata": {
+    "youtube_title": "Fuel Flooded a Refinery Tower. 15 Workers Died 121 Feet Away (Texas City 2005)",
+    "question": "Who should answer for those fifteen lives?",
+    "experiment": "investigacion-3d"
+  },
+  "_busquedas": [],
+  "_con_busqueda": false,
+  "_errores_busqueda": [
+    "gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3-flash-preview: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform",
+    "gemini-3.5-flash-lite: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more inform"
+  ],
+  "_nave": {
+    "fecha": "2026-12-12",
+    "modelo": "gemini-3.5-flash",
+    "caso_banco": {
+      "case": "Texas City refinery explosion",
+      "year": 2005,
+      "pillar": "land",
+      "angle": "A tower overfills and a vapour cloud explodes",
+      "official_source": "CSB report 2005-04-I-TX",
+      "parts": 1,
+      "cross_section": "torre desbordando, explosión",
+      "status": "pending",
+      "date": "2005-03-23"
+    },
+    "revisor": {
+      "pasa": false,
+      "fallos": [
+        "s2: la cifra 70 no está en ninguna afirmación",
+        "s5: la cifra 38 no está en ninguna afirmación",
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ],
+      "nota": "Escrito sin búsqueda (429); reescrito por Claude 12-12 mañana con cada afirmación comprobada en las fuentes leídas.",
+      "fallos_tras_claude": [
+        "escrito sin búsqueda web: datos y fuentes sin comprobar"
+      ]
+    },
+    "estado": "aprobado",
+    "cifras_comprobadas": [
+      "158",
+      "121",
+      "180",
+      "15"
+    ],
+    "estilo": "investigacion-3d",
+    "claude": {
+      "fecha": "2026-12-12",
+      "revision": "mañana",
+      "cambios": [
+        "Fuentes: la página de caso del CSB bloquea lectores → nota del informe final (2007), Investigation Digest (2025) y hallazgos preliminares (2005), leídos.",
+        "«170 ft» de la torre y «113 ft» de la chimenea no constan en las fuentes leídas → fuera (titular cambiado).",
+        "Nivel «138 ft» es falso → 158 ft a la 1 p. m. (normal 6,5 ft). «1:20 p.m.» no está escrito → «twenty minutes later» (CSB).",
+        "«Relief valves / superheated» sin fuente → fuera. Final: «banning weak trailers» → API RP 753 (Digest).",
+        "La respuesta (121 ft) se guarda al final; la promesa pregunta por qué murieron tan lejos. Pregunta final sin falsa dicotomía.",
+        "Estilo investigación 3D (Poon Lim infografía antes; Shackleton corte). Pilar land tras dos survival/coldwar."
+      ],
+      "aviso": "Los turnos seguidos difieren entre fuentes del CSB (29 o 39 días): no se usan.",
+      "palabras": 161,
+      "segundos_aprox": 54
+    }
+  },
+  "experiment": "investigación 3D: nivel subiendo dentro de la torre + distancia marcada en el mapa"
+}
