@@ -1,0 +1,482 @@
+{
+  "episode": {
+    "episode_id": "2026-12-12-dmv-guardian-angel-01-en",
+    "title": "Earl's guardian angel was a DMV clerk",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "ending_first DMV vs Death + Brenda fija + cam whip/vertigo/crash",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "get his soul approved to live and beat Death's DMV line"
+    },
+    "promise": {
+      "line": "Will Earl beat Death's line?",
+      "payoff": "s7"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "sources": [
+      {
+        "id": "wiki_death",
+        "title": "Death - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Death"
+      },
+      {
+        "id": "wiki_angel",
+        "title": "Angel - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Angel"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "It is the irreversible cessation of biological functions that sustain a living organism .",
+        "source_ids": [
+          "wiki_death"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "An angel is a supernatural being in various religions and mythologies.",
+        "source_ids": [
+          "wiki_angel"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "Your soul is stamped APPROVED TO LIVE by DMV Brenda. Earl is immortal-ish.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_dmv_gates",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOUR SOUL",
+              "hi": "STAMPED",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_dmv_gates",
+              "cam": "whip"
+            },
+            {
+              "on": "approved",
+              "head": "EARL LIVES",
+              "hi": "IMMORTAL-ISH",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_dmv_gates",
+              "cam": "vertigo",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl flatlined at Waffle House. Will Earl beat Death's line?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_waffle_lot",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "FLATLINE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_waffle_lot",
+              "cam": "spin"
+            },
+            {
+              "on": "flatlined",
+              "head": "AT WAFFLE",
+              "hi": "HOUSE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_waffle_lot",
+              "cam": "track"
+            },
+            {
+              "on": "will",
+              "head": "WILL EARL",
+              "hi": "BEAT DEATH?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_waffle_lot",
+              "cam": "orbit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "Earl's angel quit. HR sends Brenda, a burnt-out DMV clerk.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hr_clouds",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "ANGEL",
+              "hi": "QUIT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_hr_clouds",
+              "cam": "whip"
+            },
+            {
+              "on": "sends",
+              "head": "HR SENDS",
+              "hi": "BRENDA",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_hr_clouds",
+              "cam": "dutch"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s4",
+        "narration": "Death takes a number, fills Form 666-B, sits by Boat Guy.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_dmv_gates",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "DEATH TAKES",
+              "hi": "A NUMBER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_dmv_gates",
+              "cam": "crane"
+            },
+            {
+              "on": "fills",
+              "head": "FORM 666-B",
+              "hi": "BOAT GUY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_dmv_gates",
+              "insert": "tip",
+              "cam": "crash",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s5",
+        "narration": "Wings become a lanyard. Brenda sips coffee, stamping APPROVED TO LIVE.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_dmv_gates",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WINGS",
+              "hi": "LANYARD",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_dmv_gates",
+              "cam": "spin"
+            },
+            {
+              "on": "approved",
+              "head": "APPROVED",
+              "hi": "TO LIVE",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_dmv_gates",
+              "insert": "tip",
+              "cam": "crash",
+              "shake": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Death raises his scythe. Brenda: Sir, you need an appointment.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_dmv_gates",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "DEATH RAISES",
+              "hi": "SCYTHE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_dmv_gates",
+              "cam": "whip"
+            },
+            {
+              "on": "scythe",
+              "head": "NEED AN",
+              "hi": "APPOINTMENT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_dmv_gates",
+              "cam": "dutch"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s7",
+        "narration": "Real fact: angels are supernatural beings protecting one person. Earl gets thirty years, Tuesday never comes.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hr_clouds",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL",
+              "hi": "FACT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_hr_clouds",
+              "cam": "orbit"
+            },
+            {
+              "on": "beings",
+              "head": "ANGELS PROTECT",
+              "hi": "ONE PERSON",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_hr_clouds",
+              "cam": "track"
+            },
+            {
+              "on": "tuesday",
+              "head": "TUESDAY",
+              "hi": "NEVER COMES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_waffle_lot",
+              "cam": "spin"
+            }
+          ]
+        },
+        "reveal": true
+      },
+      {
+        "id": "s8",
+        "narration": "Earl is immortal-ish, Death crying. Would you take his number?",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_waffle_lot",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL",
+              "hi": "IMMORTAL-ISH",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_waffle_lot",
+              "cam": "crane"
+            },
+            {
+              "on": "would",
+              "head": "WOULD YOU",
+              "hi": "TAKE A NUMBER?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_waffle_lot",
+              "cam": "orbit"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "youtube_title": "My Guardian Angel Was a DMV Clerk",
+      "hashtags": [
+        "#DMV",
+        "#GrimReaper",
+        "#Funny"
+      ]
+    }
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_dmv_gates",
+      "descripcion": "Interior 3D completo de una sala de espera de la DMV reconvertida en Puertas del Cielo: pared norte con ventanilla larga de cristal y mostrador de Brenda, cartel luminoso NOW SERVING y máquina de tickets que escupe números; pared sur con fila de sillas de plástico azules atornilladas al suelo y una silla plegable metálica junto al mostrador; pared este con puertas dobles de cristal y cartel PEARLY GATES; pared oeste con paneles de anuncios, formularios 666-B en bandejas y reloj de pared; techo con fluorescentes cálidos y altavoces; suelo de baldosas con alfombra roja gastada hacia el mostrador; por las ventanas se ven nubes rosas al atardecer y abajo el aparcamiento de Waffle House de noche con una pickup volcada; sobre el mostrador hay sello de goma APPROVED TO LIVE, grapadora, cordón con credencial, taza de café de gasolinera con pajita y montones de formularios en triplicado."
+    },
+    {
+      "id": "toon_waffle_lot",
+      "descripcion": "Exterior 3D completo de un aparcamiento de Waffle House a las 2 a.m., sin techo interior y bajo cielo estrellado nocturno: al norte el restaurante con ventanales amarillos iluminados, tejado plano y letrero WAFFLE HOUSE; al sur la carretera con farolas y coches lejanos; al este una gasolinera con surtidores y tienda iluminada; al oeste árboles oscuros y una valla baja; suelo de asfalto con líneas de aparcamiento blancas, charcos con reflejo de neón, hash browns esparcidos y una pickup volcada de Earl sobre su techo; aparcada junto a la acera la camioneta negra antigua de Death, con la puerta abierta y una silla plegable de camping junto a ella; mesas y sillas de plástico de la terraza visibles por los ventanales."
+    },
+    {
+      "id": "toon_hr_clouds",
+      "descripcion": "Interior 3D completo de una oficina de Recursos Humanos celestial entre nubes: pared norte de cristal con ventanales curvados que miran a nubes blancas y cielo azul; pared sur con cubículos blancos, ordenadores apagados y el escritorio vacío del ángel guardián con una silla de oficina con ruedas, plumas en el suelo y una placa con su nombre; pared este con enfriador de agua, vasos de papel y tablón de avisos con horarios de guardias; pared oeste con puerta de nube y cartel CELESTIAL HR; techo abovedado de cristal transparente con luz suave de mañana; suelo blanco y mullido como nube con moqueta celeste; cada cubículo tiene silla de oficina con ruedas y respaldo, mesa con cajones y tiradores, grapadora y taza de café; por las ventanas se ven querubines lejanos y escaleras de nube hacia abajo."
+    }
+  ],
+  "errores": [
+    "claim c2: el texto no aparece tal cual en su fuente (o la fuente no abre)"
+  ],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if your guardian angel was a DMV clerk?",
+    "premise": "Your guardian angel quits, HR replaces him with a burnt-out DMV clerk who saves your soul like she's renewing your license.",
+    "cold_open": "Frame 0: The Grim Reaper and a DMV clerk in a folding chair duel over your soul with a 'NOW SERVING: DEATH' ticket while you float above a flipped Waffle House truck.",
+    "beats": [
+      "You flatline at Waffle House, your angel already clocked out, so DMV Brenda stamps your soul: 'REJECTED - WRONG LINE, HONEY.'",
+      "She makes Death take a number, fill Form 666-B in triplicate, and sit beside a guy renewing a boat license since 2019.",
+      "Your guardian wings get swapped for a lanyard and a stapler, and she's saving you at four souls per hour, maybe.",
+      "Every near-miss is her rubber-stamping 'APPROVED TO LIVE' while sipping gas-station coffee through a straw.",
+      "Death raises his scythe, she says 'Sir, you need an appointment,' and even HE storms out to cry in his truck.",
+      "You get 30 extra years, but only if you return Tuesday, and Tuesday never comes, so congrats, you're immortal-ish."
+    ],
+    "sets": [
+      "DMV waiting room rebuilt as Pearly Gates with plastic chairs and a glowing ticket machine",
+      "Waffle House parking lot at 2 a.m. with your flipped pickup and scattered hash browns",
+      "Celestial HR office in the clouds with cubicles, a water cooler, and your angel's empty desk"
+    ],
+    "topical": "Grim Reaper vs Angel viral Shorts trend",
+    "why_viral": "Taps the massive Grim Reaper vs Angel format but flips it into relatable DMV hell; everyone has waited in that line and fantasized about Death getting bureaucratized."
+  },
+  "por_que": "Gesto cotidiano (DMV/trámites) + institución que reacciona de forma desproporcionada (HR celestial) + escalada burocrática absurda hasta final físico (salvar el alma como renovar licencia: foto, prueba de visión, tasa).",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "revisor sin respuesta: Expecting ',' delimiter: line 1 column 1851 (char 1850)"
+    ],
+    "arreglos": []
+  },
+  "estado": "falta fuente"
+}

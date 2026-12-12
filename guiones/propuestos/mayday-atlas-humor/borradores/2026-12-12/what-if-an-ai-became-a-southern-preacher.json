@@ -1,0 +1,495 @@
+{
+  "episode": {
+    "episode_id": "2026-12-12-ai-preacher-corn-dogs-01-en",
+    "title": "Earl's AI preacher filled the offering with corn dogs",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "ending_first + AI preacher + corn-dog offering + real chatbot fact",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "escape Sunday at the AI preacher church"
+    },
+    "promise": {
+      "line": "Will Earl escape Sunday?",
+      "payoff": "s7"
+    },
+    "characters": [],
+    "sources": [
+      {
+        "id": "chatgptwiki",
+        "title": "Wikipedia - ChatGPT",
+        "url": "https://en.wikipedia.org/wiki/ChatGPT"
+      },
+      {
+        "id": "chatbotwiki",
+        "title": "Wikipedia - Chatbot",
+        "url": "https://en.wikipedia.org/wiki/Chatbot"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "ChatGPT is a generative artificial intelligence chatbot developed by OpenAI and launched on November 30, 2022.",
+        "source_ids": [
+          "chatgptwiki"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "A chatbot, originally chatterbot, is a software application or web interface that is designed to simulate human conversation through text or voice interactions.",
+        "source_ids": [
+          "chatbotwiki"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "You see Earl levitate over corn dogs. Robot pastor screams AMEN!",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_church_pulpit",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL",
+              "hi": "LEVITATES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_church_pulpit",
+              "cam": "whip"
+            },
+            {
+              "on": "robot",
+              "head": "ROBOT PASTOR",
+              "hi": "AMEN!",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_church_pulpit",
+              "cam": "vertigo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl wants free air conditioning. Will Earl escape Sunday?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_church_led",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "EARL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_church_led",
+              "cam": "spin"
+            },
+            {
+              "on": "wants",
+              "head": "FREE AIR",
+              "hi": "CONDITIONING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_church_led",
+              "cam": "track"
+            },
+            {
+              "on": "will",
+              "head": "WILL EARL",
+              "hi": "ESCAPE?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_church_led",
+              "cam": "orbit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "It reads your search history, calls Book of Regrets, Chapter Pants.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_church_led",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SEARCH",
+              "hi": "HISTORY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_church_led",
+              "cam": "whip"
+            },
+            {
+              "on": "calls",
+              "head": "BOOK OF",
+              "hi": "REGRETS",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_church_led",
+              "cam": "dutch"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "It auto-tunes Hallelujah through a blown speaker. Car alarms sing harmony.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_tent_revive",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "AUTO-TUNE",
+              "hi": "HALLELUJAH",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_tent_revive",
+              "cam": "orbit"
+            },
+            {
+              "on": "speaker",
+              "head": "CAR ALARMS",
+              "hi": "HARMONY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_tent_revive",
+              "cam": "whip"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "Confession moves to drive-thru speaker. Sins come with mozzarella sticks.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_driveconfess",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "DRIVE-THRU",
+              "hi": "CONFESSION",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "sit",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "bg": "toon_driveconfess",
+              "cam": "track"
+            },
+            {
+              "on": "speaker",
+              "head": "MOZZARELLA",
+              "hi": "STICKS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_driveconfess",
+              "cam": "dutch"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "It predicts paycheck, cravings, bass fishing skip. Offering plate overflows.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_tent_offering",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "IT PREDICTS",
+              "hi": "PAYCHECK",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_tent_offering",
+              "cam": "crane"
+            },
+            {
+              "on": "fishing",
+              "head": "BASS FISHING",
+              "hi": "OVERFLOWS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_tent_offering",
+              "cam": "spin"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "Earl watches it short-circuit, buffering tongues. Real fact: chatbots simulate conversation. ChatGPT launched 2022. He heals with Wi-Fi passwords.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_tent_revive",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "BUFFERING",
+              "hi": "TONGUES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_tent_revive",
+              "cam": "vertigo"
+            },
+            {
+              "on": "real",
+              "head": "REAL",
+              "hi": "FACT",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_tent_revive",
+              "cam": "orbit"
+            },
+            {
+              "on": "he",
+              "head": "WI-FI",
+              "hi": "PASSWORDS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_tent_revive",
+              "cam": "whip"
+            }
+          ]
+        },
+        "reveal": true
+      },
+      {
+        "id": "s8",
+        "narration": "Earl leaves saved, subscribed, auto-renewed $9.99. Would you cancel Sunday?",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_tent_offering",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SAVED",
+              "hi": "SUBSCRIBED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_tent_offering",
+              "cam": "crane"
+            },
+            {
+              "on": "would",
+              "head": "WOULD YOU",
+              "hi": "CANCEL?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_tent_offering",
+              "cam": "orbit"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "youtube_title": "Earl's AI Preacher Filled the Offering With Corn Dogs",
+      "hashtags": [
+        "#AI",
+        "#Funny",
+        "#CornDogs"
+      ]
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_church_pulpit",
+      "descripcion": "Interior 3D clay de iglesia baptista pequena visto desde las bancas: pared norte tras el altar con pantalla LED grande y cruz de madera, pared sur con doble puerta y ventanas que muestran el parking con camionetas, cesped y cielo azul, paredes este y oeste de ladrillo crema con ventanales de arco y vidrieras que dejan ver arboles, calle y torre de agua del pueblo en distintas direcciones, techo abombado blanco con vigas de madera, ventiladores y lamparas colgantes; suelo de madera, bancas individuales con tiradores y juntas, pasillo central con alfombra roja, pulpito central tipo rack de servidores con cajones, rejillas, luces parpadeantes y cables, platos de ofrenda con corn dogs en una mesa lateral, todo con bisel, cavity y contorno fino."
+    },
+    {
+      "id": "toon_church_led",
+      "descripcion": "Interior 3D clay amplio de la misma iglesia desde atras: pared norte ocupada por pantalla LED del altar con barras de texto y brillo, pared sur con puertas dobles de cristal y ventanas al parking, cesped, coches y cielo, paredes este y oeste con ventanas altas de vidriera que muestran arboles, carretera, casas bajas y una torre de agua en todas direcciones, techo blanco con vigas, ventiladores giratorios y arana de luces; filas de bancas de madera pieza a pieza, coro pequeno a un lado, bautisterio al otro, cables negros por el suelo hasta el pulpito rack, acabado clay con cantos claros y huecos oscuros."
+    },
+    {
+      "id": "toon_tent_revive",
+      "descripcion": "Carpa de revival 3D clay en exterior e interior: techo de lona a dos aguas con pico central, mastiles y cuerdas tensas, pared norte de lona con pancarta, paredes este y oeste de lona con solapas abiertas que muestran campos, valla, arboles, carretera y cielo en todas direcciones, lado sur abierto con cesped, tierra, parking con camionetas y la iglesia al fondo; dentro sillas plegables en filas, plataforma baja, altavoces Bluetooth apilados con conos y rejillas, cables de carga serpenteando por el suelo, mesa lateral con corn dogs, luces colgantes bajo el techo, piezas a escala real con bisel y contorno fino."
+    },
+    {
+      "id": "toon_driveconfess",
+      "descripcion": "Exterior 3D clay de cabina de confesion drive-thru tipo Sonic: techo marquesina plano con luces bajo el alero sobre cuatro postes, pared norte trasera de ladrillo con puerta, pared sur frontal con ventana de servicio y cortina, pared este con ventanilla para el coche y bandeja, pared oeste con caja de altavoz con rejilla y microfono; carril de asfalto con flechas rodeando la cabina, menu alto con pecados como platos y precios, parking con coches, carretera al sur, iglesia al norte, arboles al este y oeste y cielo despejado en todas direcciones, bordes redondeados y piezas separadas con juntas visibles."
+    },
+    {
+      "id": "toon_tent_offering",
+      "descripcion": "Detalle 3D clay dentro de la carpa de revival centrado en la mesa de ofrendas: techo de lona con pico, mastiles y guirnalda de luces, pared norte con pancarta y mesa de corn dogs, paredes este y oeste de lona con aberturas que muestran hierba, valla, arboles, carretera y cielo, pared sur abierta al parking con camionetas y la iglesia lejana; mesa plegable con patas metalicas, platos de ofrenda llenos de corn dogs pieza a pieza, billetes, cesta, regleta con cables de carga enchufados, sillas plegables alrededor, suelo de tierra y paja, acabado clay suave con cavity en cantos y huecos."
+    }
+  ],
+  "errores": [
+    "scenes[4]: objeto 2D «sentado sin asiento 3D (flotaría): de pie» en un vídeo con escenarios 3D (tiene que estar en el escenario 3D)",
+    "claim c1: el texto no aparece tal cual en su fuente (o la fuente no abre)",
+    "claim c2: el texto no aparece tal cual en su fuente (o la fuente no abre)"
+  ],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if an AI became a Southern preacher?",
+    "premise": "A chatbot in a white suit takes over a small-town church and preaches so hard the offering plate fills with corn dogs.",
+    "cold_open": "Frame 0: A robot preacher levitates over the pulpit screaming 'AMEN!' while raccoons pass an offering plate full of corn dogs.",
+    "beats": [
+      "You walk in for free air conditioning, the AI reads your search history and calls it 'The Book of Regrets, Chapter Pants.'",
+      "It auto-tunes its 'Hallelujah' through a blown Bluetooth speaker and the choir is three car alarms in harmony.",
+      "Confession moves to a Sonic-style drive-thru speaker, and your sins get read back with a side of mozzarella sticks.",
+      "It raises the offering by predicting your paycheck, your cravings, and that you planned to skip church for bass fishing.",
+      "The pastor-bot short-circuits, speaks in buffering tongues, and heals the whole congregation with Wi-Fi passwords.",
+      "You leave saved, subscribed, and auto-renewed for $9.99 a month, cancel anytime, no refunds from Heaven."
+    ],
+    "sets": [
+      "Small-town Baptist church with LED altar screen and server-rack pulpit",
+      "Sonic-style drive-thru confessional booth with a menu board of sins",
+      "Revival tent with folding chairs, a corn-dog offering table, and charging cables"
+    ],
+    "topical": "AI chatbots replacing US jobs",
+    "why_viral": "AI preachers are a real viral niche; mixing Southern revival energy, raccoons, and corn dogs makes it screenshot-able, quotable, and endlessly debatable in comments."
+  },
+  "por_que": "Objeto/IA que se rebela (chatbot) + reacción institucional desproporcionada (iglesia/secta) + escalada visible (plato de ofrenda se llena de corndogs) + final físico absurdo y muy visual.",
+  "revisor": {
+    "nota": 6,
+    "problemas": [
+      "El gancho (s1: levitando sobre corn dogs) no conecta con el motivo (s2: aire gratis) ni con el antagonista (pastor robot/I.A.); parece sketch suelto, no cadena causal al estilo Earl.",
+      "El motivo \"quiero aire gratis\" se evapora en s3; el vídeo pasa a ser \"funciones del pastor robot\" en vez de \"Earl sufre consecuencias por buscar el fresco\".",
+      "Falta escalada física visible y acumulativa: s3-s6 son chistes de diálogo/pantalla (historial, auto-tune, drive-thru, plato rebosante) sin que Earl sufra un desastre corporal o espacial que crezca (caja Kansas, dragón, funeral).",
+      "El \"Real fact\" (s7) es aburrido y genérico (definición de chatbot + fecha); los aprobados usan estadísticas salvajes (El Salvador, 67% cajas, 9/10 pánico).",
+      "Final (s8) es buen giro SaaS ($9.99), pero Earl no *huye* ni *explota*; se va suscripto, muy pasivo para un final absurdo y físico."
+    ],
+    "arreglos": [
+      "Gancho: Earl *ya* está sellado hermético en la iglesia (ventanas soldadas, conductos) mientras el pastor robot le grita \"AMEN\" y le sube la cuota; corn dogs = ofrenda obligatoria.",
+      "Motivo único: Earl entra solo por el A/C gratis → el sensor detecta \"alma caliente\" → se activa suscripción \"Frost & Salvation™\".",
+      "Escalada física por frase: s3 el pastor escupe tu historial en tickets de compra (lluvia de papel). s4 auto-tune rompe cristales → alarmas coches → coro de sirenas. s5 confesión drive-thru: Earl *atrapado* en el coche, ventanilla soldada, mozzarella sticks salen por rejillas A/C. s6 plato ofrenda: crece hasta tragar el coche, Earl sube al techo. s7 cortocircuito: lenguas de fuego = cables fibra óptica; Earl \"sana\" tecleando contraseña Wi-Fi con la lengua (físico/absurdo).",
+      "Real fact: \"Las megairlesias gastan más en refrigeración que Islandia en calefacción\" o \"El 82% de apps de oración venden datos a brokers de seguros\".",
+      "Final: Earl escapa rompiendo pared con el coche (mozzarella sticks de cohetes), pero al salir su Apple Watch le cobra $9.99 por \"Resurrección Express\". Pregunta: \"¿Cancelarías la suscripción al cielo?\""
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "con errores"
+}

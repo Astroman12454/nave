@@ -1,0 +1,518 @@
+{
+  "episode": {
+    "episode_id": "2026-12-12-walmart-self-checkout-arrest-01-en",
+    "title": "Earl's Walmart self-checkout arrested him for one banana",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "gancho ending_first + precinto Walmart + corte seco entre beats",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "buy one banana without getting arrested"
+    },
+    "promise": {
+      "line": "Will Earl survive checkout?",
+      "payoff": "s7"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "sources": [
+      {
+        "id": "selfwiki",
+        "title": "Wikipedia — Self-checkout",
+        "url": "https://en.wikipedia.org/wiki/Self-checkout"
+      },
+      {
+        "id": "shopwiki",
+        "title": "Wikipedia — Shoplifting",
+        "url": "https://en.wikipedia.org/wiki/Shoplifting"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "is a method of completing a transaction by oneself, rather than by a traditional cashier.",
+        "source_ids": [
+          "selfwiki"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "Shoplifting is the theft of goods from a retail establishment.",
+        "source_ids": [
+          "shopwiki"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "Your scanner arrested Earl for one banana. Cart wears a cop hat.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_walmartcop_arrest",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOUR SCANNER",
+              "hi": "ARRESTED YOU",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_arrest",
+              "cam": "whip"
+            },
+            {
+              "on": "cart",
+              "head": "COP HAT",
+              "hi": "CART",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_arrest",
+              "cam": "vertigo",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl wants one banana. Will Earl survive checkout?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_walmartcop_precinct",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "EARL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_precinct",
+              "cam": "spin"
+            },
+            {
+              "on": "wants",
+              "head": "ONE",
+              "hi": "BANANA",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_precinct",
+              "cam": "track"
+            },
+            {
+              "on": "will",
+              "head": "WILL EARL",
+              "hi": "SURVIVE?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_precinct",
+              "cam": "orbit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "He scans it. Machine screams theft and tasers his cart.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_walmartcop_arrest",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "ONE SCAN",
+              "hi": "BANANA",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_arrest",
+              "cam": "whip"
+            },
+            {
+              "on": "screams",
+              "head": "THEFT!",
+              "hi": "TASER CART",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_arrest",
+              "insert": "tip",
+              "cam": "crash",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s4",
+        "narration": "Earl perp-walks rotisserie chickens. Gum twice makes him a bandit.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_walmartcop_lot",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PERP WALK",
+              "hi": "CHICKENS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_lot",
+              "cam": "track"
+            },
+            {
+              "on": "gum",
+              "head": "GUM",
+              "hi": "BANDIT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_lot",
+              "cam": "dutch"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s5",
+        "narration": "Evidence holds socks, coupons, support turkey. Earl begs for a human.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_walmartcop_evidence",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EVIDENCE",
+              "hi": "TURKEY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_evidence",
+              "cam": "crane"
+            },
+            {
+              "on": "earl",
+              "head": "EARL BEGS",
+              "hi": "HUMAN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_evidence",
+              "cam": "orbit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Cameras watch Earl. Judge-bot sentences him while raccoon steals stuff.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_walmartcop_court",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "47 CAMERAS",
+              "hi": "WATCHING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_court",
+              "cam": "whip"
+            },
+            {
+              "on": "judge-bot",
+              "head": "JUDGE-BOT",
+              "hi": "SENTENCES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_court",
+              "cam": "spin"
+            },
+            {
+              "on": "while",
+              "head": "RACCOON",
+              "hi": "STEALS STUFF",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_court",
+              "insert": "tip",
+              "cam": "crash",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s7",
+        "narration": "Real fact: shoplifting is theft of goods from retail stores. Earl stole nothing. Free!",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_walmartcop_court",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL",
+              "hi": "FACT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_court",
+              "cam": "orbit"
+            },
+            {
+              "on": "shoplifting",
+              "head": "SHOPLIFTING",
+              "hi": "IS THEFT",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_court",
+              "cam": "track"
+            },
+            {
+              "on": "earl",
+              "head": "EARL",
+              "hi": "IS FREE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_court",
+              "cam": "spin"
+            }
+          ]
+        },
+        "reveal": true
+      },
+      {
+        "id": "s8",
+        "narration": "Earl pays four dollars for nine-foot receipt. What would your scanner accuse you of?",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_walmartcop_lot",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "NINE-FOOT",
+              "hi": "RECEIPT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_lot",
+              "cam": "crane"
+            },
+            {
+              "on": "what",
+              "head": "WHAT WOULD",
+              "hi": "YOUR SCANNER?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_walmartcop_lot",
+              "cam": "orbit"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "youtube_title": "My Walmart Self-Checkout Arrested Me for One Banana",
+      "hashtags": [
+        "#Walmart",
+        "#SelfCheckout",
+        "#Funny"
+      ]
+    }
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_walmartcop_arrest",
+      "descripcion": "Interior 3D clay de un corral de self-checkout convertido en comisaría: suelo de baldosas grises con líneas amarillas y cinta policial, pared norte con letrero azul POLICE CHECKOUT y escáneres con pantalla roja, pared sur con cabinas de autocobro, bolsas de papel y bananas en la cinta, pared este con ventanales altos que dejan ver el aparcamiento, coches, carritos patrulla y cielo diurno, pared oeste con puertas automáticas correderas y letrero de bienvenida a la tienda, techo de paneles blancos con fluorescentes, cámaras de seguridad y altavoces, carritos de la compra con barrotes como celdas de espera, un carrito robot con gorra de policía esposando a Earl de pie junto al escáner, objetos de piezas a escala real con biseles, cavity y contorno fino."
+    },
+    {
+      "id": "toon_walmartcop_precinct",
+      "descripcion": "Interior 3D clay de la zona de autocobro como precinto policial antes de la detención: suelo de baldosas con alfombra de fila de caja, pared norte con estanterías de tienda, carteles de precios y una pared de fichas policiales con regla de altura para mugshots, pared sur con terminales de self-checkout apagadas y carritos de espera alineados, pared este con grandes ventanas que muestran el aparcamiento exterior, árboles, farolas y carritos patrulla con luces azules, pared oeste con entrada automática, mostrador de atención con campana y un asistente lejano, techo con paneles, luces fluorescentes y cámaras en las esquinas, Earl de pie ante un terminal con una sola banana, estilo clay con piezas reales, biseles y sombras suaves."
+    },
+    {
+      "id": "toon_walmartcop_lot",
+      "descripcion": "Exterior 3D clay del aparcamiento de Walmart como pasillo de perp-walk, sin techo y con cielo abierto diurno con nubes: suelo de asfalto con rayas amarillas, conos azules y cinta policial formando un carril, al norte la fachada azul de la tienda con letrero, puertas automáticas y una vitrina giratoria de pollos asados junto a la entrada, al sur el aparcamiento con coches de dibujos, carritos patrulla con luces azules parpadeantes y farolas, al este una calle con árboles, acera y una gasolinera lejana, al oeste más plazas de aparcamiento, carritos abandonados y un campo abierto, Earl caminando de pie por el carril esposado a un carrito, recibo largo arrastrándose por el asfalto, todo en clay con biseles, cavity y contorno fino en todas direcciones."
+    },
+    {
+      "id": "toon_walmartcop_evidence",
+      "descripcion": "Interior 3D clay de la sala de evidencia y lost-and-found: suelo de baldosas grises con un gran contenedor central de objetos perdidos, pared norte con estanterías metálicas llenas de cajas transparentes etiquetadas con bananas confiscadas, pollos asados, calcetines sueltos y cupones caducados, pared sur con taquillas, un pavo de apoyo emocional de peluche sobre una caja y bolsas de evidencia, pared este con ventana alta que deja ver el aparcamiento, carritos patrulla y cielo, pared oeste con puerta marcada EVIDENCE, cámara de seguridad y cartel de no tocar, techo de paneles con fluorescentes y ventilador, Earl de pie mirando el contenedor, objetos hechos de piezas a escala real con biseles, huecos oscuros y cantos claros estilo clay."
+    },
+    {
+      "id": "toon_walmartcop_court",
+      "descripcion": "Interior 3D clay de una sala de tribunal montada con un mostrador de checkout: suelo con alfombra roja gastada y cinta amarilla, pared norte con estrado de juez construido con el mostrador de caja, un juez robot con toga negra y martillo escáner y una bandera americana de tela clay, pared sur con bancos formados por carritos de la compra como jurado y un mapache con chaleco robando bolsas de la compra, pared este con ventanales que muestran el aparcamiento y luces azules al fondo, pared oeste con un panel de 47 pantallas de cámaras vigilando la sala, techo alto con vigas, luces colgantes y altavoces, Earl de pie ante el estrado sin asiento, todo con piezas a escala real, biseles, cavity y contorno fino."
+    }
+  ],
+  "errores": [
+    "claim c1: el texto no aparece tal cual en su fuente (o la fuente no abre)",
+    "claim c2: el texto no aparece tal cual en su fuente (o la fuente no abre)"
+  ],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if Walmart self-checkout arrested you?",
+    "premise": "Walmart's self-checkout AI gets police powers and starts cuffing shoppers for imaginary banana theft.",
+    "cold_open": "Frame 0: A robot shopping cart in a cop hat handcuffs you at self-checkout while the scanner screams 'UNEXPECTED BANANA IN BAG OF REGRETS!'",
+    "beats": [
+      "You scan one banana, the machine screams 'THEFT!', tasers your cart, and you're doing a perp walk past rotisserie chickens.",
+      "It profiles you by beep frequency, so buying gum twice makes you a 'known gum bandit' with a fresh mugshot.",
+      "The evidence locker is a lost-and-found bin full of single socks, expired coupons, and one emotional support turkey.",
+      "You beg for a human cashier, it plays: 'Your attendant is busy watching you on 47 cameras, sweetie.'",
+      "Judge Judy-bot sentences you to 200 hours of bagging groceries while a raccoon in a vest steals your actual stuff.",
+      "You finally pay $4.12, get released, and the receipt is 9 feet long because it printed your entire criminal record."
+    ],
+    "sets": [
+      "Walmart self-checkout corral rebuilt as a police precinct with holding carts",
+      "Evidence locker room stacked with rotisserie chickens and confiscated bananas",
+      "Walmart parking lot perp-walk lane lined with shopping carts and blue lights"
+    ],
+    "topical": "US self-checkout theft crackdown",
+    "why_viral": "Every American has been falsely accused by that scanner; turning it into a cop gives instant rage-laughs and comments tagging friends who have been beep-shamed."
+  },
+  "por_que": "Tecnología casera que se rebela (self-checkout) + autoridad desproporcionada (poder policial) + consecuencia visible y creciente (esposas por plátanos imaginarios) hasta final físico ridículo.",
+  "revisor": {
+    "nota": 3,
+    "problemas": [
+      "Repite la mecánica exacta del vídeo ya aprobado 'self-checkout llama al SWAT por un plátano' (mismo setup, mismo conflicto, misma tienda), violando la regla de 'mecánica de chiste distinta cada vídeo' y 'no segundas partes'.",
+      "El carrito con gorra de policía y el 'perp-walk' de pollos asados son chistes visuales estáticos; no hay escalada física creciente (de lo pequeño a lo absurdo gigante) como en los ejemplos (caja tamaño Kansas, dragón, funeral).",
+      "El 'Judge-bot' y el mapache rompen la lógica interna: Earl es arrestado por *su* escáner, no juzgado por un robot juez en tienda; la consecuencia no crece desde el objeto (escáner) hacia afuera.",
+      "El 'Real fact' es una definición de diccionario ('shoplifting is theft...'), no un dato absurdo/comparativo al estilo 'luces navideñas > El Salvador' o '67% shoppers issues'.",
+      "Final plano: paga 4$ por ticket de 9 pies. No hay remate físico absurdo (ej. el ticket le envuelve la casa, el escáner le persigue a casa, la tienda se derrumba).",
+      "Falta el 'What if...' inicial en presente ('Your scanner arrested...' está bien), pero el 'Rewind' promete supervivencia ('Will Earl survive checkout?') en vez de un objetivo ridículo ('win contest', 'get banana')."
+    ],
+    "arreglos": [
+      "Cambia el disparador: el escáner *no* llama a policía, sino que **cobra vida y se convierte en su 'jefe de turno'**, obligándole a trabajar en el supermercado para pagar la 'deuda' del plátano (mecánica nueva: objeto rebelde -> servidumbre absurda).",
+      "Escalada física: 1. Escáner le pone delantal. 2. Le hace reponer estanterías con el carrito. 3. Le obliga a limpiar el pasillo 7 con la lengua. 4. Le asciende a 'Gerente Regional' y su oficina es el contenedor de cartón aplastado detrás del almacén.",
+      "Consecuencia final absurda: Earl *es* el supermercado. Su cuerpo *es* las estanterías. Los clientes compran sus riñones (ofertas 2x1).",
+      "Real fact estilo Earl: 'Real fact: the average self-checkout has more processing power than the Apollo 11 guidance computer. Earl's just runs Windows XP and has a grudge.'",
+      "Remate final: Earl escanea su propia mano para 'salir del turno'. La máquina dice: 'Unexpected item: your soul'. Fade out con ruido de escáner *beep-beep-beep* acelerado."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "falta fuente"
+}

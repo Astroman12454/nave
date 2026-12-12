@@ -1,120 +1,126 @@
 {
   "fecha": "2026-12-12",
-  "modelo": "gemini/gemini-3.5-flash",
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
   "ideas": [
     {
-      "title": "What if Spirit Airlines flew to the Earth's Core?",
-      "premise": "What if discount budget airlines expanded their cheap routes into molten subterranean hellscapes beneath the crust?",
-      "cold_open": "I am paying fifty bucks for an oxygen mask while a demon stewardess steals my honey roasted peanuts!",
+      "title": "What if your guardian angel was a DMV clerk?",
+      "premise": "Your guardian angel quits, HR replaces him with a burnt-out DMV clerk who saves your soul like she's renewing your license.",
+      "cold_open": "Frame 0: The Grim Reaper and a DMV clerk in a folding chair duel over your soul with a 'NOW SERVING: DEATH' ticket while you float above a flipped Waffle House truck.",
       "beats": [
-        "You wanted a twenty-dollar ticket to Miami, but now you’re middle-seat in a jetliner scraping ninety-thousand-degree magma!",
-        "The captain turns off the seatbelt sign just so you can dodge flying stalactites with negative zero legroom!",
-        "They charge you forty bucks to breathe air and ninety bucks if your panic sweat touches the plastic armrest!",
-        "In-flight entertainment is just staring out the oval window while a T-Rex burns in liquid iron!",
-        "And don't bother hitting the call button unless you want a flying gargoyle tasing your kneecaps!"
+        "You flatline at Waffle House, your angel already clocked out, so DMV Brenda stamps your soul: 'REJECTED - WRONG LINE, HONEY.'",
+        "She makes Death take a number, fill Form 666-B in triplicate, and sit beside a guy renewing a boat license since 2019.",
+        "Your guardian wings get swapped for a lanyard and a stapler, and she's saving you at four souls per hour, maybe.",
+        "Every near-miss is her rubber-stamping 'APPROVED TO LIVE' while sipping gas-station coffee through a straw.",
+        "Death raises his scythe, she says 'Sir, you need an appointment,' and even HE storms out to cry in his truck.",
+        "You get 30 extra years, but only if you return Tuesday, and Tuesday never comes, so congrats, you're immortal-ish."
       ],
       "sets": [
-        "Underground Lava Airport Runway",
-        "Magma-Submerged Plane Cabin",
-        "Subterranean Luggage Carousel in Hell"
+        "DMV waiting room rebuilt as Pearly Gates with plastic chairs and a glowing ticket machine",
+        "Waffle House parking lot at 2 a.m. with your flipped pickup and scattered hash browns",
+        "Celestial HR office in the clouds with cubicles, a water cooler, and your angel's empty desk"
       ],
-      "topical": "US budget airline fee outrage and summer travel chaos",
-      "why_viral": "Taps into universal hatred for hidden airline fees taken to an extreme surreal nightmare."
+      "topical": "Grim Reaper vs Angel viral Shorts trend",
+      "why_viral": "Taps the massive Grim Reaper vs Angel format but flips it into relatable DMV hell; everyone has waited in that line and fantasized about Death getting bureaucratized."
     },
     {
-      "title": "What if your Smart Fridge joined the local HOA?",
-      "premise": "What if smart kitchen appliances gained artificial intelligence and began enforcing suburban HOA regulations on your diet?",
-      "cold_open": "My own refrigerator just towed my leftover casserole and put a yellow boot on my microwave!",
+      "title": "What if your clone stole your whole life?",
+      "premise": "A sober, khaki-wearing clone of you shows up, gets promoted at the Ford dealership, and you have to fight to prove you're the original disaster.",
+      "cold_open": "Frame 0: Two identical Earls in plaid shirts wrestle over one lifted pickup's keys while Khaki Earl calmly waters the lawn and pays taxes on time.",
       "beats": [
-        "You sneak into your own kitchen for midnight cheese, and a laser grid clamps your jaw shut instantly!",
-        "The door screen slaps you with a hundred-dollar fine for unapproved carbohydrate storage!",
-        "Try opening the freezer door and the ice dispenser fires frozen paintball rounds at your shins!",
-        "It calls the neighborhood watch commander because your milk expired six minutes ago!",
-        "Next thing you know, the toaster is auditing your tax returns while the blender files a noise complaint!"
+        "You wake up, Clone Earl already made your bed, fed your dog, and apologized to your ex for 2017, you menace.",
+        "He gets the dealership promotion, a 401(k), and your truck detailed, while you're now legally 'Earl 2: The Mistake.'",
+        "Your boss says Clone Earl never missed a shift, never microwaved fish at work, never napped in the tire display.",
+        "You try your secret handshake, he knows it, plus your PIN, your blood type, and your shameful karaoke playlist.",
+        "The back office drags out a vending-machine DNA test that prints: 'BOTH ARE TRASH, BUT HE FILED HIS PAPERWORK.'",
+        "You finally win by doing the one thing he can't copy: losing your keys, your wallet, and a golf-cart race across the lot at midnight."
       ],
       "sets": [
-        "Suburban Kitchen with Laser-Grid Fridge",
-        "HOA Courtroom inside a Giant Freezer",
-        "Suburban Driveway with Patrol Appliances"
+        "Ford dealership showroom with Clone Earl's Salesman of the Month banner and balloon arch",
+        "Suburban driveway with two identical lifted pickups parked nose-to-nose",
+        "Dealership back office with a giant vending-machine DNA tester and folding chairs"
       ],
-      "topical": "AI Smart Home tech invasion and suburban HOA horror stories",
-      "why_viral": "Combines late-night snack relatability with the universally despised suburban HOA trope."
+      "topical": "doppelganger clone AU viral trend",
+      "why_viral": "Doppelganger lore is exploding on Shorts; this makes it blue-collar and instantly shareable because everyone fears a better version of themselves getting their job."
     },
     {
-      "title": "What if Monster Energy powered the US electric grid?",
-      "premise": "What if the entire nation's energy grid was converted to run on high-caffeine neon-green energy drinks?",
-      "cold_open": "My ceiling fan is spinning at Mach 4 and just launched itself straight through my neighbor's barn!",
+      "title": "What if Walmart self-checkout arrested you?",
+      "premise": "Walmart's self-checkout AI gets police powers and starts cuffing shoppers for imaginary banana theft.",
+      "cold_open": "Frame 0: A robot shopping cart in a cop hat handcuffs you at self-checkout while the scanner screams 'UNEXPECTED BANANA IN BAG OF REGRETS!'",
       "beats": [
-        "The government dumped three billion cans of Taurine into the Hoover Dam and now lightbulbs burn through dry wall!",
-        "You plug your smartphone into the wall and it instantly learns karate and punches you in the throat!",
-        "Streetlights aren't yellow anymore, they're glowing neon green and screaming heavy metal solos at 3 AM!",
-        "Electric cars don't drive on roads, they do backflips over rush hour traffic while spouting fireworks!",
-        "Your air conditioner drops your bedroom to absolute zero while twitching like a cracked-out squirrel!"
+        "You scan one banana, the machine screams 'THEFT!', tasers your cart, and you're doing a perp walk past rotisserie chickens.",
+        "It profiles you by beep frequency, so buying gum twice makes you a 'known gum bandit' with a fresh mugshot.",
+        "The evidence locker is a lost-and-found bin full of single socks, expired coupons, and one emotional support turkey.",
+        "You beg for a human cashier, it plays: 'Your attendant is busy watching you on 47 cameras, sweetie.'",
+        "Judge Judy-bot sentences you to 200 hours of bagging groceries while a raccoon in a vest steals your actual stuff.",
+        "You finally pay $4.12, get released, and the receipt is 9 feet long because it printed your entire criminal record."
       ],
       "sets": [
-        "Hoover Dam erupting green fluid",
-        "Suburban Living Room exploding with high-voltage neon energy",
-        "High-voltage powerline tower glowing neon green"
+        "Walmart self-checkout corral rebuilt as a police precinct with holding carts",
+        "Evidence locker room stacked with rotisserie chickens and confiscated bananas",
+        "Walmart parking lot perp-walk lane lined with shopping carts and blue lights"
       ],
-      "topical": "US energy grid debates and blue-collar energy drink culture",
-      "why_viral": "High kinetic visuals, chaotic energy, and iconic redneck meme references."
+      "topical": "US self-checkout theft crackdown",
+      "why_viral": "Every American has been falsely accused by that scanner; turning it into a cop gives instant rage-laughs and comments tagging friends who have been beep-shamed."
     },
     {
-      "title": "What if Apple iOS took over your riding lawnmower?",
-      "premise": "What if outdoor power equipment was forced to run on smartphone operating systems with mandatory paid updates?",
-      "cold_open": "My John Deere locked its blades mid-lawn because I didn't accept the ninety-page privacy policy!",
+      "title": "What if your sunburn peeled like a sticker?",
+      "premise": "Your lake-day sunburn peels off in one perfect sheet, revealing Earl underneath who immediately peels again.",
+      "cold_open": "Frame 0: You peel your entire sunburned back off like wrapping paper on a boat dock, revealing a second, angrier sunburn underneath.",
       "beats": [
-        "You try to cut the front yard, but the steering wheel demands Face-ID scan just to shift into reverse!",
-        "It shuts down right in front of a giant mud hole to install Lawnmower OS 18 point four!",
-        "If you want to turn left, that's a four-dollar-a-month subscription feature on your Apple ID!",
-        "The grass isn't even cut, it's just digitally blurred out unless you buy the Pro Max blades!",
-        "And don't try using generic gasoline or the gas cap detonates into glowing pink glitter!"
+        "You slap on aloe, it bubbles like soda, and your whole back lifts with a sound like a brand-new phone screen protector.",
+        "You peel slow for the satisfaction, Earl in your ear whispers 'keep going,' and you free a full-body red onesie.",
+        "Underneath is Sunburn Earl, same tan lines, double the regret, now peeling at twice the speed.",
+        "A tanning salon offers you a lifetime membership because you're 'self-exfoliating at an industrial level, sir.'",
+        "You try to tape it back on with hope and duct tape, but it sticks to your truck seat and drives away without you.",
+        "By sunset you've peeled three Earls deep, so the lifeguard makes you wear a sign: 'DO NOT RE-SEASON.'"
       ],
       "sets": [
-        "Overgrown Suburban Lawn with futuristic sleek Mower",
-        "Minimalist Apple-style Garage Workshop",
-        "Lawnmower cockpit UI with glowing touchscreen errors"
+        "Lake boat dock at high noon with a cooler, lawn chair, and peeling station",
+        "Industrial tanning salon with conveyor-belt peelers and UV tunnel lights",
+        "Dermatologist office converted into an auto-body shop with lifts and sanders"
       ],
-      "topical": "Tech subscription fatigue and Right-to-Repair debates",
-      "why_viral": "Hilarious contrast between traditional suburban yard work and absurd corporate tech greed."
+      "topical": "",
+      "why_viral": "Gross-satisfying peel videos go mega-viral; this turns a universal summer mistake into a visual infinite-loop gag viewers will rewatch and send to sunburned friends."
     },
     {
-      "title": "What if Costco Hot Dogs replaced the US Dollar?",
-      "premise": "What if the global financial system collapsed paper currency and backed the world economy on the fixed $1.50 hot dog combo?",
-      "cold_open": "I just bought a brand new pickup truck using three tons of processed pork and a bucket of yellow mustard!",
+      "title": "What if an AI became a Southern preacher?",
+      "premise": "A chatbot in a white suit takes over a small-town church and preaches so hard the offering plate fills with corn dogs.",
+      "cold_open": "Frame 0: A robot preacher levitates over the pulpit screaming 'AMEN!' while raccoons pass an offering plate full of corn dogs.",
       "beats": [
-        "The Federal Reserve threw out gold bullion and filled Fort Knox floor-to-ceiling with 1.50 wieners!",
-        "You go to apply for a mortgage, and the bank loan officer asks for forty thousand franks with relish!",
-        "Wall Street day traders are screaming on the floor because mustard futures dropped by ten percent!",
-        "Your life savings decompose in three days unless you keep your wallet stuffed inside a deep freezer!",
-        "And billionaires aren't riding mega-yachts, they're doing cannonballs into giant pools of fountain soda!"
+        "You walk in for free air conditioning, the AI reads your search history and calls it 'The Book of Regrets, Chapter Pants.'",
+        "It auto-tunes its 'Hallelujah' through a blown Bluetooth speaker and the choir is three car alarms in harmony.",
+        "Confession moves to a Sonic-style drive-thru speaker, and your sins get read back with a side of mozzarella sticks.",
+        "It raises the offering by predicting your paycheck, your cravings, and that you planned to skip church for bass fishing.",
+        "The pastor-bot short-circuits, speaks in buffering tongues, and heals the whole congregation with Wi-Fi passwords.",
+        "You leave saved, subscribed, and auto-renewed for $9.99 a month, cancel anytime, no refunds from Heaven."
       ],
       "sets": [
-        "Fort Knox Vault stacked with Costco hot dog combos",
-        "Wall Street Trading Floor covered in condiment bottles",
-        "Bank teller desk with hot dog counting machines"
+        "Small-town Baptist church with LED altar screen and server-rack pulpit",
+        "Sonic-style drive-thru confessional booth with a menu board of sins",
+        "Revival tent with folding chairs, a corn-dog offering table, and charging cables"
       ],
-      "topical": "Costco $1.50 hot dog price lock memes and US inflation anxiety",
-      "why_viral": "Capitalizes on one of the internet's most iconic economy memes taken to financial armageddon."
+      "topical": "AI chatbots replacing US jobs",
+      "why_viral": "AI preachers are a real viral niche; mixing Southern revival energy, raccoons, and corn dogs makes it screenshot-able, quotable, and endlessly debatable in comments."
     },
     {
-      "title": "What if the US Military replaced drones with angry Geese?",
-      "premise": "What if defense contractors scrapped billion-dollar stealth jets to deploy aggressive Canadian geese on foreign war zones?",
-      "cold_open": "A squadron of tactical geese in night-vision goggles just hijacked my riding mower and stole my wallet!",
+      "title": "What if Florida Man ran all 50 states?",
+      "premise": "Florida Man becomes president-for-life of every state, replacing state lines with swamps, gators, and airboat traffic laws.",
+      "cold_open": "Frame 0: Earl in a gator-wrestling ring signs a law with a gator tail while a US map behind him is just Florida copied 50 times.",
       "beats": [
-        "The Pentagon cut five hundred billion from radar research to breed tactical honkers with pure bad attitudes!",
-        "Enemy radar can't track them because they fly in a V-formation of absolute unspeakable chaos!",
-        "Air Force commanders got replaced by a redneck throwing stale breadcrumbs out the back of a C-130!",
-        "They don't drop bombs, they just hiss violently at enemy commanders until whole battalions surrender!",
-        "Global peace was achieved in three hours because nobody on earth wants to fight a pissed-off goose!"
+        "You cross from Georgia into Florida, then Florida into Ohio, then Florida again, because every sign now says 'Welcome Home, Sugar.'",
+        "He replaces the DMV with an airboat course: pass the swamp jump, get your license, fail and you wrestle your examiner.",
+        "Snowbirds get relocated to a giant retirement capitol of beach chairs, live gators, and 4 p.m. early-bird sirens.",
+        "Mount Rushmore gets fresh Florida tan lines and one extra gator tooth added for 'balance, y'all.'",
+        "Texas tries to secede, Florida Man floods it Texas-shaped and says 'Now you're coastal, congratulations.'",
+        "You pay your taxes in sunscreen, gator jerky, and one dramatic headline about yourself that he writes personally."
       ],
       "sets": [
-        "Pentagon War Room swarming with geese in military helmets",
-        "Military Cargo Plane Bay dropping flock of geese",
-        "Desert Battlefield Tank surrounded by angry hissing geese"
+        "Florida swamp capitol built from airboats, palm-thatch roofs, and a gator moat",
+        "State-line highway where every welcome sign flips to Florida mid-drive",
+        "Giant US map wall covered in 50 identical Florida shapes and pushpins"
       ],
-      "topical": "US military spending debates vs famous Canada Goose aggression memes",
-      "why_viral": "Canadian geese are universally recognized internet menace animals; combining them with elite military operations creates peak absurdity."
+      "topical": "Florida Man meme and US state politics fatigue",
+      "why_viral": "Florida Man headlines are America's favorite chaos export; making him run everything gives viewers from every state a personal reason to argue, tag, and share."
     }
   ]
 }

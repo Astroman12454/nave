@@ -23,21 +23,21 @@
   "estadistico": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-12 19:44",
+    "ultima": "2026-12-12 20:01",
     "ok": true,
     "nota": "ánimo 🙂 (10.6 %)"
   },
   "ideas-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-12 19:45",
+    "ultima": "2026-12-12 20:02",
     "ok": true,
-    "nota": "6 ideas (gemini/gemini-3.5-flash)"
+    "nota": "6 ideas (openrouter/meta/muse-ember-1.1:free)"
   },
   "guionista-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-12 19:59",
+    "ultima": "2026-12-12 20:21",
     "ok": true,
     "nota": "0/3 borradores listos"
   }
