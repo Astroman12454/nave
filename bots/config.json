@@ -58,12 +58,48 @@
       "region": "US",
       "idioma": "en",
       "busquedas": [
-        "creepypasta horror",
-        "scary pov horror story",
-        "horror animation short",
-        "dont open the door horror"
+        "raccoon animation funny",
+        "funny animal cartoon what if",
+        "3d cartoon comedy short",
+        "what if animation funny",
+        "raccoon funny animated"
       ],
-      "handle": null
+      "handle": null,
+      "debe_contener": [
+        "what if",
+        "what would happen",
+        "what happens if",
+        "funny",
+        "comedy",
+        "parody",
+        "animation",
+        "animated",
+        "cartoon",
+        "raccoon",
+        "meme"
+      ],
+      "excluir": [
+        "minecraft",
+        "roblox",
+        "fortnite",
+        "movie recap",
+        "marvel",
+        "star wars",
+        "anime",
+        "kuromi",
+        "squid game",
+        "hunger games",
+        "tamil",
+        "hindi",
+        "bhoot",
+        "diy",
+        "handmade",
+        "egg drop",
+        "asmr",
+        "cricket",
+        "#90svillage",
+        "village life"
+      ]
     }
   },
   "explorador": {

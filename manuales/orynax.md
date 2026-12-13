@@ -1,36 +1,43 @@
 # Manual · ORYNAX
 
-Shorts 3D de **terror estilo creepypasta**. El objetivo es enganchar por el mal rollo, la ansiedad y el miedo.
-Luis actúa como director técnico; ChatGPT (subjefe) escribe y produce, Claude revisa.
+**Desde el 13-12-2026 (Luis): Shorts de HUMOR en 3D de dibujos protagonizados por Rocco**, en inglés, para público de EE. UU.
+El terror creepypasta queda archivado (abajo, solo como referencia).
 
-## Cuentas
+## Reparto (Luis, 13-12-2026)
 
-- Motor: Astroman12454/YouTube-autopilot (privado)
-- Publicación por Buffer (cuenta de pago)
+| Quién | Qué hace en ORYNAX |
+| --- | --- |
+| Luis | Aprueba. Con la aprobación por defecto, un vídeo sale salvo que diga «no» |
+| Claude | **Produce**: elige la idea, escribe el episodio, construye escenarios, renderiza, revisa el QA, publica y avisa a Luis (como en Mayday Atlas) |
+| ChatGPT (subjefe) | **Propone**: cada pasada deja ideas y un guion de humor con Rocco en `guiones/propuestos/orynax/`. No escribe en el repo de ORYNAX, no renderiza ni publica |
+| Bots | Explorador: virales de humor animado para ORYNAX. Analista y Estadístico: igual que en Mayday Atlas |
+
+## Rocco
+
+- Mapache caótico: sudadera turquesa, pañuelo naranja, cola anillada. Voz **Puck**. Narra de tú al espectador.
+- No es Earl (Earl es de Mayday Atlas): ideas, historias y escenarios propios; nunca la misma idea en los dos canales.
 
 ## Cómo es un guion de ORYNAX
 
-- Dirección cinematográfica **plano a plano**.
-- Los gráficos tienen que dar miedo: si un plano no inquieta, se cambia.
-- Formato de referencia: Short de terror en **POV** con 70.000 likes (tren nocturno, un revisor, «no le abras a nadie»).
+Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.md` de disaster-shorts-lab/disaster-autopilot):
+- Situación absurda y cotidiana en EE. UU. llevada al extremo («What if…», actualidad: Navidad, Super Bowl, Hacienda…).
+- **Fotograma 0 = el momento más loco**, luego vuelta al principio. Primera frase ≤10 palabras.
+- Un remate en cada frase, 55–100 palabras en total.
+- Última frase: pregunta abierta para comentarios, **nunca de dos opciones**.
+- Un dato real con fuente al final («Real fact: …») que tenga que ver con la historia.
+- Escenarios 3D de dibujos hechos para la historia, completos (4 paredes, techo, exteriores), sin repetir los de los 3 vídeos de humor anteriores.
+- Cámara dinámica por beat (whip, orbit, spin, track, crane, dutch, vertigo); tamaños reales, nada flota ni atraviesa nada.
 
-## Línea secundaria
+## Producción
 
-- Vídeos de crímenes reales con el estilo 3D de investigación de Mayday Atlas, hechos por ChatGPT.
+- Repo: Astroman12454/YouTube-autopilot, carpeta `motor/` (motor común; lo propio de ORYNAX es `motor/channel.json` y `motor/episodes/`).
+- Render con `bash scripts/dev/launch_render.sh episodes/<id>.json` desde `motor/`; publicación con `motor-publish.yml` (Buffer de ORYNAX).
+- Arranque: primero un vídeo de prueba que Luis revisa. Cuando lo apruebe, **3 vídeos al día** con producciones programadas de Claude
+  (horas por fijar, cerca de las de Mayday Atlas) y aprobación por defecto.
 
-## Pruebas en marcha (Claude, 5-12-2026)
+## Archivo: aprendizajes de virales de terror (hasta el 13-12-2026)
 
-- Nunca 3 episodios seguidos con el mismo formato ni la misma familia de miedo.
-- A/B del gancho fijo arriba: episodios alternos con y sin titular arriba (`tools/gancho_fijo.py` del repo ORYNAX); se registra `hookHeader` en publicacion.json.
-- Cada publicación lleva `buffer_post_ids` en publicacion.json para que sus cifras entren en el histórico.
-
-## Por confirmar con Luis
-
-- Idioma del canal.
-- Horas de publicación y número de vídeos al día.
-- Si los renders de ORYNAX se mueven a un repo público (el actual es privado y gasta minutos de Actions).
-
-## Aprendizajes de virales
+No se aplican al humor; se guardan por si Luis vuelve al terror.
 
 - 2026-12-05 · **La regla violada:** una norma sencilla («no abras», «no contestes si te llaman por tu nombre») que el
   protagonista rompe y que atrae a la criatura. [1,85 M vistas](https://www.youtube.com/shorts/rstW1-_WmZE)

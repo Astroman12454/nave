@@ -10,7 +10,7 @@ Mayday Atlas en automático desde el 12-12-2026: cada vídeo se programa y avisa
 | --- | --- | --- |
 | 1 | Luis | Aprobación final («publica» / «rechaza») desde el móvil |
 | 2 | Claude | Cerebro: revisa informes, aprueba guiones, mantiene `manuales/` y `controles/` |
-| 3 | ChatGPT (Codex, en el Mac) | Subjefe: reparte tareas, revisa a los bots entre revisiones de Claude, guiones de ORYNAX |
+| 3 | ChatGPT (Codex, en el Mac) | Subjefe: revisa a los bots entre revisiones de Claude y propone ideas y guiones de humor para ORYNAX (Rocco) |
 | 4 | Bots | Explorador, Analista, Ideas de humor, Estadístico (objetivos y ánimo), Guionista Mayday Atlas (en pausa) |
 
 ## Estructura
@@ -63,4 +63,4 @@ Pasadas a las 10:30, 15:30, 20:30 y 23:30 (si el Mac está dormido, se hace al d
 4. **ChatGPT subjefe + ORYNAX** ← en curso
 5. **Mayday Atlas en automático** ✓ (12-12): 3 vídeos de humor al día, producción de Claude, aprobación por defecto
 6. **Estadístico, objetivos y ánimo** ✓ (12-12): `panel/objetivos.md` — 1.000 suscriptores y 100.000 visitas por canal
-7. ORYNAX producido por la nave ← siguiente
+7. **ORYNAX en humor con Rocco** ← en curso (13-12): Claude produce, ChatGPT propone; vídeo de prueba y después 3 al día
