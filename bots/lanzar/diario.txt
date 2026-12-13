@@ -3,3 +3,4 @@
 2026-12-12 19:07:33 prueba 2 sala de guionistas
 2026-12-12 19:44:42 prueba 3 sala de guionistas
 2026-12-12 20:01:42 prueba 4 sala de guionistas
+2026-12-13T13:45 (Madrid) · relanzado por Claude, revisión 13-12 tarde: el cron de 06:23 no se ha disparado (nunca lo ha hecho por horario; los otros crons llegan con ~15 h de retraso) y las producciones de las 19:00 necesitan las ideas y borradores de hoy

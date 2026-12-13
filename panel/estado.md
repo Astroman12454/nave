@@ -7,17 +7,17 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 | Explorador | En prueba (cada noche 03:17; filtro de tema; el cron llega con ~16 h de retraso) | 2026-12-12 18:49 ✓ (MA 10 · ORYNAX 6) |
 | Analista | En prueba (tras el Explorador); recuperado, 0 fallos | 2026-12-12 18:51 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor). Antes: en prueba (07:17); ⚠️ 7.º día con la búsqueda de Gemini en 429: escribe sin ella y con fuentes inventadas | 2026-12-12 00:39 ✓ (Poon Lim y Texas City aprobados tras reescribirlos) |
-| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; 8 días sin informe ni commit (comprobado 13-12 08:40) — revisar el Mac (registros) | — (sin informes aún) |
+| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; 8 días sin informe ni commit (comprobado 13-12 13:40) — revisar el Mac (registros) | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
-| Estadístico | En prueba (diario 06:23, llega ~20:00); falta el handle de ORYNAX | 2026-12-12 20:01 ✓ (ánimo 🙂 10,6 %) |
+| Estadístico | En prueba (diario 06:23: nunca se ha disparado por horario; relanzado por Claude 13-12 13:45); falta el handle de ORYNAX | 2026-12-12 20:01 ✓ (ánimo 🙂 10,6 %) |
 | Ideas de humor | En prueba; desde 13-12 no repite vídeos ya hechos del motor y lee los gustos de Luis | 2026-12-12 20:02 ✓ (6 ideas; Claude recomienda 4 + 2 suyas) |
 | Sala de guionistas (Earl) | En prueba; desde 13-12 el reintento recibe frases reales de la fuente para copiar los datos | 2026-12-12 20:21 ✓ (0 de 3 listos; notas 3–6) |
 
 ## Vídeos del día (Mayday Atlas, humor)
 
 - 12-12: DMV/ángel de la guarda (`2026-12-12-dmv-heaven-01-en`).
-- 13-12: salidas a las 19:00, 21:30 y 00:00 pendientes de producción. Ideas recomendadas: Buc-ee's, clon de Earl, Elf on the Shelf.
+- 13-12: salidas a las 19:00, 21:30 y 00:00 pendientes de producción. Ideas recomendadas (del 12-12): Buc-ee's, clon de Earl, Elf on the Shelf. Diario de hoy relanzado a las 13:45 para que lleguen ideas y borradores nuevos antes de las 19:00.
 
 ## Revisiones de Claude
 
