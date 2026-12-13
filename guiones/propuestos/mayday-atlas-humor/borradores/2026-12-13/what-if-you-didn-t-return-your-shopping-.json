@@ -1,0 +1,510 @@
+{
+  "episode": {
+    "episode_id": "2026-12-13-earl-cart-spot-01-en",
+    "title": "Earl's cart got its own parking spot",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "Empieza por el climax con Earl atrapado en el corral + shame-return sincronizado de todo el parking + 5 escenarios nuevos de dia",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "escape the cart corral without returning his cart"
+    },
+    "promise": {
+      "line": "Will Earl escape?",
+      "payoff": "s7"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "sources": [
+      {
+        "id": "wiki_cart",
+        "title": "Wikipedia - Shopping cart",
+        "url": "https://en.wikipedia.org/wiki/Shopping_cart"
+      },
+      {
+        "id": "wiki_trolley",
+        "title": "Wikipedia - Shopping trolley",
+        "url": "https://en.wikipedia.org/wiki/Shopping_trolley"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Each shopping cart is fitted with an electronic locking wheel clamp , or \"boot\".",
+        "source_ids": [
+          "wiki_cart"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "Store personnel must then deactivate the lock with a handheld remote control to return the cart to stock.",
+        "source_ids": [
+          "wiki_trolley"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "You abandon one cart. Earl gets trapped inside the corral.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cartlot_shame",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "ONE CART",
+              "hi": "ABANDONED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_cartlot_shame",
+              "cam": "whip"
+            },
+            {
+              "on": "Earl",
+              "head": "EARL TRAPPED",
+              "hi": "IN CORRAL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_cartlot_shame",
+              "cam": "vertigo",
+              "shake": true
+            },
+            {
+              "on": "trapped",
+              "head": "THUMBS DOWN",
+              "hi": "EVERYONE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_cartlot_shame",
+              "cam": "orbit"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl parks beside the corral. Will Earl escape?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cartlot_stray",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "BACK",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_cartlot_stray",
+              "cam": "spin"
+            },
+            {
+              "on": "Earl",
+              "head": "EARL PARKS",
+              "hi": "BESIDE CORRAL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_cartlot_stray",
+              "cam": "track"
+            },
+            {
+              "on": "Will",
+              "head": "WILL EARL",
+              "hi": "ESCAPE?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_cartlot_stray",
+              "cam": "dutch"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s3",
+        "narration": "Earl leaves his cart in a parking spot. A mom glares.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cartlot_stray",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL LEAVES",
+              "hi": "CART THERE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_cartlot_stray",
+              "cam": "crane"
+            },
+            {
+              "on": "mom",
+              "head": "MOM GLARES",
+              "hi": "SILENTLY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_cartlot_stray",
+              "insert": "tip",
+              "cam": "crash",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s4",
+        "narration": "Then every driver returns their cart perfectly. Carts sync like swimmers.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cartcorral_line",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EVERY DRIVER",
+              "hi": "RETURNS IT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_cartcorral_line",
+              "cam": "orbit"
+            },
+            {
+              "on": "Carts",
+              "head": "CARTS SYNC",
+              "hi": "LIKE SWIMMERS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_cartcorral_line",
+              "cam": "spin"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s5",
+        "narration": "Earl's cart rolls away alone. Doors ding like applause.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cartcorral_line",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "CART ROLLS",
+              "hi": "AWAY ALONE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_cartcorral_line",
+              "cam": "track"
+            },
+            {
+              "on": "Doors",
+              "head": "DOORS DING",
+              "hi": "LIKE APPLAUSE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_store_door_applause",
+              "cam": "vertigo"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s6",
+        "narration": "Speaker announces Earl's spot number. Earl pushes carts in a plastic cape.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_store_door_applause",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SPEAKER SAYS",
+              "hi": "SPOT NUMBER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_store_door_applause",
+              "cam": "dutch"
+            },
+            {
+              "on": "pushes",
+              "head": "WALK OF SHAME",
+              "hi": "PLASTIC CAPE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_cartcorral_line",
+              "cam": "crane"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s7",
+        "narration": "Real fact: staff deactivate locks to restock carts. Earl salutes his spot.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cartlot_spot",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL FACT",
+              "hi": "STAFF LOCKS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_cartcorral_line",
+              "cam": "orbit"
+            },
+            {
+              "on": "staff",
+              "head": "LOCKS OFF",
+              "hi": "RESTOCKED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_cartcorral_line",
+              "cam": "track"
+            },
+            {
+              "on": "Earl",
+              "head": "EARL SALUTES",
+              "hi": "HIS SPOT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_cartlot_spot",
+              "cam": "spin"
+            }
+          ]
+        },
+        "reveal": true
+      },
+      {
+        "id": "s8",
+        "narration": "Earl parks three rows away now. Would you return your cart?",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cartlot_spot",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL PARKS",
+              "hi": "FAR AWAY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_cartlot_spot",
+              "cam": "whip"
+            },
+            {
+              "on": "Would",
+              "head": "YOUR TURN",
+              "hi": "RETURN IT?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_cartlot_spot",
+              "cam": "orbit"
+            }
+          ]
+        },
+        "pace": "fast"
+      }
+    ],
+    "metadata": {
+      "youtube_title": "Earl's Cart Got Its Own Parking Spot",
+      "hashtags": [
+        "#ShoppingCart",
+        "#Funny",
+        "#Earl"
+      ]
+    }
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_cartlot_shame",
+      "descripcion": "Exterior 3D clay de parking de supermercado a pleno dia, sombreado suave tipo plastico, biseles y contorno fino. Suelo: asfalto completo con lineas blancas y amarillas de plazas, manchas de aceite, grietas y charcos pequenos. Techo: cielo abierto azul con nubes bajas y sol alto. Pared norte: fachada larga del supermercado con ventanales de cristal que muestran estanterias e interior iluminado, letrero generico y puertas automaticas al fondo. Pared sur: calle con acera, arboles, farolas y coches lejanos pasando. Pared este: corral de carritos de barras metalicas con puerta de cadena en el centro, donde Earl queda atrapado, carritos circulando alrededor como vagones y compradores en semicirculo con pulgar abajo sincronizado. Pared oeste: filas de coches 3D por piezas, bordillos, setos y senales de parking. Carritos de alambre con ruedas, asa y asiento infantil a escala real."
+    },
+    {
+      "id": "toon_cartlot_stray",
+      "descripcion": "Exterior 3D clay de parking de supermercado a pleno dia, sombreado suave, biseles y contorno fino. Suelo: asfalto con plazas pintadas, una plaza ocupada por un unico carrito abandonado torcido en el centro como evidencia, manchas y hojas secas. Techo: cielo abierto con nubes y luz de mediodia. Pared norte: fachada del supermercado con grandes ventanas de cristal, interior con pasillos y estanterias visibles, toldo de entrada y puertas automaticas. Pared sur: entrada de vehiculos, acera, arboles y valla baja. Pared este: corral de carritos a solo unos metros, con barras metalicas, puerta de cadena y carritos anidados. Pared oeste: coche de Earl aparcado junto a la plaza, farolas altas, setos y mas filas de coches. Una compradora con carrito de bebe pasa esquivando el carrito abandonado. Objetos por piezas a escala real."
+    },
+    {
+      "id": "toon_cartcorral_line",
+      "descripcion": "Exterior 3D clay centrado en el corral de carritos de un supermercado, dia soleado, sombreado suave tipo plastico y contorno fino. Suelo: plataforma de hormigon con flechas pintadas, lineas amarillas y rejillas de drenaje. Techo: cielo abierto azul con nubes. Pared norte: muro y ventanales del supermercado, cristal que refleja el parking y deja ver luces interiores y cajas registradoras al fondo. Pared sur: filas de plazas con coches 3D por piezas, bordillo y arboles. Pared este: valla metalica del corral con puerta de cadena abierta, postes y un carrito anidado detras de otro en fila perfecta sincronizada. Pared oeste: poste con altavoz del parking, bolardos amarillos y seto recortado. Decenas de carritos de alambre alineados como equipo de natacion sincronizada, ruedas, asas y asientos infantiles detallados a escala real, compradores devolviendo carritos en orden."
+    },
+    {
+      "id": "toon_store_door_applause",
+      "descripcion": "Exterior 3D clay de la entrada principal de un supermercado a pleno dia, sombreado suave, biseles proporcionales y contorno fino. Suelo: acera de hormigon con pavimento tactil amarillo, rampa suave y asfalto del parking en primer plano con lineas de paso de peatones. Techo exterior: cielo abierto con nubes; techo interior visible tras el cristal con luces de tubos y estanterias. Pared norte: fachada con ventanales enormes y puertas automaticas correderas de cristal en el centro, interior luminoso con pasillos, expositores y clientes difuminados tras el cristal. Pared sur: parking con filas de coches, farolas y arboles lejanos. Pared este: poste alto con altavoz tipo bocina del parking y camara de seguridad. Pared oeste: borde del corral de carritos, bolardos, papelera y cartel generico sin texto legible. Puertas brillantes listas para abrirse con un ding, reflejos en el cristal."
+    },
+    {
+      "id": "toon_cartlot_spot",
+      "descripcion": "Exterior 3D clay de una seccion de parking de supermercado a pleno dia, sombreado suave tipo plastico, biseles y contorno fino. Suelo: asfalto con una plaza recien pintada en blanco brillante, contorno limpio y pequeno icono de carrito en el suelo, pintura aun con brillo humedo, conos naranjas alrededor. Techo: cielo abierto azul con nubes suaves y sol alto. Pared norte: fachada lejana del supermercado con ventanas de cristal e interior visible, puertas automaticas pequenas en la distancia. Pared sur: calle, acera, arboles y valla baja. Pared este: corral de carritos metalico con cadena y carritos anidados. Pared oeste: filas de coches aparcados y, tres filas mas atras y mas pequeno por perspectiva, el coche de Earl aparcado como invitado. En la plaza pintada, un unico carrito perfectamente centrado dentro de las lineas, farolas, setos y bordillos completan las cuatro direcciones, objetos por piezas a escala real."
+    }
+  ],
+  "errores": [],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if you didn't return your shopping cart?",
+    "premise": "Earl leaves his cart in a parking spot, and the entire grocery lot silently syncs up to shame-return every cart until his cart gets its own parking spot.",
+    "cold_open": "Frame 0: Earl stands trapped inside the cart corral while a full parking lot of shoppers gives a slow synchronized thumbs-down and carts circle him like wagons.",
+    "beats": [
+      "You park, buddy, shop for milk, and leave your cart two feet from the corral — basically evidence.",
+      "A mom with a stroller steers around your cart and gives you that silent look louder than a car alarm.",
+      "Every driver in the lot suddenly returns their cart perfectly, lining them up like a synchronized swimming team.",
+      "Your cart rolls away on its own, returns to the corral, and the automatic doors applaud you with that ding.",
+      "The lot speaker announces your parking spot number, and you do the walk of shame pushing carts like a sheriff in a plastic-bag cape.",
+      "Finale: they paint a parking spot just for your cart, you salute it, and now your car has to park three rows away like a guest."
+    ],
+    "sets": [
+      "Grocery store parking lot rows with a stray cart in a parking spot",
+      "Cart corral with chain gate and a synchronized cart line",
+      "Store entrance automatic doors with a lot speaker announcement"
+    ],
+    "topical": "",
+    "why_viral": "Returning the cart is America's favorite character-test debate, so viewers will defend or roast Earl's two-foot crime in every comment."
+  },
+  "por_que": "Gesto cotidiano reconocible (carrito de la compra) + reacción desproporcionada y silenciosa de la 'institución' (parking entero sincronizado) + consecuencia física visible y creciente (el carrito gana su propia plaza oficial). Mecánica: vergüenza colectiva coordinada que eleva al objeto a entidad legal.",
+  "revisor": {
+    "nota": 7,
+    "problemas": [
+      "El 'Real fact' (s7) es procedural y aburrido: explica la broma en vez de ensanchar el absurdo con un dato USA bestia (ej. El Salvador, 67%, 9 de 10).",
+      "El gancho (s1: 'atrapado dentro del corral') no se paga visualmente en la escalada: en s6-s7 Earl empuja carros *fuera* con capa, no está atrapado dentro.",
+      "El final (s8) se queda en 'aparca lejos': remate físico flojo para la promesa de 'consecuencia que crece hasta lo absurdo' (caja Kansas, dragón, funeral).",
+      "Falta la reacción institucional desproporcionada (FBI, cura, NASA, secta): el altavoz anuncia su plaza, bien, pero luego staff 'desactiva candados' (realidad mundana)."
+    ],
+    "arreglos": [
+      "Sustituye s7 por dato real escalofriante: 'Real fact: Walmart gasta más en recuperar carros que el PIB de Islandia' / 'Hay 1.200 millones de carros huérfanos en EE.UU.'.",
+      "Conecta gancho y nudo: que el corral se cierre electrónicamente sobre Earl (s6) y él acabe *dentro* empujando carros como reo con capa de plástico (paga s1).",
+      "Remate físico bestia (s8): Earl ahora aparca en el tejado del super / el corral tiene alambre de espino y torretas / Earl contrata un dron para devolver el carro.",
+      "Sube la reacción institucional: el altavoz declara 'Code Adam: Carro Suelto', llega SWAT de carros / manager le hace jurar lealtad al corral."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "listo para Claude"
+}

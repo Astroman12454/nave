@@ -1,0 +1,575 @@
+{
+  "episode": {
+    "episode_id": "2026-12-13-hoa-grass-fine-01-en",
+    "title": "Earl's HOA fined his grass for being too tall",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "gancho ending_first con alfombra de césped + escalada de multas HOA en 8 escenas",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "keep his lawn legal and beat the HOA fines"
+    },
+    "promise": {
+      "line": "Can Earl beat the HOA?",
+      "payoff": "s7"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "sources": [
+      {
+        "id": "fl2023",
+        "title": "Florida Statutes 720.305 (2023) - HOA association fines",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2023/720.305"
+      },
+      {
+        "id": "fl2024",
+        "title": "Florida Statutes 720.305 (2024) - HOA association fines and liens",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2024/720.305"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "(2) An association may levy reasonable fines for violations of the declaration, association bylaws, or reasonable rules of the association.",
+        "source_ids": [
+          "fl2023"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "A fine of less than $1,000 may not become a lien against a parcel.",
+        "source_ids": [
+          "fl2024"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "Your HOA rolled up your lawn like carpet. Earl holds his ruler.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hoalawn_carpet",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOUR LAWN",
+              "hi": "ROLLED UP",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn_carpet",
+              "cam": "whip"
+            },
+            {
+              "on": "carpet",
+              "head": "LIKE A",
+              "hi": "CARPET",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn_carpet",
+              "cam": "vertigo",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl gets a friendly HOA letter. Can Earl beat the HOA?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hoalawn",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "EARL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn",
+              "cam": "spin"
+            },
+            {
+              "on": "friendly",
+              "head": "FRIENDLY",
+              "hi": "LETTER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn",
+              "cam": "track"
+            },
+            {
+              "on": "can",
+              "head": "CAN EARL",
+              "hi": "BEAT THE HOA?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn",
+              "cam": "orbit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "Earl cuts grass with kitchen scissors. Neighbors film the Super Bowl.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hoalawn",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL CUTS",
+              "hi": "GRASS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn",
+              "cam": "whip"
+            },
+            {
+              "on": "kitchen",
+              "head": "KITCHEN",
+              "hi": "SCISSORS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn",
+              "cam": "dutch"
+            },
+            {
+              "on": "neighbors",
+              "head": "NEIGHBORS FILM",
+              "hi": "SUPER BOWL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "wave",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn",
+              "cam": "crane"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s4",
+        "narration": "Overnight it grows back. Fine two buys a spying gnome camera.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hoalawn_gnome",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "IT GREW",
+              "hi": "BACK",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn_gnome",
+              "cam": "spin"
+            },
+            {
+              "on": "fine",
+              "head": "FINE TWO",
+              "hi": "BUYS CAMERA",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn_gnome",
+              "cam": "track"
+            },
+            {
+              "on": "spying",
+              "head": "SPYING",
+              "hi": "GNOME CAMERA",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn_gnome",
+              "cam": "vertigo",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s5",
+        "narration": "Fine three hires a leaf-blower army. Earl chases them waving his ruler.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hoalawn",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FINE THREE",
+              "hi": "HIRES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn",
+              "cam": "whip"
+            },
+            {
+              "on": "army",
+              "head": "LEAF-BLOWER",
+              "hi": "ARMY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn",
+              "cam": "orbit"
+            },
+            {
+              "on": "chases",
+              "head": "EARL CHASES",
+              "hi": "WITH RULER",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "wave",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn",
+              "cam": "dutch"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s6",
+        "narration": "Fine four paints his driveway beige. His mailbox gets rejected.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hoadrive",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FINE FOUR",
+              "hi": "PAINTS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_hoaclub",
+              "cam": "spin"
+            },
+            {
+              "on": "driveway",
+              "head": "DRIVEWAY",
+              "hi": "BEIGE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_hoadrive",
+              "cam": "crane"
+            },
+            {
+              "on": "mailbox",
+              "head": "MAILBOX",
+              "hi": "REJECTED",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_hoadrive",
+              "cam": "track"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s7",
+        "narration": "Real fact: small fines cannot become a lien. Earl now pays to park there.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hoalawn_concrete",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL",
+              "hi": "FACT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn_concrete",
+              "cam": "whip"
+            },
+            {
+              "on": "cannot",
+              "head": "SMALL FINES",
+              "hi": "NO LIEN",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_hoaclub",
+              "cam": "vertigo"
+            },
+            {
+              "on": "earl",
+              "head": "EARL PAYS",
+              "hi": "TO PARK",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn_concrete",
+              "cam": "orbit"
+            }
+          ]
+        },
+        "reveal": true
+      },
+      {
+        "id": "s8",
+        "narration": "Earl parks on his old lawn. Concrete. What did your HOA fine you for?",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hoalawn_concrete",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL PARKS",
+              "hi": "ON HIS LAWN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn_concrete",
+              "cam": "spin"
+            },
+            {
+              "on": "concrete",
+              "head": "JUST",
+              "hi": "CONCRETE",
+              "hi_tone": "red",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn_concrete",
+              "cam": "dutch"
+            },
+            {
+              "on": "what",
+              "head": "WHAT DID",
+              "hi": "YOUR HOA FINE?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_hoalawn_concrete",
+              "cam": "crane"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "youtube_title": "My HOA Fined My Grass for Being Too Tall",
+      "hashtags": [
+        "#HOA",
+        "#Funny",
+        "#Suburbia"
+      ]
+    }
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_hoalawn_carpet",
+      "descripcion": "Exterior 3D completo de cul-de-sac suburbano al amanecer: calle curva de asfalto con acera y bordillo al sur, casas vecinas con fachada, techo inclinado y ventanas encendidas al norte y al este, jardín delantero al oeste y calle que se curva al oeste; pared principal de la casa de Earl con puerta, dos ventanas con luz cálida y techo visible arriba, vista interior insinuada tras el cristal; el césped delantero se enrolla como una alfombra gigante sobre una plataforma plana, con bordes de tierra, una regla amarilla en el suelo y un camión de la HOA; cielo rosa y naranja, farolas apagándose, arbustos y un buzón al fondo en todas direcciones."
+    },
+    {
+      "id": "toon_hoalawn",
+      "descripcion": "Exterior 3D completo del jardín delantero de Earl en un cul-de-sac al amanecer: césped verde recién crecido con una regla clavada junto a una hoja alta, acera y calle curva de asfalto al sur, casas vecinas iguales al este y al oeste, y fondo de árboles y cielo amanecer al norte; la casa tiene pared frontal con puerta, ventanas con cortinas y techo inclinado visible, con interior cálido tras los cristales; porche vecino con una silla y espacio para una cámara de vecino, tijeras de cocina sobre la hierba, buzón en la acera y farola; entorno cerrado en todas direcciones con vallas bajas, arbustos redondos y tejados de vecinos."
+    },
+    {
+      "id": "toon_hoalawn_gnome",
+      "descripcion": "Exterior 3D completo del mismo jardín delantero al amanecer, visto cerca del suelo: hojas de césped grandes en primer plano con rocío, un gnomo de jardín de cerámica con cámara negra y lente roja oculta entre las hojas a la derecha, regla amarilla a la izquierda, acera y calle curva al sur, casas vecinas al este y al oeste y árboles contra el cielo rosa al norte; la pared frontal de la casa con ventanas encendidas y techo inclinado se ve al fondo, con luz interior tras el cristal; valla baja, arbustos, buzón y farola completan las cuatro direcciones alrededor del jardín."
+    },
+    {
+      "id": "toon_hoaclub",
+      "descripcion": "Interior 3D completo de la oficina del club de la HOA: cuatro paredes beige con zócalo y paneles, techo con lámparas rectangulares y rejillas, suelo de baldosas claras; ventanilla de pago al frente con cristal, mostrador de madera clara, pila de cartas de infracción, timbre, silla de oficina y archivadores; pared del fondo con tablón de normas y puerta cerrada, paredes laterales con ventanas que miran al jardín delantero y a la calle del cul-de-sac, con casas y céspedes visibles fuera; una planta, un reloj de pared y una caja de sobres completan la sala en todas direcciones."
+    },
+    {
+      "id": "toon_hoadrive",
+      "descripcion": "Exterior 3D completo de la entrada de garaje de Earl: driveway de hormigón gris a medio pintar de beige con rodillo y cubeta junto al bordillo, pared lateral de la casa con garaje, puerta pequeña y una ventana con luz interior, techo inclinado visible arriba; calle del cul-de-sac y acera al sur, jardín delantero y buzón reglamentario totalmente beige sin adornos al este, casa vecina y arbustos al oeste, y árboles con cielo de mañana al norte; un coche aparcado a medias, conos pequeños y la acera cierran el entorno en todas direcciones."
+    },
+    {
+      "id": "toon_hoalawn_concrete",
+      "descripcion": "Exterior 3D completo del antiguo jardín delantero convertido en aparcamiento de hormigón: losa gris lisa con líneas blancas de plaza, un cartel pequeño de pago junto al bordillo, acera y calle curva al sur, casas vecinas con césped intacto al este y al oeste para contraste, y árboles con cielo de amanecer al norte; la casa de Earl al fondo muestra su pared frontal, puerta, ventanas encendidas con interior visible y techo inclinado; sin hierba en la parcela, con una regla amarilla olvidada sobre el hormigón, un coche aparcado y farolas apagándose en todas direcciones."
+    }
+  ],
+  "errores": [],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if your HOA fined your grass for being too tall?",
+    "premise": "Earl's HOA fines his lawn for growing one-eighth of an inch, and every fine buys a bigger machine to enforce perfect grass.",
+    "cold_open": "Frame 0: Earl kneels measuring grass with a ruler as an HOA crew rolls up his entire front lawn like a carpet onto a flatbed at sunrise.",
+    "beats": [
+      "You wake up, buddy, and there's a friendly HOA letter saying your grass is one-eighth of an inch too tall — friendly like a shark with a name tag.",
+      "You cut it with kitchen scissors, one blade at a time, while your neighbor films you like it's the Super Bowl.",
+      "Overnight it grows back one-eighth of an inch, dang it, and fine number two buys the HOA a camera on a lawn gnome spying on your blades.",
+      "Fine number three hires a dawn leaf-blower army, and you chase them in pajamas waving your ruler like a tiny sword.",
+      "Fine number four paints your driveway regulation beige and rejects your mailbox for having too much personality.",
+      "Final fine: they confiscate the lawn, pour concrete, and now you pay to park on your own former grass, still holding that ruler."
+    ],
+    "sets": [
+      "HOA cul-de-sac front lawn at dawn with measuring ruler and gnome camera",
+      "HOA clubhouse fine-payment window with stacked violation letters",
+      "Driveway being repainted beige next to a regulation mailbox"
+    ],
+    "topical": "",
+    "why_viral": "HOA horror stories are a US suburban obsession, and everyone will confess their own petty fine in the comments."
+  },
+  "por_que": "Gesto cotidiano muy americano (HOA) + tecnología/objeto que se rebela (máquinas cada vez más grandes) + consecuencia visible y escalable hasta lo absurdo físico (maquinaria industrial destruyendo el césped). Mecánica: escalada de equipo pesado.",
+  "revisor": {
+    "nota": 3,
+    "problemas": [
+      "La HOA es un blanco 'amargo' y burocrático (multas, cartas, gravámenes), no un gesto cotidiano reconocible ni un objeto que se rebela; huele a 'facturas médicas' / juicios, vetado por Luis.",
+      "No hay escalada absurda ni física: cortar con tijeras, gnomo espía, ejército de sopladores, pintar el camino de beige... todo se queda en disputa legalista y realista.",
+      "El final 'paga por aparcar en su césped / concreto' es triste y mundano, no una caja del tamaño de Kansas, un dragón o su propio funeral.",
+      "Mecánica repetitiva de 'multa -> contraataque -> multa', sin giro surrealista ni consecuencia que crezca exponencialmente.",
+      "Los vecinos grabando la Super Bowl y el 'dato real' sobre gravámenes frenan el ritmo y matan la sorpresa."
+    ],
+    "arreglos": [
+      "Cambia el detonante: Earl riega el césped un martes y la manguera se vuelve sensible / la HOA es una IA en una nube que baja físicamente a juzgar.",
+      "Que la hierba crezca hasta el espacio en una noche (objeto/tecnología casera rebelada) y la HOA mande un cohete a podarla.",
+      "Earl responde con un gesto cotidiano absurdo: 'No ice' en el riego, o propina del 18 % al inspector, y eso desata una persecución física (FBI, secta, cura, dragón).",
+      "Final físico y visible: el césped engulle la casa, Earl tiene que segarlo con una motosierra láser desde órbita, o la HOA se lleva la tierra y deja un cráter.",
+      "Una sola mecánica de chiste clara: objeto doméstico se rebela -> reacción institucional desproporcionada -> final absurdo y físico."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "revisar humor"
+}

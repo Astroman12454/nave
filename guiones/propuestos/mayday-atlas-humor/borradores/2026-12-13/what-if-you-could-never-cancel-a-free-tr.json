@@ -1,0 +1,482 @@
+{
+  "episode": {
+    "episode_id": "2026-12-13-free-trial-cancel-01-en",
+    "title": "Earl could never cancel a free trial",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "ending_first con boton que huye y desenlace con claim real",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "cancel a $4.99 free trial"
+    },
+    "promise": {
+      "line": "Can Earl cancel it?",
+      "payoff": "s7"
+    },
+    "characters": [],
+    "sources": [
+      {
+        "id": "darkwiki",
+        "title": "Wikipedia - Dark pattern",
+        "url": "https://en.wikipedia.org/wiki/Dark_pattern"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "\"Dark Patterns Are Designed to Trick You, and They're All Over the Web\" .",
+        "source_ids": [
+          "darkwiki"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "\"Dark patterns: Inside the interfaces designed to trick you\" .",
+        "source_ids": [
+          "darkwiki"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "You got cancelled by a free trial, Earl. The company ended your subscription to Earl.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_trialporch_cancelled",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FREE TRIAL",
+              "hi": "CANCELLED YOU",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_trialporch_cancelled",
+              "cam": "whip"
+            },
+            {
+              "on": "company",
+              "head": "COMPANY",
+              "hi": "ENDED EARL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_trialporch_cancelled",
+              "cam": "vertigo",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl taps free trial for $4.99. Can Earl cancel it?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_trialporch",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "BACK IN TIME",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_trialporch",
+              "cam": "spin"
+            },
+            {
+              "on": "taps",
+              "head": "FREE TRIAL",
+              "hi": "$4.99",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_trialporch",
+              "cam": "track"
+            },
+            {
+              "on": "can",
+              "head": "CAN EARL",
+              "hi": "CANCEL IT?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_trialporch",
+              "cam": "orbit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "Day eight charges $4.99. The cancel button dodges Earl's thumb.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_trialliving",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "DAY EIGHT",
+              "hi": "CHARGED YOU",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_trialliving",
+              "cam": "crane"
+            },
+            {
+              "on": "cancel",
+              "head": "CANCEL",
+              "hi": "BUTTON FLEES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_trialliving",
+              "cam": "dutch",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s4",
+        "narration": "Earl calls support. Hold music sells him Cancel Protection Plan.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_trialcallcenter",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "CALLS",
+              "hi": "SUPPORT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_trialcallcenter",
+              "cam": "whip"
+            },
+            {
+              "on": "hold",
+              "head": "HOLD MUSIC",
+              "hi": "UPSELLS HIM",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_trialcallcenter",
+              "cam": "vertigo"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s5",
+        "narration": "Earl clicks cancel again. Boom, Unsubscribe Premium subscribes him.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_trialliving",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "CLICKS",
+              "hi": "CANCEL AGAIN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "punch",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_trialliving",
+              "cam": "spin"
+            },
+            {
+              "on": "boom",
+              "head": "UNSUBSCRIBE",
+              "hi": "PREMIUM",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_trialliving",
+              "cam": "track",
+              "shake": true
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s6",
+        "narration": "Welcome boxes flood Earl's mailbox. The mailman salutes Earl.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_trialporch_mailbox",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WELCOME",
+              "hi": "BOXES FLOOD",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_trialporch_mailbox",
+              "cam": "orbit"
+            },
+            {
+              "on": "mailman",
+              "head": "MAILMAN",
+              "hi": "SALUTES EARL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "wave",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_trialporch_mailbox",
+              "cam": "crane"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s7",
+        "narration": "Real fact: dark patterns trick you into subscriptions. Earl never stood a chance.",
+        "claim_ids": [
+          "c1",
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_trialliving",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL",
+              "hi": "FACT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_trialliving",
+              "cam": "dutch"
+            },
+            {
+              "on": "dark",
+              "head": "DARK PATTERNS",
+              "hi": "TRICK YOU",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_trialliving",
+              "cam": "whip"
+            },
+            {
+              "on": "earl",
+              "head": "EARL NEVER",
+              "hi": "STOOD A CHANCE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_trialliving",
+              "cam": "vertigo"
+            }
+          ]
+        },
+        "reveal": true
+      },
+      {
+        "id": "s8",
+        "narration": "The box says Earl has ended. Would you have cancelled sooner?",
+        "claim_ids": [
+          "c1",
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_trialporch_cancelled",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "BOX SAYS",
+              "hi": "EARL ENDED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_trialporch_cancelled",
+              "cam": "spin"
+            },
+            {
+              "on": "would",
+              "head": "WOULD YOU",
+              "hi": "CANCEL SOONER?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_trialporch_cancelled",
+              "cam": "track"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "youtube_title": "Earl Could Never Cancel a Free Trial",
+      "hashtags": [
+        "#Funny",
+        "#FreeTrial",
+        "#DarkPatterns"
+      ]
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_trialporch_cancelled",
+      "descripcion": "Escenario 3D clay exterior completo: porche delantero con suelo de madera biselada, techo con vigas y lampara, pared de la casa con puerta y ventana, barandilla, escalones, acera, cesped, buzon y una caja grande de bienvenida con etiqueta Your Subscription to Earl Has Ended en la acera; en todas direcciones calle con casas vecinas, arboles, coches, valla y cielo diurno; piezas a escala real, cavity en cantos y huecos, sombreado suave."
+    },
+    {
+      "id": "toon_trialporch",
+      "descripcion": "Escenario 3D clay exterior completo: porche delantero con suelo de madera, techo con vigas, pared de la casa con puerta, ventana con cortinas y felpudo de bienvenida, mecedora, barandilla y escalones al cesped; en todas direcciones jardin, camino, calle con casas vecinas, arboles, coches aparcados y cielo de manana; laterales con arbustos y valla; piezas a escala real con cavity y contorno fino."
+    },
+    {
+      "id": "toon_trialliving",
+      "descripcion": "Escenario 3D clay interior completo: salon con cuatro paredes - norte con ventana y persiana hacia la calle, sur con television y estanteria, este con puerta al pasillo, oeste con sofa y lampara de pie - techo con lampara central, suelo de madera con alfombra, mesa de centro con un smartphone clay gigante mostrando boton CANCEL y tarjetas emergentes, cajones y tiradores a escala real; cavity, cantos claros y sombreado suave."
+    },
+    {
+      "id": "toon_trialcallcenter",
+      "descripcion": "Escenario 3D clay interior completo: oficina de call center con cuatro paredes - norte con ventanas de persiana hacia el aparcamiento, sur con cartel de HOLD MUSIC y SUPPORT, este y oeste con cubiculos, plantas y posters - techo con paneles de luz, suelo de moqueta en baldosas, filas de mesas con ordenadores, telefonos, auriculares con microfono y sillas; piezas a escala real con cavity y sombreado suave."
+    },
+    {
+      "id": "toon_trialporch_mailbox",
+      "descripcion": "Escenario 3D clay exterior completo: acera y calle frente a la casa con buzon de poste desbordado y pilas de cajas de bienvenida como un desfile hasta el porche, suelo de acera y asfalto con marcas, cesped y camino de entrada; en todas direcciones casas vecinas, arboles, coches, camioneta de reparto a lo lejos y cielo diurno; porche con techo y pared de la casa al fondo, piezas a escala real con cavity."
+    }
+  ],
+  "errores": [],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if you could never cancel a free trial?",
+    "premise": "Earl tries to cancel a $4.99 free trial, but every cancel click signs him up for a new protection plan until the company cancels Earl himself.",
+    "cold_open": "Frame 0: Earl sprinting across a porch clutching his phone while a glowing CANCEL button dodges his thumb and pop-up welcome boxes pile up behind him like a parade.",
+    "beats": [
+      "You tap 'free trial,' buddy, because free is just 'pay later' wearing a fake mustache.",
+      "Day eight hits you for $4.99, and the cancel button slides one inch away every time you reach for it — coward.",
+      "You call support, and the hold music upsells you a 'Cancel Protection Plan' to protect you from cancelling.",
+      "You click cancel again and boom, you're subscribed to Unsubscribe Premium and a newsletter about cancelling.",
+      "Your mailbox fills with welcome boxes for plans you never picked, and the mailman salutes you like a returning soldier.",
+      "Final boss: the company cancels you — your family gets a box labeled 'Your Subscription to Earl Has Ended,' and you're sitting on the curb with your own welcome mat."
+    ],
+    "sets": [
+      "Smartphone cancel screen with fleeing button and pop-up windows",
+      "Front porch mailbox overflowing with trial welcome boxes",
+      "Customer-service call center desk with headset and hold-music sign"
+    ],
+    "topical": "",
+    "why_viral": "Nobody in America has ever cancelled a free trial on the first try, so viewers will rage-tag friends still paying for forgotten apps."
+  },
+  "por_que": "Objeto/trámite cotidiano (prueba gratis) que se rebela contra Earl + reacción institucional desproporcionada (la empresa 'cancela' a Earl) + final absurdo y físico (Earl borrado/expulsado de la existencia). Mecánica: bucle de clicks que invierte la relación usuario-servicio.",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "revisor sin respuesta: Expecting ',' delimiter: line 1 column 2162 (char 2161)"
+    ],
+    "arreglos": []
+  },
+  "estado": "revisar humor"
+}
