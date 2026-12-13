@@ -34,6 +34,16 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python bots/estadistico.py
+      - name: Descargar el motor (solo lectura, para validar los guiones y que las ideas no repitan vídeos hechos)
+        if: steps.parar.outputs.parada != '1'
+        uses: actions/checkout@v4
+        with:
+          repository: disaster-shorts-lab/disaster-autopilot
+          path: motor
+          sparse-checkout: |
+            cutaway
+            episodes
+            CLAUDE.md
       - name: Ideas de humor (Earl)
         if: steps.parar.outputs.parada != '1'
         continue-on-error: true
@@ -45,16 +55,6 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
         run: python bots/ideas_humor.py
-      - name: Descargar el motor (solo lectura, para validar los guiones)
-        if: steps.parar.outputs.parada != '1'
-        uses: actions/checkout@v4
-        with:
-          repository: disaster-shorts-lab/disaster-autopilot
-          path: motor
-          sparse-checkout: |
-            cutaway
-            episodes
-            CLAUDE.md
       - name: Sala de guionistas de Earl (juez + guionista + revisor)
         if: steps.parar.outputs.parada != '1'
         continue-on-error: true

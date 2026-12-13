@@ -20,7 +20,11 @@
         "Celestial HR office in the clouds with cubicles, a water cooler, and your angel's empty desk"
       ],
       "topical": "Grim Reaper vs Angel viral Shorts trend",
-      "why_viral": "Taps the massive Grim Reaper vs Angel format but flips it into relatable DMV hell; everyone has waited in that line and fantasized about Death getting bureaucratized."
+      "why_viral": "Taps the massive Grim Reaper vs Angel format but flips it into relatable DMV hell; everyone has waited in that line and fantasized about Death getting bureaucratized.",
+      "claude": {
+        "recomendada": false,
+        "nota": "Ya usada (2026-12-12-dmv-heaven-01-en)."
+      }
     },
     {
       "title": "What if your clone stole your whole life?",
@@ -40,7 +44,11 @@
         "Dealership back office with a giant vending-machine DNA tester and folding chairs"
       ],
       "topical": "doppelganger clone AU viral trend",
-      "why_viral": "Doppelganger lore is exploding on Shorts; this makes it blue-collar and instantly shareable because everyone fears a better version of themselves getting their job."
+      "why_viral": "Doppelganger lore is exploding on Shorts; this makes it blue-collar and instantly shareable because everyone fears a better version of themselves getting their job.",
+      "claude": {
+        "recomendada": true,
+        "nota": "RECOMENDADA. Muy de Earl (el original es el desastre), escalada clara y remate físico; reforzar el final: el clon se rinde porque no soporta ser Earl ni un día."
+      }
     },
     {
       "title": "What if Walmart self-checkout arrested you?",
@@ -60,7 +68,11 @@
         "Walmart parking lot perp-walk lane lined with shopping carts and blue lights"
       ],
       "topical": "US self-checkout theft crackdown",
-      "why_viral": "Every American has been falsely accused by that scanner; turning it into a cop gives instant rage-laughs and comments tagging friends who have been beep-shamed."
+      "why_viral": "Every American has been falsely accused by that scanner; turning it into a cop gives instant rage-laughs and comments tagging friends who have been beep-shamed.",
+      "claude": {
+        "recomendada": false,
+        "nota": "NO: repite la mecánica del vídeo ya hecho del self-checkout y el plátano (el revisor le dio un 3)."
+      }
     },
     {
       "title": "What if your sunburn peeled like a sticker?",
@@ -80,7 +92,11 @@
         "Dermatologist office converted into an auto-body shop with lifts and sanders"
       ],
       "topical": "",
-      "why_viral": "Gross-satisfying peel videos go mega-viral; this turns a universal summer mistake into a visual infinite-loop gag viewers will rewatch and send to sunburned friends."
+      "why_viral": "Gross-satisfying peel videos go mega-viral; this turns a universal summer mistake into a visual infinite-loop gag viewers will rewatch and send to sunburned friends.",
+      "claude": {
+        "recomendada": false,
+        "nota": "Floja: un solo chiste visual sin escalada ni rival; roza lo asqueroso."
+      }
     },
     {
       "title": "What if an AI became a Southern preacher?",
@@ -100,7 +116,11 @@
         "Revival tent with folding chairs, a corn-dog offering table, and charging cables"
       ],
       "topical": "AI chatbots replacing US jobs",
-      "why_viral": "AI preachers are a real viral niche; mixing Southern revival energy, raccoons, and corn dogs makes it screenshot-able, quotable, and endlessly debatable in comments."
+      "why_viral": "AI preachers are a real viral niche; mixing Southern revival energy, raccoons, and corn dogs makes it screenshot-able, quotable, and endlessly debatable in comments.",
+      "claude": {
+        "recomendada": true,
+        "nota": "Recomendada con reservas (nota 6): tercer tema de IA/tecnología en dos días; si se usa, el remate tiene que ser físico (la iglesia despega como un cohete de corn dogs), no un chiste de chatbot."
+      }
     },
     {
       "title": "What if Florida Man ran all 50 states?",
@@ -120,7 +140,62 @@
         "Giant US map wall covered in 50 identical Florida shapes and pushpins"
       ],
       "topical": "Florida Man meme and US state politics fatigue",
-      "why_viral": "Florida Man headlines are America's favorite chaos export; making him run everything gives viewers from every state a personal reason to argue, tag, and share."
+      "why_viral": "Florida Man headlines are America's favorite chaos export; making him run everything gives viewers from every state a personal reason to argue, tag, and share.",
+      "claude": {
+        "recomendada": false,
+        "nota": "Floja para Earl: el protagonista es Florida Man, no Earl, y «presidente vitalicio» lo acerca a la política. Si se usa, que sea «What if you were born Florida Man's neighbor?»."
+      }
+    },
+    {
+      "title": "What if you were born inside a Buc-ee's?",
+      "autor": "claude",
+      "claude": {
+        "recomendada": true,
+        "nota": "RECOMENDADA (Claude 13-12): formato «born in…» que pide Luis, muy de EE. UU., escalada física hasta el absurdo gigante."
+      },
+      "premise": "You're born in aisle 7 of a Texas Buc-ee's: the beaver mascot is your godfather, brisket is your baby food and the restroom is your nursery.",
+      "cold_open": "Frame 0: newborn Earl in a cowboy hat swaddled in a beaver-print blanket on a jerky shelf, 120 gas pumps behind him.",
+      "beats": [
+        "Your first word is 'brisket', your second is 'clean bathrooms'.",
+        "You learn to walk on 300 feet of jerky wall and to drive in the car-wash line.",
+        "School field trip? You give the tour, in a beaver costume, with a fudge counter mic.",
+        "At 18 you try to leave, but every highway exit is another Buc-ee's.",
+        "You give up and expand: your own station with 1,000 pumps, visible from space.",
+        "The beaver finally retires, hands you his costume, and you are the beaver now."
+      ],
+      "sets": [
+        "Giant Texas travel-center interior: jerky wall, fudge counter, beaver merch mountains",
+        "Endless Texas highway at sunset where every exit sign is a beaver",
+        "Earl's mega-station from above with 1,000 pumps"
+      ],
+      "topical": "«What if you were born in…» trend",
+      "why_viral": "Buc-ee's is a US cult place everyone recognises; 'born in X' is the exact format Luis chose."
+    },
+    {
+      "title": "What if your Elf on the Shelf moved in for good?",
+      "autor": "claude",
+      "claude": {
+        "recomendada": true,
+        "nota": "RECOMENDADA (Claude 13-12): de temporada (diciembre), el objeto crece cada día → escalada física; final con giro (Earl acaba en la balda)."
+      },
+      "premise": "Your Elf on the Shelf refuses to leave after Christmas and grows a foot every day until he owns the house and you live on the shelf.",
+      "cold_open": "Frame 0: a house-sized elf sitting on Earl's roof, Earl tiny on a shelf nailed to the chimney.",
+      "beats": [
+        "Day 1: he's on the shelf. Day 5: he's on the fridge, eating your ribs.",
+        "Day 10: he takes your recliner and your truck keys, and the TV remote.",
+        "Day 15: he reports your 'naughty list' straight to your mom, in a group chat.",
+        "Day 20: he's too big for the house, so he wears it like a sweater.",
+        "Day 25: Santa comes to collect him and gets scared off.",
+        "January: you're the one on the shelf now, and he moves you every night."
+      ],
+      "sets": [
+        "Earl's trailer living room in Christmas lights with a tiny shelf",
+        "Same trailer worn by a giant elf like a sweater in a snowy yard",
+        "Rooftop at night with Santa's sleigh fleeing"
+      ],
+      "topical": "December, Elf on the Shelf season",
+      "why_viral": "Every US parent knows the elf; seasonal search spike in December."
     }
-  ]
+  ],
+  "revision_claude": "13-12-2026 08:40: recomendadas para las producciones, por orden: Buc-ee's (Claude), clon de Earl, Elf on the Shelf (Claude), predicador IA. No usar: Walmart self-checkout (repetida), quemadura, Florida Man."
 }

@@ -47,6 +47,31 @@ def ultimos_virales(n: int = 12) -> list[str]:
     return out[:n]
 
 
+def motor_humor(n: int = 40) -> tuple[list[str], str]:
+    """Títulos de los vídeos de humor YA HECHOS en el motor y la sección «Qué ideas elige Luis» (si el motor está descargado).
+    Error repetido 12-12: las ideas solo se comparaban con otras ideas y salió otra vez el self-checkout que ya estaba hecho."""
+    motor = RAIZ / "motor"
+    titulos = []
+    for f in sorted((motor / "episodes").glob("20*.json"), reverse=True):
+        try:
+            ep = json.loads(f.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        if ep.get("format") == "humor" and ep.get("title"):
+            titulos.append(ep["title"])
+        if len(titulos) >= n:
+            break
+    gustos = ""
+    fmt = motor / "cutaway" / "EPISODE_FORMAT.md"
+    if fmt.exists():
+        t = fmt.read_text(encoding="utf-8")
+        i = t.find("### Qué ideas elige Luis")
+        if i >= 0:
+            j = t.find("\n### ", i + 5)
+            gustos = t[i: j if j > 0 else None][:3000]
+    return titulos, gustos
+
+
 PROMPT = """Eres el guionista de humor del canal de YouTube Shorts «Mayday Atlas» (en inglés, público de EE. UU.).
 Protagonista fijo: EARL, caricatura de paleto estadounidense, narrador malhablado (sin insultos fuertes ni nada ofensivo
 contra grupos), exagerado, que habla de tú al espectador con un remate en cada frase. Formato principal: «What if…»
@@ -64,7 +89,10 @@ PRÓXIMAS FECHAS EN EE. UU.:
 SHORTS VIRALES RECIENTES (para inspirarte en lo que engancha, no para copiarlos):
 {virales}
 
-VÍDEOS DE EARL YA HECHOS (no repetir premisa):
+QUÉ IDEAS ELIGE LUIS (manda sobre todo lo demás):
+{gustos}
+
+VÍDEOS DE EARL YA HECHOS O YA PROPUESTOS (no repetir premisa NI la mecánica del chiste, p. ej. «una máquina te detiene»):
 {hechos}
 
 Propón {n} premisas NUEVAS. Devuelve SOLO un JSON:
@@ -80,12 +108,15 @@ def run() -> str:
     previas = []
     for p in sorted((RAIZ / "guiones" / "propuestos" / "mayday-atlas-humor").glob("*.json"))[-5:]:
         previas += [i.get("title", "") for i in json.loads(p.read_text(encoding="utf-8")).get("ideas", [])]
+    hechos, gustos = motor_humor()
     texto = PROMPT.format(eventos="\n".join(proximos_eventos()) or "(ninguna en 10 días)", virales="\n".join(ultimos_virales()) or "(sin datos)",
-                          hechos="\n".join(f"- {t}" for t in previas) or "(ninguno)", n=cfg["ideas_por_dia"])
+                          hechos="\n".join(f"- {t}" for t in hechos + previas) or "(ninguno)", gustos=gustos or "(sin el motor)",
+                          n=cfg["ideas_por_dia"])
     salida, modelo, _ = ia.preguntar(texto, solo=["groq", "openrouter", "nvidia", "gemini"])   # guarda la cuota de Gemini para el guionista (busca fuentes)
     m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
     ideas = json.loads(m.group(1))["ideas"]
-    ideas = [i for i in ideas if i.get("title") and i["title"] not in previas]
+    vistos = {t.strip().lower() for t in hechos + previas}
+    ideas = [i for i in ideas if i.get("title") and i["title"].strip().lower() not in vistos]
     carpeta = RAIZ / "guiones" / "propuestos" / "mayday-atlas-humor"
     carpeta.mkdir(parents=True, exist_ok=True)
     (carpeta / f"{hoy()}.json").write_text(json.dumps({"fecha": hoy(), "modelo": modelo, "ideas": ideas}, ensure_ascii=False, indent=2), encoding="utf-8")

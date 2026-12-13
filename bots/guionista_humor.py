@@ -190,6 +190,29 @@ def comprobar_fuentes(ep: dict) -> list[str]:
     return errs
 
 
+def pistas_fuentes(ep: dict, n: int = 3) -> list[str]:
+    """Para cada claim que no está tal cual en su fuente: las frases REALES más parecidas de esa página, para copiarlas
+    en el siguiente intento (error repetido 12-12: 7 de 8 borradores con «falta fuente»)."""
+    import difflib
+    urls, pistas = {s.get("id"): s.get("url", "") for s in ep.get("sources", [])}, []
+    for c in ep.get("claims", []):
+        texto = re.sub(r"\s+", " ", c.get("text", "")).strip().lower()
+        for sid in c.get("source_ids", [])[:1]:
+            url = urls.get(sid, "")
+            pag = _pagina(url)
+            if not pag:
+                pistas.append(f"- claim {c.get('id')}: la fuente {url or '(sin url)'} NO ABRE; usa otra url real (mejor Wikipedia)")
+                continue
+            if texto and texto in pag.lower():
+                continue
+            frases = [f.strip() for f in re.split(r"(?<=[.!?])\s+", pag) if 40 <= len(f.strip()) <= 220]
+            mejores = sorted(frases, key=lambda f: difflib.SequenceMatcher(None, f.lower(), texto).ratio(), reverse=True)[:n]
+            if mejores:
+                pistas.append(f"- claim {c.get('id')}: copia LETRA A LETRA una de estas frases reales de {url}: "
+                              + " | ".join(f"«{f}»" for f in mejores))
+    return pistas
+
+
 MUSICA = ["pursuit", "tension_v2", "mystery", "conspiracy", "dread", "cold_case"]
 
 
@@ -240,6 +263,8 @@ def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intento
         if not errs:
             return ultimo
         correcciones = "\nTU BORRADOR ANTERIOR FALLÓ ESTO EN EL VALIDADOR; corrígelo todo:\n" + "\n".join(f"- {e}" for e in errs[:15]) + "\n"
+        if ep and any(e.startswith("claim ") for e in errs):
+            correcciones += "FRASES REALES PARA LOS DATOS (el claim tiene que ser una de ellas, tal cual):\n" + "\n".join(pistas_fuentes(ep)) + "\n"
     return ultimo
 
 

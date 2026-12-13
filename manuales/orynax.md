@@ -60,3 +60,7 @@ Luis actúa como director técnico; ChatGPT (subjefe) escribe y produce, Claude 
 - 2026-12-11 · **El impostor al lado:** el protagonista huye con un compañero y descubre que, si el compañero está a
   su lado, lo que le persigue (o lo que tiene al lado) es otra cosa; paranoia sin gore. Une con «El detalle delator» y
   termina en glitch o «Ya había perdido», nunca en broma. [677 k vistas](https://www.youtube.com/shorts/Cof1ddvh9-4)
+- 2026-12-13 · **La deuda pendiente:** el protagonista cree que salva a otro (la mujer en las vías) y el giro revela que la
+  aparición venía a por él, por algo que no hizo en el pasado («la última vez no me enseñaste la bandera roja»). Une la regla
+  violada con «Ya había perdido» y cierra con destello o glitch, sin gore. En ORYNAX, en POV y 3D realista, no en 2D narrado.
+  [199 k vistas](https://www.youtube.com/shorts/q1B3iHbDzzw)

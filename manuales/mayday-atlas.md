@@ -69,3 +69,14 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
 - 2026-12-10 · **Señal que marca la trampa:** un círculo o resplandor amarillo sobre el punto exacto del peligro
   (el brazo atrapado, la válvula, el mando) mantiene la mirada donde está la tensión sin gastar narración; solo sobre
   lo que cuenta la fuente. [The Canyon Boulder Disaster, 51 k vistas](https://www.youtube.com/shorts/GGakB5AhPKs)
+
+### Humor con Earl (desde 12-12-2026)
+
+- 2026-12-13 · **Rótulos de reacción de 1–3 palabras** («HE'S COOKED», «YOU AGAIN!», «I GOT THIS») que rematan el chiste
+  visual sin gastar narración. Encaja con Earl porque sus vídeos van de tú, con karaoke y titulares por beat: el rótulo va en el
+  titular del beat del remate, en inglés de calle de EE. UU. Visto en los dos virales del día del mismo canal.
+  [3,2 M vistas, 63 k/h](https://www.youtube.com/shorts/Dkr4IBDQdmE) · [148 k vistas, 44 k/h](https://www.youtube.com/shorts/0G9eKQGSbvE)
+- 2026-12-13 · **Dos fuerzas opuestas se disputan a Earl** dentro del mismo vídeo (la Parca contra el ángel, el burócrata contra
+  la Muerte): cada peligro es un asalto que gana el bando absurdo y la escalada sale sola. Encaja porque el «What if» ya pone a
+  Earl en un lío; el rival le da a cada beat un remate. No es un personaje fijo ni una serie numerada (eso no se copia).
+  [3,2 M vistas](https://www.youtube.com/shorts/Dkr4IBDQdmE)
