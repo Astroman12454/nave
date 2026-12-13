@@ -32,8 +32,8 @@ Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.
 
 - Repo: Astroman12454/YouTube-autopilot, carpeta `motor/` (motor común; lo propio de ORYNAX es `motor/channel.json` y `motor/episodes/`).
 - Render con `bash scripts/dev/launch_render.sh episodes/<id>.json` desde `motor/`; publicación con `motor-publish.yml` (Buffer de ORYNAX).
-- Arranque: primero un vídeo de prueba que Luis revisa. Cuando lo apruebe, **3 vídeos al día** con producciones programadas de Claude
-  (horas por fijar, cerca de las de Mayday Atlas) y aprobación por defecto.
+- Vídeo de prueba aprobado por Luis (13-12-2026, «My Trash Can Called the Cops on Me»). Desde el 14-12: **3 vídeos al día**, salidas
+  **18:00, 20:30 y 23:00** (Madrid), con producciones programadas de Claude («ORYNAX – humor HH:MM») y aprobación por defecto.
 
 ## Archivo: aprendizajes de virales de terror (hasta el 13-12-2026)
 
