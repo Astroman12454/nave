@@ -1,0 +1,486 @@
+{
+  "episode": {
+    "episode_id": "2026-12-13-drive-thru-speaker-snitched-01-en",
+    "title": "Earl's drive-thru speaker snitched on his whisper to the whole stadium",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "gancho ending_first en estadio + altavoz drive-thru que delata susurros",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "order small fries without the whole town hearing"
+    },
+    "promise": {
+      "line": "The speaker snitched on you.",
+      "payoff": "s8"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "sources": [
+      {
+        "id": "mcdwiki",
+        "title": "McDonald's - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/McDonald%27s"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "The current corporation claims its founding date to be the opening of the first franchised McDonald's restaurant near Phoenix, Arizona, in 1955.",
+        "source_ids": [
+          "mcdwiki"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "Founded in 1940 as a restaurant operated by brothers Richard and Maurice McDonald in San Bernardino, California , the company has grown into one of the world's largest restaurant chains.",
+        "source_ids": [
+          "mcdwiki"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "You shout 'small fries' to the stadium, Earl. The speaker snitched on you.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_stadium",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SMALL FRIES!",
+              "hi": "TO THE STADIUM",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_stadium",
+              "cam": "whip"
+            },
+            {
+              "on": "speaker",
+              "head": "HE SNITCHED",
+              "hi": "ON YOU!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_stadium",
+              "cam": "orbit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl whispers 'small fries' at midnight.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_drivethru",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "MIDNIGHT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_drivethru",
+              "cam": "spin"
+            },
+            {
+              "on": "earl",
+              "head": "EARL WHISPERS",
+              "hi": "SMALL FRIES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_drivethru",
+              "cam": "track"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "Earl codes: 'green salad.' Speaker yells: 'HE HATES BURGERS NOW!'",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_drivethru",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "CODE NAME:",
+              "hi": "GREEN SALAD",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_drivethru",
+              "cam": "crane"
+            },
+            {
+              "on": "speaker",
+              "head": "HE HATES",
+              "hi": "BURGERS NOW!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_drivethru",
+              "cam": "dutch"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "Mom hears at home. She calls: 'Pray for his diet!'",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_drivethru",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "MOM HEARS",
+              "hi": "AT HOME",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_drivethru",
+              "cam": "vertigo"
+            },
+            {
+              "on": "she",
+              "head": "SHE CALLS:",
+              "hi": "PRAY FOR HIM!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_drivethru",
+              "cam": "whip"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "Earl whispers ranch stash. Speaker puts it on the water tower.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_watertower",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SECRET",
+              "hi": "RANCH STASH",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_watertower",
+              "cam": "orbit"
+            },
+            {
+              "on": "speaker",
+              "head": "WATER TOWER",
+              "hi": "BILLBOARD!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_watertower",
+              "cam": "spin"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Earl signs silently. Speaker reads his hands out loud anyway.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_drivethru",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SIGN LANGUAGE",
+              "hi": "SILENTLY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "wave",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_drivethru",
+              "cam": "track"
+            },
+            {
+              "on": "speaker",
+              "head": "SPEAKER READS",
+              "hi": "OUT LOUD!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_drivethru",
+              "cam": "crane"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "Earl shouts loudly. Fans chant 'SMALL FRIES!' A drone drops one fry on his truck.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_stadium",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL SHOUTS",
+              "hi": "AT THE CROWD",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_stadium",
+              "cam": "dutch"
+            },
+            {
+              "on": "fans",
+              "head": "FANS CHANT",
+              "hi": "SMALL FRIES!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_stadium",
+              "cam": "vertigo"
+            },
+            {
+              "on": "a",
+              "head": "ONE FRY DROPS",
+              "hi": "ON HIS TRUCK",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_stadium",
+              "cam": "whip"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s8",
+        "narration": "Real fact: McDonald's began in nineteen forty. Earl gets snitched on.",
+        "claim_ids": [
+          "c2"
+        ],
+        "reveal": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_drivethru",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL FACT",
+              "hi": "SINCE 1940",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_drivethru",
+              "cam": "orbit"
+            },
+            {
+              "on": "earl",
+              "head": "EARL STILL",
+              "hi": "GETS SNITCHED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_drivethru",
+              "cam": "spin"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s9",
+        "narration": "What would you whisper if the speaker snitched on Earl?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_drivethru",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOUR SECRET",
+              "hi": "YOU WHISPER?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_drivethru",
+              "cam": "track"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "youtube_title": "Earl Whispered 'small fries' and the Drive-Thru Speaker Snitched to the Stadium",
+      "hashtags": [
+        "#DriveThru",
+        "#Funny",
+        "#Animation"
+      ]
+    }
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_drivethru",
+      "descripcion": "Exterior nocturno completo en 3D con vista 360: carril curvo de drive-thru en primer plano con asfalto oscuro y líneas amarillas, caja de pedido con altavoz metálico y micrófono a la izquierda, menú luminoso alto con imágenes de patatas y hamburguesas, edificio del restaurante a la derecha con cuatro paredes, ventanales que muestran mostrador y cocina, puerta y cartel; marquesina techada sobre el carril como techo con focos cálidos; al fondo y en todas direcciones calle del pueblo, farolas, casas bajas, arbustos, bordillos y cielo nocturno estrellado."
+    },
+    {
+      "id": "toon_stadium",
+      "descripcion": "Estadio de instituto completo en 3D con vista 360: cabina del speaker elevada en el centro con ventanal frontal hacia el campo, micrófono, altavoces, mesa y papeles, pared trasera con puerta a pasillo y escaleras, techo parcial sobre la cabina; grada amplia a ambos lados con bancos, espectadores y carteles de patatas fritas, campo de fútbol americano abajo con líneas de yardas, porterías y banquillos; vallas, árboles, calle y torre de agua lejana en todas direcciones, focos encendidos y cielo de atardecer tras las gradas."
+    },
+    {
+      "id": "toon_watertower",
+      "descripcion": "Calle principal completa en 3D con vista 360: torre de agua alta con depósito cilíndrico, cartel luminoso en el lateral, escalera metálica y valla en la base; calle con aceras, farolas, coches aparcados y escaparates encendidos forman las cuatro paredes urbanas en ambas aceras y en los extremos, edificios de dos plantas con ventanas iluminadas que muestran interiores de tiendas y casas; tejados inclinados y chimeneas recortan el cielo nocturno con luna como techo abierto, restaurante drive-thru visible al fondo entre las casas."
+    }
+  ],
+  "errores": [
+    "claim c1: el texto no aparece tal cual en su fuente (o la fuente no abre)"
+  ],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if the drive-thru speaker snitched on you?",
+    "premise": "Si el altavoz del drive-thru repite en público todo lo que susurras, tu intento de pedir algo sano se convierte en un escándalo para todo el pueblo.",
+    "cold_open": "Earl grita en el micrófono de un estadio 'I SAID SMALL FRIES!' mientras la grada abuchea con carteles de patatas fritas.",
+    "beats": [
+      "You whisper 'small fries' at midnight, buddy - the speaker announces it like it's Monday Night Football.",
+      "You try a code name, 'the green salad,' buddy - the speaker translates: 'HE HATES BURGERS NOW!'",
+      "Your mom hears it at home, buddy - she calls the speaker to pray for your diet live on air.",
+      "You whisper about your secret extra-ranch stash, buddy - the speaker puts it on the water-tower billboard.",
+      "You order in sign language, buddy - the speaker reads your hands out loud anyway.",
+      "You finally shout your order to the stadium, buddy - 50,000 fans chant 'SMALL FRIES!' and a drone drops one fry on your truck."
+    ],
+    "sets": [
+      "carril de drive-thru nocturno con menú luminoso y altavoz",
+      "cabina del speaker de un estadio de instituto con grada llena",
+      "calle principal con torre de agua y cartel luminoso"
+    ],
+    "topical": "",
+    "why_viral": "Todo EE. UU. pide por drive-thru a las 2 a. m. y odia que le escuchen el pedido; el susurro que se vuelve anuncio de estadio es vergüenza instantánea y muy comentable."
+  },
+  "por_que": "Gesto cotidiano muy americano (drive-thru + susurro vergonzoso) que escala a escándalo público institucional/pueblo entero, mecánica de 'objeto delata al dueño' distinta a Alexa/nevera/Timbre.",
+  "revisor": {
+    "nota": 8,
+    "problemas": [
+      "Confusión de setting: 'stadium speaker' (estadio) choca con 'midnight' (medianoche) y pedido de ensalada; suena a drive-thru, no a estadio.",
+      "Real fact genérica (año fundación McDonald's); las aprobadas usan datos comparativos absurdos (El Salvador, 78M, 11%).",
+      "Cierre s8 plano ('Earl gets snitched on'): repite el gancho sin imagen nueva ni consecuencia física final."
+    ],
+    "arreglos": [
+      "Cambia 'stadium speaker' por 'drive-thru speaker' (altavoz del auto-servicio): encaja con medianoche, código 'ensalada', stash de ranch y dron final.",
+      "Real fact: 'Americans eat enough ranch dressing yearly to fill Lake Erie' o 'McDonald's sells more Happy Meal toys than anyone sells anything'.",
+      "Remate visual: el dron suelta el fry EN la torre de agua → la torre escupe ranch en vez de agua → Earl se ducha con él. Pregunta: 'What's your drive-thru code word?'"
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "falta fuente"
+}

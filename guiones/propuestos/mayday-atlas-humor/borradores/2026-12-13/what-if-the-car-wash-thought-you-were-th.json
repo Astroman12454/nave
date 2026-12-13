@@ -1,0 +1,508 @@
+{
+  "episode": {
+    "episode_id": "2026-12-13-car-wash-washed-earl-01-en",
+    "title": "Earl got washed instead of his truck at the car wash",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "ending_first: Earl scrubbed in tunnel while truck watches",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "get his truck washed"
+    },
+    "promise": {
+      "line": "Now the brushes think you are the car.",
+      "payoff": "s8"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "sources": [
+      {
+        "id": "wikiwash",
+        "title": "Car wash — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Car_wash"
+      },
+      {
+        "id": "icawash",
+        "title": "International Carwash Association — CAR WASH",
+        "url": "https://www.carwash.org/"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "A drying agent is typically applied at the end of the tunnel to remove water from the vehicle's surface before forced air drying.",
+        "source_ids": [
+          "wikiwash"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "12,500+ Readers learning from CAR WASH Magazine and CAR WASH News.",
+        "source_ids": [
+          "icawash"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "Your truck watches you scrubbed, Earl. Now the brushes think you are the car.",
+        "claim_ids": [
+          "c2"
+        ],
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_carwash_tunnel",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SCRUBBED!",
+              "hi": "NOT TRUCK",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_tunnel",
+              "cam": "whip",
+              "hi_tone": "red"
+            },
+            {
+              "on": "now",
+              "head": "BRUSHES THINK",
+              "hi": "YOU'RE CAR",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_tunnel",
+              "cam": "crash",
+              "insert": "tip",
+              "shake": true,
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl buys unlimited wash for his truck.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_carwash_cabin",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_cabin",
+              "cam": "spin"
+            },
+            {
+              "on": "earl",
+              "head": "UNLIMITED",
+              "hi": "WASH PASS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_cabin",
+              "cam": "dutch"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "Earl wears his cap. The sensor scans it as a hood.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_carwash_tunnel",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "LUCKY CAP",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_tunnel",
+              "cam": "track"
+            },
+            {
+              "on": "the",
+              "head": "SENSOR SEES",
+              "hi": "A HOOD!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_tunnel",
+              "cam": "vertigo",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "Giant brushes grab Earl first. Foam covers his hat.",
+        "claim_ids": [
+          "c2"
+        ],
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_carwash_tunnel",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "BRUSHES GRAB",
+              "hi": "EARL FIRST",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_tunnel",
+              "cam": "orbit"
+            },
+            {
+              "on": "foam",
+              "head": "FOAM",
+              "hi": "ON HIS HAT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_tunnel",
+              "cam": "whip"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "The wax cannon blasts Earl. His head shines like a hubcap.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_carwash_tunnel_wax",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WAX CANNON",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_tunnel_wax",
+              "cam": "crane"
+            },
+            {
+              "on": "his",
+              "head": "SHINIER THAN",
+              "hi": "A HUBCAP",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_tunnel_wax",
+              "cam": "dutch"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Earl honks for the attendant. His truck honks back, jealous.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_carwash_cabin",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL HONKS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_cabin",
+              "cam": "spin"
+            },
+            {
+              "on": "his",
+              "head": "TRUCK HONKS",
+              "hi": "BACK JEALOUS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_cabin",
+              "cam": "track",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "Earl faces the attendant's bill. Human wash is not in the monthly plan.",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_carwash_cabin",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "ATTENDANT BILL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_cabin",
+              "cam": "vertigo"
+            },
+            {
+              "on": "human",
+              "head": "HUMAN WASH",
+              "hi": "NOT INCLUDED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_cabin",
+              "cam": "crash",
+              "insert": "tip",
+              "shake": true,
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s8",
+        "narration": "Real fact: drying agent hits tunnel end. Earl still drips everywhere.",
+        "claim_ids": [
+          "c1"
+        ],
+        "reveal": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_carwash_exit",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL FACT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_exit",
+              "cam": "orbit"
+            },
+            {
+              "on": "drying",
+              "head": "DRYING AGENT",
+              "hi": "AT TUNNEL END",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_exit",
+              "cam": "crane"
+            },
+            {
+              "on": "earl",
+              "head": "EARL DRIPS",
+              "hi": "EVERYWHERE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_exit",
+              "cam": "spin",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s9",
+        "narration": "Would you pay extra to wash with Earl?",
+        "claim_ids": [
+          "c2"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_carwash_vacuum",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PAY EXTRA?",
+              "hi": "WASH EARL?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_carwash_vacuum",
+              "cam": "whip"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "youtube_title": "The Car Wash Washed Earl Instead of His Truck",
+      "hashtags": [
+        "#CarWash",
+        "#Funny",
+        "#Animation"
+      ]
+    }
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_carwash_tunnel",
+      "descripcion": "Interior 3D completo de túnel de autolavado de unos 25 m: suelo de hormigón mojado con raíles centrales, rejillas de drenaje y charcos con espuma; paredes laterales de paneles azules y tramos transparentes con juntas, tornillos y biseles; techo alto con vigas, tuberías, luces LED y aspersores; arco de entrada con sensores y cámaras que escanean el vehículo; cepillos verticales grandes de cerdas azules, cañones de espuma y cortinas de agua a ambos lados. Ventanas y aberturas en las 4 paredes y la salida permiten ver el exterior en todas direcciones: al norte la calle y coches pasando, al sur las bahías de aspiradoras de monedas, al este la cabina del encargado con ventanal, al oeste el aparcamiento donde la camioneta de Earl espera limpia con los faros encendidos mirando el túnel; cielo diurno, carteles del autolavado y marquesina exterior."
+    },
+    {
+      "id": "toon_carwash_cabin",
+      "descripcion": "Interior 3D completo de cabina del encargado junto al túnel: suelo de baldosas grises, paredes bajas de ladrillo visto y paredes altas acristaladas con marcos metálicos y juntas, techo con paneles, lámpara colgante y ventilador; mostrador largo con caja registradora, lector de tarjetas, tarjetas del pase mensual ilimitado, teléfono, silla giratoria y estantería con productos de limpieza. Ventanal frontal amplio y ventanas laterales en las 4 paredes orientadas al túnel: al norte se ve el interior del túnel con cepillos y espuma, al sur las bahías de aspiradoras y la salida, al este la calle con semáforo y carteles, al oeste la entrada de vehículos y la camioneta de Earl; puerta trasera con cristal que da al lateral del edificio, exterior completo en todas direcciones con marquesina, aparcamiento y cielo diurno."
+    },
+    {
+      "id": "toon_carwash_tunnel_wax",
+      "descripcion": "Interior 3D completo de la sección de cera del túnel de autolavado: suelo de hormigón brillante y mojado con raíles centrales y drenajes; paredes laterales de paneles azules, cristaleras con marcos y juntas, y depósitos de cera de colores; techo con vigas, tuberías, luces LED y aspersores de cera; gran arco de cera con cañón central, boquillas, mangueras y bidones de cera brillante, además de cepillos laterales y cortinas de espuma arcoíris. Ventanas altas y la continuidad del túnel hacia entrada y salida muestran el exterior en todas direcciones: al norte el arco de sensores y la entrada, al sur los ventiladores de secado y la salida al exterior, al este la cabina del encargado tras el cristal, al oeste el aparcamiento y las aspiradoras; marquesina, carteles de cera y cielo diurno visibles fuera."
+    },
+    {
+      "id": "toon_carwash_exit",
+      "descripcion": "Exterior e interior de la salida del túnel de autolavado en 3D completo: suelo de hormigón mojado con raíles que terminan en la salida, marcas de neumáticos y charcos; paredes laterales cortas del portal de salida con paneles azules y cristal, y el gran arco de secado con ventiladores enormes en el techo del arco y laterales; marquesina exterior amplia sobre pilares metálicos que hace de techo al aire libre con luces bajo la cubierta. Aberturas y ventanas en todas direcciones: al norte el interior oscuro del túnel con cepillos y cera, al sur el aparcamiento de pago y la calle de salida, al este la cabina del encargado con ventanal y cartel EXIT, al oeste las bahías de aspiradoras de monedas y la fila de coches esperando; edificios bajos, vallas, árboles, carteles del autolavado y cielo diurno completan el exterior en 360 grados."
+    },
+    {
+      "id": "toon_carwash_vacuum",
+      "descripcion": "Exterior 3D completo de las bahías de aspiradoras de monedas fuera del túnel: suelo de hormigón con islas elevadas, líneas de aparcamiento, rejillas de drenaje y cubos de basura; pared baja trasera del edificio del autolavado con ventanas de cristal al túnel y puerta de servicio, valla metálica lateral y bordillo de calle; techo formado por una gran marquesina plana sobre pilares de acero con luces empotradas que cubre las bahías. Máquinas aspiradoras de monedas de acero inoxidable con mangueras enrolladas, bocas, monederos y carteles de precio en cada plaza, máquina de pago y cepillos de limpieza. Vistas exteriores en todas direcciones: al norte el edificio y la entrada del túnel con su arco de sensores, al sur la calle con coches y acera, al este la salida del túnel y la cabina del encargado, al oeste el aparcamiento y la fila de vehículos; cielo diurno, árboles, farolas y carteles completan el entorno."
+    }
+  ],
+  "errores": [],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if the car wash thought YOU were the car?",
+    "premise": "Si el sensor del autolavado confunde tu gorra con un capó, los cepillos te lavan a ti en vez de a tu camioneta y sales brillando sin que ella se limpie.",
+    "cold_open": "Earl está dentro del túnel de lavado siendo frotado por los cepillos mientras su camioneta limpia le mira desde fuera con los faros encendidos.",
+    "beats": [
+      "You buy the unlimited wash, buddy - the sensor scans your hat and thinks it's a hood.",
+      "The brushes scrub you first, buddy - you're dirtier than your truck and it shows.",
+      "The wax cannon waxes your head, buddy - you come out shinier than a hubcap.",
+      "You honk for the attendant, buddy - your truck honks back, jealous.",
+      "The attendant charges extra, buddy - 'human wash' isn't in the monthly plan.",
+      "You exit sparkling, buddy - your truck cuts back in line and gets washed without you."
+    ],
+    "sets": [
+      "túnel de autolavado con cepillos, espuma y cera",
+      "bahías de aspiradoras de monedas fuera del túnel",
+      "cabina del encargado con ventanal al túnel"
+    ],
+    "topical": "",
+    "why_viral": "El pase mensual de autolavado es muy americano y el túnel es un plató visual perfecto; que laven a Earl en vez de a la camioneta se entiende sin palabras en el primer fotograma."
+  },
+  "por_que": "Objeto de casa/servicio (autolavado) que confunde a Earl con el coche y le lava a él, consecuencia física absurda y visible (Earl brillando, camioneta sucia), mecánica de 'sensor tonto + castigo corporal' distinta a nevera/Tesla/Timbre.",
+  "revisor": {
+    "nota": 6,
+    "problemas": [
+      "El gancho (s1) narra el resultado en pasado pasivo («te vio fregado») en vez de lanzar el «what if» en presente activo.",
+      "La escalación s4-s5 es funcional pero plana: «cepillos agarran → cera pule» sin detalle visual sorpresa (cf. «pared de almohadas», «gnomo espía», «central humeante»).",
+      "El «Real fact» (s8) es inventado y débil: «agente secante golpea el final del túnel» no es dato real ni absurdo; los aprobados usan estadísticas verídicas y contundentes (El Salvador, 78 MM, 11 %).",
+      "El camión «celoso» (s6) suena a chiste de Pixar, no a institución/burocracia desproporcionada que gusta a Luis (FBI, cura, secta, HOA, NASA).",
+      "Falta un paso intermedio que haga crecer lo físico hasta lo ridículo (ej. secador a 200 km/h le peina el bigote, sensor le cobra «encerado premium» por calvo)."
+    ],
+    "arreglos": [
+      "Gancho: «Compras lavados ilimitados, Earl. El túnel decide que *tú* eres la suciedad.»",
+      "Sustituir s3-s5 por: sensor escanea gorra → «Vehículo detectado: capó humano» → cepillos te frotan las axilas → cera caliente te deja el cráneo espejo → secador supersónico te plancha el bigote hacia atrás.",
+      "s6: El camión no pita celoso; el camión *firma* el ticket con el limpiaparabrisas y te acusa de «lavado no autorizado de peatón».",
+      "s7: El empleado te cobra «Plan Humano Premium» + propina obligatoria; la máquina te imprime la factura en el pecho.",
+      "Real fact (s8): «Dato real: EE. UU. gasta 15 000 millones de galones/año lavando coches. Earl gasta 400 solo en cera de bigote.»",
+      "CTA (s9): «¿Pagarías 49,99 $/mes para que te enceren la calva a 120 °C?»"
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "revisar humor"
+}

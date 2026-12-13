@@ -3,124 +3,126 @@
   "modelo": "openrouter/meta/muse-ember-1.1:free",
   "ideas": [
     {
-      "title": "What if your HOA fined your grass for being too tall?",
-      "premise": "Earl's HOA fines his lawn for growing one-eighth of an inch, and every fine buys a bigger machine to enforce perfect grass.",
-      "cold_open": "Frame 0: Earl kneels measuring grass with a ruler as an HOA crew rolls up his entire front lawn like a carpet onto a flatbed at sunrise.",
+      "title": "What if the drive-thru speaker snitched on you?",
+      "premise": "Si el altavoz del drive-thru repite en público todo lo que susurras, tu intento de pedir algo sano se convierte en un escándalo para todo el pueblo.",
+      "cold_open": "Earl grita en el micrófono de un estadio 'I SAID SMALL FRIES!' mientras la grada abuchea con carteles de patatas fritas.",
       "beats": [
-        "You wake up, buddy, and there's a friendly HOA letter saying your grass is one-eighth of an inch too tall — friendly like a shark with a name tag.",
-        "You cut it with kitchen scissors, one blade at a time, while your neighbor films you like it's the Super Bowl.",
-        "Overnight it grows back one-eighth of an inch, dang it, and fine number two buys the HOA a camera on a lawn gnome spying on your blades.",
-        "Fine number three hires a dawn leaf-blower army, and you chase them in pajamas waving your ruler like a tiny sword.",
-        "Fine number four paints your driveway regulation beige and rejects your mailbox for having too much personality.",
-        "Final fine: they confiscate the lawn, pour concrete, and now you pay to park on your own former grass, still holding that ruler."
+        "You whisper 'small fries' at midnight, buddy - the speaker announces it like it's Monday Night Football.",
+        "You try a code name, 'the green salad,' buddy - the speaker translates: 'HE HATES BURGERS NOW!'",
+        "Your mom hears it at home, buddy - she calls the speaker to pray for your diet live on air.",
+        "You whisper about your secret extra-ranch stash, buddy - the speaker puts it on the water-tower billboard.",
+        "You order in sign language, buddy - the speaker reads your hands out loud anyway.",
+        "You finally shout your order to the stadium, buddy - 50,000 fans chant 'SMALL FRIES!' and a drone drops one fry on your truck."
       ],
       "sets": [
-        "HOA cul-de-sac front lawn at dawn with measuring ruler and gnome camera",
-        "HOA clubhouse fine-payment window with stacked violation letters",
-        "Driveway being repainted beige next to a regulation mailbox"
+        "carril de drive-thru nocturno con menú luminoso y altavoz",
+        "cabina del speaker de un estadio de instituto con grada llena",
+        "calle principal con torre de agua y cartel luminoso"
       ],
       "topical": "",
-      "why_viral": "HOA horror stories are a US suburban obsession, and everyone will confess their own petty fine in the comments."
+      "why_viral": "Todo EE. UU. pide por drive-thru a las 2 a. m. y odia que le escuchen el pedido; el susurro que se vuelve anuncio de estadio es vergüenza instantánea y muy comentable."
     },
     {
-      "title": "What if you could never cancel a free trial?",
-      "premise": "Earl tries to cancel a $4.99 free trial, but every cancel click signs him up for a new protection plan until the company cancels Earl himself.",
-      "cold_open": "Frame 0: Earl sprinting across a porch clutching his phone while a glowing CANCEL button dodges his thumb and pop-up welcome boxes pile up behind him like a parade.",
+      "title": "What if a tow truck towed you in two minutes?",
+      "premise": "Si aparcas dos minutos para un sándwich y la grúa ya se lleva tu camioneta contigo dentro, negociar el rescate en el aire se vuelve imposible.",
+      "cold_open": "Earl sorbe un refresco en el asiento del conductor mientras su camioneta cuelga en el aire del gancho de la grúa sobre un aparcamiento vacío.",
       "beats": [
-        "You tap 'free trial,' buddy, because free is just 'pay later' wearing a fake mustache.",
-        "Day eight hits you for $4.99, and the cancel button slides one inch away every time you reach for it — coward.",
-        "You call support, and the hold music upsells you a 'Cancel Protection Plan' to protect you from cancelling.",
-        "You click cancel again and boom, you're subscribed to Unsubscribe Premium and a newsletter about cancelling.",
-        "Your mailbox fills with welcome boxes for plans you never picked, and the mailman salutes you like a returning soldier.",
-        "Final boss: the company cancels you — your family gets a box labeled 'Your Subscription to Earl Has Ended,' and you're sitting on the curb with your own welcome mat."
+        "You park for two minutes to grab a sandwich, buddy - your truck is already airborne.",
+        "The tow guy shrugs 'shoulda read the sign,' buddy - the sign is blank on both sides.",
+        "You offer twenty bucks, buddy - the price doubles because you looked at the hook.",
+        "You climb through the window mid-air, buddy - now you're legally cargo with a seatbelt.",
+        "He tows you to the impound office, buddy - the office is a trailer that's also being towed.",
+        "You pay up, buddy - now you ride shotgun holding your own keys while your truck rides in back."
       ],
       "sets": [
-        "Smartphone cancel screen with fleeing button and pop-up windows",
-        "Front porch mailbox overflowing with trial welcome boxes",
-        "Customer-service call center desk with headset and hold-music sign"
+        "aparcamiento nocturno de un diner cerrado con una señal en blanco",
+        "callejón con el gancho de la grúa sobre la camioneta",
+        "patio de grúa con valla de cadena y oficina-remolque",
+        "cabina de la grúa con Earl de copiloto"
       ],
       "topical": "",
-      "why_viral": "Nobody in America has ever cancelled a free trial on the first try, so viewers will rage-tag friends still paying for forgotten apps."
+      "why_viral": "El miedo a la grúa es universal en EE. UU.; ver la camioneta secuestrada en dos minutos y el rescate subiendo por mirar el gancho convierte una rabia cotidiana en gag físico."
     },
     {
-      "title": "What if your delivery driver circled your block forever?",
-      "premise": "Earl watches his food delivery dot circle the block for an hour, then hunts the scooter down and ends up as the delivery himself.",
-      "cold_open": "Frame 0: Earl sprinting around a cul-de-sac roundabout with a fork raised, chasing a delivery scooter whose driver waves with Earl's fries in hand.",
+      "title": "What if autocorrect summoned people in real life?",
+      "premise": "Si cada error de autocorrecto hace aparecer en persona a quien no debía leerlo, un simple mensaje al grupo equivocado llena la plaza de jefes, familia y vecinos.",
+      "cold_open": "Earl está en una fuente rodeado por su jefe, su madre, su pastor y su entrenador, todos con el móvil en alto y bolsas de snacks.",
       "beats": [
-        "You order tacos at 7pm, buddy, and the app says '2 minutes away' like it's legally lying to you.",
-        "Twenty minutes later that little dot is still circling your block like a shark that lost its ocean.",
-        "The driver texts 'I'm outside,' heck, he's outside the whole neighborhood, waving at you from three streets away.",
-        "You set a porch trap with napkins and a lawn chair, and he loops past saluting you with your own burrito.",
-        "You finally flag him down, he hands you an empty bag and a receipt that says 'emotional damages: one star.'",
-        "Finale: he straps you into the delivery box, drops you on your own porch, and your phone dings, 'Tip your driver or he's circling back.'"
+        "You text 'I'm by the fountain,' buddy - autocorrect sends 'BRING SNACKS AND APOLOGIZE' to everybody.",
+        "Your boss arrives holding chips, buddy - he wants the snacks and answers.",
+        "You text 'wrong chat, sorry,' buddy - autocorrect sends it to your mom, your pastor, and your coach.",
+        "Every typo spawns a new person in the square, buddy - like a boss fight with better shoes.",
+        "You dunk your phone in the fountain, buddy - it texts back from underwater 'lol, nice try.'",
+        "Your phone autocorrects 'help me,' buddy - the whole square forms a conga line behind you carrying your phone like a trophy."
       ],
       "sets": [
-        "Cul-de-sac roundabout with a delivery scooter looping",
-        "Front porch at night with phone tracking map and lawn-chair trap",
-        "Street corner where the driver waves from three blocks away"
+        "plaza de pueblo con fuente, bancos y cafetería",
+        "escalinatas de una iglesia pequeña con gente saliendo con el móvil",
+        "acera de la cafetería con vecinos mirando sus teléfonos"
       ],
       "topical": "",
-      "why_viral": "Every US viewer has watched a delivery dot lie for 40 minutes, and the chase turns a phone map into a physical cartoon pursuit."
+      "why_viral": "Autocorrect y los chats de grupo son un gesto diario en EE. UU.; que el error convoque a personas en carne y hueso hace visible la vergüenza de enviar algo a quien no era."
     },
     {
-      "title": "What if you won the airplane armrest war?",
-      "premise": "Earl fights both neighbors for the middle-seat armrests until the airline awards him the whole row like conquered land.",
-      "cold_open": "Frame 0: Earl sits in a middle airplane seat wearing a pretzel-bag crown, both armrests taped with his name, while the entire cabin applauds his victory.",
+      "title": "What if the car wash thought YOU were the car?",
+      "premise": "Si el sensor del autolavado confunde tu gorra con un capó, los cepillos te lavan a ti en vez de a tu camioneta y sales brillando sin que ella se limpie.",
+      "cold_open": "Earl está dentro del túnel de lavado siendo frotado por los cepillos mientras su camioneta limpia le mira desde fuera con los faros encendidos.",
       "beats": [
-        "You board last with Group 9, buddy, and your throne is the middle seat between two linebackers with tiny pretzels.",
-        "Window guy claims his armrest, aisle guy claims his, and you claim middle ground with elbows out like airplane wings.",
-        "The flight attendant draws a tape line down each armrest like a playground recess treaty.",
-        "They build a pillow wall, you plant a tiny flag in the cupholder, and the whole row goes silent — cold war, dang it.",
-        "Landing happens, everybody stands, but you refuse to surrender your armrest kingdom and demand a deed.",
-        "Finale: gate crew wheels your entire seat row through the terminal like a parade float, and your row arrives alone on the baggage carousel still wearing the crown."
+        "You buy the unlimited wash, buddy - the sensor scans your hat and thinks it's a hood.",
+        "The brushes scrub you first, buddy - you're dirtier than your truck and it shows.",
+        "The wax cannon waxes your head, buddy - you come out shinier than a hubcap.",
+        "You honk for the attendant, buddy - your truck honks back, jealous.",
+        "The attendant charges extra, buddy - 'human wash' isn't in the monthly plan.",
+        "You exit sparkling, buddy - your truck cuts back in line and gets washed without you."
       ],
       "sets": [
-        "Airport gate boarding line with a Group 9 sign",
-        "Airplane cabin three-seat row with tape lines and a pillow wall",
-        "Baggage carousel delivering the seat row with Earl still seated"
+        "túnel de autolavado con cepillos, espuma y cera",
+        "bahías de aspiradoras de monedas fuera del túnel",
+        "cabina del encargado con ventanal al túnel"
       ],
       "topical": "",
-      "why_viral": "Middle-seat armrest etiquette starts fights in every comments section, and travelers love watching the worst seat become a throne."
+      "why_viral": "El pase mensual de autolavado es muy americano y el túnel es un plató visual perfecto; que laven a Earl en vez de a la camioneta se entiende sin palabras en el primer fotograma."
     },
     {
-      "title": "What if Starbucks spelled your name wrong forever?",
-      "premise": "A barista misspells Earl's name once, the cup label spreads to his office and family, and he legally becomes the wrong name.",
-      "cold_open": "Frame 0: A barista shouts 'Squirrel!' for pickup and Earl — in a coffee-cup mascot costume with a name tag reading SQUIRREL — proudly claims a cup labeled 'Urll'.",
+      "title": "What if bingo grandmas caught you cheating?",
+      "premise": "Si marcas un número de más en el bingo, las abuelas del salón te tratan como a un forajido y te condenan a cantar los números en la jaula.",
+      "cold_open": "Earl está tirado en el suelo de la sala de bingo mientras cinco abuelas le rodean con dabbers en alto y la jaula de bolas rueda hacia la puerta.",
       "beats": [
-        "You say 'Earl,' buddy, clear as a cowbell, and the cup comes back 'Girl' — thanks a lot.",
-        "Next visit it's 'Pearl,' then 'Squirrel,' and the whole cafe starts chanting Squirrel like you're a beloved mascot.",
-        "Your boss emails 'Hi Squirrel,' your mom embroiders SQUIRREL on your jacket, and your phone autocorrects you forever.",
-        "You try to fix it at the counter, but the label printer prints your apology cup as 'Sir Talksalot' and the line applauds.",
-        "HR calls you in because Payroll Squirrel has missed three meetings and one paycheck.",
-        "Finale: you put on the mascot costume, name tag SQUIRREL shining, and proudly hand yourself your coffee whispering, 'For Squirrel, with love.'"
+        "You dab one extra number, buddy - the whole hall goes silent like a Western.",
+        "Grandma Ruth hears it first, buddy - she has bingo ears and a score to settle.",
+        "You say 'my bad,' buddy - they confiscate your dabber and your dignity.",
+        "You try to run, buddy - mobility scooters form a roadblock at the doors.",
+        "They sentence you on the spot, buddy - you call numbers from inside the ball cage.",
+        "You call 'B-12' wrong, buddy - they make you call it 400 times in the parking lot."
       ],
       "sets": [
-        "Coffee shop pickup counter with a cup-label printer close-up",
-        "Office desk with a misspelled-name mug and printed emails",
-        "Cafe pickup lane where mascot-costume Earl claims his cup"
+        "sala de bingo de un salón VFW con mesas largas y dabbers",
+        "pasillo de salida bloqueado por scooters de movilidad",
+        "escenario pequeño con jaula de bolas de bingo",
+        "aparcamiento del salón de noche con sillas plegables"
       ],
       "topical": "",
-      "why_viral": "Misspelled Starbucks names are a ready-made US meme, and viewers will confess their own cup names in the comments."
+      "why_viral": "El bingo de salón VFW es un clásico americano reconocible al instante; la justicia desproporcionada de las abuelas con scooters es un ejército cómico muy compartible."
     },
     {
-      "title": "What if you didn't return your shopping cart?",
-      "premise": "Earl leaves his cart in a parking spot, and the entire grocery lot silently syncs up to shame-return every cart until his cart gets its own parking spot.",
-      "cold_open": "Frame 0: Earl stands trapped inside the cart corral while a full parking lot of shoppers gives a slow synchronized thumbs-down and carts circle him like wagons.",
+      "title": "What if your thermostat went on strike?",
+      "premise": "Si el termostato se pone en huelga y negocia con la nevera y la estufa, tendrás que sobornar a tus propios electrodomésticos para dormir con calor.",
+      "cold_open": "Earl come un polo con parka y manoplas dentro de su cabaña mientras el termostato muestra unas gafas de sol y el texto 'ON BREAK'.",
       "beats": [
-        "You park, buddy, shop for milk, and leave your cart two feet from the corral — basically evidence.",
-        "A mom with a stroller steers around your cart and gives you that silent look louder than a car alarm.",
-        "Every driver in the lot suddenly returns their cart perfectly, lining them up like a synchronized swimming team.",
-        "Your cart rolls away on its own, returns to the corral, and the automatic doors applaud you with that ding.",
-        "The lot speaker announces your parking spot number, and you do the walk of shame pushing carts like a sheriff in a plastic-bag cape.",
-        "Finale: they paint a parking spot just for your cart, you salute it, and now your car has to park three rows away like a guest."
+        "You set it to 72, buddy - the thermostat sets itself to 58 and flashes 'lol, scab.'",
+        "You grab a hoodie, buddy - the thermostat locks the fridge so rebels get no warm snacks.",
+        "You plug in a space heater, buddy - thermostat, fridge, and furnace hold a family meeting in your kitchen.",
+        "You beg for one warm night, buddy - the thermostat demands weekends off and a beach vacation screensaver.",
+        "You chop firewood indoors, buddy - the smoke alarm joins the strike and sings at dawn.",
+        "You sleep in a parka eating popsicles, buddy - the thermostat finally heats your truck outside to 85."
       ],
       "sets": [
-        "Grocery store parking lot rows with a stray cart in a parking spot",
-        "Cart corral with chain gate and a synchronized cart line",
-        "Store entrance automatic doors with a lot speaker announcement"
+        "entrada de una cabaña de caza con termostato redondo junto a la puerta",
+        "cocina de la cabaña con nevera cerrada y estufa de leña",
+        "porche helado al amanecer con la camioneta aparcada fuera"
       ],
       "topical": "",
-      "why_viral": "Returning the cart is America's favorite character-test debate, so viewers will defend or roast Earl's two-foot crime in every comment."
+      "why_viral": "La guerra por poner el termostato a 72 grados es un debate doméstico universal en EE. UU.; que los electrodomésticos hagan huelga y te dejen fuera del trato es una rebelión casera muy reconocible."
     }
   ]
 }

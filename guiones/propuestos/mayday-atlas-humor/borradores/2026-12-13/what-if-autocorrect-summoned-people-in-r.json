@@ -1,0 +1,486 @@
+{
+  "episode": {
+    "episode_id": "2026-12-13-autocorrect-summoned-people-01-en",
+    "title": "Earl's autocorrect summoned everyone to the fountain and turned his phone into a trophy",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "pursuit",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "experiment": "Clímax primero (conga con el móvil trofeo) + escalada de personas invocadas por autocorrecto; plaza con fuente, acera de cafetería e iglesia nuevos",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "stop autocorrect summoning the whole square"
+    },
+    "promise": {
+      "line": "What if autocorrect summoned people in real life?",
+      "payoff": "s8"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "sources": [
+      {
+        "id": "pew",
+        "title": "Pew Research Center — Mobile fact sheet",
+        "url": "https://www.pewresearch.org/internet/fact-sheet/mobile/"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "adults who say they do not use broadband at home but own a smartphone U.S.",
+        "source_ids": [
+          "pew"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "Substantial majorities of Americans across a wide range of demographic groups are cellphone owners.",
+        "source_ids": [
+          "pew"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "Your autocorrect summoned everyone, Earl. Now your phone is their trophy.",
+        "claim_ids": [
+          "c1"
+        ],
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fountain_square",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "AUTOCORRECT",
+              "hi": "SUMMONED ALL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_fountain_square",
+              "cam": "whip"
+            },
+            {
+              "on": "now",
+              "head": "PHONE TROPHY",
+              "hi": "CONGA LINE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_fountain_square",
+              "cam": "orbit",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. Earl asks: What if autocorrect summoned people in real life?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cafe_sidewalk",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "hi": "EARL ASKS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_cafe_sidewalk",
+              "cam": "spin"
+            },
+            {
+              "on": "what",
+              "head": "WHAT IF...?",
+              "hi": "AUTOCORRECT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_cafe_sidewalk",
+              "cam": "dutch"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "You text I'm by the fountain. Autocorrect sends: BRING SNACKS, APOLOGIZE.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fountain_square",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "THE FOUNTAIN",
+              "hi": "I'M HERE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_fountain_square",
+              "cam": "track"
+            },
+            {
+              "on": "autocorrect",
+              "head": "BRING SNACKS",
+              "hi": "APOLOGIZE!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_fountain_square",
+              "cam": "vertigo",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "Your boss arrives holding chips. He wants snacks and answers.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cafe_sidewalk",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "BOSS ARRIVES",
+              "hi": "WITH CHIPS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_cafe_sidewalk",
+              "cam": "crane"
+            },
+            {
+              "on": "he",
+              "head": "SNACKS?",
+              "hi": "ANSWERS!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_cafe_sidewalk",
+              "cam": "whip"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "You text wrong chat, sorry. It summons Mom, Pastor, Coach.",
+        "claim_ids": [
+          "c1"
+        ],
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_church_steps",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WRONG CHAT",
+              "hi": "SORRY!",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_church_steps",
+              "cam": "orbit"
+            },
+            {
+              "on": "it",
+              "head": "MOM + PASTOR",
+              "hi": "COACH TOO",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "bg": "toon_church_steps",
+              "cam": "spin",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Every typo spawns someone. Earl's square becomes a boss fight.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cafe_sidewalk",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EVERY TYPO",
+              "hi": "SPAWNS SOMEONE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_cafe_sidewalk",
+              "cam": "dutch"
+            },
+            {
+              "on": "square",
+              "head": "BOSS FIGHT",
+              "hi": "BETTER SHOES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "bg": "toon_cafe_sidewalk",
+              "cam": "track"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "You dunk your phone in the fountain. It texts back: lol, nice try.",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fountain_square",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PHONE DUNKED",
+              "hi": "IN FOUNTAIN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_fountain_square",
+              "cam": "vertigo"
+            },
+            {
+              "on": "it",
+              "head": "PHONE REPLIES",
+              "hi": "LOL, NICE TRY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_fountain_square",
+              "cam": "crane",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s8",
+        "narration": "Real fact: most Americans own cellphones. Earl caused a human notification.",
+        "claim_ids": [
+          "c2"
+        ],
+        "reveal": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cafe_sidewalk",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REAL FACT",
+              "hi": "OWN PHONES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_cafe_sidewalk",
+              "cam": "whip"
+            },
+            {
+              "on": "most",
+              "head": "MOST AMERICANS",
+              "hi": "OWN CELLPHONES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_cafe_sidewalk",
+              "cam": "orbit"
+            },
+            {
+              "on": "earl",
+              "head": "EARL DID IT",
+              "hi": "HUMAN ALERT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_cafe_sidewalk",
+              "cam": "spin",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s9",
+        "narration": "Would autocorrect summon Earl and your square too?",
+        "claim_ids": [
+          "c1"
+        ],
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fountain_square",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOUR TURN?",
+              "hi": "AUTOCORRECT?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "wave",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "bg": "toon_fountain_square",
+              "cam": "vertigo"
+            }
+          ]
+        }
+      }
+    ],
+    "metadata": {
+      "youtube_title": "My Autocorrect Summoned My Boss, Mom, Pastor and Coach to the Fountain",
+      "hashtags": [
+        "#Autocorrect",
+        "#Funny",
+        "#Animation"
+      ]
+    }
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_fountain_square",
+      "descripcion": "Plaza de pueblo exterior en 3D clay, completa en todas direcciones y sin techo bajo cielo abierto: suelo de adoquines con juntas y bordillos, fuente circular central de piedra construida por piezas con taza ancha, columna, chorros de agua y escalón perimetral, bancos de lamas con tornillos, farolas, jardineras y papeleras en los cuatro lados. Al norte, fachada de cafetería con toldo por piezas, puerta y ventanales que muestran mesas, sillas y barra en el interior; al sur, fachada de iglesia pequeña con puerta doble, vidrieras de colores y escalinatas; al este, casas y tiendas de dos plantas con tejados, chimeneas y ventanas con cortinas; al oeste, casas bajas, árboles, una calle que se aleja y otra farola. Vistas completas desde cualquier esquina: tejados y copas de árboles rodean la plaza en las cuatro orientaciones, con objetos a escala real, biseles proporcionales y sombras suaves."
+    },
+    {
+      "id": "toon_cafe_sidewalk",
+      "descripcion": "Acera de cafetería exterior en 3D clay, completa en todas direcciones y sin techo bajo cielo abierto: suelo de baldosas grandes con juntas, bordillo y calle de asfalto con línea de aparcamiento al frente. Al norte, fachada completa de cafetería con puerta de cristal, toldo segmentado, rótulo, ventanales amplios que dejan ver en el interior mesas redondas, sillas, barra con taburetes, estanterías y lámparas colgantes; al sur, calle con acera opuesta, casas bajas, árboles y farolas; al este y al oeste, la acera continúa entre fachadas de tiendas y viviendas con ventanas, puertas, macetas y tejados visibles. En la acera, mesas y sillas de terraza por piezas, sombrillas, pizarra de menú con patas, jardineras, banco, farola, papelera y una bicicleta apoyada, todo a escala real con biseles, juntas y cavity en los cantos."
+    },
+    {
+      "id": "toon_church_steps",
+      "descripcion": "Escalinatas de iglesia pequeña exterior en 3D clay, completas en todas direcciones y sin techo bajo cielo abierto: suelo de losas de piedra con juntas, escalinatas anchas de varios peldaños con balaustrada y pasamanos por piezas, rellano superior y dos faroles laterales. Al norte, fachada de piedra de la iglesia con puerta doble abierta que muestra el interior con bancos de madera, pasillo central, altar al fondo y luz cálida, más vidrieras altas de colores a ambos lados de la puerta y un rosetón sobre ella; al sur, la plaza se abre con la fuente lejana, bancos y casas bajas; al este, jardín con árboles, arbustos, una capilla lateral y valla baja; al oeste, viviendas, árboles y una calle lateral. Tejados, torre pequeña con campana y copas de árboles cierran las cuatro orientaciones, con objetos a escala real, biseles proporcionales y acabado clay suave."
+    }
+  ],
+  "errores": [
+    "experiment: qué prueba este vídeo frente a los anteriores (8–140 caracteres), p. ej. «gancho ending_first + titular fijo en corte»"
+  ],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if autocorrect summoned people in real life?",
+    "premise": "Si cada error de autocorrecto hace aparecer en persona a quien no debía leerlo, un simple mensaje al grupo equivocado llena la plaza de jefes, familia y vecinos.",
+    "cold_open": "Earl está en una fuente rodeado por su jefe, su madre, su pastor y su entrenador, todos con el móvil en alto y bolsas de snacks.",
+    "beats": [
+      "You text 'I'm by the fountain,' buddy - autocorrect sends 'BRING SNACKS AND APOLOGIZE' to everybody.",
+      "Your boss arrives holding chips, buddy - he wants the snacks and answers.",
+      "You text 'wrong chat, sorry,' buddy - autocorrect sends it to your mom, your pastor, and your coach.",
+      "Every typo spawns a new person in the square, buddy - like a boss fight with better shoes.",
+      "You dunk your phone in the fountain, buddy - it texts back from underwater 'lol, nice try.'",
+      "Your phone autocorrects 'help me,' buddy - the whole square forms a conga line behind you carrying your phone like a trophy."
+    ],
+    "sets": [
+      "plaza de pueblo con fuente, bancos y cafetería",
+      "escalinatas de una iglesia pequeña con gente saliendo con el móvil",
+      "acera de la cafetería con vecinos mirando sus teléfonos"
+    ],
+    "topical": "",
+    "why_viral": "Autocorrect y los chats de grupo son un gesto diario en EE. UU.; que el error convoque a personas en carne y hueso hace visible la vergüenza de enviar algo a quien no era."
+  },
+  "por_que": "Tecnología cotidiana (autocorrector) que se rebela trayendo consecuencias físicas inmediatas (gente real apareciendo), reacción desproporcionada en plaza pública, mecánica de 'error digital -> manifestación física' única en el catálogo.",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "revisor sin respuesta: Expecting ',' delimiter: line 1 column 2061 (char 2060)"
+    ],
+    "arreglos": []
+  },
+  "estado": "con errores"
+}
