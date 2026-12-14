@@ -20,7 +20,12 @@
         "calle principal con torre de agua y cartel luminoso"
       ],
       "topical": "",
-      "why_viral": "Todo EE. UU. pide por drive-thru a las 2 a. m. y odia que le escuchen el pedido; el susurro que se vuelve anuncio de estadio es vergüenza instantánea y muy comentable."
+      "why_viral": "Todo EE. UU. pide por drive-thru a las 2 a. m. y odia que le escuchen el pedido; el susurro que se vuelve anuncio de estadio es vergüenza instantánea y muy comentable.",
+      "format": "what_if_escalation",
+      "claude": {
+        "recomendada": true,
+        "nota": "Recomendada (reserva). Mejor borrador del día (nota 8, solo falta fuente) y escalada clara hasta el estadio. Ojo: es «una máquina te traiciona», misma mecánica que el self-checkout; usar como mucho una de estas por día."
+      }
     },
     {
       "title": "What if a tow truck towed you in two minutes?",
@@ -41,7 +46,12 @@
         "cabina de la grúa con Earl de copiloto"
       ],
       "topical": "",
-      "why_viral": "El miedo a la grúa es universal en EE. UU.; ver la camioneta secuestrada en dos minutos y el rescate subiendo por mirar el gancho convierte una rabia cotidiana en gag físico."
+      "why_viral": "El miedo a la grúa es universal en EE. UU.; ver la camioneta secuestrada en dos minutos y el rescate subiendo por mirar el gancho convierte una rabia cotidiana en gag físico.",
+      "format": "what_if_escalation",
+      "claude": {
+        "recomendada": true,
+        "nota": "RECOMENDADA. Rabia cotidiana de EE. UU. sin máquina rebelde, rival humano (el de la grúa) y remate físico (la oficina-remolque también se la llevan). Final en bucle posible: Earl acaba conduciendo la grúa."
+      }
     },
     {
       "title": "What if autocorrect summoned people in real life?",
@@ -61,7 +71,12 @@
         "acera de la cafetería con vecinos mirando sus teléfonos"
       ],
       "topical": "",
-      "why_viral": "Autocorrect y los chats de grupo son un gesto diario en EE. UU.; que el error convoque a personas en carne y hueso hace visible la vergüenza de enviar algo a quien no era."
+      "why_viral": "Autocorrect y los chats de grupo son un gesto diario en EE. UU.; que el error convoque a personas en carne y hueso hace visible la vergüenza de enviar algo a quien no era.",
+      "format": "what_if_escalation",
+      "claude": {
+        "recomendada": false,
+        "nota": "No: otra vez tecnología que se vuelve contra Earl y el borrador sale con errores; la plaza llena de gente es cara de construir."
+      }
     },
     {
       "title": "What if the car wash thought YOU were the car?",
@@ -81,7 +96,12 @@
         "cabina del encargado con ventanal al túnel"
       ],
       "topical": "",
-      "why_viral": "El pase mensual de autolavado es muy americano y el túnel es un plató visual perfecto; que laven a Earl en vez de a la camioneta se entiende sin palabras en el primer fotograma."
+      "why_viral": "El pase mensual de autolavado es muy americano y el túnel es un plató visual perfecto; que laven a Earl en vez de a la camioneta se entiende sin palabras en el primer fotograma.",
+      "format": "what_if_escalation",
+      "claude": {
+        "recomendada": false,
+        "nota": "Reserva floja: primer fotograma muy claro, pero es la cuarta «máquina contra Earl» del día y el revisor le da un 6."
+      }
     },
     {
       "title": "What if bingo grandmas caught you cheating?",
@@ -102,7 +122,12 @@
         "aparcamiento del salón de noche con sillas plegables"
       ],
       "topical": "",
-      "why_viral": "El bingo de salón VFW es un clásico americano reconocible al instante; la justicia desproporcionada de las abuelas con scooters es un ejército cómico muy compartible."
+      "why_viral": "El bingo de salón VFW es un clásico americano reconocible al instante; la justicia desproporcionada de las abuelas con scooters es un ejército cómico muy compartible.",
+      "format": "what_if_escalation",
+      "claude": {
+        "recomendada": true,
+        "nota": "RECOMENDADA. Rival humano en grupo (abuelas con scooters) con tono de wéstern: encaja con «dos fuerzas se disputan a Earl» y no repite mecánica. Sala VFW = escenario nuevo."
+      }
     },
     {
       "title": "What if your thermostat went on strike?",
@@ -122,7 +147,94 @@
         "porche helado al amanecer con la camioneta aparcada fuera"
       ],
       "topical": "",
-      "why_viral": "La guerra por poner el termostato a 72 grados es un debate doméstico universal en EE. UU.; que los electrodomésticos hagan huelga y te dejen fuera del trato es una rebelión casera muy reconocible."
+      "why_viral": "La guerra por poner el termostato a 72 grados es un debate doméstico universal en EE. UU.; que los electrodomésticos hagan huelga y te dejen fuera del trato es una rebelión casera muy reconocible.",
+      "format": "what_if_escalation",
+      "claude": {
+        "recomendada": false,
+        "nota": "No: repite «los electrodomésticos se rebelan» (nevera del 12-12) y es la tercera máquina del día."
+      }
+    },
+    {
+      "title": "What if you were born a caveman… and invented the tailgate?",
+      "format": "story_time_skips",
+      "autor": "claude",
+      "premise": "Earl nace en el 10.000 a. C., sube por saltos de tiempo de paria a jefe de la tribu gracias a la parrilla y la nevera de piedra, y cae cuando inventa los impuestos.",
+      "cold_open": "Rótulo «10,000 BC» y Earl bebé envuelto en piel de mamut, con gorra de camionero ya puesta: «Day one, and I already hate this cave.»",
+      "beats": [
+        "Age 5: you discover fire — the tribe calls the cops, and the cops are a bigger caveman.",
+        "Age 16: you invent the grill, so mammoth now comes with sauce and a line around the block.",
+        "Age 22: you invent the tailgate — no cars yet, so it's a rock with a cooler on it.",
+        "Age 30: they crown you chief for the ribs alone; your crown is a hubcap that hasn't been invented.",
+        "Age 31: you invent taxes, one rib per family — revolution by lunch.",
+        "Final: exiled to the next valley, where you discover fire again and the cops are waiting."
+      ],
+      "sets": [
+        "cueva prehistórica con pinturas rupestres de camionetas",
+        "claro de la tribu con hoguera y parrilla de piedra",
+        "«aparcamiento» de rocas con neveras de piedra (el tailgate)",
+        "trono de huesos con corona-tapacubos",
+        "valle nevado del exilio"
+      ],
+      "topical": "",
+      "why_viral": "Idea loca que pide Luis (vida en otra época con ascenso y caída por saltos de tiempo); cada salto es un rótulo de edad y un gag que se entiende sin sonido; final en bucle.",
+      "claude": {
+        "recomendada": true,
+        "nota": "RECOMENDADA (Claude 14-12): «idea loca» de vida en otra época, formato por saltos de tiempo, final en bucle. Ningún chiste con víctimas reales."
+      }
+    },
+    {
+      "title": "Earl's diary: my war with the neighbor, day 1 to day 30",
+      "format": "diary",
+      "autor": "claude",
+      "premise": "El vecino Gary pone un hinchable de Navidad 2 cm más alto que el de Earl y la guerra escala día a día hasta tener su propia flota.",
+      "cold_open": "Día 30 primero: Earl y Gary en sillas de jardín, cada uno con un Santa hinchable del tamaño de un edificio; rótulo «DAY 30». Corta a «DAY 1».",
+      "beats": [
+        "Day 1: Gary's inflatable Santa is two inches taller. Two. Inches.",
+        "Day 4: I buy a bigger Santa. Gary buys a reindeer that blocks the sun.",
+        "Day 9: the HOA sends a letter. Both of us use it to start the fire pit.",
+        "Day 15: my lights are so bright the airport calls me personally.",
+        "Day 22: Gary hires a choir. I hire his choir's moms.",
+        "Day 30: both Santas float away together; Gary and I share one lawn chair and plan revenge on the guy across the street."
+      ],
+      "sets": [
+        "dos jardines delanteros nevados separados por una valla baja",
+        "cielo nocturno con un reno hinchable gigante tapando la luna",
+        "torre de control de un aeropuerto pequeño cegada por luces",
+        "calle del barrio vista desde arriba con los dos Santas flotando"
+      ],
+      "topical": "Navidad (diciembre)",
+      "why_viral": "«Guerra con el vecino cada vez más grande» es una de las ideas locas que pide Luis; formato diario con rótulos de día (nuevo para Earl); entrada con el final primero y cierre con callback.",
+      "claude": {
+        "recomendada": true,
+        "nota": "RECOMENDADA (Claude 14-12): de temporada, rival humano, formato diario nunca probado. Distinta de la idea del HOA (aquí la guerra es entre vecinos y el HOA es solo un gag)."
+      }
+    },
+    {
+      "title": "How to meet your alien girlfriend's parents (a tutorial by Earl)",
+      "format": "fake_tutorial",
+      "autor": "claude",
+      "premise": "Earl explica paso a paso, como un tutorial de YouTube, cómo sobrevivir a la cena de Navidad con los padres de su novia, que es de otro planeta.",
+      "cold_open": "Earl mira a cámara con la mesa puesta detrás y un platillo volante aparcado en su jardín: «Step one: hide the probe.»",
+      "beats": [
+        "Step 1: bring a gift — they eat the gift, the box and your truck keys.",
+        "Step 2: don't stare at her dad's third eye; it's staring at your mullet.",
+        "Step 3: say grace — her mom answers in a language that sets off every car alarm in Ohio.",
+        "Step 4: when they ask what you do, never say 'I hunt'; they also hunt — you.",
+        "Step 5: if dinner goes well, they invite you to their planet; if it goes great, they keep you.",
+        "Final: Earl, now on a spaceship shelf next to a jar labeled 'HUMAN — DO NOT FEED', still smiling: 'Step six: pack snacks.'"
+      ],
+      "sets": [
+        "comedor de una casa de Ohio con mesa navideña y platillo en la ventana",
+        "jardín delantero nevado con el platillo aparcado sobre el césped",
+        "interior del platillo: estantería de especímenes con frascos"
+      ],
+      "topical": "Navidad (cena con la familia política)",
+      "why_viral": "Une dos ideas locas que pide Luis (pareja absurda + ciencia ficción) con un formato nuevo (tutorial falso con pasos numerados en pantalla); el «Step 1» del primer fotograma promete una lista y hace quedarse.",
+      "claude": {
+        "recomendada": true,
+        "nota": "RECOMENDADA (Claude 14-12): tutorial falso, pareja de otro planeta y escenario de Navidad propio; final con giro (Earl acaba de espécimen)."
+      }
     }
-  ]
+  ],
+  "revision_claude": "Claude 14-12 08:40: las 6 ideas del bot venían con el MISMO formato (escalada «What if») y «buddy» en los 36 beats; 4 de 6 son «una máquina se vuelve contra Earl». Ninguna de las «ideas locas» que pide Luis. Recomendadas, por orden: born a caveman (Claude), diario de la guerra con el vecino (Claude), tutorial de la novia alienígena (Claude), grúa en 2 minutos, abuelas del bingo; reserva: drive-thru. Control nuevo en ideas_humor.variedad()."
 }

@@ -4,20 +4,23 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | En prueba (cada noche 03:17; filtro de tema; el cron llega con ~16 h de retraso) | 2026-12-12 18:49 ✓ (MA 10 · ORYNAX 6) |
-| Analista | En prueba (tras el Explorador); recuperado, 0 fallos | 2026-12-12 18:51 ✓ (6 vídeos) |
+| Explorador | En prueba (cada noche 03:17; llega ~17:00); desde 13-12 19:38 ORYNAX busca humor animado | 2026-12-13 16:59 ✓ (MA 10 · ORYNAX 10, aún terror) |
+| Analista | En prueba (tras el Explorador); 0 fallos | 2026-12-13 17:01 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor). Antes: en prueba (07:17); ⚠️ 7.º día con la búsqueda de Gemini en 429: escribe sin ella y con fuentes inventadas | 2026-12-12 00:39 ✓ (Poon Lim y Texas City aprobados tras reescribirlos) |
-| ChatGPT · subjefe | 🔴 Instalado 05-12 01:02; 8 días sin informe ni commit (comprobado 13-12 13:40) — revisar el Mac (registros) | — (sin informes aún) |
+| ChatGPT · subjefe | 🔴 9 días sin informe ni commit (comprobado 14-12 08:40) — revisar el Mac; prompt actualizado a los experimentos del 14-12 | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
-| Estadístico | En prueba (diario 06:23: nunca se ha disparado por horario; relanzado por Claude 13-12 13:45); falta el handle de ORYNAX | 2026-12-12 20:01 ✓ (ánimo 🙂 10,6 %) |
-| Ideas de humor | En prueba; desde 13-12 no repite vídeos ya hechos del motor y lee los gustos de Luis | 2026-12-12 20:02 ✓ (6 ideas; Claude recomienda 4 + 2 suyas) |
-| Sala de guionistas (Earl) | En prueba; desde 13-12 el reintento recibe frases reales de la fuente para copiar los datos | 2026-12-12 20:21 ✓ (0 de 3 listos; notas 3–6) |
+| Estadístico | En prueba; cron del Diario movido a 20:23 UTC el 14-12 (llega ~15 h tarde → ~11:00); falta el handle de ORYNAX | 2026-12-13 21:03 ✓ (ánimo 🙂 13,6 %) |
+| Ideas de humor | En prueba; desde 14-12 control de variedad (formatos, muletillas, «máquina contra Earl») y no sobrescribe si corre 2 veces | 2026-12-13 21:05 ✓ (6 ideas, todas del mismo formato; Claude recomienda 2 + 3 suyas) |
+| Sala de guionistas (Earl) | En prueba | 2026-12-13 21:16 ✓ (0 de 3 listos; del 13-12 hay 1 listo: carrito, nota 7) |
 
 ## Vídeos del día (Mayday Atlas, humor)
 
 - 12-12: DMV/ángel de la guarda (`2026-12-12-dmv-heaven-01-en`).
-- 13-12: salidas a las 19:00, 21:30 y 00:00 pendientes de producción. Ideas recomendadas (del 12-12): Buc-ee's, clon de Earl, Elf on the Shelf. Diario de hoy relanzado a las 13:45 para que lleguen ideas y borradores nuevos antes de las 19:00.
+- 13-12: 19:00, 21:30 y 00:00 (producciones de Claude; sin acceso al motor desde esta revisión para confirmarlas).
+- 14-12: Earl 19:00, 21:30 y 00:00 · ORYNAX 18:00, 20:30 y 23:00. Ideas recomendadas para Earl (en `2026-12-13.json`):
+  caveman/tailgate, diario de la guerra con el vecino, tutorial de la novia alienígena (Claude), grúa en 2 minutos, abuelas del bingo.
+  ORYNAX: sin propuestas del subjefe.
 
 ## Revisiones de Claude
 

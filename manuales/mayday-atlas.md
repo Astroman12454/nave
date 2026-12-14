@@ -80,3 +80,8 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   la Muerte): cada peligro es un asalto que gana el bando absurdo y la escalada sale sola. Encaja porque el «What if» ya pone a
   Earl en un lío; el rival le da a cada beat un remate. No es un personaje fijo ni una serie numerada (eso no se copia).
   [3,2 M vistas](https://www.youtube.com/shorts/Dkr4IBDQdmE)
+- 2026-12-14 · **Gancho de prohibición («Why you should NEVER…»)**: el primer fotograma y la primera frase prohíben algo
+  cotidiano y el vídeo enseña por qué, con un giro de excepción al final («…except on Tuesdays»). Encaja con Earl como
+  experimento del formato *tutorial falso* (Earl da el consejo y lo incumple él mismo); no se copia el tono educativo ni el
+  metraje real. Una sola muestra: probarlo y medirlo antes de repetirlo.
+  [168 k vistas, 4,7 k/h](https://www.youtube.com/shorts/Rec4KtkRBkE)

@@ -90,6 +90,9 @@ NORMAS FIJAS DE LUIS:
 - Cada vídeo con escenarios PROPIOS de su historia (no repetir casa, Casa Blanca, salón… de vídeos anteriores).
 - Gag que irrumpe cada pocos segundos cuando encaje. Temas de actualidad de EE. UU. bienvenidos.
 - Nada de pregunta final de dos opciones.
+- Como mucho UNA premisa de «una máquina o aparato se vuelve contra Earl» (altavoz, sensor, termostato, autocorrector…):
+  el 13-12 fueron 4 de 6 y es la mecánica del vídeo ya hecho del self-checkout.
+- No metas la misma muletilla («buddy», «y'all»…) en todos los beats: como mucho en uno de cada tres.
 
 PRÓXIMAS FECHAS EN EE. UU.:
 {eventos}
@@ -111,6 +114,30 @@ Propón {n} premisas NUEVAS. Devuelve SOLO un JSON:
 ```"""
 
 
+MULETILLAS = ("buddy", "y'all", "pal", "partner")
+
+
+def variedad(ideas: list[dict]) -> list[str]:
+    """Control del 14-12-2026 (Claude): el 13-12 las 6 ideas salieron con el mismo formato y «buddy» en cada beat.
+    Devuelve los fallos: formato que falta, formatos repetidos (más de 2 iguales o menos de la mitad distintos) o muletilla
+    en más de un tercio de los beats."""
+    fallos = []
+    if not ideas:
+        return ["no hay ideas."]
+    formatos = [str(i.get("format") or "").strip().lower() for i in ideas]
+    if any(not f for f in formatos):
+        fallos.append("cada idea debe llevar su «format».")
+    cuenta = {f: formatos.count(f) for f in set(formatos) if f}
+    if cuenta and (max(cuenta.values()) > 2 or len(cuenta) < (len(ideas) + 1) // 2):
+        fallos.append(f"formatos poco variados ({', '.join(f'{k}×{v}' for k, v in sorted(cuenta.items()))}): como mucho 2 iguales.")
+    beats = [b.lower() for i in ideas for b in i.get("beats", [])]
+    for mu in MULETILLAS:
+        n = sum(re.search(rf"\b{re.escape(mu)}\b", b) is not None for b in beats)
+        if beats and n > len(beats) / 3:
+            fallos.append(f"la muletilla «{mu}» sale en {n} de {len(beats)} beats.")
+    return fallos
+
+
 def run() -> str:
     cfg = config().get("ideas_humor", {"ideas_por_dia": 6})
     previas = []
@@ -123,13 +150,27 @@ def run() -> str:
     salida, modelo, _ = ia.preguntar(texto, solo=["groq", "openrouter", "nvidia", "gemini"])   # guarda la cuota de Gemini para el guionista (busca fuentes)
     m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
     ideas = json.loads(m.group(1))["ideas"]
+    fallos = variedad(ideas)
+    if fallos:   # control 14-12-2026: un reintento con el problema dicho
+        salida, modelo, _ = ia.preguntar(texto + "\n\nTU PROPUESTA ANTERIOR NO VALE: " + " ".join(fallos) + " Corrígelo.",
+                                         solo=["groq", "openrouter", "nvidia", "gemini"])
+        m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
+        ideas = json.loads(m.group(1))["ideas"]
+        fallos = variedad(ideas)
     vistos = {t.strip().lower() for t in hechos + previas}
     ideas = [i for i in ideas if i.get("title") and i["title"].strip().lower() not in vistos]
     carpeta = RAIZ / "guiones" / "propuestos" / "mayday-atlas-humor"
     carpeta.mkdir(parents=True, exist_ok=True)
-    (carpeta / f"{hoy()}.json").write_text(json.dumps({"fecha": hoy(), "modelo": modelo, "ideas": ideas}, ensure_ascii=False, indent=2), encoding="utf-8")
+    destino = carpeta / f"{hoy()}.json"
+    datos = {"fecha": hoy(), "modelo": modelo, "ideas": ideas}
+    if destino.exists():   # 2.ª ejecución del mismo día (relanzada): añade sin borrar las ideas ni las marcas de Claude (14-12-2026)
+        datos = json.loads(destino.read_text(encoding="utf-8"))
+        previas_hoy = {i.get("title", "").strip().lower() for i in datos.get("ideas", [])}
+        datos.setdefault("ideas", []).extend(i for i in ideas if i["title"].strip().lower() not in previas_hoy)
+    destino.write_text(json.dumps(datos, ensure_ascii=False, indent=2), encoding="utf-8")
     escribir_informe("ideas-humor", {"Hecho": [f"- {len(ideas)} premisas para Earl ({modelo})."],
-                                     "Encontrado": [f"- {i['title']} — {i.get('premise', '')}" for i in ideas]})
+                                     "Encontrado": [f"- [{i.get('format', '¿?')}] {i['title']} — {i.get('premise', '')}" for i in ideas],
+                                     "Problemas": [f"- Variedad: {f}" for f in fallos] or ["Nada."]})
     return f"{len(ideas)} ideas ({modelo})"
 
 

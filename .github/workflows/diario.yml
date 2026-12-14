@@ -2,7 +2,7 @@ name: Diario (Estadístico + Ideas de humor + Sala de guionistas)
 
 on:
   schedule:
-    - cron: "23 5 * * *"   # 06:23 en Madrid (invierno): objetivos y ánimo antes de las revisiones y producciones
+    - cron: "23 20 * * *"   # 21:23 Madrid. Claude 14-12: GitHub lo dispara con ~15 h de retraso (13-12: 06:23 → 21:03), así llega ~11:00, antes de las producciones
   workflow_dispatch: {}
   push:
     paths:
