@@ -14,13 +14,12 @@
       ],
       "categoria": "Deporte",
       "sets": [
+        "toon_arena",
         "toon_bar",
         "toon_living",
         "toon_basketball"
       ],
-      "sets_nuevos": [
-        "pro_arena"
-      ],
+      "sets_nuevos": [],
       "ready": true
     },
     {
@@ -29,12 +28,12 @@
       "cold_open": "Earl entra en el pabellón con gafas de sol de noche y se sienta mirando el móvil.",
       "categoria": "Deporte",
       "sets": [
+        "toon_arena",
         "toon_basketball",
         "toon_highway",
         "toon_bar"
       ],
       "sets_nuevos": [
-        "pro_arena",
         "hollywood_street"
       ],
       "ready": true
@@ -45,13 +44,12 @@
       "cold_open": "Earl tatúa 'CHAMPIONS 2027' en su espalda en septiembre.",
       "categoria": "Deporte",
       "sets": [
+        "toon_stadium",
         "toon_football",
         "toon_living",
         "toon_bar"
       ],
-      "sets_nuevos": [
-        "pro_stadium"
-      ],
+      "sets_nuevos": [],
       "ready": true
     },
     {
@@ -60,12 +58,11 @@
       "cold_open": "La policía engrasa una farola y Earl ya está arriba.",
       "categoria": "Deporte",
       "sets": [
+        "toon_stadium",
         "toon_downtown",
         "toon_football"
       ],
-      "sets_nuevos": [
-        "pro_stadium"
-      ],
+      "sets_nuevos": [],
       "ready": true
     },
     {
@@ -87,12 +84,12 @@
       "cold_open": "Earl enciende la barbacoa a las 5 a.m. en un aparcamiento vacío.",
       "categoria": "Deporte",
       "sets": [
+        "toon_stadium",
         "toon_lot",
         "toon_backyard"
       ],
       "sets_nuevos": [
-        "tailgate_lot",
-        "pro_stadium"
+        "tailgate_lot"
       ],
       "ready": false
     },
@@ -101,11 +98,11 @@
       "premise": "La cámara del beso del pabellón enfoca a Earl con la persona equivocada y todo el estadio lo ve en la pantalla gigante.",
       "cold_open": "La pantalla gigante muestra un corazón alrededor de Earl y su jefe.",
       "categoria": "Deporte",
-      "sets": [],
-      "sets_nuevos": [
-        "pro_arena"
+      "sets": [
+        "toon_arena"
       ],
-      "ready": false
+      "sets_nuevos": [],
+      "ready": true
     },
     {
       "title": "What if you joined the office fantasy football league?",
