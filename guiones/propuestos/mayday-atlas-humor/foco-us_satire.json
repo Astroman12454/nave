@@ -1,0 +1,89 @@
+{
+  "formato": "us_satire — sátira de la vida cotidiana en EE. UU. (Luis, 14-12-2026). Earl es el que hace el ridículo; cada bando caricaturizado por igual; marcas nombradas, logos solo de parodia; famosos reales nunca con su cara ni su voz.",
+  "ideas": [
+    {
+      "title": "What if you woke up at Coachella?",
+      "premise": "Earl se despierta en medio de un festival de música carísimo del desierto y descubre que nadie mira el escenario: todos graban, posan y pagan fortunas por agua.",
+      "cold_open": "Earl abre los ojos en el desierto con una corona de flores puesta y una pulsera que pone 'VIP $1,200'.",
+      "beats": [
+        "You wake up in the desert wearing flower crowns, buddy, and a wristband that cost more than your truck.",
+        "A bottle of water is nineteen dollars. You start rationing your own spit.",
+        "Fifty thousand people at a concert, and every single one is watching it through a phone.",
+        "You finally see the headliner: a guy pressing play on a laptop. The crowd cries.",
+        "You go home broke, sunburned, and somehow you already bought tickets for next year."
+      ]
+    },
+    {
+      "title": "What if you were a Boston Celtics fan?",
+      "premise": "Earl se convierte en el fan más intenso de un equipo de baloncesto de Boston: rencor eterno al rival de Los Ángeles, acento imposible y un mal partido le arruina la semana.",
+      "cold_open": "Earl grita al televisor con la cara pintada de verde mientras su perro se esconde debajo del sofá.",
+      "beats": [
+        "You wake up with a Boston accent, buddy, and you can't pronounce the letter R anymore.",
+        "You hate Los Angeles. You've never been there. You hate it anyway.",
+        "Your team loses one game in November and you put your house on the market.",
+        "Your kid's first word is a trash-talk chant about the Lakers.",
+        "They win the title and you cry, flip a car, and apologize to the car."
+      ]
+    },
+    {
+      "title": "What if you ran into a billionaire YouTuber on the street?",
+      "premise": "Earl se cruza por la calle con un YouTuber millonario inventado (nunca uno real) que le propone retos absurdos por dinero, cada uno más grande.",
+      "cold_open": "Un tipo con cámaras alrededor le pone a Earl un maletín lleno de billetes delante: 'Stay in this circle for 100 days'.",
+      "beats": [
+        "A guy with forty cameras hands you a briefcase, buddy: ten grand if you stand in a circle.",
+        "Day three in the circle. Your wife sends divorce papers. You sign them inside the circle.",
+        "He offers you a private island if you don't blink. You blink. He gives the island to a stranger.",
+        "Now you're in the thumbnail with your mouth wide open. Forty million views.",
+        "You win a Lamborghini, then realize you can't afford the gas."
+      ]
+    },
+    {
+      "title": "What if you went to Walmart at 3 a.m.?",
+      "premise": "Earl entra en un supermercado gigante de madrugada y encuentra la fauna nocturna más rara de América.",
+      "cold_open": "Las puertas automáticas se abren a las 3:00 y Earl ve a un señor en pijama montando a caballo por el pasillo.",
+      "beats": [
+        "You walk into Walmart at three a.m., buddy, and a guy in pajamas is test-driving a lawn mower.",
+        "Aisle nine: a lady buying forty rotisserie chickens and one birthday candle.",
+        "Only one self-checkout works, and it accuses you of stealing a banana you've never seen.",
+        "You came in for milk. You leave with a kayak, a fog machine and a new best friend.",
+        "You realize you ARE the weird guy now."
+      ]
+    },
+    {
+      "title": "What if you tipped less than 20% in America?",
+      "premise": "Earl deja menos de un 20 % de propina y todo el país reacciona como si hubiera cometido un crimen.",
+      "cold_open": "La pantalla de pago le ofrece a Earl 25 %, 30 % o 45 % de propina por un vaso de agua.",
+      "beats": [
+        "The screen asks for a tip on a bottle of water, buddy. You press 'custom'. The room goes silent.",
+        "You tip fifteen percent and the waiter starts filming you.",
+        "By lunch, your face is on the local news.",
+        "Your own mother leaves you a one-star review.",
+        "Now you tip thirty percent at the self-checkout. Just in case."
+      ]
+    },
+    {
+      "title": "What if you went to Thanksgiving with the whole family?",
+      "premise": "Earl va a la comida de Acción de Gracias con toda la familia y sobrevive a los tíos, el pavo seco y las preguntas incómodas, todo exagerado y sin política.",
+      "cold_open": "Earl llega con un pastel comprado y toda la mesa se gira despacio a mirarlo.",
+      "beats": [
+        "You walk in with a store-bought pie, buddy, and grandma gasps like you brought a bomb.",
+        "Your aunt asks why you're still single. In front of the turkey.",
+        "Uncle Rick deep-fries the turkey and the fire department joins dinner.",
+        "Two cousins start a fight over the last dinner roll. Nobody stops them. It's tradition.",
+        "You leave with eleven containers of leftovers and zero self-esteem."
+      ]
+    },
+    {
+      "title": "What if you got an American ER bill?",
+      "premise": "Earl va a urgencias por una tontería y la factura que recibe es cada vez más absurda.",
+      "cold_open": "Earl abre un sobre del hospital y la factura es tan larga que llega al suelo.",
+      "beats": [
+        "You go to the ER for a splinter, buddy. They hand you a bill as long as a CVS receipt.",
+        "Two thousand dollars for an aspirin. Eighty bucks for the nurse saying 'hi'.",
+        "They charged you for the tissue you cried into after seeing the bill.",
+        "You call your insurance. They charge you for the call.",
+        "Next time you get a splinter, you just move into the tree."
+      ]
+    }
+  ]
+}
