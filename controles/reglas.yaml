@@ -96,7 +96,7 @@ mayday-atlas:
 orynax:
   # Desde el 13-12-2026 ORYNAX es humor con Rocco (Luis); «miedo-por-plano» queda retirada con el terror.
   - id: remate-por-frase
-    descripcion: Cada frase del guion de Rocco lleva un remate; fotograma 0 = el momento más loco
+    descripcion: Cada frase del guion de Rocco lleva un remate (la entrada, el final y la duración son experimentos desde el 14-12-2026)
     aplica_a: [guion]
   - id: no-repetir-ideas-entre-canales
     descripcion: Una idea de humor no se usa en los dos canales (Earl y Rocco tienen historias propias)

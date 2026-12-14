@@ -75,10 +75,14 @@ def motor_humor(n: int = 40) -> tuple[list[str], str]:
 PROMPT = """Eres el guionista de humor del canal de YouTube Shorts «Mayday Atlas» (en inglés, público de EE. UU.).
 Protagonista fijo: EARL, caricatura de paleto estadounidense, narrador malhablado (sin insultos fuertes ni nada ofensivo
 contra grupos), exagerado, que habla de tú al espectador con un remate en cada frase. Formato principal: «What if…»
-(¿qué pasaría si…?) llevando una situación absurda al extremo. Vídeos de 55–100 palabras, voz rápida, cortes secos.
+(¿qué pasaría si…?) llevando una situación absurda al extremo, pero desde el 14-12-2026 Luis quiere PROBAR DE TODO para encontrar
+lo que se hace viral: formatos distintos (tutorial falso, top 3, anuncio falso, diario de Earl por días, reglas absurdas de un sitio,
+POV, historia en orden…), entradas distintas (el clímax primero, en mitad de la acción, una pregunta absurda, una afirmación imposible,
+«POV: …»), finales distintos (giro, bucle que enlaza con el principio, corte seco, callback, pregunta), duraciones de 15 a 45 s, con o sin
+dato real. Voz rápida y cortes secos.
 
 NORMAS FIJAS DE LUIS:
-- Empezar por el momento más loco (el clímax en el primer fotograma) y luego volver al principio.
+- Las {n} premisas tienen que ser VARIADAS entre sí: cada una con un formato y una mecánica de chiste distintos (pon el formato en "format").
 - Cada vídeo con escenarios PROPIOS de su historia (no repetir casa, Casa Blanca, salón… de vídeos anteriores).
 - Gag que irrumpe cada pocos segundos cuando encaje. Temas de actualidad de EE. UU. bienvenidos.
 - Nada de pregunta final de dos opciones.
@@ -97,7 +101,7 @@ VÍDEOS DE EARL YA HECHOS O YA PROPUESTOS (no repetir premisa NI la mecánica de
 
 Propón {n} premisas NUEVAS. Devuelve SOLO un JSON:
 ```json
-{{"ideas": [{{"title": "What if… (≤70 caracteres)", "premise": "una frase", "cold_open": "el momento más loco del fotograma 0",
+{{"ideas": [{{"title": "What if… (≤70 caracteres)", "premise": "una frase", "format": "formato (what_if_escalation, fake_tutorial, top_list, fake_ad, diary, rules, story…)", "cold_open": "cómo empieza (primer fotograma y primera frase)",
   "beats": ["5–7 beats con el remate de cada uno"], "sets": ["2–5 escenarios 3D concretos que habría que construir"],
   "topical": "fecha o tema de actualidad, o vacío", "why_viral": "por qué engancharía"}}]}}
 ```"""

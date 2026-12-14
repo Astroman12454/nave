@@ -21,10 +21,12 @@ El terror creepypasta queda archivado (abajo, solo como referencia).
 
 Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.md` de disaster-shorts-lab/disaster-autopilot):
 - Situación absurda y cotidiana en EE. UU. llevada al extremo («What if…», actualidad: Navidad, Super Bowl, Hacienda…).
-- **Fotograma 0 = el momento más loco**, luego vuelta al principio. Primera frase ≤10 palabras.
-- Un remate en cada frase, 55–100 palabras en total.
-- Última frase: pregunta abierta para comentarios, **nunca de dos opciones**.
-- Un dato real con fuente al final («Real fact: …») que tenga que ver con la historia.
+- **Experimentos (Luis, 14-12-2026: «probar mil cosas para ver qué se hace viral»):** la entrada, el formato, el final, la duración (15–45 s)
+  y si hay dato real o no los decide en cada vídeo `python -m cutaway.engine.experiments plan` del motor (`cutaway/experiments.json`).
+  Ya no son obligatorios el clímax primero, los 55–100 palabras, la pregunta final ni el «Real fact». Las ideas propuestas deben ser
+  variadas en formato y mecánica de chiste.
+- Un remate en cada frase. Primera frase corta (≤12 palabras).
+- Si lleva pregunta final: abierta, **nunca de dos opciones**. Si lleva dato real: con fuente y que tenga que ver con la historia.
 - Escenarios 3D de dibujos hechos para la historia, completos (4 paredes, techo, exteriores), sin repetir los de los 3 vídeos de humor anteriores.
 - Cámara dinámica por beat (whip, orbit, spin, track, crane, dutch, vertigo); tamaños reales, nada flota ni atraviesa nada.
 
