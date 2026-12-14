@@ -2,18 +2,6 @@
   "formato": "us_satire — sátira de la vida cotidiana en EE. UU. (Luis, 14-12-2026). Earl es el que hace el ridículo; cada bando caricaturizado por igual; marcas nombradas, logos solo de parodia; famosos reales nunca con su cara ni su voz.",
   "ideas": [
     {
-      "title": "What if you woke up at Coachella?",
-      "premise": "Earl se despierta en medio de un festival de música carísimo del desierto y descubre que nadie mira el escenario: todos graban, posan y pagan fortunas por agua.",
-      "cold_open": "Earl abre los ojos en el desierto con una corona de flores puesta y una pulsera que pone 'VIP $1,200'.",
-      "beats": [
-        "You wake up in the desert wearing flower crowns, buddy, and a wristband that cost more than your truck.",
-        "A bottle of water is nineteen dollars. You start rationing your own spit.",
-        "Fifty thousand people at a concert, and every single one is watching it through a phone.",
-        "You finally see the headliner: a guy pressing play on a laptop. The crowd cries.",
-        "You go home broke, sunburned, and somehow you already bought tickets for next year."
-      ]
-    },
-    {
       "title": "What if you were a Boston Celtics fan?",
       "premise": "Earl se convierte en el fan más intenso de un equipo de baloncesto de Boston: rencor eterno al rival de Los Ángeles, acento imposible y un mal partido le arruina la semana.",
       "cold_open": "Earl grita al televisor con la cara pintada de verde mientras su perro se esconde debajo del sofá.",
@@ -23,19 +11,369 @@
         "Your team loses one game in November and you put your house on the market.",
         "Your kid's first word is a trash-talk chant about the Lakers.",
         "They win the title and you cry, flip a car, and apologize to the car."
-      ]
+      ],
+      "categoria": "Deporte",
+      "sets": [
+        "toon_bar",
+        "toon_living",
+        "toon_basketball"
+      ],
+      "sets_nuevos": [
+        "pro_arena"
+      ],
+      "ready": true
     },
     {
-      "title": "What if you ran into a billionaire YouTuber on the street?",
-      "premise": "Earl se cruza por la calle con un YouTuber millonario inventado (nunca uno real) que le propone retos absurdos por dinero, cada uno más grande.",
-      "cold_open": "Un tipo con cámaras alrededor le pone a Earl un maletín lleno de billetes delante: 'Stay in this circle for 100 days'.",
+      "title": "What if you were a Lakers fan?",
+      "premise": "Earl es fan de Los Ángeles: llega al partido en el tercer cuarto, se va antes del final y presume de títulos que vio por la tele.",
+      "cold_open": "Earl entra en el pabellón con gafas de sol de noche y se sienta mirando el móvil.",
+      "categoria": "Deporte",
+      "sets": [
+        "toon_basketball",
+        "toon_highway",
+        "toon_bar"
+      ],
+      "sets_nuevos": [
+        "pro_arena",
+        "hollywood_street"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you were a Dallas Cowboys fan?",
+      "premise": "Earl lleva 30 años diciendo «this is our year»; cada temporada empieza en éxtasis y acaba en llanto.",
+      "cold_open": "Earl tatúa 'CHAMPIONS 2027' en su espalda en septiembre.",
+      "categoria": "Deporte",
+      "sets": [
+        "toon_football",
+        "toon_living",
+        "toon_bar"
+      ],
+      "sets_nuevos": [
+        "pro_stadium"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you were a Philadelphia Eagles fan?",
+      "premise": "Earl celebra cada victoria trepando farolas engrasadas y abucheando hasta a Santa Claus.",
+      "cold_open": "La policía engrasa una farola y Earl ya está arriba.",
+      "categoria": "Deporte",
+      "sets": [
+        "toon_downtown",
+        "toon_football"
+      ],
+      "sets_nuevos": [
+        "pro_stadium"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you hosted a Super Bowl party?",
+      "premise": "Earl organiza la fiesta de la final: nadie mira el partido, todos vienen por los anuncios y las alitas.",
+      "cold_open": "Earl abre la puerta y entran 40 personas que no conoce con salsa de queso.",
+      "categoria": "Deporte",
+      "sets": [
+        "toon_living",
+        "toon_kitchen",
+        "toon_backyard"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you went tailgating?",
+      "premise": "Earl llega 9 horas antes del partido al aparcamiento y nunca llega a entrar al estadio.",
+      "cold_open": "Earl enciende la barbacoa a las 5 a.m. en un aparcamiento vacío.",
+      "categoria": "Deporte",
+      "sets": [
+        "toon_lot",
+        "toon_backyard"
+      ],
+      "sets_nuevos": [
+        "tailgate_lot",
+        "pro_stadium"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you got caught on the kiss cam?",
+      "premise": "La cámara del beso del pabellón enfoca a Earl con la persona equivocada y todo el estadio lo ve en la pantalla gigante.",
+      "cold_open": "La pantalla gigante muestra un corazón alrededor de Earl y su jefe.",
+      "categoria": "Deporte",
+      "sets": [],
+      "sets_nuevos": [
+        "pro_arena"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you joined the office fantasy football league?",
+      "premise": "Earl se toma la liga fantasy de la oficina más en serio que su trabajo y su matrimonio.",
+      "cold_open": "Earl presenta un PowerPoint de 80 diapositivas sobre un pateador suplente.",
+      "categoria": "Deporte",
+      "sets": [
+        "toon_office",
+        "toon_boardroom",
+        "toon_living"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you became a Little League dad?",
+      "premise": "Earl es el padre que grita al árbitro de 15 años en un partido de niños de 8.",
+      "cold_open": "Earl salta la valla con una pizarra táctica.",
+      "categoria": "Deporte",
+      "sets": [
+        "toon_baseball"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you went to a NASCAR race?",
+      "premise": "Earl va a las carreras: 500 vueltas a la izquierda, el público solo espera los choques.",
+      "cold_open": "200.000 personas giran la cabeza a la izquierda a la vez.",
+      "categoria": "Deporte",
+      "sets": [],
+      "sets_nuevos": [
+        "speedway"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you played golf with your boss?",
+      "premise": "Earl tiene que dejar ganar a su jefe al golf sin que se note.",
+      "cold_open": "Earl falla a propósito un putt de 10 centímetros.",
+      "categoria": "Deporte",
+      "sets": [
+        "toon_golf",
+        "toon_boardroom"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if pickleball took over your town?",
+      "premise": "El pickleball conquista el pueblo: los jubilados son una mafia y el ruido de la pelota no para nunca.",
+      "cold_open": "Earl se despierta con 'pock… pock… pock' a las 6 a.m.",
+      "categoria": "Deporte",
+      "sets": [
+        "toon_park",
+        "toon_suburb"
+      ],
+      "sets_nuevos": [
+        "pickleball_court"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you became a pro wrestler?",
+      "premise": "Earl entra en la lucha libre de espectáculo: todo es teatro, menos las sillas plegables.",
+      "cold_open": "Earl sale entre fuegos artificiales con una capa hecha de cortina de ducha.",
+      "categoria": "Deporte",
+      "sets": [],
+      "sets_nuevos": [
+        "wrestling_arena"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you woke up at Coachella?",
+      "premise": "Earl se despierta en medio de un festival de música carísimo del desierto y descubre que nadie mira el escenario: todos graban, posan y pagan fortunas por agua.",
+      "cold_open": "Earl abre los ojos en el desierto con una corona de flores puesta y una pulsera que pone 'VIP $1,200'.",
       "beats": [
-        "A guy with forty cameras hands you a briefcase, buddy: ten grand if you stand in a circle.",
-        "Day three in the circle. Your wife sends divorce papers. You sign them inside the circle.",
-        "He offers you a private island if you don't blink. You blink. He gives the island to a stranger.",
-        "Now you're in the thumbnail with your mouth wide open. Forty million views.",
-        "You win a Lamborghini, then realize you can't afford the gas."
-      ]
+        "You wake up in the desert wearing flower crowns, buddy, and a wristband that cost more than your truck.",
+        "A bottle of water is nineteen dollars. You start rationing your own spit.",
+        "Fifty thousand people at a concert, and every single one is watching it through a phone.",
+        "You finally see the headliner: a guy pressing play on a laptop. The crowd cries.",
+        "You go home broke, sunburned, and somehow you already bought tickets for next year."
+      ],
+      "categoria": "Eventos",
+      "sets": [
+        "toon_desert",
+        "toon_fair"
+      ],
+      "sets_nuevos": [
+        "festival_stage",
+        "festival_camp"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you spent a weekend in Las Vegas?",
+      "premise": "Earl va a Las Vegas «solo a mirar» y vuelve casado, sin camioneta y con un tigre.",
+      "cold_open": "Earl se despierta en un hotel con un anillo y un recibo de una capilla abierta 24 h.",
+      "categoria": "Eventos",
+      "sets": [
+        "toon_casino",
+        "toon_motel",
+        "toon_wedding"
+      ],
+      "sets_nuevos": [
+        "vegas_strip"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you went on spring break in Florida?",
+      "premise": "Earl, con 50 años, se apunta a las vacaciones universitarias en la playa.",
+      "cold_open": "Earl llega a la playa con calcetines blancos y sandalias entre mil universitarios.",
+      "categoria": "Eventos",
+      "sets": [
+        "toon_beach",
+        "toon_hotelroom"
+      ],
+      "sets_nuevos": [
+        "beach_party"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you went Black Friday shopping?",
+      "premise": "Earl hace cola desde Acción de Gracias para una tele rebajada y se enfrenta a la estampida.",
+      "cold_open": "Las puertas se abren y Earl desaparece bajo una ola de carritos.",
+      "categoria": "Eventos",
+      "sets": [
+        "toon_mall",
+        "toon_checkout"
+      ],
+      "sets_nuevos": [
+        "store_doors_crowd"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you entered a hot dog eating contest?",
+      "premise": "Earl se apunta al concurso de comer perritos del 4 de julio contra profesionales con nombre de luchador.",
+      "cold_open": "El presentador anuncia a Earl contra 'The Jaw'.",
+      "categoria": "Eventos",
+      "sets": [
+        "toon_fair"
+      ],
+      "sets_nuevos": [
+        "boardwalk_stage"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you went to a theme park?",
+      "premise": "Earl va al parque de atracciones más caro del país: 3 h de cola para 40 s de atracción y un helado de 18 $.",
+      "cold_open": "Earl ve el cartel 'WAIT TIME: 240 MIN'.",
+      "categoria": "Eventos",
+      "sets": [],
+      "sets_nuevos": [
+        "theme_park"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you went to Comic-Con?",
+      "premise": "Earl va a una convención de cómics vestido normal y es el único que llama la atención.",
+      "cold_open": "Earl entra con vaqueros y todos los disfrazados se giran a mirarle.",
+      "categoria": "Eventos",
+      "sets": [],
+      "sets_nuevos": [
+        "convention_hall"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you tried to buy pop superstar concert tickets?",
+      "premise": "Earl intenta comprar entradas para la gira de una estrella del pop (inventada): cola virtual, precios dinámicos y bots.",
+      "cold_open": "La pantalla dice 'You are number 2,000,000 in line'.",
+      "categoria": "Eventos",
+      "sets": [
+        "toon_homeoffice",
+        "toon_living"
+      ],
+      "sets_nuevos": [
+        "concert_arena"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you spent New Year's Eve in Times Square?",
+      "premise": "Earl va a ver bajar la bola de Nochevieja: 12 horas de pie, sin baños, y se pierde la cuenta atrás.",
+      "cold_open": "Earl llega a las 8 a.m. con un pañal para adultos 'por si acaso'.",
+      "categoria": "Eventos",
+      "sets": [],
+      "sets_nuevos": [
+        "times_square"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you hosted a Fourth of July cookout?",
+      "premise": "Earl monta la barbacoa del 4 de julio más patriótica del país y se le va de las manos con los fuegos.",
+      "cold_open": "Earl baja de su tejado con un águila de peluche y un mechero.",
+      "categoria": "Eventos",
+      "sets": [
+        "toon_backyard",
+        "toon_suburb"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you went to Costco for the free samples?",
+      "premise": "Earl va al almacén gigante solo a comer muestras gratis y sale con 48 rollos de papel y un kayak.",
+      "cold_open": "Earl calcula una ruta de muestras como un atracador.",
+      "categoria": "Comida",
+      "sets": [
+        "toon_grocery"
+      ],
+      "sets_nuevos": [
+        "warehouse_club"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you waited in line for Texas BBQ?",
+      "premise": "Earl hace 6 horas de cola por un brisket y se agota justo cuando llega.",
+      "cold_open": "Earl llega a la barbacoa a las 4 a.m. y ya hay 200 personas.",
+      "categoria": "Comida",
+      "sets": [
+        "toon_diner"
+      ],
+      "sets_nuevos": [
+        "bbq_joint"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you ordered a coffee with 14 modifications?",
+      "premise": "Earl pide un café con 14 cambios y el barista entra en crisis existencial.",
+      "cold_open": "El vaso de Earl tiene tantas pegatinas que no se ve el café.",
+      "categoria": "Comida",
+      "sets": [
+        "toon_coffee"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you ate gas station sushi?",
+      "premise": "Earl compra sushi en una gasolinera de carretera y su cuerpo pide el divorcio.",
+      "cold_open": "El sushi de Earl está junto a los gusanos para pescar.",
+      "categoria": "Comida",
+      "sets": [
+        "toon_gas"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you went to Waffle House at 3 a.m.?",
+      "premise": "Earl entra en la cafetería de gofres a las 3 a.m., donde los cocineros han visto de todo.",
+      "cold_open": "Una silla vuela por la ventana; el cocinero sigue dándole la vuelta a un gofre.",
+      "categoria": "Comida",
+      "sets": [
+        "toon_diner"
+      ],
+      "sets_nuevos": [],
+      "ready": true
     },
     {
       "title": "What if you went to Walmart at 3 a.m.?",
@@ -47,7 +385,52 @@
         "Only one self-checkout works, and it accuses you of stealing a banana you've never seen.",
         "You came in for milk. You leave with a kayak, a fog machine and a new best friend.",
         "You realize you ARE the weird guy now."
-      ]
+      ],
+      "categoria": "Comida",
+      "sets": [
+        "toon_grocery",
+        "toon_checkout"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you camped out for a new phone launch?",
+      "premise": "Earl duerme 4 días en la acera para el móvil nuevo, idéntico al anterior pero en otro color.",
+      "cold_open": "Earl sale de una tienda de campaña frente a la tienda con barba de náufrago.",
+      "categoria": "Comida",
+      "sets": [
+        "toon_downtown"
+      ],
+      "sets_nuevos": [
+        "tech_store",
+        "queue_crowd"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you went to a fancy organic grocery store?",
+      "premise": "Earl entra en el súper ecológico de lujo: agua a 9 $ y un plátano «de origen ético» a 4.",
+      "cold_open": "Earl mira una etiqueta: 'Artisanal Ice — $14'.",
+      "categoria": "Comida",
+      "sets": [
+        "toon_grocery",
+        "toon_checkout"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you showed a European an American portion size?",
+      "premise": "Un turista europeo (inventado) descubre las raciones de EE. UU.: un refresco del tamaño de un cubo.",
+      "cold_open": "Earl le da al turista un vaso de refresco más alto que él.",
+      "categoria": "Comida",
+      "sets": [
+        "toon_fastfood",
+        "toon_diner"
+      ],
+      "sets_nuevos": [],
+      "ready": true
     },
     {
       "title": "What if you tipped less than 20% in America?",
@@ -59,19 +442,14 @@
         "By lunch, your face is on the local news.",
         "Your own mother leaves you a one-star review.",
         "Now you tip thirty percent at the self-checkout. Just in case."
-      ]
-    },
-    {
-      "title": "What if you went to Thanksgiving with the whole family?",
-      "premise": "Earl va a la comida de Acción de Gracias con toda la familia y sobrevive a los tíos, el pavo seco y las preguntas incómodas, todo exagerado y sin política.",
-      "cold_open": "Earl llega con un pastel comprado y toda la mesa se gira despacio a mirarlo.",
-      "beats": [
-        "You walk in with a store-bought pie, buddy, and grandma gasps like you brought a bomb.",
-        "Your aunt asks why you're still single. In front of the turkey.",
-        "Uncle Rick deep-fries the turkey and the fire department joins dinner.",
-        "Two cousins start a fight over the last dinner roll. Nobody stops them. It's tradition.",
-        "You leave with eleven containers of leftovers and zero self-esteem."
-      ]
+      ],
+      "categoria": "Dinero",
+      "sets": [
+        "toon_coffee",
+        "toon_diner"
+      ],
+      "sets_nuevos": [],
+      "ready": true
     },
     {
       "title": "What if you got an American ER bill?",
@@ -83,7 +461,235 @@
         "They charged you for the tissue you cried into after seeing the bill.",
         "You call your insurance. They charge you for the call.",
         "Next time you get a splinter, you just move into the tree."
-      ]
+      ],
+      "categoria": "Dinero",
+      "sets": [
+        "toon_er",
+        "toon_hospital"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you went to the DMV?",
+      "premise": "Earl va a renovar el carné: 7 horas, 3 ventanillas y le falta un papel que no existe.",
+      "cold_open": "Earl coge el número 0001… la pantalla muestra 'NOW SERVING: 0002'. Hace 5 horas.",
+      "categoria": "Dinero",
+      "sets": [
+        "toon_dmv",
+        "toon_dmv_wait"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you did your own taxes?",
+      "premise": "Earl hace la declaración de la renta él solo y acaba debiéndose dinero a sí mismo.",
+      "cold_open": "Earl abre un programa de impuestos y le pregunta '¿Tiene usted un barco?'.",
+      "categoria": "Dinero",
+      "sets": [
+        "toon_homeoffice",
+        "toon_bank"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you rented an apartment in New York?",
+      "premise": "Earl alquila un estudio de 3.000 $ en Nueva York donde la ducha está en la cocina.",
+      "cold_open": "El agente abre la puerta y la cama está pegada al horno.",
+      "categoria": "Dinero",
+      "sets": [
+        "toon_bedroom",
+        "toon_subway"
+      ],
+      "sets_nuevos": [
+        "tiny_apartment"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you graduated with student loans?",
+      "premise": "Earl se gradúa y le dan el diploma junto con la deuda, que le persigue hasta la tumba.",
+      "cold_open": "Al recoger el título le entregan también un pagaré de 200.000 $.",
+      "categoria": "Dinero",
+      "sets": [
+        "toon_classroom"
+      ],
+      "sets_nuevos": [
+        "graduation_stage",
+        "college_campus"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you ran into a billionaire YouTuber on the street?",
+      "premise": "Earl se cruza por la calle con un YouTuber millonario inventado (nunca uno real) que le propone retos absurdos por dinero, cada uno más grande.",
+      "cold_open": "Un tipo con cámaras alrededor le pone a Earl un maletín lleno de billetes delante: 'Stay in this circle for 100 days'.",
+      "beats": [
+        "A guy with forty cameras hands you a briefcase, buddy: ten grand if you stand in a circle.",
+        "Day three in the circle. Your wife sends divorce papers. You sign them inside the circle.",
+        "He offers you a private island if you don't blink. You blink. He gives the island to a stranger.",
+        "Now you're in the thumbnail with your mouth wide open. Forty million views.",
+        "You win a Lamborghini, then realize you can't afford the gas."
+      ],
+      "categoria": "Famosos",
+      "sets": [
+        "toon_downtown",
+        "toon_beach"
+      ],
+      "sets_nuevos": [
+        "youtuber_character"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you became an influencer?",
+      "premise": "Earl se hace influencer: cada comida se enfría mientras la fotografía y su vida es un patrocinio.",
+      "cold_open": "Earl fotografía su desayuno 400 veces; el huevo se pone gris.",
+      "categoria": "Famosos",
+      "sets": [
+        "toon_homeoffice",
+        "toon_rooftop",
+        "toon_coffee"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you joined a gym full of gym bros?",
+      "premise": "Earl se apunta a un gimnasio de culturistas que graban cada serie para internet.",
+      "cold_open": "Earl intenta usar una máquina y salen tres móviles grabándole.",
+      "categoria": "Famosos",
+      "sets": [],
+      "sets_nuevos": [
+        "fitness_gym"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you became a Twitch streamer?",
+      "premise": "Earl empieza a hacer directos de videojuegos: grita, tiene 3 espectadores y uno es su madre.",
+      "cold_open": "Earl dice 'What's up chat!' a un chat vacío.",
+      "categoria": "Famosos",
+      "sets": [
+        "toon_homeoffice",
+        "toon_bedroom"
+      ],
+      "sets_nuevos": [
+        "streamer_room"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you went viral for the wrong reason?",
+      "premise": "Un vídeo de Earl cayéndose en un súper se hace viral y ya nadie le recuerda por otra cosa.",
+      "cold_open": "Earl sale en las noticias: 'LOCAL MAN VS. AUTOMATIC DOOR'.",
+      "categoria": "Famosos",
+      "sets": [
+        "toon_downtown",
+        "toon_tvstudio",
+        "toon_grocery"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you went on a reality dating show?",
+      "premise": "Earl entra por error en un programa de citas en una mansión con piscina y todos le odian.",
+      "cold_open": "Earl baja del coche en la mansión con una nevera portátil.",
+      "categoria": "Famosos",
+      "sets": [],
+      "sets_nuevos": [
+        "reality_villa"
+      ],
+      "ready": false
+    },
+    {
+      "title": "What if you moved to Florida?",
+      "premise": "Earl se muda a Florida: caimanes en la piscina, huracanes como plan de fin de semana y vecinos imposibles.",
+      "cold_open": "Earl abre la puerta de casa y un caimán le pide la contraseña del wifi.",
+      "categoria": "Lugares",
+      "sets": [
+        "toon_beach",
+        "toon_suburb",
+        "toon_lake"
+      ],
+      "sets_nuevos": [
+        "everglades"
+      ],
+      "ready": true
+    },
+    {
+      "title": "What if you moved to Texas?",
+      "premise": "Earl se muda a Texas, donde todo es más grande: la camioneta, el sombrero, el filete y el orgullo.",
+      "cold_open": "A Earl le sirven un filete que no cabe en la mesa.",
+      "categoria": "Lugares",
+      "sets": [
+        "toon_rodeo",
+        "toon_highway",
+        "toon_diner"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you moved to California?",
+      "premise": "Earl se muda a California: tostada de aguacate de 22 $, atascos de 3 horas y gente que hace yoga con cabras.",
+      "cold_open": "Earl paga con su tarjeta un aguacate y salta la alarma antifraude.",
+      "categoria": "Lugares",
+      "sets": [
+        "toon_coffee",
+        "toon_beach",
+        "toon_highway"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you lived in Minnesota in January?",
+      "premise": "Earl pasa enero en Minnesota: -30 grados y todos dicen «could be worse» con una sonrisa.",
+      "cold_open": "A Earl se le congela el café antes de beberlo.",
+      "categoria": "Lugares",
+      "sets": [
+        "toon_snowyard",
+        "toon_suburb"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you went to a gender reveal party?",
+      "premise": "Earl va a una fiesta de revelación del sexo del bebé que se convierte en un espectáculo de explosiones cada vez más exagerado.",
+      "cold_open": "El tío de Earl aparece con un cañón de confeti del tamaño de un tanque.",
+      "categoria": "Fiestas",
+      "sets": [
+        "toon_backyard",
+        "toon_suburb"
+      ],
+      "sets_nuevos": [],
+      "ready": true
+    },
+    {
+      "title": "What if you went to Thanksgiving with the whole family?",
+      "premise": "Earl va a la comida de Acción de Gracias con toda la familia y sobrevive a los tíos, el pavo seco y las preguntas incómodas, todo exagerado y sin política.",
+      "cold_open": "Earl llega con un pastel comprado y toda la mesa se gira despacio a mirarlo.",
+      "beats": [
+        "You walk in with a store-bought pie, buddy, and grandma gasps like you brought a bomb.",
+        "Your aunt asks why you're still single. In front of the turkey.",
+        "Uncle Rick deep-fries the turkey and the fire department joins dinner.",
+        "Two cousins start a fight over the last dinner roll. Nobody stops them. It's tradition.",
+        "You leave with eleven containers of leftovers and zero self-esteem."
+      ],
+      "categoria": "Fiestas",
+      "sets": [
+        "toon_dining",
+        "toon_kitchen",
+        "toon_living"
+      ],
+      "sets_nuevos": [],
+      "ready": true
     }
-  ]
+  ],
+  "nota_ready": "ready:false = espera a que el motor tenga sus escenarios nuevos (sets_nuevos); el carril de pruebas se la salta. Cuando se construya el escenario, poner ready:true."
 }
