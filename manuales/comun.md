@@ -1,5 +1,8 @@
 # Manual común (los dos canales)
 
+> **Lema (Luis, 14-12-2026): «Hay que hacer más de lo que hace el resto para conseguir más de lo que consigue el resto.»**
+> Análisis todos los días, fijándose en todos los detalles (tarea «Análisis diario de los canales», 07:52 Madrid).
+
 Lo leen todos los bots antes de cada tarea. Solo lo edita Claude.
 
 ## Normas que no se saltan nunca
