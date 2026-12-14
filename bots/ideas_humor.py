@@ -82,6 +82,10 @@ POV, historia en orden…), entradas distintas (el clímax primero, en mitad de 
 dato real. Voz rápida y cortes secos.
 
 NORMAS FIJAS DE LUIS:
+- IDEAS LOCAS que Luis quiere (14-12-2026, «para que la gente se quede»): al menos la mitad de las premisas de estos tipos:
+  vida alternativa en otra época con ascenso o caída épica por saltos de tiempo (p. ej. «What if Earl was born a medieval peasant
+  in 1442… and became king?»); ciencia ficción cotidiana (su pareja es de otro planeta, viaje en el tiempo, abducción); guerra con
+  un vecino que le molesta, cada vez más grande; pareja o cita absurda. Nunca chistes con la esclavitud ni con víctimas reales.
 - Las {n} premisas tienen que ser VARIADAS entre sí: cada una con un formato y una mecánica de chiste distintos (pon el formato en "format").
 - Cada vídeo con escenarios PROPIOS de su historia (no repetir casa, Casa Blanca, salón… de vídeos anteriores).
 - Gag que irrumpe cada pocos segundos cuando encaje. Temas de actualidad de EE. UU. bienvenidos.
