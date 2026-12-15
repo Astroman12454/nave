@@ -1,0 +1,484 @@
+{
+  "episode": {
+    "episode_id": "2026-12-15-boarding-group-9-fees-01-en",
+    "title": "What if boarding Group 9 charged for everything?",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "tension_v2",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "protagonist": {
+      "name": "Earl",
+      "goal": "Get home for Christmas without paying to breathe"
+    },
+    "promise": {
+      "line": "What if boarding Group 9 charged for everything?",
+      "payoff": "s6"
+    },
+    "experiment": "Sátira de EE. UU.: POV en escalada de fees, Group 9 último, cargos absurdos en cascada y corte seco al salir",
+    "exp": {
+      "opening": "silent_title",
+      "format": "pov_escalation",
+      "ending": "hard_cut",
+      "fact": "woven",
+      "length": "medium",
+      "pov": "second",
+      "joke": "fee_escalation",
+      "pace": "beat_pause",
+      "music": "tension_v2",
+      "topic": "us_satire",
+      "title": "what_if",
+      "cast": "crowd",
+      "upgrade": "none",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "sources": [
+      {
+        "id": "christmas_eve",
+        "title": "Wikipedia — Christmas Eve",
+        "url": "https://en.wikipedia.org/wiki/Christmas_Eve"
+      },
+      {
+        "id": "airline",
+        "title": "Wikipedia — Airline",
+        "url": "https://en.wikipedia.org/wiki/Airline"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Christmas Eve is the evening or entire day before Christmas Day",
+        "source_ids": [
+          "christmas_eve"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "An airline is a company that provides air transport services",
+        "source_ids": [
+          "airline"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "You pay five dollars to exit on Christmas Eve. Earl holds his wallet like a shield.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cabinrow_exit",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PAY TO EXIT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "bg": "toon_cabinrow_exit",
+              "cam": "whip",
+              "hi": "$5 PLEASE"
+            },
+            {
+              "head": "EARL PAYS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_cabinrow_exit",
+              "cam": "orbit",
+              "hi": "WALLET UP",
+              "on": "Earl"
+            },
+            {
+              "head": "WALLET SHIELD",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "fear",
+                "x": 0.62
+              },
+              "bg": "toon_cabinrow_exit",
+              "cam": "spin",
+              "hi": "LIKE A SHIELD",
+              "on": "wallet"
+            }
+          ]
+        },
+        "claim_ids": [
+          "c1"
+        ]
+      },
+      {
+        "id": "s2",
+        "narration": "Earl cheers as Group 9 boards last. What if boarding Group 9 charged for everything?",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_airportgate",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "GROUP 9 LAST",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.5
+              },
+              "bg": "toon_airportgate",
+              "cam": "track",
+              "hi": "BOARDS LAST"
+            },
+            {
+              "head": "WHAT IF?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.62
+              },
+              "bg": "toon_airportgate",
+              "cam": "crane",
+              "hi": "CHARGED ALL?",
+              "on": "What"
+            },
+            {
+              "head": "ALL COSTS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_airportgate",
+              "cam": "dutch",
+              "hi": "EVERYTHING",
+              "on": "charged"
+            }
+          ]
+        },
+        "framing": true
+      },
+      {
+        "id": "s3",
+        "narration": "Eighteen dollars for a carry-on. Earl wears four sweaters, a walking closet.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_airportgate",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FEE ONE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.62
+              },
+              "bg": "toon_airportgate",
+              "cam": "vertigo",
+              "hi": "$18 CARRY-ON"
+            },
+            {
+              "head": "EARL WEARS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "happy",
+                "x": 0.5
+              },
+              "bg": "toon_airportgate",
+              "cam": "whip",
+              "hi": "FOUR SWEATERS",
+              "on": "Earl"
+            },
+            {
+              "head": "WALKING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_airportgate",
+              "cam": "orbit",
+              "hi": "CLOSET",
+              "on": "walking"
+            }
+          ]
+        },
+        "framing": true
+      },
+      {
+        "id": "s4",
+        "narration": "Twelve dollars for overhead space. Earl hugs his bag through the jet bridge.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_jetbridge",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FEE TWO",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.62
+              },
+              "bg": "toon_jetbridge",
+              "cam": "spin",
+              "hi": "$12 OVERHEAD"
+            },
+            {
+              "head": "EARL HUGS BAG",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_jetbridge",
+              "cam": "track",
+              "hi": "HUGS HIS BAG",
+              "on": "Earl"
+            },
+            {
+              "head": "JET BRIDGE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "fear",
+                "x": 0.5
+              },
+              "bg": "toon_jetbridge",
+              "cam": "crane",
+              "hi": "THROUGH TUNNEL",
+              "on": "jet"
+            }
+          ]
+        },
+        "framing": true
+      },
+      {
+        "id": "s5",
+        "narration": "Nine dollars for a middle seat. Earl wedges between strangers and a trumpet case.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cabinrow",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FEE THREE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.62
+              },
+              "bg": "toon_cabinrow",
+              "cam": "dutch",
+              "hi": "$9 MIDDLE"
+            },
+            {
+              "head": "EARL WEDGES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "scared",
+                "x": 0.5
+              },
+              "bg": "toon_cabinrow",
+              "cam": "vertigo",
+              "hi": "BETWEEN PEOPLE",
+              "on": "Earl"
+            },
+            {
+              "head": "TRUMPET CASE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_cabinrow",
+              "cam": "whip",
+              "hi": "AND A TRUMPET",
+              "on": "trumpet"
+            }
+          ]
+        },
+        "claim_ids": [
+          "c1"
+        ]
+      },
+      {
+        "id": "s6",
+        "narration": "Seven dollars to replay his mispronounced name. Earl nods proudly, pays five to exit. Would you pay to leave too?",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cabinrow_exit",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FEE FOUR",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "happy",
+                "x": 0.5
+              },
+              "bg": "toon_cabinrow_exit",
+              "cam": "orbit",
+              "hi": "$7 REPLAY"
+            },
+            {
+              "head": "NAME BUTCHERED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "smug",
+                "x": 0.62
+              },
+              "bg": "toon_cabinrow_exit",
+              "cam": "spin",
+              "hi": "EARL NODS",
+              "on": "Earl"
+            },
+            {
+              "head": "EARL PAYS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_cabinrow_exit",
+              "cam": "track",
+              "hi": "$5 TO EXIT",
+              "on": "pays"
+            },
+            {
+              "head": "YOUR TURN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "bg": "toon_cabinrow_exit",
+              "cam": "crane",
+              "hi": "PAY TO LEAVE?",
+              "on": "Would"
+            }
+          ]
+        },
+        "claim_ids": [
+          "c1",
+          "c2"
+        ],
+        "reveal": true
+      }
+    ]
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_airportgate",
+      "descripcion": "Puerta de aeropuerto en Nochebuena en 3D completo: suelo de baldosas brillantes con alfombra central, cuatro paredes con ventanales enormes en la pared delantera y laterales que muestran en el exterior, en todas direcciones, pista nevada, aviones aparcados, terminal, torre de control, luces navideñas y cielo nocturno; pared trasera con mostrador de embarque, pantalla de vuelos, corona con luces y cartel de puerta; techo alto con vigas, paneles de luz y altavoces; filas de sillas de embarque, mostrador con micrófono y lector de tarjetas, maletas con ruedas, regalos envueltos y gorros de Santa."
+    },
+    {
+      "id": "toon_jetbridge",
+      "descripcion": "Pasillo de jet bridge en 3D completo: túnel cerrado y articulado con suelo metálico acanalado y línea amarilla central, paredes laterales con ventanas pequeñas que muestran fuera, en todas direcciones, la pista nevada, el fuselaje del avión, la terminal iluminada y luces de Navidad bajo cielo nocturno; techo con paneles de luz y juntas de fuelle; barandillas a ambos lados, puerta trasera hacia la puerta de embarque y puerta delantera hacia la cabina del avión, maletas con ruedas arrastradas y pasajeros con gorros de Santa."
+    },
+    {
+      "id": "toon_cabinrow",
+      "descripcion": "Cabina de avión en 3D completo: fuselaje curvo con paredes laterales de ventanillas ovaladas que muestran fuera, en todas direcciones, el ala, el motor, la pista nevada, la terminal y luces navideñas de noche; techo curvo con compartimentos superiores cerrados y abiertos, luces de lectura y salidas de aire; suelo con pasillo central alfombrado, filas de asientos de tres en tres a ambos lados con cinturones y pantallas, cocina delantera, puerta de cabina de mando, aseos y puerta trasera; estuche de trompeta apoyado junto a un asiento central y pasajeros dormidos con mantas."
+    },
+    {
+      "id": "toon_cabinrow_exit",
+      "descripcion": "Zona delantera de cabina junto a la puerta de salida en 3D completo: fuselaje curvo con ventanillas laterales que muestran fuera, en todas direcciones, el jet bridge conectado, la pista nevada, la terminal iluminada, otro avión y cielo nocturno con nieve; techo curvo con compartimentos superiores, luces y señal EXIT sobre la puerta; suelo con pasillo alfombrado, cocina lateral, puerta de la cabina de mando cerrada, filas de asientos hacia atrás, cinturones visibles y puerta de salida del avión con marco amarillo y manija, lista para abrirse al final del pasillo."
+    }
+  ],
+  "errores": [
+    "exp.format: «pov_escalation» no existe (what_if_escalation, fake_tutorial, top_list, fake_ad, diary, rules, story, life_story, spiral, pov_paranoia)",
+    "exp.joke: «fee_escalation» no existe (escalation, literal_machine, institution_overreacts, role_reversal, deadpan, two_sides, petty_war)",
+    "claim c1: el texto no aparece tal cual en su fuente (o la fuente no abre)",
+    "claim c2: el texto no aparece tal cual en su fuente (o la fuente no abre)"
+  ],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if boarding Group 9 charged for everything?",
+    "premise": "On Christmas Eve, Earl learns that every step of flying costs an extra fee until leaving the plane costs money too.",
+    "format": "pov_escalation",
+    "cold_open": "POV: Christmas Eve, you are sprinting through the airport in a Santa hat juggling a carry-on, a gift box, and a coffee.",
+    "beats": [
+      "Boarding Group 9 gets called last, Earl cheers like he just won a raffle nobody else entered.",
+      "Fee 1: $18 for a carry-on, Earl wears four sweaters and becomes a walking closet.",
+      "Fee 2: $12 for overhead bin space, Earl hugs his bag through the jet bridge like it owes him money.",
+      "Fee 3: $9 to choose a middle seat, the agent cheerfully assigns him the seat between two sleeping strangers and a trumpet case.",
+      "Fee 4: $7 to replay the boarding announcement, Earl pays, hears his name mispronounced, and nods with pride.",
+      "Final fee: $5 to exit the plane, Earl stands in the aisle holding his wallet and asks the camera, 'Guess what the re-entry fee is?'"
+    ],
+    "sets": [
+      "Christmas Eve airport gate with boarding chairs and a holiday wreath",
+      "Jet bridge corridor with rolling suitcases and Santa hats",
+      "Airplane cabin middle-seat row with overhead bins and a trumpet case"
+    ],
+    "topical": "2026-12-24 Christmas Eve",
+    "why_viral": "Christmas Eve travel fees are universally hated, and POV makes viewers feel every absurd charge in their own wallet."
+  },
+  "por_que": "Gesto cotidiano ultra-americano (tasas aéreas ocultas) que escala en cada frase hasta consecuencia institucional desproporcionada (cobrar por salir del avión): mecánica de 'acumulación de fees' distinta a la de 'acumulación de objetos' del colchón.",
+  "revisor": {
+    "nota": 3,
+    "problemas": [
+      "Desescalada de apuestas: los precios bajan ($18 → $5) en vez de subir a lo absurdo; la tensión se desinfla.",
+      "Remate plano: el callback a «pagar 5 $ para salir» es un cierre seco, sin consecuencia física ni visual disparatada (ni dragón, ni funeral, ni caja tamaño Kansas).",
+      "Earl pasivo y realista: solo se pone capas y abraza la maleta; no hay objeto que se rebele, ni institución que reaccione desproporcionadamente (FBI, NASA, secta, cura).",
+      "Mecánica de «lista de tasas» gastada: cada frase repite «cobran X, Earl hace Y» sin giro surrealista ni «What if» que rompa la realidad.",
+      "Tono «queja de consumidor» amargo: se queda en lo reconocible y molesto, sin el salto a lo imposible que define a Earl (cf. nevera que pone a dieta, GPS que lleva a Canadá)."
+    ],
+    "arreglos": [
+      "Invierte la curva: empieza con 5 $ por «aire acondicionado premium» y sube a 400 $ por «no ser eyectado por la escotilla» o «derecho a aterrizar vivo».",
+      "Meted reacción institucional: la aerolínea declara a Earl «carga peligrosa», envía cazas F-16 a escoltar el asiento, el piloto pide permiso al Pentágono para cobrarle el aliento.",
+      "Objeto rebelde: el pase de embarque (Group 9) se vuelve sensible, le insulta por el altavoz y le sube de grupo a «Grupo Apocalipsis» con asiento en la turbina.",
+      "Final físico absurdo: Earl acaba convertido en equipaje de mano (cabe en la medidora), o su asiento se eyecta y cae en Ohio (guiño Tesla), o la trompeta del vecino suena el himno nacional y el avión se pone a saludar la bandera.",
+      "Añade «Real fact» Earl-style: «Real fact: las aerolíneas ganan 80 000 M$ en tasas. Earl gana 0 $ y una contractura por llevar la maleta de mano puesta.»"
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "con errores"
+}

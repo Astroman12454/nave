@@ -1,0 +1,382 @@
+{
+  "episode": {
+    "episode_id": "2026-12-15-brunch-wait-01-en",
+    "title": "What if you waited 2 hours for brunch?",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "tension_v2",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "experiment": "Sátira de EE. UU.: cuenta atrás de brunch, espera de dos horas, grupo rival con spreadsheet, toast de $28 como trofeo y corte seco",
+    "exp": {
+      "opening": "silent_title",
+      "format": "fake_tutorial",
+      "ending": "hard_cut",
+      "fact": "woven",
+      "length": "medium",
+      "pov": "first",
+      "joke": "literal_machine",
+      "pace": "beat_pause",
+      "music": "tension_v2",
+      "topic": "us_satire",
+      "title": "what_if",
+      "cast": "crowd",
+      "upgrade": "none",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "protagonist": {
+      "name": "Earl",
+      "goal": "Eat a $28 avocado toast after waiting two hours for brunch"
+    },
+    "hook": {
+      "type": "ending_first"
+    },
+    "promise": {
+      "line": "Would you watch Earl sprint and trip for toast?",
+      "payoff": "s6"
+    },
+    "sources": [
+      {
+        "id": "avotoast",
+        "title": "Avocado toast — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Avocado_toast"
+      }
+    ],
+    "claims": [
+      {
+        "id": "c1",
+        "text": "Avocado toast became a food trend in the 2010s; however, the preparation has appeared on café menus since at least the 1990s.",
+        "source_ids": [
+          "avotoast"
+        ]
+      },
+      {
+        "id": "c2",
+        "text": "[ 15 ] Another common variation is toast with smashed avocados, soft-boiled egg, and other toppings, often including hot sauce .",
+        "source_ids": [
+          "avotoast"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "Would you watch Earl sprint and trip for toast? He treats one tiny $28 toast like a trophy.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_brunchtable",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOU WAITED?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "bg": "toon_brunchtable",
+              "cam": "whip",
+              "hi": "FOR TOAST?"
+            },
+            {
+              "head": "TINY TOAST",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.62
+              },
+              "bg": "toon_brunchtable",
+              "cam": "orbit",
+              "hi": "$28 TROPHY",
+              "on": "He"
+            }
+          ]
+        },
+        "claim_ids": [
+          "c1"
+        ],
+        "pause_before": 0.7
+      },
+      {
+        "id": "s2",
+        "narration": "Earl arrives in a blazer for quick toast. Then he sees avocado toast costs $28.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_brunchdoor",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL ARRIVES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "bg": "toon_brunchdoor",
+              "cam": "track",
+              "hi": "IN A BLAZER"
+            },
+            {
+              "head": "PRICE SHOCK",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.62
+              },
+              "bg": "toon_brunchdoor",
+              "cam": "dutch",
+              "hi": "$28 TOAST",
+              "on": "Then"
+            }
+          ]
+        },
+        "framing": true
+      },
+      {
+        "id": "s3",
+        "narration": "Hostess says forty-five minutes. Earl puts his name down like adopting the restaurant.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_brunchdoor",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "45 MINUTES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "bg": "toon_brunchdoor",
+              "cam": "crane",
+              "hi": "SHE SAYS"
+            },
+            {
+              "head": "ON THE LIST",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "smug",
+                "x": 0.42
+              },
+              "bg": "toon_brunchcurb",
+              "cam": "spin",
+              "hi": "LIKE ADOPTING",
+              "on": "Earl"
+            }
+          ]
+        },
+        "framing": true
+      },
+      {
+        "id": "s4",
+        "narration": "Rivals beside Earl run a color-coded mimosa spreadsheet. He orders free water and acts wealthy.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_brunchcurb",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "RIVAL GROUP",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_brunchcurb",
+              "cam": "vertigo",
+              "hi": "MIMOSA SHEET"
+            },
+            {
+              "head": "FREE WATER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "smug",
+                "x": 0.58
+              },
+              "bg": "toon_brunchcurb",
+              "cam": "whip",
+              "hi": "ACTS WEALTHY",
+              "on": "He"
+            }
+          ]
+        },
+        "framing": true
+      },
+      {
+        "id": "s5",
+        "narration": "After ninety minutes, Earl memorizes the menu and that couple's anniversary. His stomach growls.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_brunchcurb",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "90 MINUTES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "pain",
+                "x": 0.5
+              },
+              "bg": "toon_brunchcurb",
+              "cam": "orbit",
+              "hi": "CAFE MENU"
+            },
+            {
+              "head": "HUNGER HITS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "fear",
+                "x": 0.42
+              },
+              "bg": "toon_brunchcurb",
+              "cam": "track",
+              "hi": "STOMACH GROWLS",
+              "on": "His"
+            }
+          ]
+        },
+        "claim_ids": [
+          "c1"
+        ]
+      },
+      {
+        "id": "s6",
+        "narration": "Earl finally gets half an avocado on toast. He bites, whispers worth it. Would you wait too?",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_brunchtable",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "AVOCADO TOAST",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "bg": "toon_brunchtable",
+              "cam": "dutch",
+              "hi": "HALF AVOCADO"
+            },
+            {
+              "head": "WORTH IT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.62
+              },
+              "bg": "toon_brunchtable",
+              "cam": "vertigo",
+              "hi": "WOULD YOU?",
+              "on": "He"
+            }
+          ]
+        },
+        "claim_ids": [
+          "c1",
+          "c2"
+        ],
+        "reveal": true
+      }
+    ]
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_brunchcurb",
+      "descripcion": "Exterior 3D completo en las cuatro direcciones: acera amplia frente a un restaurante de brunch con fachada de ladrillo, toldo y ventanales cálidos en un lado; calle con bordillo, paso de peatones, farolas y edificios de tiendas en el lado opuesto y en los extremos; cielo abierto sin techo como cubierta. Cuerda de terciopelo entre postes dorados marcando la cola, banco largo 3D junto a la fachada, atril con lista de espera, espacio de pie para la multitud esperando y para Earl de pie junto a la cuerda, macetas y una bicicleta aparcada. Por los ventanales se ve el interior con mesas pequeñas y lámparas."
+    },
+    {
+      "id": "toon_brunchdoor",
+      "descripcion": "Entrada 3D completa: vestíbulo entre la acera exterior y el interior del restaurante, con puerta de cristal en una pared, fachada y calle visibles a la espalda de la cámara, e interior visible al otro lado con barra, mesas pequeñas y cocina al fondo. Paredes laterales con ventanas que muestran la acera y la cuerda de terciopelo fuera, y paneles de madera dentro. Techo del vestíbulo con lámparas colgantes y marquesina exterior sobre la puerta. Panel de menú con precios junto a la puerta, atril de anfitriona con lista manuscrita, campana y espacio libre de pie frente al atril para que Earl llegue caminando en blazer y se detenga."
+    },
+    {
+      "id": "toon_brunchtable",
+      "descripcion": "Interior 3D completo de restaurante de brunch: mesa diminuta para una persona junto a un ventanal grande que mira a la acera, la cuerda de terciopelo y la multitud fuera. Cuatro paredes completas: ventanal con marco en una, paneles de madera con cuadros en otra, puerta a la cocina en otra y pared con barra y estanterías en la cuarta. Techo con lámparas cálidas colgantes y ventiladores, suelo de baldosa. Sobre la mesa, un plato diminuto con una tostada y medio aguacate y tres vasos de agua; sillas 3D alrededor de otras mesas, con espacio libre junto a la mesa para que Earl llegue corriendo, tropiece y permanezca de pie junto a su mesa."
+    }
+  ],
+  "errores": [
+    "exp.opening silent_title: la primera frase no es una pregunta (eso es absurd_question)",
+    "exp.ending hard_cut: no acabes con pregunta (eso es ending question)",
+    "exp.length medium: 92 palabras; entre 55 y 90",
+    "exp.pov first: el personaje habla en primera persona en la primera frase (I/my)"
+  ],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What if you waited 2 hours for brunch?",
+    "premise": "Earl waits two hours for fancy brunch and treats a $28 avocado toast like a championship trophy.",
+    "format": "top_list",
+    "cold_open": "9 a.m., Earl in a blazer holds a mimosa he did not order and announces: 'I have waited longer for toast than for my own wedding.'",
+    "beats": [
+      "Setup: Earl arrives for a quick toast in a blazer, then sees avocado toast is $28 and orange juice is $19.",
+      "Sign 3: The hostess says 45 minutes, so Earl sits on the curb and puts his name on the list like he is adopting the restaurant.",
+      "Sign 2: The rival brunch group beside him has a color-coded mimosa spreadsheet, so Earl orders free water and acts wealthy.",
+      "Sign 2 escalates: After 90 minutes, Earl has memorized the whole menu and the anniversary of the couple behind him.",
+      "Sign 1: The hostess calls his name, Earl sprints to the tiny table, and trips over his own blazer.",
+      "Twist: One slice of toast arrives with half an avocado, Earl takes a tiny bite, and whispers, 'Worth it,' as his stomach growls."
+    ],
+    "sets": [
+      "Brunch restaurant sidewalk with velvet rope, bench, and waiting crowd",
+      "Restaurant entry with handwritten wait list and menu board",
+      "Tiny window brunch table with one small plate and three water glasses"
+    ],
+    "topical": "",
+    "why_viral": "Brunch lines and $28 toast are instantly recognizable, and both Earl and the rival brunch spreadsheet people look equally obsessed."
+  },
+  "por_que": "Ritual reconocible (brunch/propina) con reacción desproporcionada de Earl (tratar toast de $28 como trofeo de campeonato): mecánica de 'reencuadre absurdo del valor' distinta a escalada física o acumulación de fees.",
+  "revisor": {
+    "nota": 3,
+    "problemas": [
+      "Tema 'comida cara/brunch' gastado y aburrido (Luis odia 'la comida se hace gigante' y lo rutinario sin giro absurdo).",
+      "Cero mecánica de chiste 'What if...' ni tecnología/objeto que se rebela contra Earl.",
+      "Consecuencia plana: solo espera, come y susurra 'worth it'. No hay escalada absurda ni final físico (caja Kansas, dragón, funeral, FBI).",
+      "Falta reacción desproporcionada de instituciones/gente (FBI, cura, secta, NASA, vecinos).",
+      "Earl no sufre una transformación ni castigo surrealista; solo hace cola como un pringado.",
+      "Formato 'life_story' sin 'cast' secundario ni rivalidad/romance imposible que pide Luis para ideas locas.",
+      "Tono pasivo: Earl observa a rivales con spreadsheet, bebe agua, memoriza menú. No hay acción 'paleto' ni desastre."
+    ],
+    "arreglos": [
+      "Cambiar el disparador: Earl pide 'no ice' en el agua gratis → el FBI allana el brunch (idea aprobada).",
+      "O: Earl usa app 'inteligente' para reservar → la app le adopta legalmente al restaurante (tech rebelde).",
+      "O: Earl pide 'avocado toast' literal → le traen un aguacate con tostada clavada y un cura le da la extremaunción (baja gimnasio/cura).",
+      "Escalar en 3 beats: 1. Pedido absurdo/literal. 2. Institución/fuerza mayor interviene. 3. Final físico en su casa/patio (canoa, tanque, dragón, caja Kansas).",
+      "Añadir vecino molesto (secondary cast) que le roba la tostada y declara la guerra (rivalry).",
+      "Narrar en 2ª persona 'What if...' con datos reales absurdos ('Real fact: 40% de avocados son espías').",
+      "Remate visual: Earl acaba en Ohio (Tesla) o con dragón (Carolina Reaper) por culpa del brunch."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "con errores"
+}

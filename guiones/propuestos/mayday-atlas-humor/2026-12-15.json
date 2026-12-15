@@ -1,0 +1,132 @@
+{
+  "fecha": "2026-12-15",
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "ideas": [
+    {
+      "title": "What if you built Christmas morning at midnight?",
+      "premise": "Earl tries to build his kid's giant playhouse on Christmas Eve night and loses every round to the instruction manual.",
+      "format": "fake_tutorial",
+      "cold_open": "3:12 a.m., Earl whispers from inside a half-built plastic playhouse with the instruction sheet stuck to his forehead: 'Step one is a lie.'",
+      "beats": [
+        "Step 1: Open the box, 47 plastic panels explode out, and one lands in the Christmas tree.",
+        "Step 2: Find the Allen key, it is doll-sized, so Earl builds one wall backwards with a butter knife and pure dad pride.",
+        "Step 3: Attach the roof, the roof flops onto Earl, and he stays underneath making snow sounds.",
+        "Step 4: Batteries not included, so Earl raids the TV remote, the doorbell, and a singing greeting card.",
+        "Step 5: Test the door, it only opens inward, so Earl has built himself a tiny Christmas prison.",
+        "Step 6: Hide him by the tree, his kid opens the little door, and Earl pops out whispering, 'Merry Christmas, landlord.'"
+      ],
+      "sets": [
+        "Garage workshop at 3 a.m. with workbench, scattered plastic panels, and tiny Allen keys",
+        "Driveway with giant opened toy box and packaging drift",
+        "Christmas tree corner with instruction pages taped to the wall"
+      ],
+      "topical": "2026-12-24 Christmas Eve",
+      "why_viral": "Every parent knows the midnight assembly panic, and the trapped-in-the-gift visual loops perfectly for replays."
+    },
+    {
+      "title": "What if you waited 2 hours for brunch?",
+      "premise": "Earl waits two hours for fancy brunch and treats a $28 avocado toast like a championship trophy.",
+      "format": "top_list",
+      "cold_open": "9 a.m., Earl in a blazer holds a mimosa he did not order and announces: 'I have waited longer for toast than for my own wedding.'",
+      "beats": [
+        "Setup: Earl arrives for a quick toast in a blazer, then sees avocado toast is $28 and orange juice is $19.",
+        "Sign 3: The hostess says 45 minutes, so Earl sits on the curb and puts his name on the list like he is adopting the restaurant.",
+        "Sign 2: The rival brunch group beside him has a color-coded mimosa spreadsheet, so Earl orders free water and acts wealthy.",
+        "Sign 2 escalates: After 90 minutes, Earl has memorized the whole menu and the anniversary of the couple behind him.",
+        "Sign 1: The hostess calls his name, Earl sprints to the tiny table, and trips over his own blazer.",
+        "Twist: One slice of toast arrives with half an avocado, Earl takes a tiny bite, and whispers, 'Worth it,' as his stomach growls."
+      ],
+      "sets": [
+        "Brunch restaurant sidewalk with velvet rope, bench, and waiting crowd",
+        "Restaurant entry with handwritten wait list and menu board",
+        "Tiny window brunch table with one small plate and three water glasses"
+      ],
+      "topical": "",
+      "why_viral": "Brunch lines and $28 toast are instantly recognizable, and both Earl and the rival brunch spreadsheet people look equally obsessed."
+    },
+    {
+      "title": "What if a mattress sale ad trapped you?",
+      "premise": "Earl stars in a fake shouting mattress-sale ad where every free gift adds a fee and eventually buries him in pillows.",
+      "format": "fake_ad",
+      "cold_open": "Mid-shout in a mattress store, Earl holds a megaphone and yells: 'EVERYTHING MUST GO, apparently including my paycheck!'",
+      "beats": [
+        "Promise 1: 'Going out of business!' The sign has hung there since 2007, and Earl nods like it is breaking news.",
+        "Promise 2: Free pillows with every bed, the salesman piles 12 pillows on Earl until only his eyes are visible.",
+        "Promise 3: 0% financing, the fine print grows across the floor, and Earl signs it while lying on a display bed.",
+        "Promise 4: Free delivery, then delivery fees, setup fees, and a breathing-near-the-mattress fee make Earl smile twitch.",
+        "Promise 5: Buy one, get one free, Earl came for one bed and now owns the floor model, the display bed, and a beanbag he never touched.",
+        "Final shout: 'Sale ends tomorrow!' A pillow avalanche falls from the ceiling display, and the ad cuts on Earl giving a muffled thumbs-up."
+      ],
+      "sets": [
+        "Parody mattress showroom with rows of beds and giant SALE banners",
+        "Signing desk covered in floor-spreading fine-print paper",
+        "Ceiling pillow display over the showroom beds"
+      ],
+      "topical": "",
+      "why_viral": "Everyone knows the endless going-out-of-business mattress ad, and the free-gift fees escalate into a perfect visual pillow payoff."
+    },
+    {
+      "title": "What if you broke every buffet rule?",
+      "premise": "Earl learns the unwritten rules of an all-you-can-eat buffet by breaking each one in front of a very polite manager.",
+      "format": "rules",
+      "cold_open": "Mid-action at the chocolate fountain, Earl balances six plates as the manager blows a tiny whistle: 'Rule One, sir.'",
+      "beats": [
+        "Rule 1: One plate at a time, Earl stacks six plates like a wedding cake and the chocolate fountain splashes his shoes.",
+        "Rule 2: Do not camp at the carving station, Earl names the roast Gerald and asks Gerald for life advice.",
+        "Rule 3: Dessert last, Earl goes straight to pudding, so the manager politely rolls the pudding cart away from him.",
+        "Rule 4: No to-go boxes, Earl hides a whole chicken in his jacket and the drumstick pokes out like a surrender flag.",
+        "Rule 5: When the manager smiles wider, stop, he slides a framed photo of Earl's plate stack onto the entrance wall.",
+        "Rule 6: Leave before regret, Earl takes one last bite, the tiny whistle blows, and we cut on his chocolate mustache."
+      ],
+      "sets": [
+        "Buffet steam-tray line with sneeze guard and plate stacks",
+        "Chocolate fountain dessert station with pudding cart",
+        "Carving station and entrance wall with framed manager photos"
+      ],
+      "topical": "",
+      "why_viral": "Buffet rules are a shared American ritual, and each polite scolding escalates faster than Earl's plate tower."
+    },
+    {
+      "title": "What if you couponed for 7 days straight?",
+      "premise": "Earl spends a week clipping coupons to save grocery money and discovers his supplies cost more than he saved.",
+      "format": "diary",
+      "cold_open": "Day 1, Earl slams a giant coupon binder on the table and announces: 'I spent $38 to save $4. Watch me do it again.'",
+      "beats": [
+        "Day 1: Earl buys a $38 binder labeled OPERATION SAVINGS, savings so far are -$38, but emotionally he is rich.",
+        "Day 2: He spends 25 minutes clipping a 40-cent soup coupon, then drives 20 minutes to use it.",
+        "Day 3: The cashier scans 63 coupons, and Earl applauds every beep like a game show host.",
+        "Day 4: Buy one, get one free yogurt traps Earl with 14 yogurts, and his fridge door barely closes.",
+        "Day 5: A rival coupon dad appears with a color-coded spreadsheet, Earl salutes him and borrows a highlighter.",
+        "Day 7: Final total, $4.12 saved all week, Earl frames the receipt right next to the $38 binder from Day 1."
+      ],
+      "sets": [
+        "Kitchen table coupon station with giant binder, scissors, and grocery flyers",
+        "Grocery aisle with shelf tags and a cart full of yogurt",
+        "Grocery checkout lane with coupon binder and extra-long receipt"
+      ],
+      "topical": "",
+      "why_viral": "Extreme couponing is pure US grocery satire, and the week-long diary makes the tiny payoff feel like a sports championship."
+    },
+    {
+      "title": "What if boarding Group 9 charged for everything?",
+      "premise": "On Christmas Eve, Earl learns that every step of flying costs an extra fee until leaving the plane costs money too.",
+      "format": "pov_escalation",
+      "cold_open": "POV: Christmas Eve, you are sprinting through the airport in a Santa hat juggling a carry-on, a gift box, and a coffee.",
+      "beats": [
+        "Boarding Group 9 gets called last, Earl cheers like he just won a raffle nobody else entered.",
+        "Fee 1: $18 for a carry-on, Earl wears four sweaters and becomes a walking closet.",
+        "Fee 2: $12 for overhead bin space, Earl hugs his bag through the jet bridge like it owes him money.",
+        "Fee 3: $9 to choose a middle seat, the agent cheerfully assigns him the seat between two sleeping strangers and a trumpet case.",
+        "Fee 4: $7 to replay the boarding announcement, Earl pays, hears his name mispronounced, and nods with pride.",
+        "Final fee: $5 to exit the plane, Earl stands in the aisle holding his wallet and asks the camera, 'Guess what the re-entry fee is?'"
+      ],
+      "sets": [
+        "Christmas Eve airport gate with boarding chairs and a holiday wreath",
+        "Jet bridge corridor with rolling suitcases and Santa hats",
+        "Airplane cabin middle-seat row with overhead bins and a trumpet case"
+      ],
+      "topical": "2026-12-24 Christmas Eve",
+      "why_viral": "Christmas Eve travel fees are universally hated, and POV makes viewers feel every absurd charge in their own wallet."
+    }
+  ]
+}
