@@ -34,3 +34,30 @@ def test_variedad_detecta_formato_unico_y_muletilla():
               for k, f in enumerate(["what_if_escalation", "fake_tutorial", "top_list", "fake_ad", "diary", "rules"])]
     assert ih.variedad(buenas) == []
     assert ih.variedad([{"title": "x", "beats": []}]) == ["cada idea debe llevar su «format»."]
+
+
+def test_foco_motor_lee_el_tema_fijado(tmp_path, monkeypatch):
+    import ideas_humor as ih
+    monkeypatch.setattr(ih, "RAIZ", tmp_path)
+    assert ih.foco_motor() == ""   # sin motor no rompe
+    (tmp_path / "motor" / "cutaway").mkdir(parents=True)
+    (tmp_path / "motor" / "channel.json").write_text(json.dumps({"humor": {"focus_exp": {"topic": "us_satire"}}}))
+    (tmp_path / "motor" / "cutaway" / "experiments.json").write_text(
+        json.dumps({"dims": {"topic": {"options": {"us_satire": {"how": "Earl hace el ridículo"}}}}}))
+    assert ih.foco_motor() == "us_satire: Earl hace el ridículo"
+
+
+def test_estadistico_usa_el_canal_del_video_de_referencia(monkeypatch):
+    import estadistico as es
+    urls = []
+
+    def falso(url):
+        urls.append(url)
+        if "/videos?" in url:
+            return {"items": [{"snippet": {"channelId": "UCpropio"}}]}
+        return {"items": [{"statistics": {"subscriberCount": "3", "viewCount": "9", "videoCount": "1"}}]}
+    monkeypatch.setattr(es, "http_json", falso)
+    assert es.canal_stats("@otro", "k", "vid")["subs"] == 3
+    assert "id=UCpropio" in urls[-1] and "forHandle" not in urls[-1]
+    es.canal_stats("@otro", "k")
+    assert "forHandle=otro" in urls[-1]

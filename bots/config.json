@@ -50,8 +50,9 @@
         "#90svillage",
         "village life"
       ],
-      "handle": "@MaydayAtlasHQ",
-      "nota": "12-12-2026: Luis — Mayday Atlas solo humor con Earl («What if…»); el Explorador busca Shorts de humor animado y «what if», no supervivencia"
+      "handle": "@Whatiifearl",
+      "nota": "12-12-2026: Luis — Mayday Atlas solo humor con Earl («What if…»); el Explorador busca Shorts de humor animado y «what if», no supervivencia",
+      "video_referencia": "55DhN76zG4Y"
     },
     "orynax": {
       "manual": "manuales/orynax.md",
@@ -64,7 +65,7 @@
         "what if animation funny",
         "raccoon funny animated"
       ],
-      "handle": null,
+      "handle": "@orynax",
       "debe_contener": [
         "what if",
         "what would happen",
@@ -99,7 +100,8 @@
         "cricket",
         "#90svillage",
         "village life"
-      ]
+      ],
+      "video_referencia": "4lm6LbYQ3QY"
     }
   },
   "explorador": {

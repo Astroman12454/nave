@@ -17,17 +17,28 @@ from datetime import datetime, timedelta
 from comun import RAIZ, ahora, clave, config, ejecutar, escribir_informe, hoy, http_json
 
 API = "https://www.googleapis.com/youtube/v3/channels"
+API_VIDEOS = "https://www.googleapis.com/youtube/v3/videos"
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 ANIMOS = [(0.0, "😐", "con hambre: aún lejos de la meta"), (0.10, "🙂", "arrancando"), (0.25, "😊", "contenta"),
           (0.50, "😄", "muy contenta"), (0.75, "🤩", "eufórica: la meta está cerca"), (1.0, "🏆", "¡objetivo cumplido!")]
 HIST = RAIZ / "datos" / "estadisticas.jsonl"
 
 
-def canal_stats(handle: str, key: str) -> dict:
-    q = urllib.parse.urlencode({"part": "statistics,snippet", "forHandle": handle.lstrip("@"), "key": key})
+def canal_stats(handle: str | None, key: str, video: str | None = None) -> dict:
+    """Cifras del canal. Con «video» (un vídeo NUESTRO ya publicado) se saca de él el id del canal: no falla si el @ cambia
+    ni mide por error el canal de otro (Claude, 15-12-2026)."""
+    filtro = {"forHandle": (handle or "").lstrip("@")}
+    if video:
+        q = urllib.parse.urlencode({"part": "snippet", "id": video, "key": key})
+        v = http_json(f"{API_VIDEOS}?{q}").get("items", [])
+        if v:
+            filtro = {"id": v[0]["snippet"]["channelId"]}
+    if not any(filtro.values()):
+        raise RuntimeError("No encuentro el canal: ni «handle» ni «video_referencia» válidos")
+    q = urllib.parse.urlencode({"part": "statistics,snippet", **filtro, "key": key})
     items = http_json(f"{API}?{q}").get("items", [])
     if not items:
-        raise RuntimeError(f"No encuentro el canal {handle}")
+        raise RuntimeError(f"No encuentro el canal {handle or video}")
     s = items[0]["statistics"]
     return {"subs": int(s.get("subscriberCount", 0)), "visitas": int(s.get("viewCount", 0)), "videos": int(s.get("videoCount", 0)),
             "oculto": s.get("hiddenSubscriberCount", False)}
@@ -77,10 +88,11 @@ def run() -> str:
     celebrar, problemas, progresos = [], [], []
     for nombre, c in cfg["canales"].items():
         handle = c.get("handle")
-        if not handle:
-            problemas.append(f"- {nombre}: falta «handle» en bots/config.json"); continue
+        video = c.get("video_referencia")
+        if not handle and not video:
+            problemas.append(f"- {nombre}: falta «handle» o «video_referencia» en bots/config.json"); continue
         try:
-            st = canal_stats(handle, key)
+            st = canal_stats(handle, key, video)
         except Exception as e:  # noqa: BLE001
             problemas.append(f"- {nombre}: {e}"); continue
         o = obj_cfg.get(nombre, {"suscriptores": 1000, "visitas": 100000, "siguiente_x": 10})

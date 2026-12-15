@@ -72,6 +72,22 @@ def motor_humor(n: int = 40) -> tuple[list[str], str]:
     return titulos, gustos
 
 
+def foco_motor() -> str:
+    """Tema y formato que Luis tiene fijados AHORA en el motor (channel.json → humor.focus_exp, explicados en experiments.json).
+    Claude 15-12-2026: el 14-12 Luis fijó la sátira de EE. UU. y este bot seguía proponiendo otros temas, que nadie usa."""
+    try:
+        humor = json.loads((RAIZ / "motor" / "channel.json").read_text(encoding="utf-8")).get("humor", {})
+        banco = json.loads((RAIZ / "motor" / "cutaway" / "experiments.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return ""
+    banco = next((banco[k] for k in ("dims",) if isinstance(banco.get(k), dict)), banco)
+    tema = (humor.get("focus_exp") or {}).get("topic")
+    if not tema:
+        return ""
+    how = ((banco.get("topic") or {}).get("options", {}).get(tema) or {}).get("how", "")
+    return f"{tema}: {how}"
+
+
 PROMPT = """Eres el guionista de humor del canal de YouTube Shorts «Mayday Atlas» (en inglés, público de EE. UU.).
 Protagonista fijo: EARL, caricatura de paleto estadounidense, narrador malhablado (sin insultos fuertes ni nada ofensivo
 contra grupos), exagerado, que habla de tú al espectador con un remate en cada frase. Formato principal: «What if…»
@@ -93,6 +109,9 @@ NORMAS FIJAS DE LUIS:
 - Como mucho UNA premisa de «una máquina o aparato se vuelve contra Earl» (altavoz, sensor, termostato, autocorrector…):
   el 13-12 fueron 4 de 6 y es la mecánica del vídeo ya hecho del self-checkout.
 - No metas la misma muletilla («buddy», «y'all»…) en todos los beats: como mucho en uno de cada tres.
+
+TEMA FIJADO POR LUIS AHORA (si hay uno, TODAS las premisas van de este tema, variando formato y mecánica; manda sobre «ideas locas»):
+{foco}
 
 PRÓXIMAS FECHAS EN EE. UU.:
 {eventos}
@@ -146,6 +165,7 @@ def run() -> str:
     hechos, gustos = motor_humor()
     texto = PROMPT.format(eventos="\n".join(proximos_eventos()) or "(ninguna en 10 días)", virales="\n".join(ultimos_virales()) or "(sin datos)",
                           hechos="\n".join(f"- {t}" for t in hechos + previas) or "(ninguno)", gustos=gustos or "(sin el motor)",
+                          foco=foco_motor() or "(ninguno: tema libre)",
                           n=cfg["ideas_por_dia"])
     salida, modelo, _ = ia.preguntar(texto, solo=["groq", "openrouter", "nvidia", "gemini"])   # guarda la cuota de Gemini para el guionista (busca fuentes)
     m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)

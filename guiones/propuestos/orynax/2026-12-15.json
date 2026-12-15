@@ -1,0 +1,126 @@
+{
+  "fecha": "2026-12-15",
+  "modelo": "Claude (revisión 08:40; el subjefe sigue sin dejar propuestas)",
+  "nota": "Rocco, no Earl. Todos los escenarios ya existen en el kit del motor. Las producciones pueden ampliarlos.",
+  "ideas": [
+    {
+      "title": "How to Survive the Office Christmas Party (as a Raccoon)",
+      "format": "fake_tutorial",
+      "premise": "Rocco se cuela en la fiesta de Navidad de una empresa en la que no trabaja y acaba ascendido.",
+      "cold_open": "Rocco, con corbata hecha de espumillón, choca la mano del director: «Step one: nobody knows everybody.»",
+      "beats": [
+        "Step one: wear a lanyard. A lanyard is a passport.",
+        "Step two: say 'crazy quarter, huh?' You now work in finance.",
+        "Step three: Secret Santa. I gave Linda her own stapler. She cried.",
+        "Step four: never stand near the copier. I stood near the copier. There are four hundred of me on the wall.",
+        "Step five: leave before the speeches. I gave the speech. I'm the regional manager now. I start Monday."
+      ],
+      "sets": [
+        "toon_office",
+        "toon_boardroom",
+        "toon_elevator"
+      ],
+      "topical": "Navidad",
+      "claude": "RECOMENDADA 1 (actualidad + tutorial falso; final con giro)."
+    },
+    {
+      "title": "Hotel Rules They Wrote Because of Me",
+      "format": "rules",
+      "premise": "Cada norma absurda del cartel de un hotel existe por algo que hizo Rocco.",
+      "cold_open": "Un cartel enorme a pantalla llena: «RULE 1: THE BUFFET IS NOT A BATHTUB».",
+      "beats": [
+        "Rule one: the buffet is not a bathtub. The waffle batter was warm. I regret nothing.",
+        "Rule two: one robe per guest. I was wearing nine. I was a couch.",
+        "Rule three: do not answer the front desk phone. I gave everyone a late checkout. Until March.",
+        "Rule four: the ice machine is not a roommate. His name is Greg and he listens.",
+        "Rule five is just my picture."
+      ],
+      "sets": [
+        "toon_hotellobby",
+        "toon_hotelroom",
+        "toon_dining"
+      ],
+      "topical": "",
+      "claude": "RECOMENDADA 2 (objeto conocido a pantalla llena en el fotograma 0; corte seco final)."
+    },
+    {
+      "title": "POV: You're the Museum Night Guard and I'm in Exhibit 4",
+      "format": "story",
+      "premise": "El espectador es el vigilante nocturno y Rocco finge ser una pieza disecada del museo.",
+      "cold_open": "La linterna ilumina una vitrina: Rocco, rígido, con un cartel «RACCOON, 1887».",
+      "beats": [
+        "You check exhibit four. Stuffed raccoon. Very realistic. It's holding your sandwich.",
+        "You check again. The raccoon is now in the dinosaur room. Wearing the dinosaur.",
+        "You radio for backup. I answer the radio.",
+        "You quit at four a.m. They give me your flashlight.",
+        "First night on the job. Somebody ate my sandwich."
+      ],
+      "sets": [
+        "toon_museum"
+      ],
+      "topical": "",
+      "claude": "RECOMENDADA 3 (POV, final en bucle: el guardia ahora es Rocco)."
+    },
+    {
+      "title": "Top 3 Jobs I Lost Before Lunch",
+      "format": "top_list",
+      "premise": "Rocco cuenta los tres trabajos que perdió la misma mañana, cada uno más rápido.",
+      "cold_open": "Rocco sale despedido por la puerta de una panadería cubierto de harina: «Number three lasted an hour.»",
+      "beats": [
+        "Number three: the bakery. They said 'taste as you go.' I went.",
+        "Number two: the library. Apparently you can't shush the mayor. Twice. With a megaphone.",
+        "Number one: the fire station. I slid down the pole. I forgot to let go. They had to call the fire department.",
+        "It's eleven forty. I have an interview at the zoo.",
+        "The zoo hired me. Wrong side of the glass."
+      ],
+      "sets": [
+        "toon_bakery",
+        "toon_library",
+        "toon_firestation",
+        "toon_zoo"
+      ],
+      "topical": "",
+      "claude": "Buena reserva: un sitio por chiste y giro final."
+    },
+    {
+      "title": "For Rent: My Luxury Dumpster, $3,200 a Month",
+      "format": "fake_ad",
+      "premise": "Anuncio inmobiliario: Rocco vende su contenedor como piso de lujo y hay guerra de pujas.",
+      "cold_open": "Rocco, con traje, abre la tapa del contenedor como una puerta de ático: «Welcome home.»",
+      "beats": [
+        "Open concept. Extremely open. There's no roof.",
+        "Heated floors every Thursday. Don't ask why. Banana season.",
+        "Walking distance to more dumpsters.",
+        "Forty people showed up to the open house. One offered cash, a kidney and a podcast.",
+        "I got outbid on my own dumpster. I live in the recycling now. It's up and coming."
+      ],
+      "sets": [
+        "toon_alley",
+        "toon_rooftop",
+        "toon_junkyard"
+      ],
+      "topical": "precio de los alquileres",
+      "claude": "RECOMENDADA 4 (anuncio falso; distinta del piso de Nueva York de Earl: aquí el casero es Rocco)."
+    },
+    {
+      "title": "If 1,000 People Laughed When You Fell",
+      "format": "what_if_escalation",
+      "premise": "Cuenta atrás de escala: 1.000, 100, 10, 1 y 0 personas vieron tu caída en la pista de patinaje; Rocco está en todas.",
+      "cold_open": "Un pabellón entero señalando la pantalla gigante con tu caída en bucle.",
+      "beats": [
+        "If a thousand people laughed when you fell, I started the wave.",
+        "If a hundred people laughed, I sold them the tickets.",
+        "If ten people laughed, it was me and nine guys I called.",
+        "If one person laughed, hi.",
+        "If nobody laughed, I was the one who fell. And we never speak of it."
+      ],
+      "sets": [
+        "toon_arena",
+        "toon_hallway",
+        "toon_park"
+      ],
+      "topical": "",
+      "claude": "EXPERIMENTO: escala descendente del viral de Tuck & Pocket (74 likes por mil), con remate gamberro."
+    }
+  ]
+}

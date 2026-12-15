@@ -4,23 +4,25 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | En prueba (cada noche 03:17; llega ~17:00); desde 13-12 19:38 ORYNAX busca humor animado | 2026-12-13 16:59 ✓ (MA 10 · ORYNAX 10, aún terror) |
-| Analista | En prueba (tras el Explorador); 0 fallos | 2026-12-13 17:01 ✓ (6 vídeos) |
-| Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor). Antes: en prueba (07:17); ⚠️ 7.º día con la búsqueda de Gemini en 429: escribe sin ella y con fuentes inventadas | 2026-12-12 00:39 ✓ (Poon Lim y Texas City aprobados tras reescribirlos) |
-| ChatGPT · subjefe | 🔴 9 días sin informe ni commit (comprobado 14-12 08:40) — revisar el Mac; prompt actualizado a los experimentos del 14-12 | — (sin informes aún) |
+| Explorador | OK (cron 03:17; llega ~18:00); ya busca humor animado para ORYNAX | 2026-12-14 18:26 ✓ (14 virales: 9 Earl, 5 ORYNAX) |
+| Analista | OK (tras el Explorador); 0 fallos | 2026-12-14 18:36 ✓ (6 vídeos) |
+| Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-15 02:55 ✓ (pausado) |
+| ChatGPT · subjefe | 🔴 10 días sin informe ni commit (comprobado 15-12 08:45) — revisar el Mac | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
-| Estadístico | En prueba; cron del Diario movido a 20:23 UTC el 14-12 (llega ~15 h tarde → ~11:00); falta el handle de ORYNAX | 2026-12-13 21:03 ✓ (ánimo 🙂 13,6 %) |
-| Ideas de humor | En prueba; desde 14-12 control de variedad (formatos, muletillas, «máquina contra Earl») y no sobrescribe si corre 2 veces | 2026-12-13 21:05 ✓ (6 ideas, todas del mismo formato; Claude recomienda 2 + 3 suyas) |
-| Sala de guionistas (Earl) | En prueba | 2026-12-13 21:16 ✓ (0 de 3 listos; del 13-12 hay 1 listo: carrito, nota 7) |
+| Estadístico | 🟠 El 14-12 no corrió (cron del Diario sin dispararse); relanzado 15-12. Ya mide los dos canales a partir de un vídeo propio | 2026-12-13 21:03 ✓ (ánimo 🙂 13,6 %) |
+| Ideas de humor | 🟠 El 14-12 no corrió; relanzado 15-12. Desde hoy lee el tema fijado por Luis (sátira de EE. UU.) | 2026-12-13 21:05 ✓ (6 ideas) |
+| Sala de guionistas (Earl) | 🟠 El 14-12 no corrió; relanzada 15-12 | 2026-12-13 21:16 ✓ (0 de 3 listos) |
 
-## Vídeos del día (Mayday Atlas, humor)
+## Vídeos del día (humor)
 
-- 12-12: DMV/ángel de la guarda (`2026-12-12-dmv-heaven-01-en`).
-- 13-12: 19:00, 21:30 y 00:00 (producciones de Claude; sin acceso al motor desde esta revisión para confirmarlas).
-- 14-12: Earl 19:00, 21:30 y 00:00 · ORYNAX 18:00, 20:30 y 23:00. Ideas recomendadas para Earl (en `2026-12-13.json`):
-  caveman/tailgate, diario de la guerra con el vecino, tutorial de la novia alienígena (Claude), grúa en 2 minutos, abuelas del bingo.
-  ORYNAX: sin propuestas del subjefe.
+- 14-12 · Earl: 19:00 pedidas de matrimonio ✓ · 21:30 altavoz literal ✓ · 00:00 megadiscoteca ✓. Prueba 17:00 «Forever trial» ✓ (salió 17:42).
+- 14-12 · ORYNAX: 18:00 robar un ovni ✓ · 20:30 guerra de nieve ✓ · 23:00 nachos ✓. Prueba 17:00: perdida.
+- 14-12 · Pruebas de 13:00 y 15:00: no se hicieron (el sistema se montó a las 14:16).
+- 15-12 · Pruebas 13:00, 15:00 y 17:00 · Earl 19:00, 21:30 y 00:00 · ORYNAX 18:00, 20:30 y 23:00.
+  Ideas recomendadas: Earl en `foco-us_satire.json` (Walmart a las 3, Times Square, piso de Nueva York, kiss cam, Costco);
+  ORYNAX en `orynax/2026-12-15.json` (fiesta de Navidad, normas del hotel, vigilante del museo, contenedor de lujo).
+- ⚠️ Los flujos de pruebas no se han disparado NUNCA por horario (todas las ejecuciones fueron a mano): mirar a las 13:40.
 
 ## Revisiones de Claude
 

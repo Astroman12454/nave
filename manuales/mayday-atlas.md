@@ -13,7 +13,7 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
 
 ## Cuentas
 
-- YouTube @MaydayAtlasHQ · TikTok @mayday.atlas · Instagram @mayday.atlas
+- YouTube [@Whatiifearl](https://www.youtube.com/@Whatiifearl) («What If Earl», antes @MaydayAtlasHQ) · TikTok @mayday.atlas · Instagram @mayday.atlas
 - Publicación por Buffer (cuenta gratuita propia del canal)
 - Motor: [disaster-shorts-lab/disaster-autopilot](https://github.com/disaster-shorts-lab/disaster-autopilot)
 
@@ -85,3 +85,12 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   experimento del formato *tutorial falso* (Earl da el consejo y lo incumple él mismo); no se copia el tono educativo ni el
   metraje real. Una sola muestra: probarlo y medirlo antes de repetirlo.
   [168 k vistas, 4,7 k/h](https://www.youtube.com/shorts/Rec4KtkRBkE)
+- 2026-12-15 · **Una máquina conocida a pantalla llena en el primer fotograma** (la casilla del CAPTCHA, la pantalla del autopago):
+  se entiende sin sonido. Son nuestros dos mejores vídeos en Instagram: CAPTCHA 1.330 visitas y 49 % visto, autopago 437 y 54 %,
+  con una mediana de ~150 visitas. Solo son dos vídeos: sirve para decidir la apertura (`object_closeup`), no para hacer siempre
+  «máquina contra Earl». [CAPTCHA](https://www.youtube.com/shorts/Jgx79MyJ-vA) · [autopago](https://youtube.com/shorts/qvVCDbPaDVc)
+- 2026-12-15 · **Leyenda urbana tratada como una molestia cotidiana:** el monstruo aparece y el protagonista no huye, reacciona con
+  una tontería (la invita a salir, le pide que pague alquiler). Dos virales del mismo día con esa mecánica. Encaja con Earl porque el
+  ridículo lo hace él; probarlo con leyendas de EE. UU. (Bigfoot, Mothman) como giro dentro de la sátira, sin tono de terror ni sexual.
+  [Bloody Mary, 901 k vistas, 39 likes por mil](https://www.youtube.com/shorts/RzfMaePfiJM) ·
+  [Kuchisake-onna, 117 k](https://www.youtube.com/shorts/-23ccbXJMn0)

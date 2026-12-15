@@ -37,6 +37,13 @@ Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.
 - Vídeo de prueba aprobado por Luis (13-12-2026, «My Trash Can Called the Cops on Me»). Desde el 14-12: **3 vídeos al día**, salidas
   **18:00, 20:30 y 23:00** (Madrid), con producciones programadas de Claude («ORYNAX – humor HH:MM») y aprobación por defecto.
 
+## Aprendizajes de virales (humor, desde el 13-12-2026)
+
+- 2026-12-15 · **Escala que se encoge (1.000 → 100 → 10 → 1 → 0):** cada cifra es un remate y el espectador se queda para oír la del
+  cero, donde va el giro. Con Rocco, en gamberro y con un sitio por cifra, nunca tierno. Una sola muestra: es un experimento
+  (hay una idea lista en `guiones/propuestos/orynax/2026-12-15.json`).
+  [Tuck & Pocket, 184 k vistas, 74 likes por mil](https://www.youtube.com/shorts/J84Y1iTVCJg)
+
 ## Archivo: aprendizajes de virales de terror (hasta el 13-12-2026)
 
 No se aplican al humor; se guardan por si Luis vuelve al terror.
