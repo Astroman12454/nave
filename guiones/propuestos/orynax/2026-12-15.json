@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-15",
   "modelo": "Claude (revisión 08:40; el subjefe sigue sin dejar propuestas)",
-  "nota": "Rocco, no Earl. Todos los escenarios ya existen en el kit del motor. Las producciones pueden ampliarlos.",
+  "nota": "Rocco, no Earl. Todos los escenarios ya existen en el kit del motor. Las producciones pueden ampliarlos. Tarde del 15-12: 6 más, porque entre pruebas y producciones se gastan hasta 6 al día. No cambiar el orden (las pruebas guardan el número).",
   "ideas": [
     {
       "title": "How to Survive the Office Christmas Party (as a Raccoon)",
@@ -21,7 +21,7 @@
         "toon_elevator"
       ],
       "topical": "Navidad",
-      "claude": "RECOMENDADA 1 (actualidad + tutorial falso; final con giro)."
+      "claude": "RECOMENDADA 1 (actualidad + tutorial falso; final con giro). · 15-12 tarde: la prueba de las 13:00 gastó su clave pero acabó contando otra historia (la DMV): la idea SIGUE LIBRE para una producción."
     },
     {
       "title": "Hotel Rules They Wrote Because of Me",
@@ -121,6 +121,122 @@
       ],
       "topical": "",
       "claude": "EXPERIMENTO: escala descendente del viral de Tuck & Pocket (74 likes por mil), con remate gamberro."
+    },
+    {
+      "title": "Hold One Door Open and You Work Here Now",
+      "format": "what_if_escalation",
+      "premise": "Rocco le sujeta la puerta a una persona en un hotel y ya no puede soltarla: acaba de portero, con uniforme, sindicato y jubilación.",
+      "cold_open": "Rocco sujeta la puerta del hotel con una cola infinita cruzándola: «Hold one door open, and you work here now.»",
+      "beats": [
+        "Hold one door open, and you work here now.",
+        "Forty people walked through. One tipped me. One handed me a baby.",
+        "By noon I had a hat. By Tuesday, a union.",
+        "I tried to let go. The whole lobby gasped.",
+        "Thirty years later they threw me a retirement party. Somebody held the door. Run, kid."
+      ],
+      "sets": [
+        "toon_hotellobby",
+        "toon_downtown",
+        "toon_hallway"
+      ],
+      "topical": "",
+      "claude": "RECOMENDADA 5 (15-12 tarde): abre con la fórmula «gesto mínimo → consecuencia enorme en una frase», la que más retiene en TikTok."
+    },
+    {
+      "title": "Dear Diary: Day 1 as a Mall Santa",
+      "format": "diary",
+      "premise": "Diario de Rocco como Papá Noel de centro comercial: los niños negocian mejor que él.",
+      "cold_open": "Rocco, con barba postiza torcida, y un niño que le enseña una hoja de cálculo.",
+      "beats": [
+        "Day one. A six-year-old brought a spreadsheet. With tabs.",
+        "Day two. I said ho ho ho. A lawyer asked what I meant by the third one.",
+        "Day three. A kid asked for a pony. I said maybe. Never say maybe.",
+        "Day four. There are eleven ponies at the food court.",
+        "Day five. The real one came in. He sat on MY lap. He wants a vacation."
+      ],
+      "sets": [
+        "toon_mall",
+        "toon_market"
+      ],
+      "topical": "Navidad",
+      "claude": "RECOMENDADA 6 (15-12 tarde): actualidad, hay que sacarla antes del 24. El «food court» va en toon_market."
+    },
+    {
+      "title": "Library Voice: The Quietest Heist Ever",
+      "format": "story",
+      "premise": "Atraco susurrado: Rocco roba la grapadora buena de la biblioteca y todo el mundo, hasta la policía, tiene que hablar en voz baja.",
+      "cold_open": "Rocco colgado de una cuerda sobre el mostrador; cartel gigante «SHHH».",
+      "beats": [
+        "Nobody move. Nobody talk. Honestly, thank you, you were already doing that.",
+        "The alarm went off. The librarian shushed it. It stopped.",
+        "The cops arrived on tiptoe. One of them whispered 'freeze.'",
+        "I whispered 'no.' He wrote that down.",
+        "I got away clean. Then my chip bag opened. Life sentence."
+      ],
+      "sets": [
+        "toon_library",
+        "toon_courtroom"
+      ],
+      "topical": "",
+      "claude": "Reserva (15-12 tarde): mecánica nueva, todo susurrado; buen experimento de sonido."
+    },
+    {
+      "title": "Assemble This Chair in 4 Easy Years",
+      "format": "fake_tutorial",
+      "premise": "Tutorial falso de montar una silla sueca; con cada paso Rocco construye otra cosa peor.",
+      "cold_open": "Rocco, con barba larga, dentro de una montaña de tablas y UNA llave Allen: «Step one took a year.»",
+      "beats": [
+        "Step one: count the screws. There are nine. You need ten. You will always need ten.",
+        "Step two: insert piece B into your marriage.",
+        "Step three: congratulations, it's a boat.",
+        "Step four: call the help line. He's also building one. He's crying.",
+        "Finished. It's a chair. It's for a doll. The box says 'doll.'"
+      ],
+      "sets": [
+        "toon_basement",
+        "toon_homeoffice",
+        "toon_lake"
+      ],
+      "topical": "regalos de Navidad",
+      "claude": "Buena (15-12 tarde). Earl tiene una de montar un juguete en Nochebuena: si sale esa, no sacar las dos la misma semana."
+    },
+    {
+      "title": "3 Gyms That Banned Me Before I Touched a Weight",
+      "format": "top_list",
+      "premise": "Top 3 de gimnasios que echaron a Rocco, cada uno más rápido que el anterior.",
+      "cold_open": "Rocco sale rodando por la puerta de un gimnasio abrazado a un dispensador de toallas.",
+      "beats": [
+        "Number three: I asked where the snacks were. Then I found where the snacks were.",
+        "Number two: yoga. They said 'release.' I released.",
+        "Number one: the sauna. Apparently it's not a place to cook ribs.",
+        "They put my photo at the front desk. I look amazing.",
+        "It's the 'before' picture."
+      ],
+      "sets": [
+        "toon_gym",
+        "toon_lockerroom",
+        "toon_fitness"
+      ],
+      "topical": "propósitos de Año Nuevo",
+      "claude": "Buena (15-12 tarde): para la última semana de diciembre."
+    },
+    {
+      "title": "Rules of the Laundromat at 2 a.m.",
+      "format": "rules",
+      "premise": "Normas no escritas de la lavandería de madrugada, que Rocco aprende rompiéndolas.",
+      "cold_open": "Un cartel a pantalla llena: «RULE 1: DO NOT ASK ABOUT MACHINE 6».",
+      "beats": [
+        "Rule one: do not ask about machine six.",
+        "Rule two: if a sock goes missing, it has chosen freedom.",
+        "Rule three: never remove a stranger's clothes. Unless they fit.",
+        "Rule four: the dryer says nine minutes. The dryer has said that since 2004.",
+        "I asked about machine six. I'm machine seven now."
+      ],
+      "sets": [
+        "toon_laundro"
+      ],
+      "topical": "",
+      "claude": "RECOMENDADA 7 (15-12 tarde): cartel a pantalla llena en el fotograma 0 y remate en bucle. Evitar si otra producción del día usa «Hotel Rules» (mismo formato)."
     }
   ]
 }

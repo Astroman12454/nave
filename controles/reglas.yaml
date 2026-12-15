@@ -101,3 +101,11 @@ orynax:
   - id: no-repetir-ideas-entre-canales
     descripcion: Una idea de humor no se usa en los dos canales (Earl y Rocco tienen historias propias)
     aplica_a: [guion]
+  - id: protagonista-del-canal
+    descripcion: En ORYNAX el personaje es Rocco; «Earl» no sale en título, narración, rótulos ni textos de las redes (en el JSON, who "earl" es solo el hueco técnico)
+    origen: "Claude 2026-12-15: la prueba office-party-01 de ORYNAX llevaba a Earl en el título, la voz y los textos; la paró la revisión visual por otro motivo"
+    aplica_a: [guion, video]
+  - id: guion-fiel-a-su-idea
+    descripcion: El guion (también el corregido tras un rechazo) cuenta la idea de la que parte; si cambia de historia, se apunta como idea nueva y se comprueba que no esté hecha en ninguno de los dos canales
+    origen: "Claude 2026-12-15: office-party-r2 de ORYNAX salió sobre la DMV, tema ya hecho por Earl el 12-12, y apuntado como la fiesta de Navidad"
+    aplica_a: [guion]

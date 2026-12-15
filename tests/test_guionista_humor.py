@@ -19,6 +19,7 @@ def _episodio_nuevo(gh):
         s = s.replace(f'"{n}"', f'"toon_zz{i}"')
     ep = json.loads(s)
     ep["episode_id"] = "2099-01-01-test-earl-01-en"
+    ep["exp"] = {"camera": "normal", "frame": "none", "hud": "none", "captions": "karaoke", **ep["exp"]}   # piezas posteriores al episodio
     return ep, [f"toon_zz{i}" for i in range(len(nombres))]
 
 
@@ -28,9 +29,9 @@ def test_escenarios_nuevos_se_aceptan_y_lo_demas_lo_juzga_el_motor(monkeypatch):
     monkeypatch.setattr(gh, "comprobar_fuentes", lambda ep: [])
     ep, nuevos = _episodio_nuevo(gh)
     assert gh.validar(ep, nuevos) == []
-    ep["scenes"][0]["narration"] = "Earl runs."          # sin «you» y demasiado corto
+    ep["scenes"] = [dict(s, narration="Runs.") for s in ep["scenes"]]          # demasiado corto
     errs = gh.validar(ep, nuevos)
-    assert any("de tú" in e for e in errs) and any("palabras" in e for e in errs)
+    assert any("palabras" in e for e in errs)
 
 
 def test_el_guionista_corrige_con_los_errores_del_validador(monkeypatch):
@@ -38,7 +39,9 @@ def test_el_guionista_corrige_con_los_errores_del_validador(monkeypatch):
     monkeypatch.setattr(gh, "comprobar_fuentes", lambda ep: [])
     monkeypatch.setattr(gh, "_pagina", lambda url: "")
     bueno, nuevos = _episodio_nuevo(gh)
-    malo = json.loads(json.dumps(bueno)); malo["captions_style"] = "plain"; malo["scenes"][0]["narration"] = "Earl runs."
+    exp = dict(bueno["exp"])
+    monkeypatch.setattr(gh, "plan_motor", lambda idea: {"exp": exp, "how": {d: "" for d in exp}, "palabras": (1, 200)})
+    malo = json.loads(json.dumps(bueno)); malo["captions_style"] = "plain"; malo["scenes"] = [dict(s, narration="Runs.") for s in malo["scenes"]]
     prompts = []
 
     def falsa(texto, **kw):
@@ -47,7 +50,7 @@ def test_el_guionista_corrige_con_los_errores_del_validador(monkeypatch):
         return "```json\n" + json.dumps({"episode": ep, "sets_nuevos": [{"id": n, "descripcion": "x"} for n in nuevos]}) + "\n```", "groq/x", {}
     monkeypatch.setattr(gh.ia, "preguntar", falsa)
     r = gh.escribir({"title": "What if"}, {"estilo": "", "gustos": ""}, [], bueno)
-    assert r["errores"] == [] and r["intentos"] == 2 and "de tú" in prompts[1] and "karaoke" not in prompts[1].split("FALLÓ")[1]
+    assert r["errores"] == [] and r["intentos"] == 2 and "palabras" in prompts[1].split("FALLÓ")[1] and "karaoke" not in prompts[1].split("FALLÓ")[1]
 
 
 def test_los_campos_fijos_del_humor_se_arreglan_solos():
@@ -66,3 +69,20 @@ def test_reparar_fuentes_copia_la_frase_exacta_de_la_pagina(monkeypatch):
           "claims": [{"id": "c1", "text": "nine out of ten people surveyed felt panic when their battery dropped under 20 percent", "source_ids": ["a"]}]}
     assert gh.reparar_fuentes(ep) == 1
     assert ep["claims"][0]["text"] == "Nine out of 10 people surveyed reported feeling panic when their battery dropped under 20 percent."
+
+
+def test_el_exp_lo_pone_el_plan_del_motor_y_no_la_ia():
+    """15-12-2026: 0 de 3 borradores listos; faltaban piezas nuevas (camera, frame, hud, captions) o la IA inventaba opciones."""
+    import guionista_humor as gh
+    from cutaway.engine import experiments as X
+    plan = gh.plan_motor({"title": "What if"})
+    assert set(plan["exp"]) == set(X.bank()) and plan["exp"]["fact"] == "none"
+    ep = gh.arreglar({"exp": {"format": "pov_escalation"}, "scenes": [{"id": "s1", "claim_ids": ["c1"]}, {"id": "s2"}]}, plan["exp"])
+    assert ep["exp"] == plan["exp"] and not any("claim_ids" in sc for sc in ep["scenes"])
+    errs = X.check(ep)
+    assert not any("no existe" in e or "exp.pace" in e or "exp.music" in e or "exp.captions" in e or "exp.fact" in e for e in errs)
+
+
+def test_los_episodios_de_prueba_no_sirven_de_ejemplo():
+    import guionista_humor as gh
+    assert all(ep.get("lane") != "test" for ep in gh.episodios_humor(5))

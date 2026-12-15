@@ -94,3 +94,8 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   ridículo lo hace él; probarlo con leyendas de EE. UU. (Bigfoot, Mothman) como giro dentro de la sátira, sin tono de terror ni sexual.
   [Bloody Mary, 901 k vistas, 39 likes por mil](https://www.youtube.com/shorts/RzfMaePfiJM) ·
   [Kuchisake-onna, 117 k](https://www.youtube.com/shorts/-23ccbXJMn0)
+- 2026-12-15 · **Gesto mínimo → consecuencia enorme, en UNA sola frase de apertura** («Say bless you once, and you start a cult»).
+  Los tres vídeos de Earl que abren así son los tres con más segundos vistos en TikTok: bless you 7,7 s (23,8 %), CAPTCHA 5,9 s
+  (17,4 %) y propina 3,9 s (13,1 %). Los siete que abren de otra forma, casi todos con dos frases («Your HOA paved your lawn. Now you pay to park there»),
+  se quedan en 3,1–3,6 s. Son pocos vídeos y cambian también el tema y el día: usarlo cuando la entrada del experimento lo permita y medirlo.
+  [Bless you](https://www.youtube.com/shorts/iKD_Ix33gtE) · [CAPTCHA](https://www.youtube.com/shorts/Jgx79MyJ-vA)

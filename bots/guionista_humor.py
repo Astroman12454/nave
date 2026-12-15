@@ -6,6 +6,8 @@ Tres papeles con IAs gratuitas (bots/ia.py), para que Claude solo revise y const
   3. Revisor: otra IA distinta puntúa el humor; además el validador REAL del motor y la comprobación de fuentes
      (cada dato tiene que estar tal cual en su página) deciden si el borrador pasa. Con errores, el Guionista corrige.
 
+El experimento (`exp`) lo decide el motor (`cutaway.engine.experiments.plan`), nunca la IA (15-12-2026).
+
 Lee el motor en ./motor (el workflow lo descarga). Deja los borradores en
 guiones/propuestos/mayday-atlas-humor/borradores/<fecha>/<slug>.json. Nunca renderiza ni publica.
 """
@@ -53,11 +55,25 @@ def episodios_humor(n: int = 3) -> list[dict]:
             ep = json.loads(f.read_text(encoding="utf-8"))
         except ValueError:
             continue
-        if ep.get("format") == "humor":
+        if ep.get("format") == "humor" and ep.get("lane") != "test":   # las pruebas llevan piezas que un vídeo de verdad no puede usar
             out.append(ep)
         if len(out) == n:
             break
     return out
+
+
+def plan_motor(idea: dict) -> dict:
+    """Combinación del experimento que pide el motor (Luis, 14-12-2026) → {exp, how}. La decide el motor, no la IA
+    (15-12-2026: 0 de 3 borradores válidos; copiaban el exp del ejemplo y el prompt aún pedía las normas anteriores).
+    «fact» va a none: las fuentes inventadas eran el otro fallo repetido; si el vídeo lleva dato, lo añade la producción."""
+    sys.path.insert(0, str(MOTOR))
+    from cutaway.engine import experiments as X   # noqa: E402
+    p = X.plan(seed=f"{hoy()}-{idea.get('title', '')}")
+    exp = {**p["exp"], "fact": "none"}
+    banco = X.bank()
+    how = {d: banco[d]["options"][o].get("how", "") for d, o in exp.items()}
+    lo, hi = banco["length"]["options"][exp["length"]]["words"]
+    return {"exp": exp, "how": how, "palabras": (lo, hi)}
 
 
 def ejemplos_tono(n: int = 5) -> str:
@@ -103,22 +119,19 @@ NIVEL DE HUMOR QUE BUSCAMOS (narraciones de vídeos de Earl ya aprobados; iguala
 ESTILO DEL HUMOR (normas del motor, obligatorias):
 {estilo}
 
+PLAN DEL EXPERIMENTO (obligatorio; si el estilo, la idea o el ejemplo dicen otra cosa, manda el plan):
+{plan}
+
 REGLAS QUE EL VALIDADOR COMPRUEBA (si fallas una, el guion se rechaza):
-- "format": "humor", "pillar": "comedy", "style": "infographic", "captions_style": "karaoke", "loop": false, "part": 1, "parts": 1,
-  "hook": {{"type": "ending_first"}}, "protagonist": {{"name": "Earl", "goal": "…"}}, "promise": {{"line": "pregunta que engancha", "payoff": "id de la última escena"}}.
-- La PRIMERA frase de la escena 1 le habla al espectador de tú ("You…", "If you…", "Your…"). Total de narración: 55–100 palabras.
-- Escena 1 = el momento más loco del final (ending_first) y comparte un claim con las últimas escenas; la última escena trae un claim nuevo.
-- Todas las escenas con "transition": "cut". Cada escena tiene "claim_ids" (o "framing": true si no afirma ningún hecho).
-- Datos REALES solo con fuente: cada claim es una frase COPIADA TAL CUAL de la página de su fuente (url real que se pueda abrir). Los chistes son inventados; los datos no.
+- "format": "humor", "pillar": "comedy", "style": "infographic", "part": 1, "parts": 1, "protagonist": {{"name": "Earl", "goal": "…"}},
+  "promise": {{"line": "…", "payoff": "id de la última escena"}}, "experiment": 8–140 caracteres con lo que prueba este vídeo.
+- Total de narración: entre {pal_min} y {pal_max} palabras (cuéntalas). Primera frase ≤10 palabras, con la entrada y el narrador del plan.
+- Solo acaba en pregunta la primera frase si opening es absurd_question, y la última si ending es question o cliffhanger. Si opening y format se contradicen en la primera frase, manda opening. Nunca una pregunta de dos opciones.
+- Sin datos reales: "sources": [], "claims": [], y cada escena con "framing": true y sin "claim_ids".
+- Todas las escenas con "transition": "cut". La escena del desenlace (promise.payoff) lleva "reveal": true.
 - Escenarios: todos NUEVOS y de esta historia, con nombre "toon_<sitio>" (y variantes "toon_<sitio>_<algo>"). No uses ninguno de estos ya usados: {usados}.
   Describe cada escenario nuevo COMPLETO en 3D (las 4 paredes, techo y lo que se ve por las ventanas; exteriores en todas direcciones).
-- LISTA EXACTA (cada punto lo mira el validador):
-  1. Primera frase: ≤10 palabras, con «you/your», y ya es el momento más loco.
-  2. «Earl» aparece en la narración de las escenas 1 y 2 y en la de las 2 últimas.
-  3. promise.line aparece TAL CUAL dentro de la narración de la escena 1 o 2.
-  4. El claim c1 va en la escena 1 y en las últimas; la escena del desenlace (promise.payoff) lleva "reveal": true y un claim NUEVO (c2) que no salió antes.
-  5. Cada ≤11 palabras de narración cambia el titular (un beat nuevo); cada beat menos el primero lleva "on": la palabra de la narración donde empieza, en orden.
-  6. La última frase del vídeo es una pregunta al espectador dicha en voz alta (p. ej. "Would you have done it too?"), nunca de dos opciones.
+- Cada ≤11 palabras de narración cambia el titular (un beat nuevo); cada beat menos el primero lleva "on": la palabra de la narración donde empieza, en orden.
 - Beats: "head" y "hi" en MAYÚSCULAS (≤14 caracteres cada uno), "graphic": {{"type": "mascot", "who": "earl", "pose": …, "mood": …, "x": 0.36}}, "bg", "cam".
   Poses: {poses}. Moods: {moods}. Cámaras (varía en cada beat): {cams}. Un plano nuevo cambia de escenario u objeto, no solo de cámara.
 
@@ -216,18 +229,43 @@ def pistas_fuentes(ep: dict, n: int = 3) -> list[str]:
 MUSICA = ["pursuit", "tension_v2", "mystery", "conspiracy", "dread", "cold_case"]
 
 
-def arreglar(ep: dict) -> dict:
-    """Campos fijos del humor que no dependen de la IA: se ponen bien siempre (menos errores tontos, menos reintentos)."""
-    ep.update({"format": "humor", "pillar": "comedy", "style": "infographic", "captions_style": "karaoke", "loop": False,
-               "part": 1, "parts": 1, "hook": {"type": "ending_first"}, "characters": [],
+def arreglar(ep: dict, exp: dict | None = None) -> dict:
+    """Campos fijos del humor que no dependen de la IA: se ponen bien siempre (menos errores tontos, menos reintentos).
+    Con `exp` (plan del motor) también los que dicta el experimento y no tocan el guion."""
+    exp = exp or {}
+    ep.update({"format": "humor", "pillar": "comedy", "style": "infographic", "captions_style": exp.get("captions") or "karaoke",
+               "loop": exp.get("ending") == "loop", "part": 1, "parts": 1, "characters": [],
                "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"})
-    if ep.get("music") not in MUSICA:
+    if not exp or exp.get("opening") == "climax_first":
+        ep["hook"] = {"type": "ending_first"}
+    else:
+        ep.pop("hook", None)
+    if exp:
+        ep["exp"] = dict(exp)
+        ep["music"] = exp.get("music") or ep.get("music")
+        ep["upgrades"] = [] if exp.get("upgrade") in (None, "none") else [exp["upgrade"]]
+        ep.pop("frame", None)
+    elif ep.get("music") not in MUSICA:
         ep["music"] = "pursuit"
     pago = (ep.get("promise") or {}).get("payoff")
-    for i, sc in enumerate(ep.get("scenes", [])):
+    escenas = ep.get("scenes") or []
+    for i, sc in enumerate(escenas):
         sc.setdefault("visual", {})["transition"] = "cut"
         if sc.get("id") == pago:
             sc["reveal"] = True
+        if exp.get("pace") == "fast" or (exp.get("pace") == "build" and i >= len(escenas) // 2):
+            sc["pace"] = "fast"
+        elif exp.get("pace") == "build":
+            sc.pop("pace", None)
+        if exp.get("fact") == "none":
+            sc.pop("claim_ids", None)
+            sc["framing"] = True
+    if exp.get("fact") == "none":
+        ep["sources"], ep["claims"] = [], []
+    if exp.get("pace") == "beat_pause" and escenas:
+        escenas[-1]["reveal"] = True
+    if exp.get("opening") == "silent_title" and escenas:
+        escenas[0]["pause_before"] = max(0.5, escenas[0].get("pause_before") or 0)
     return ep
 
 
@@ -242,9 +280,12 @@ def validar(ep: dict, sets_nuevos: list[str]) -> list[str]:
 
 def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intentos: int = 2) -> dict:
     correcciones, ultimo = "", None
+    plan = plan_motor(idea)
+    plan_txt = "\n".join(f"- {d}: {o} — {plan['how'][d]}" for d, o in plan["exp"].items())
     for intento in range(1, intentos + 1):
         texto = PROMPT_GUION.format(idea=json.dumps(idea, ensure_ascii=False), estilo=normas["estilo"][:3500], usados=", ".join(usados) or "(ninguno)",
                                     poses=POSES, moods=MOODS, cams=CAMS, tono=ejemplos_tono(), ejemplo=json.dumps(ejemplo, ensure_ascii=False)[:9000],
+                                    plan=plan_txt, pal_min=plan["palabras"][0], pal_max=plan["palabras"][1],
                                     correcciones=correcciones, fecha=hoy())
         print(f"  guionista · intento {intento} · {idea.get('title')}", flush=True)
         try:
@@ -254,7 +295,7 @@ def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intento
             continue
         try:
             datos = _json(salida)
-            ep, sets = arreglar(datos["episode"]), datos.get("sets_nuevos", [])
+            ep, sets = arreglar(datos["episode"], plan["exp"]), datos.get("sets_nuevos", [])
             reparar_fuentes(ep)
             errs = validar(ep, [s.get("id", "") for s in sets])
         except (ValueError, KeyError, TypeError) as e:

@@ -7,22 +7,23 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 | Explorador | OK (cron 03:17; llega ~18:00); ya busca humor animado para ORYNAX | 2026-12-14 18:26 ✓ (14 virales: 9 Earl, 5 ORYNAX) |
 | Analista | OK (tras el Explorador); 0 fallos | 2026-12-14 18:36 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-15 02:55 ✓ (pausado) |
-| ChatGPT · subjefe | 🔴 10 días sin informe ni commit (comprobado 15-12 08:45) — revisar el Mac | — (sin informes aún) |
+| ChatGPT · subjefe | 🔴 10 días sin informe (comprobado 15-12 13:45) — revisar el Mac. Hoy ChatGPT sí mejoró el motor (PR #1), fuera de las pasadas del subjefe | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
-| Estadístico | 🟠 El 14-12 no corrió (cron del Diario sin dispararse); relanzado 15-12. Ya mide los dos canales a partir de un vídeo propio | 2026-12-13 21:03 ✓ (ánimo 🙂 13,6 %) |
-| Ideas de humor | 🟠 El 14-12 no corrió; relanzado 15-12. Desde hoy lee el tema fijado por Luis (sátira de EE. UU.) | 2026-12-13 21:05 ✓ (6 ideas) |
-| Sala de guionistas (Earl) | 🟠 El 14-12 no corrió; relanzada 15-12 | 2026-12-13 21:16 ✓ (0 de 3 listos) |
+| Estadístico | OK; mide los dos canales | 2026-12-15 08:46 ✓ (ánimo 🙂 16,1 %) |
+| Ideas de humor | OK; sigue el tema fijado por Luis | 2026-12-15 08:47 ✓ (6 ideas, 6 formatos) |
+| Sala de guionistas (Earl) | 🟠 0 de 3 válidos; corregida 15-12 13:45 (el experimento lo pone el motor). Comprobar con el próximo Diario | 2026-12-15 09:02 ✓ (0 de 3 listos) |
 
 ## Vídeos del día (humor)
 
 - 14-12 · Earl: 19:00 pedidas de matrimonio ✓ · 21:30 altavoz literal ✓ · 00:00 megadiscoteca ✓. Prueba 17:00 «Forever trial» ✓ (salió 17:42).
 - 14-12 · ORYNAX: 18:00 robar un ovni ✓ · 20:30 guerra de nieve ✓ · 23:00 nachos ✓. Prueba 17:00: perdida.
 - 14-12 · Pruebas de 13:00 y 15:00: no se hicieron (el sistema se montó a las 14:16).
-- 15-12 · Pruebas 13:00, 15:00 y 17:00 · Earl 19:00, 21:30 y 00:00 · ORYNAX 18:00, 20:30 y 23:00.
-  Ideas recomendadas: Earl en `foco-us_satire.json` (Walmart a las 3, Times Square, piso de Nueva York, kiss cam, Costco);
-  ORYNAX en `orynax/2026-12-15.json` (fiesta de Navidad, normas del hotel, vigilante del museo, contenedor de lujo).
-- ⚠️ Los flujos de pruebas no se han disparado NUNCA por horario (todas las ejecuciones fueron a mano): mirar a las 13:40.
+- 15-12 · Pruebas 13:00: Earl «Walmart» con QA superado, publicándose a las 13:48 · ORYNAX «DMV», 2.º render en marcha a las 13:48. 15:00 y 17:00: pendientes.
+- 15-12 · Pendientes de producir: ORYNAX 18:00, 20:30 y 23:00 · Earl 19:00, 21:30 y 00:00.
+  Ideas recomendadas: Earl en `foco-us_satire.json` (Times Square, piso de Nueva York, kiss cam, Costco) y `2026-12-15.json` (tasas del Grupo 9,
+  juguete en Nochebuena); ORYNAX en `orynax/2026-12-15.json` (fiesta de Navidad, normas del hotel, sujetar la puerta, Papá Noel del centro comercial).
+- Los flujos de pruebas ya se disparan por horario (15-12, 11:53 y 11:58); comprobar las de 15:00 y 17:00 a las 08:40.
 
 ## Revisiones de Claude
 
