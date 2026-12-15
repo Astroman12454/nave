@@ -1,17 +1,17 @@
 # ideas-humor · 2026-12-15
 
-_Generado: 2026-12-15 08:47 (Madrid)_
+_Generado: 2026-12-15 16:01 (Madrid)_
 
 ## Hecho
 - 6 premisas para Earl (openrouter/meta/muse-ember-1.1:free).
 
 ## Encontrado
-- [fake_tutorial] What if you built Christmas morning at midnight? — Earl tries to build his kid's giant playhouse on Christmas Eve night and loses every round to the instruction manual.
-- [top_list] What if you waited 2 hours for brunch? — Earl waits two hours for fancy brunch and treats a $28 avocado toast like a championship trophy.
-- [fake_ad] What if a mattress sale ad trapped you? — Earl stars in a fake shouting mattress-sale ad where every free gift adds a fee and eventually buries him in pillows.
-- [rules] What if you broke every buffet rule? — Earl learns the unwritten rules of an all-you-can-eat buffet by breaking each one in front of a very polite manager.
-- [diary] What if you couponed for 7 days straight? — Earl spends a week clipping coupons to save grocery money and discovers his supplies cost more than he saved.
-- [pov_escalation] What if boarding Group 9 charged for everything? — On Christmas Eve, Earl learns that every step of flying costs an extra fee until leaving the plane costs money too.
+- [pov] POV: You're in TSA Line on Christmas Eve — What if your Christmas Eve flight home turned into a TSA strip search for your belt, coins, and dignity while everyone behind you sighs in rhythm?
+- [fake_ad] Fake Ad: Mall Santa Photos for $399 — What if one $39 Santa photo for Grandma became a $399 premium memory package before you could say 'cheese'?
+- [rules] Rules of the Office Secret Santa — What if the office Secret Santa had rules so strict that Earl legally had to re-gift the same socks until they came back to him?
+- [diary] Earl's Diary: Christmas Eve Parking Hunt — What if Earl kept a diary of circling a mall parking garage for two hours on Christmas Eve and lost to a guy in a reindeer sweater?
+- [fake_tutorial] How to Mail Christmas Cookies by USPS — What if Earl tried to mail Christmas cookies to Grandma on Christmas Eve and every step of the tutorial created a new line?
+- [top_list] Top 3 People in the Christmas Eve Line — What if Earl ranked the top 3 people in the Christmas Eve grocery line and placed himself dead last for buying only milk and chaos?
 
 ## Propongo
 Nada.

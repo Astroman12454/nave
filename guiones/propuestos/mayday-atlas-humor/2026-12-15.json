@@ -133,6 +133,139 @@
       "topical": "2026-12-24 Christmas Eve",
       "why_viral": "Christmas Eve travel fees are universally hated, and POV makes viewers feel every absurd charge in their own wallet.",
       "claude": "RECOMENDADA 1 (viajes de Navidad, la tasa crece en cada frase): abrir con «Bring one bag, and you owe the airline your house.» y cerrar con la tasa por bajar del avión. Escenarios: toon_airport y toon_baggage ya existen. (Claude 15-12 tarde)"
+    },
+    {
+      "title": "POV: You're in TSA Line on Christmas Eve",
+      "premise": "What if your Christmas Eve flight home turned into a TSA strip search for your belt, coins, and dignity while everyone behind you sighs in rhythm?",
+      "format": "pov",
+      "cold_open": "Mid-action: Earl is shoeless, belt in his teeth, holding a tray of coins, a laptop, and Grandma's fruitcake as the alarm beeps. 'You just wanted to fly home for Christmas, genius.'",
+      "beats": [
+        "You take off your shoes, belt, watch, and hoodie, and the tray starts sliding away without you.",
+        "You beep once for the coins you forgot in three pockets, and now you are doing squats for a pat-down.",
+        "The guy behind you has already taken off everything except his confidence, and he is somehow through in 40 seconds.",
+        "Your carry-on gets pulled because the fruitcake looks exactly like a brick with a bow on it.",
+        "An agent offers you TSA PreCheck right there for $189 because, quote, 'you look like a repeat problem.'",
+        "You finally reach the gate barefoot and beltless, holding warm fruitcake, and your flight is boarding at the far end of the airport."
+      ],
+      "sets": [
+        "airport security checkpoint with conveyor belt and shoe trays",
+        "full-body scanner archway with beeping lights",
+        "repacking bench covered in belts and laptops",
+        "departure gate seating area with a small Christmas tree"
+      ],
+      "topical": "2026-12-24 Christmas Eve travel",
+      "why_viral": "Everyone has lived the shoe-belt-laptop ritual; barefoot Earl at the scanner is instantly recognizable and shareable for holiday travelers."
+    },
+    {
+      "title": "Fake Ad: Mall Santa Photos for $399",
+      "premise": "What if one $39 Santa photo for Grandma became a $399 premium memory package before you could say 'cheese'?",
+      "format": "fake_ad",
+      "cold_open": "Climax first: Earl is buried under 14 Santa photos, a snow globe, a USB stick, and a receipt roll down to his knees. 'I just wanted ONE photo for Grandma.'",
+      "beats": [
+        "The sign says photos from $39, and the elf says that is just to sit near Santa, not actually look at him.",
+        "You pick the 'Basic Sitting' package, and suddenly you need the Deluxe Smile, the Candid Laugh, and the 8x10 for the fridge.",
+        "Santa's helper adds a snow globe 'in case Grandma forgets winter,' a USB stick 'in case the internet forgets Santa,' and a keychain of your own face.",
+        "You say no to the video, and she says the video is free if you buy the movie, the sequel, and the director's cut of you screaming.",
+        "By the register, the total is $399, and the elf asks if you want to split it into 12 payments or just cry here for free.",
+        "You pay it, smile for the photo, and the camera flashes so bright you look surprised in all 14 photos."
+      ],
+      "sets": [
+        "mall Santa grotto with parody candy-cane arch and fake snow",
+        "photo package kiosk with sample frames and snow globes",
+        "mall register counter with a long receipt printer",
+        "food court bench where Earl sorts a mountain of photos"
+      ],
+      "topical": "2026-12-24 Christmas Eve last Santa photo day",
+      "why_viral": "Holiday photo upsells are universal; a $39-to-$399 spiral with Earl's shocked face in every package is built to be quoted."
+    },
+    {
+      "title": "Rules of the Office Secret Santa",
+      "premise": "What if the office Secret Santa had rules so strict that Earl legally had to re-gift the same socks until they came back to him?",
+      "format": "rules",
+      "cold_open": "Impossible statement first: Earl unwraps the exact same socks he gave last year, still in the bag with his own handwriting on the tag. 'Rule number one just betrayed you.'",
+      "beats": [
+        "Rule 1: $20 limit, no gift cards, because cash is 'too honest' and honesty is not festive.",
+        "Rule 2: You must act surprised even if the socks have your initials knitted into the toe by your own mom.",
+        "Rule 3: Regifting is allowed only if you remove the price tag, the store bag, and all evidence of last December.",
+        "Rule 4: If you draw your boss, you must buy something 'inspirational' that costs $19.99 and looks like $60.",
+        "Rule 5: The ugly sweater contest is mandatory, and losing gets you assigned to next year's Secret Santa committee.",
+        "Rule 6: Whoever wraps the loudest present wins, so Earl shows up with a bike bell taped to a candle.",
+        "Final rule reveal: Earl draws his own name, buys himself socks, wraps them perfectly, and unwraps them at the party like it is a miracle."
+      ],
+      "sets": [
+        "office break room with small Christmas tree and gift table",
+        "cubicle desk with Secret Santa signup sheet",
+        "office party table with wrapped gifts and sweater contest banner",
+        "car trunk stash of regift bags and spare wrapping paper"
+      ],
+      "topical": "2026-12 office holiday party season",
+      "why_viral": "Office Secret Santa rules and regifting shame are painfully familiar; the sock loop gives viewers a perfect rewatch payoff."
+    },
+    {
+      "title": "Earl's Diary: Christmas Eve Parking Hunt",
+      "premise": "What if Earl kept a diary of circling a mall parking garage for two hours on Christmas Eve and lost to a guy in a reindeer sweater?",
+      "format": "diary",
+      "cold_open": "Mid-action: 4:12 p.m., Earl is on lap 19 of the mall garage, hazard lights on, watching a spot open like it is the Super Bowl. 'You came for one gift, right?'",
+      "beats": [
+        "4:00 p.m.: You enter the garage confident, because you have circled this exact level since you were 16.",
+        "4:18 p.m.: A spot opens, a minivan reverses out, and three cars including yours form a polite standoff with blinking lights.",
+        "4:37 p.m.: The reindeer-sweater guy walks slowly to a closer spot, eats a pretzel, and waves you past like a parade float.",
+        "5:05 p.m.: You offer a stranger $20 to 'guard' a spot with his shopping cart, and he immediately raises it to $40.",
+        "5:44 p.m.: You finally park two miles away, sprint inside, and the gift you needed is sold out, so you buy a scented candle and call it 'intentional.'",
+        "6:30 p.m.: You return to your car to find the reindeer guy parked perfectly, pretzel finished, waving at you again."
+      ],
+      "sets": [
+        "multi-level mall parking garage with Christmas banners",
+        "parking garage elevator lobby with mall directory",
+        "mall entrance doors with last-minute shoppers rushing in",
+        "store candle display table on Christmas Eve"
+      ],
+      "topical": "2026-12-24 Christmas Eve",
+      "why_viral": "The Christmas Eve parking circle is a shared American trauma; time-stamped laps and the pretzel guy make the frustration instantly comic."
+    },
+    {
+      "title": "How to Mail Christmas Cookies by USPS",
+      "premise": "What if Earl tried to mail Christmas cookies to Grandma on Christmas Eve and every step of the tutorial created a new line?",
+      "format": "fake_tutorial",
+      "cold_open": "In the middle of the action: Earl is taping a box shut with 17 pieces of tape while the clerk slides it back across the counter. 'Step one was supposed to be easy, huh?'",
+      "beats": [
+        "Step 1: Pack cookies in a box inside a box, because Grandma deserves cookies and structural engineering.",
+        "Step 2: Tape every seam like you are sealing a crime scene, then you realize you taped the return address inside the box.",
+        "Step 3: Fill out the form in triplicate, and the pen chained to the counter runs out of ink on line one.",
+        "Step 4: The clerk weighs the box, lifts one eyebrow, and adds a holiday fee because it is 'cookie-shaped and suspiciously festive.'",
+        "Step 5: You choose Priority Mail so Grandma gets cookies by Christmas, and the estimated date is January 6, with confidence.",
+        "Step 6: You mail the cookies, buy a replacement tin at the airport gift shop for $42, and eat the evidence in the parking lot."
+      ],
+      "sets": [
+        "post office counter with holiday shipping signs",
+        "post office packing bench with boxes and tape",
+        "postal scale and form counter with chained pens",
+        "post office parking lot with Earl's truck and a cookie tin"
+      ],
+      "topical": "2026-12-24 Christmas Eve shipping crunch",
+      "why_viral": "Holiday mailing deadlines and mystery forms are universally relatable; each tutorial step failing makes viewers tag the family member who mails cookies late."
+    },
+    {
+      "title": "Top 3 People in the Christmas Eve Line",
+      "premise": "What if Earl ranked the top 3 people in the Christmas Eve grocery line and placed himself dead last for buying only milk and chaos?",
+      "format": "top_list",
+      "cold_open": "Countdown climax first: #3 is already holding up the line — Earl has 1 gallon of milk, no list, and a cart full of 'maybe' snacks. 'Number 3 is you, isn't it?'",
+      "beats": [
+        "#3: The 'Just Milk' shopper grabs milk, then remembers cream, batteries, ice, and a pie he definitely did not plan.",
+        "#3 again: He returns 11 minutes later holding a rotisserie chicken 'for emergencies' while the line quietly ages.",
+        "#2: The Coupon Binder rolls up with 47 clipped coupons, one expired in 2019, and a calculator for a $4 victory.",
+        "#2 again: The cashier calls a manager for one coupon, and the manager arrives with a second calculator and zero mercy.",
+        "#1: The Cart Blocker parks sideways between the candy and the gift wrap, studying cranberry sauce like it decides the holidays.",
+        "Plot twist: you are all three people — milk in one hand, coupon binder in the other, cart blocking everyone — and the new lane opens behind you."
+      ],
+      "sets": [
+        "grocery store checkout lane with Christmas displays",
+        "dairy aisle with milk and cream cartons",
+        "candy and gift wrap aisle endcap",
+        "store entrance with a new checkout lane opening"
+      ],
+      "topical": "2026-12-24 Christmas Eve",
+      "why_viral": "Everyone has been trapped behind — and secretly been — all three shoppers; the self-reveal at the end invites viewers to tag themselves."
     }
   ]
 }

@@ -1,177 +1,143 @@
 {
   "episode": {
-    "episode_id": "2026-12-15-mattress-sale-ad-trapped-01-en",
-    "title": "What if a mattress sale ad trapped you?",
+    "episode_id": "2026-12-15-mattress-sale-buried-me-01-en",
+    "title": "The Mattress Sale Buried Me in Free Pillows",
     "style": "infographic",
     "part": 1,
     "parts": 1,
     "pillar": "comedy",
-    "music": "tension_v2",
+    "music": "stadium",
     "format": "humor",
     "captions_style": "karaoke",
     "loop": false,
-    "hook": {
-      "type": "ending_first"
+    "experiment": "Espiral: anuncio falso de colchones, tres promesas gratis con fees y avalancha de almohadas",
+    "exp": {
+      "opening": "mid_action",
+      "format": "spiral",
+      "ending": "cliffhanger",
+      "fact": "none",
+      "length": "short",
+      "pov": "second",
+      "joke": "deadpan",
+      "pace": "fast",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "i_statement",
+      "cast": "secondary",
+      "upgrade": "cam_sfx",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke"
     },
+    "upgrades": [
+      "cam_sfx"
+    ],
     "protagonist": {
       "name": "Earl",
-      "goal": "Buy one cheap bed and escape the free gift fees"
+      "goal": "Buy one mattress without paying every free-gift fee"
     },
     "promise": {
-      "line": "What if a mattress sale ad trapped you?",
-      "payoff": "s6"
+      "line": "You get trapped by a mattress sale buried in free pillows",
+      "payoff": "s5"
     },
-    "experiment": "Saturia de EE. UU.: anuncio falso de colchones, regalos gratis con cargos, escalada de almohadas y corte seco",
-    "exp": {
-      "opening": "silent_title",
-      "format": "fake_ad",
-      "ending": "hard_cut",
-      "fact": "woven",
-      "length": "medium",
-      "pov": "first",
-      "joke": "escalation",
-      "pace": "beat_pause",
-      "music": "tension_v2",
-      "topic": "us_satire",
-      "title": "what_if",
-      "cast": "crowd",
-      "upgrade": "none"
-    },
-    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
     "characters": [],
-    "sources": [
-      {
-        "id": "pillow",
-        "title": "Pillow - Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Pillow"
-      },
-      {
-        "id": "mattress",
-        "title": "Mattress - Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Mattress"
-      }
-    ],
-    "claims": [
-      {
-        "id": "c1",
-        "text": "Tent-flap pillows are placed at the front of a stack of pillows decorating a bed.",
-        "source_ids": [
-          "pillow"
-        ]
-      },
-      {
-        "id": "c2",
-        "text": "An all-wood foundation usually has seven or eight support slats disposed below paperboard or beaverboard .",
-        "source_ids": [
-          "mattress"
-        ]
-      }
-    ],
+    "sources": [],
+    "claims": [],
     "scenes": [
       {
         "id": "s1",
-        "narration": "You are buried alive by free pillows, Earl screams. What if a mattress sale ad trapped you?",
+        "narration": "You shout into a megaphone inside a mattress sale.",
         "visual": {
           "kind": "info",
-          "bg": "toon_mattress_piles",
+          "bg": "toon_mattressstore",
           "transition": "cut",
           "beats": [
             {
-              "head": "BURIED ALIVE",
+              "head": "MEGA SALE",
               "graphic": {
                 "type": "mascot",
                 "who": "earl",
-                "pose": "look",
+                "pose": "point",
                 "mood": "shock",
-                "x": 0.5
+                "x": 0.36
               },
-              "bg": "toon_mattress_piles",
-              "cam": "whip",
-              "hi": "FREE PILLOWS"
+              "bg": "toon_mattressstore",
+              "cam": "orbit",
+              "hi": "YOU SHOUT"
             },
             {
-              "head": "TRAPPED?",
+              "head": "MATTRESS STORE",
               "graphic": {
                 "type": "mascot",
                 "who": "earl",
-                "pose": "panic",
-                "mood": "scared",
-                "x": 0.38
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
               },
-              "bg": "toon_mattress",
-              "cam": "orbit",
-              "hi": "IN AN AD",
-              "on": "What"
+              "bg": "toon_mattressstore",
+              "cam": "whip",
+              "hi": "MUST GO",
+              "on": "megaphone"
             }
           ]
         },
-        "claim_ids": [
-          "c1"
-        ],
-        "pause_before": 0.7
+        "framing": true,
+        "pace": "fast"
       },
       {
         "id": "s2",
-        "narration": "Earl nods at a sign saying going out of business since 2007.",
+        "speaker": "secondary",
+        "narration": "Free pillows, Gary says, piling twelve onto you.",
         "visual": {
           "kind": "info",
-          "bg": "toon_mattress_storefront",
-          "transition": "cut",
-          "beats": [
-            {
-              "head": "EARL NODS",
-              "graphic": {
-                "type": "mascot",
-                "who": "earl",
-                "pose": "talk",
-                "mood": "happy",
-                "x": 0.62
-              },
-              "bg": "toon_mattress_storefront",
-              "cam": "track",
-              "hi": "AT THE SIGN"
-            },
-            {
-              "head": "SINCE 2007",
-              "graphic": {
-                "type": "mascot",
-                "who": "earl",
-                "pose": "shrug",
-                "mood": "shock",
-                "x": 0.45
-              },
-              "bg": "toon_mattress",
-              "cam": "crane",
-              "hi": "STILL HERE",
-              "on": "going"
-            }
-          ]
-        },
-        "framing": true
-      },
-      {
-        "id": "s3",
-        "narration": "Twelve free pillows pile on Earl until only his eyes peek.",
-        "visual": {
-          "kind": "info",
-          "bg": "toon_mattress_piles",
+          "bg": "toon_mattresspillows",
           "transition": "cut",
           "beats": [
             {
               "head": "FREE PILLOWS",
               "graphic": {
                 "type": "mascot",
-                "who": "earl",
-                "pose": "panic",
-                "mood": "scared",
-                "x": 0.5
+                "who": "secondary",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.7,
+                "prop": "clipboard"
               },
-              "bg": "toon_mattress_piles",
-              "cam": "dutch",
-              "hi": "PILE ON"
+              "bg": "toon_mattresspillows",
+              "cam": "spin",
+              "hi": "ON EVERY BED"
             },
             {
-              "head": "ONLY EYES",
+              "head": "TWELVE",
+              "graphic": {
+                "type": "mascot",
+                "who": "secondary",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.7,
+                "prop": "clipboard"
+              },
+              "bg": "toon_mattresspillows",
+              "cam": "track",
+              "hi": "ONLY EYES",
+              "on": "piling"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s3",
+        "narration": "The fine print spreads across the floor as you sign.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_mattressdesk",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "0% FINANCING",
               "graphic": {
                 "type": "mascot",
                 "who": "earl",
@@ -179,186 +145,166 @@
                 "mood": "shock",
                 "x": 0.36
               },
-              "bg": "toon_mattress_beds",
-              "cam": "vertigo",
-              "hi": "PEEK OUT",
-              "on": "until"
+              "bg": "toon_mattressdesk",
+              "cam": "crane",
+              "hi": "FINE PRINT"
+            },
+            {
+              "head": "FLOOR PAPER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_mattressdesk",
+              "cam": "dutch",
+              "hi": "YOU SIGN",
+              "on": "floor"
             }
           ]
         },
-        "framing": true
+        "framing": true,
+        "pace": "fast"
       },
       {
         "id": "s4",
-        "narration": "Earl signs tiny fine print spreading across the floor like carpet.",
+        "speaker": "secondary",
+        "narration": "Free delivery, Gary adds, plus delivery, setup, breathing fees.",
         "visual": {
           "kind": "info",
-          "bg": "toon_mattress_desk",
+          "bg": "toon_mattressstore",
           "transition": "cut",
           "beats": [
             {
-              "head": "EARL SIGNS",
+              "head": "FREE DELIVERY",
               "graphic": {
                 "type": "mascot",
-                "who": "earl",
-                "pose": "point",
+                "who": "secondary",
+                "pose": "talk",
                 "mood": "smug",
-                "x": 0.58
+                "x": 0.7,
+                "prop": "clipboard"
               },
-              "bg": "toon_mattress_desk",
-              "cam": "whip",
-              "hi": "TINY PRINT"
+              "bg": "toon_mattressstore",
+              "cam": "vertigo",
+              "hi": "GARY ADDS"
             },
             {
-              "head": "FINE PRINT",
+              "head": "MORE FEES",
               "graphic": {
                 "type": "mascot",
-                "who": "earl",
-                "pose": "look",
-                "mood": "scared",
-                "x": 0.42
+                "who": "secondary",
+                "pose": "cross_arms",
+                "mood": "angry",
+                "x": 0.7,
+                "prop": "phone"
               },
-              "bg": "toon_mattress",
+              "bg": "toon_mattressstore",
               "cam": "orbit",
-              "hi": "LIKE CARPET",
-              "on": "spreading"
+              "hi": "SETUP TOO",
+              "on": "plus"
+            },
+            {
+              "head": "BREATHING",
+              "graphic": {
+                "type": "mascot",
+                "who": "secondary",
+                "pose": "facepalm",
+                "mood": "pain",
+                "x": 0.7,
+                "prop": "tape"
+              },
+              "bg": "toon_mattressstore",
+              "cam": "whip",
+              "hi": "FEE",
+              "on": "breathing"
             }
           ]
         },
-        "framing": true
+        "framing": true,
+        "pace": "fast"
       },
       {
         "id": "s5",
-        "narration": "Earl pays breathing fees while front pillows decorate his bed prison.",
+        "narration": "Pillows avalanche. You give a muffled thumbs-up. Part 2?",
         "visual": {
           "kind": "info",
-          "bg": "toon_mattress_desk",
+          "bg": "toon_mattressceiling",
           "transition": "cut",
           "beats": [
             {
-              "head": "BREATHING FEE",
-              "graphic": {
-                "type": "mascot",
-                "who": "earl",
-                "pose": "facepalm",
-                "mood": "angry",
-                "x": 0.55
-              },
-              "bg": "toon_mattress_desk",
-              "cam": "track",
-              "hi": "FOR EARL"
-            },
-            {
-              "head": "FRONT PILLOWS",
-              "graphic": {
-                "type": "mascot",
-                "who": "earl",
-                "pose": "panic",
-                "mood": "scared",
-                "x": 0.4
-              },
-              "bg": "toon_mattress_piles",
-              "cam": "crane",
-              "hi": "DECORATE BED",
-              "on": "while"
-            }
-          ]
-        },
-        "claim_ids": [
-          "c1"
-        ]
-      },
-      {
-        "id": "s6",
-        "narration": "Ceiling pillows avalanche onto Earl over seven wooden slats. Sale ends tomorrow! Would you survive it?",
-        "visual": {
-          "kind": "info",
-          "bg": "toon_mattress_ceiling",
-          "transition": "cut",
-          "beats": [
-            {
-              "head": "AVALANCHE!",
+              "head": "PILLOWS",
               "graphic": {
                 "type": "mascot",
                 "who": "earl",
                 "pose": "panic",
                 "mood": "shock",
-                "x": 0.5
+                "x": 0.36
               },
-              "bg": "toon_mattress_ceiling",
-              "cam": "dutch",
-              "hi": "FROM CEILING"
+              "bg": "toon_mattressceiling",
+              "cam": "spin",
+              "hi": "AVALANCHE",
+              "shake": true
             },
             {
-              "head": "SALE ENDS",
-              "graphic": {
-                "type": "mascot",
-                "who": "earl",
-                "pose": "talk",
-                "mood": "smug",
-                "x": 0.62
-              },
-              "bg": "toon_mattress",
-              "cam": "vertigo",
-              "hi": "TOMORROW!",
-              "on": "Sale"
-            },
-            {
-              "head": "WOULD YOU",
+              "head": "MUFFLED",
               "graphic": {
                 "type": "mascot",
                 "who": "earl",
                 "pose": "cheer",
                 "mood": "happy",
-                "x": 0.5
+                "x": 0.36
               },
-              "bg": "toon_mattress_piles",
-              "cam": "whip",
-              "hi": "SURVIVE IT?",
-              "on": "Would"
+              "bg": "toon_mattressceiling",
+              "cam": "track",
+              "hi": "THUMBS-UP",
+              "on": "You"
+            },
+            {
+              "head": "PART 2?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "wave",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_mattressceiling",
+              "cam": "crane",
+              "hi": "TOMORROW",
+              "on": "Part",
+              "hi_tone": "red"
             }
           ]
         },
-        "claim_ids": [
-          "c1",
-          "c2"
-        ],
+        "framing": true,
+        "pace": "fast",
         "reveal": true
       }
-    ]
+    ],
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"
   },
   "sets_nuevos": [
     {
-      "id": "toon_mattress",
-      "descripcion": "Complete 3D parody mattress showroom: four walls with north SALE banner wall and large windows looking out to a parking lot, highway and billboards, east wall of stacked mattresses with windows to neighboring shops, south wall with glass entrance doors and windows to the street, sidewalks and palm trees, west wall with price posters and windows to a gas station and houses across the road; high ceiling with beams, hanging SALE banners, fans, lights and a net pillow display; center floor with rows of display beds, white bedding, carpet aisles, a megaphone stand and scattered confetti, exterior visible in every direction through the windows."
+      "id": "toon_mattressstore",
+      "descripcion": "Interior 3D completo de tienda parodia de colchones: suelo de moqueta, cuatro paredes beige con escaparates delanteros y carteles SALE gigantes, pared trasera con cabeceros y camas en fila, paredes laterales con estanterías de almohadas y mantas, techo alto con vigas y focos colgantes, pasillo central libre para Earl de pie con megáfono, exterior visible por todas las ventanas con aparcamiento, calle, farolas y cielo en todas direcciones."
     },
     {
-      "id": "toon_mattress_piles",
-      "descripcion": "Complete 3D pillow pile corner inside the mattress showroom: four walls, north wall with windows over a parking lot and road signs, east wall with windows to a strip mall, south wall with glass doors and windows to the street and passing cars, west wall with windows to houses and trees outside; ceiling with exposed beams, hanging lights and the edge of a pillow net; floor covered by a mountain of white pillows, stacked mattresses and a display bed half buried in pillows, exterior visible in all directions."
+      "id": "toon_mattresspillows",
+      "descripcion": "Rincón 3D completo de exposición de almohadas dentro de la tienda: cuatro paredes con paneles y carteles de oferta, ventana trasera con vista a calle y aparcamiento, laterales con estanterías llenas de almohadas blancas, techo con focos y una pila enorme de almohadas sobre una cama central, camas alrededor con colchas de colores, suelo despejado para Earl de pie, exterior en todas direcciones con acera, coches de parodia y cielo visible por los cristales."
     },
     {
-      "id": "toon_mattress_storefront",
-      "descripcion": "Complete 3D mattress store entrance interior: four walls, north glass storefront wall with doors and a GOING OUT OF BUSINESS sign in the window looking out to the parking lot, street, billboards and neighboring stores, east wall with windows to a sidewalk and bus stop, south interior wall with windows to an alley and rear parking, west wall with windows to a gas station across the street; ceiling with lights, hanging banners and a security camera; entrance mat, display bed near the door, price signs and a bell on a counter, exterior visible in every direction."
+      "id": "toon_mattressdesk",
+      "descripcion": "Zona 3D completa de firma en tienda de colchones: mostrador central cubierto de papel de letra pequeña que se extiende por el suelo, cuatro paredes con carteles 0% y paneles beige, escaparate lateral con vista a aparcamiento y calle, pared trasera con camas de exposición, techo con focos y vigas, laterales con pilas de contratos y almohadas, espacio libre junto al mostrador para Earl de pie firmando, exterior visible en todas direcciones por ventanas con cielo y farolas."
     },
     {
-      "id": "toon_mattress_desk",
-      "descripcion": "Complete 3D signing desk area in the mattress showroom: four walls, north wall with windows looking out to the parking lot and highway, east wall with windows to neighboring shops and a sidewalk, south wall with windows to the street and palm trees, west wall with windows to houses and a gas station; ceiling with fluorescent panels, hanging SALE signs and fans; a long signing desk covered in paper fine print spilling across the floor like a carpet, office chair tucked under the desk, pen cup, calculator and stacked mattress catalogs, exterior visible in all directions."
-    },
-    {
-      "id": "toon_mattress_beds",
-      "descripcion": "Complete 3D display bed rows in the mattress showroom: four walls, north wall with large windows to a parking lot, road and billboards, east wall with windows to a strip mall, south wall with glass doors and windows to the street, west wall with windows to neighboring houses and trees; ceiling with beams, lights, hanging price banners and a pillow net overhead; several made display beds with white sheets, blankets and front decorative pillows in neat rows on carpet, exterior visible in every direction through the windows."
-    },
-    {
-      "id": "toon_mattress_ceiling",
-      "descripcion": "Complete 3D showroom ceiling pillow display over the beds: four walls below, north wall with high windows looking out to a parking lot and highway signs, east wall with high windows to neighboring stores, south wall with glass doors and high windows to the street and palm trees, west wall with high windows to a gas station and houses; high ceiling covered by a net display packed with pillows above rows of beds, plus beams, fans, lights and hanging SALE banners; beds and carpet aisles far below the pillow net, exterior visible in all directions."
+      "id": "toon_mattressceiling",
+      "descripcion": "Sala 3D completa bajo una exhibición de techo de almohadas: techo con rejilla metálica y almohadas suspendidas sobre las camas, cuatro paredes con carteles SALE enormes y escaparates delanteros, pared trasera con cabeceros en fila, laterales con estanterías de ropa de cama, suelo de moqueta con filas de camas y colchas de colores, pasillo central libre para la avalancha, exterior visible por todas las ventanas con aparcamiento, calle, cielo y edificios lejanos de parodia."
     }
   ],
-  "errores": [
-    "exp.camera: «None» no existe (normal, closeup)",
-    "exp.frame: «None» no existe (none, rec)",
-    "exp.hud: «None» no existe (none, game)",
-    "exp.captions: «None» no existe (karaoke, word)"
-  ],
+  "errores": [],
   "modelo": "openrouter/meta/muse-ember-1.1:free",
   "intentos": 2,
   "idea": {
@@ -380,26 +326,27 @@
       "Ceiling pillow display over the showroom beds"
     ],
     "topical": "",
-    "why_viral": "Everyone knows the endless going-out-of-business mattress ad, and the free-gift fees escalate into a perfect visual pillow payoff."
+    "why_viral": "Everyone knows the endless going-out-of-business mattress ad, and the free-gift fees escalate into a perfect visual pillow payoff.",
+    "claude": "Reserva: buen anuncio falso; el final de la avalancha de almohadas funciona. Cortar a 3 promesas. (Claude 15-12 tarde)"
   },
-  "por_que": "Objeto doméstico (colchón/anuncio) que se rebela contra Earl añadiendo capas físicas (almohadas/fees) hasta enterrarlo: escalada visual absurda y final físico puro estilo 'nevera inteligente' o 'Amazon caja Kansas'.",
+  "por_que": "Mecánica 'Fake Ad': el objeto (colchón/oferta) se rebela y entierra a Earl en almohadas, escalada física y visual pura sin diálogos pesados.",
   "revisor": {
-    "nota": 6,
+    "nota": 5,
     "problemas": [
-      "Falta la voz específica de Earl: nombres propios (marcas, instituciones), 'Real fact' final y giro de personaje en el remate (ej. 'she said yes to the tank driver').",
-      "El final 'Would you survive it?' es cebo de engagement genérico, no un chiste de Earl.",
-      "La escalada se queda solo en almohadas (repetitiva); falta el salto a lo institucional/absurdo (FBI del sueño, FEMA, Cruz Roja, demanda del colchón).",
-      "El gancho 'Going out of business since 2007' es oro puro (tropo US reconocible), pero la letra pequeña y las 'breathing fees' se resuelven muy rápido sin burocracia ridícula."
+      "El final \"Part 2?\" viola la regla dura de Luis: «No segundas partes de ideas».",
+      "La lógica del megáfono (s1) está invertida: Earl suele ser la víctima pasiva, no el que grita con megáfono; si es el vendedor, rompe el arquetipo «Earl vs Mundo».",
+      "Gary aparece en s2 sin presentación: falta el beat de «vendedor agresivo con megáfono en espacio cerrado».",
+      "La escalada de s3-s4 (cláusulas/fees) es verbal, no visual-física hasta la avalancha de s5; hace falta un paso intermedio donde el contrato te atrape (ej. la letra pequeña te envuelve las piernas).",
+      "Falta el «Real fact» característico del formato aprobado (ej. colchones, márgenes, sueño)."
     ],
     "arreglos": [
-      "S1: 'You are buried alive by free pillows from *Mattress Barn*. What if a \"Going Out of Business Since 2007\" sign was a binding contract?'",
-      "S2: Earl firma el 'Acta de Rendición del Sueño' con tinta invisible; la letra pequeña cubre el suelo como moqueta y huele a lavanda.",
-      "S3: 12 almohadas *Tempur-Pedic* le entierran; solo asoman los ojos y un Apple Watch que marca 'Siesta Forzada'.",
-      "S4: La almohada alpha (la de plumas de ganso canadiense) le cobra 'tasas de respiración': 3 cupones 'Buy 1 Get 1 Free' por bocanada.",
-      "S5: FEMA declara su dormitorio 'Zona de Desastre Suave'; le entregan una canoa para navegar el edredón.",
-      "S6: Avalancha de almohadas del techo sobre 7 listones. *Real fact: el americano medio cambia de colchón cada 8 años. Earl lleva 3 semanas en el suyo y el colchón ya ha pedido el divorcio.* Sale ends tomorrow."
+      "Cambia s1: «Gary te grita la oferta por un megáfono *dentro* de la tienda». Earl sufre el volumen.",
+      "S3: «La letra pequeña sale del papel y te ata los tobillos mientras firmas».",
+      "S4: «Gary añade: entrega gratis, más tasa de entrega, tasa de montaje, tasa de respirar en mi colchón».",
+      "S5 (remate físico y final): «La avalancha de almohadas te entierra. Tu pulgar arriba asoma entre plumas. Dato real: el margen del colchón es del 900%. Gary te cobra la tierra».",
+      "Elimina «Part 2?» y cierra con Earl convertido en relleno de nórdico."
     ],
     "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
   },
-  "estado": "con errores"
+  "estado": "revisar humor"
 }

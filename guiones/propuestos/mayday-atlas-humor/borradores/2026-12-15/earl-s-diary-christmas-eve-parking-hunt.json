@@ -1,0 +1,392 @@
+{
+  "episode": {
+    "episode_id": "2026-12-15-pov-christmas-parking-hunt-01-en",
+    "title": "POV: Christmas Eve Parking Hunt",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "experiment": "POV espiral garaje Navidad: Gary pretzel, cartón caro y vela final",
+    "exp": {
+      "opening": "pov",
+      "format": "spiral",
+      "ending": "callback",
+      "fact": "none",
+      "length": "short",
+      "pov": "second",
+      "joke": "escalation",
+      "pace": "fast",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "secondary",
+      "upgrade": "squash_stretch",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke"
+    },
+    "upgrades": [
+      "squash_stretch"
+    ],
+    "protagonist": {
+      "name": "Earl",
+      "goal": "Find a close parking spot and buy one Christmas gift"
+    },
+    "promise": {
+      "line": "POV: You circle the mall garage, hazards blinking.",
+      "payoff": "s6"
+    },
+    "characters": [],
+    "sources": [],
+    "claims": [],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "POV: You circle the mall garage, hazards blinking.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_garagexmas",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "POV: GARAGE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_garagexmas",
+              "cam": "whip",
+              "hi": "LAP 19"
+            },
+            {
+              "head": "HAZARDS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_garagexmas",
+              "cam": "orbit",
+              "hi": "BLINKING",
+              "on": "hazards"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s2",
+        "narration": "A minivan backs out. Three cars freeze.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_garagexmas_spot",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "MINIVAN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_garagexmas_spot",
+              "cam": "spin",
+              "hi": "BACKS OUT"
+            },
+            {
+              "head": "3 CARS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_garagexmas_spot",
+              "cam": "track",
+              "hi": "FREEZE",
+              "on": "Three"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s3",
+        "narration": "Gary: Nice circle, buddy. I saved that spot.",
+        "speaker": "secondary",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_garagexmas_spot",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "GARY",
+              "graphic": {
+                "type": "mascot",
+                "who": "secondary",
+                "pose": "talk",
+                "mood": "smug",
+                "x": 0.7,
+                "prop": "clipboard"
+              },
+              "bg": "toon_garagexmas_spot",
+              "cam": "crane",
+              "hi": "NICE CIRCLE"
+            },
+            {
+              "head": "WAIT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.3
+              },
+              "bg": "toon_garagexmas_spot",
+              "cam": "dutch",
+              "hi": "MY SPOT",
+              "on": "circle"
+            },
+            {
+              "head": "SAVED IT",
+              "graphic": {
+                "type": "mascot",
+                "who": "secondary",
+                "pose": "wave",
+                "mood": "smug",
+                "x": 0.7,
+                "prop": "none"
+              },
+              "bg": "toon_garagexmas_spot",
+              "cam": "vertigo",
+              "hi": "PRETZEL WAVE",
+              "on": "saved"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s4",
+        "narration": "You offer twenty for cart guard. Gary: forty.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_malldoors",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "TWENTY BUCKS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_malldoors",
+              "cam": "whip",
+              "hi": "CART GUARD"
+            },
+            {
+              "head": "GARY SAYS",
+              "graphic": {
+                "type": "mascot",
+                "who": "secondary",
+                "pose": "cross_arms",
+                "mood": "smug",
+                "x": 0.7,
+                "prop": "clipboard"
+              },
+              "bg": "toon_malldoors",
+              "cam": "orbit",
+              "hi": "FORTY DOLLARS",
+              "on": "Gary"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s5",
+        "narration": "You park miles away. Gift sold out. Candle. Intentional.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_garagexmas_far",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "MILES AWAY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_garagexmas_far",
+              "cam": "spin",
+              "hi": "YOU PARK"
+            },
+            {
+              "head": "SOLD OUT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "bg": "toon_candledisplay",
+              "cam": "track",
+              "hi": "THE GIFT",
+              "on": "Gift"
+            },
+            {
+              "head": "CANDLE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "bg": "toon_candledisplay",
+              "cam": "crane",
+              "hi": "INTENTIONAL",
+              "on": "Candle"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s6",
+        "narration": "Gary waves again, pretzel finished, perfectly parked.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_garagexmas_spot",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "GARY AGAIN",
+              "graphic": {
+                "type": "mascot",
+                "who": "secondary",
+                "pose": "wave",
+                "mood": "smug",
+                "x": 0.7,
+                "prop": "none"
+              },
+              "bg": "toon_garagexmas_spot",
+              "cam": "dutch",
+              "hi": "WAVES AGAIN"
+            },
+            {
+              "head": "PERFECTLY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "pain",
+                "x": 0.3
+              },
+              "bg": "toon_garagexmas_spot",
+              "cam": "vertigo",
+              "hi": "PARKED",
+              "on": "pretzel"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast",
+        "reveal": true
+      }
+    ],
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_garagexmas",
+      "descripcion": "Garaje multinivel de centro comercial en Nochebuena al anochecer: suelo de hormigón con líneas amarillas y blancas, plazas ocupadas por coches con luces navideñas, pilares de hormigón en retícula y rampas que suben y bajan. Cuatro lados abiertos con muretes bajos de hormigón al norte, sur, este y oeste y columnas en las esquinas; techo de losa de hormigón sobre el nivel con vigas, tubos fluorescentes, cámaras y pancartas rojas y verdes de MERRY CHRISTMAS colgando. Por las aberturas entre pilares se ve en todas direcciones el exterior: fachada iluminada del centro comercial con árbol de Navidad gigante, aparcamiento nevado, calles con semáforos, farolas, coches entrando con intermitentes y cielo azul oscuro de diciembre."
+    },
+    {
+      "id": "toon_garagexmas_spot",
+      "descripcion": "Plaza libre recién liberada en la planta tres del mismo garaje navideño, vista cercana para un enfrentamiento educado entre coches: suelo de hormigón marcado con líneas blancas, un cono naranja, una furgoneta retrocediendo de la plaza, coches con intermitentes encendidos a ambos lados y pancartas de Navidad en los pilares. Cuatro lados con muretes bajos al norte, sur, este y oeste, esquinas con columnas y señales de LEVEL 3; techo bajo de losa con vigas, luces fluorescentes y guirnaldas colgando sobre la plaza. Las aberturas laterales actúan como ventanas hacia el exterior en todas direcciones: la entrada del centro comercial iluminada, shoppers con bolsas cruzando, nieve en las aceras, farolas y el cielo de diciembre al fondo."
+    },
+    {
+      "id": "toon_malldoors",
+      "descripcion": "Vestíbulo de la entrada principal del centro comercial en Nochebuena: puertas automáticas de cristal en el centro, directorio grande del centro comercial a un lado, corral de carritos de la compra, shoppers con bolsas entrando y saliendo deprisa, alfombra roja y cartel de bienvenida navideño. Cuatro paredes completas al norte, sur, este y oeste con paneles claros, escaparates y carteleras; techo alto con lucernario, vigas claras y lámparas colgantes con guirnaldas. Las puertas y ventanas de cristal muestran el exterior en todas direcciones a través del vestíbulo: el garaje multinivel enfrente con coches dando vueltas, calle nevada, semáforos, árbol de Navidad exterior y cielo azul oscuro de diciembre."
+    },
+    {
+      "id": "toon_garagexmas_far",
+      "descripcion": "Nivel superior lejano y casi vacío del garaje, a dos millas andando de la entrada según el chiste visual: suelo de hormigón frío con líneas descoloridas, pocas plazas ocupadas muy separadas, montones de nieve sucia junto a los pilares, una rampa larga y carteles de Navidad despegándose. Cuatro lados abiertos con muretes bajos al norte, sur, este y oeste y columnas en retícula; techo de losa de hormigón con vigas, fluorescentes parpadeantes y pancartas de MERRY CHRISTMAS. Por las aberturas laterales se ve el exterior en todas direcciones: la fachada lejana del centro comercial con su rótulo iluminado, el árbol gigante, calles nevadas con coches, farolas y cielo de diciembre."
+    },
+    {
+      "id": "toon_candledisplay",
+      "descripcion": "Interior de una tienda de velas y regalos dentro del centro comercial en Nochebuena: mesa central baja llena de velas encendidas de colores y tamaños distintos, estanterías con velas, cajas de regalo y carteles de última hora, una clienta con bolsas mirando el expositor. Cuatro paredes completas al norte, sur, este y oeste con estanterías, paneles de madera clara y espejos; techo con focos cálidos, vigas vistas y guirnaldas navideñas colgando. El escaparate y las ventanas de la tienda dan al pasillo del centro comercial en todas direcciones visibles: shoppers corriendo, la entrada principal al fondo, el directorio iluminado, decoración de Navidad y, a través de las puertas lejanas, la calle nevada y el garaje de diciembre."
+    }
+  ],
+  "errores": [],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 1,
+  "idea": {
+    "title": "Earl's Diary: Christmas Eve Parking Hunt",
+    "premise": "What if Earl kept a diary of circling a mall parking garage for two hours on Christmas Eve and lost to a guy in a reindeer sweater?",
+    "format": "diary",
+    "cold_open": "Mid-action: 4:12 p.m., Earl is on lap 19 of the mall garage, hazard lights on, watching a spot open like it is the Super Bowl. 'You came for one gift, right?'",
+    "beats": [
+      "4:00 p.m.: You enter the garage confident, because you have circled this exact level since you were 16.",
+      "4:18 p.m.: A spot opens, a minivan reverses out, and three cars including yours form a polite standoff with blinking lights.",
+      "4:37 p.m.: The reindeer-sweater guy walks slowly to a closer spot, eats a pretzel, and waves you past like a parade float.",
+      "5:05 p.m.: You offer a stranger $20 to 'guard' a spot with his shopping cart, and he immediately raises it to $40.",
+      "5:44 p.m.: You finally park two miles away, sprint inside, and the gift you needed is sold out, so you buy a scented candle and call it 'intentional.'",
+      "6:30 p.m.: You return to your car to find the reindeer guy parked perfectly, pretzel finished, waving at you again."
+    ],
+    "sets": [
+      "multi-level mall parking garage with Christmas banners",
+      "parking garage elevator lobby with mall directory",
+      "mall entrance doors with last-minute shoppers rushing in",
+      "store candle display table on Christmas Eve"
+    ],
+    "topical": "2026-12-24 Christmas Eve",
+    "why_viral": "The Christmas Eve parking circle is a shared American trauma; time-stamped laps and the pretzel guy make the frustration instantly comic."
+  },
+  "por_que": "Mecánica 'Diario/Rivalidad': formato life_story con secundario (tipo del suéter), ascenso/caída épica en aparcamiento navideño, usa cast 'secondary' y topic 'rivalry'.",
+  "revisor": {
+    "nota": 3,
+    "problemas": [
+      "No hay escalada absurda ni final físico/ridículo: termina en derrota mundana (vela, pretzel), no en caja tamaño Kansas, dragón o funeral.",
+      "Falta 'reacción desproporcionada de instituciones/gente' (FBI, cura, secta, tanques): Gary es solo un vecino pesado, no una fuerza caótica.",
+      "El chiste de la vela 'intentional' es amargo/realista (Luis odia 'lo amargo': facturas médicas, derrotas tristes).",
+      "No hay mecánica de chiste distinta ni objeto/tecnología que se rebela (Luis gusta: nevera inteligente, Alexa literal, timbre Ring).",
+      "El formato 'POV: You circle...' es genérico TikTok, no voz Earl 'What if...' con remate en cada frase."
+    ],
+    "arreglos": [
+      "Convierte el garaje en entidad viva: la barrera no sube hasta que Earl paga en sangre/órganos o el coche (Tesla) se niega a aparcar y se va solo a Ohio (idea aprobada).",
+      "Sube a Gary a categoría 'institución': es el 'Sheriff del Parking' con SWAT, dron y perrito caliente; le multa por 'respirar mi aire acondicionado'.",
+      "Escalada física: Earl ofrece $20 -> $40 -> su riñón -> Gary llama a la Reserva Federal / FBI (idea: 'no ice -> FBI').",
+      "Final absurdo: Earl aparca en el techo, suelta el freno de mano y el coche baja rodando hasta el salón de su casa (idea: 'casa le denuncia'), Gary le saluda desde el sofá comiendo el pretzel.",
+      "Añade remate 'Real fact' estilo Earl: 'Real fact: el 14% de los divorcios en EE. UU. empiezan por una plaza de aparcamiento. El otro 86% es porque la nevera te delató.'"
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "revisar humor"
+}

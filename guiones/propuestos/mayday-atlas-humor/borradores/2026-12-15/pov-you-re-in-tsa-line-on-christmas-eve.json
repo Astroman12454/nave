@@ -1,0 +1,416 @@
+{
+  "episode": {
+    "episode_id": "2026-12-15-tsa-christmas-eve-01-en",
+    "title": "I Paid $189 to Fly Home Barefoot",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": false,
+    "hook": {
+      "type": "ending_first"
+    },
+    "upgrades": [
+      "squash_stretch"
+    ],
+    "experiment": "Spiral TSA navideño: Gary perfecto contra el sistema, $189 y puerta lejana",
+    "exp": {
+      "opening": "climax_first",
+      "format": "spiral",
+      "ending": "cliffhanger",
+      "fact": "none",
+      "length": "short",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "fast",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "number",
+      "cast": "secondary",
+      "upgrade": "squash_stretch",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke"
+    },
+    "protagonist": {
+      "name": "Earl",
+      "goal": "Fly home for Christmas without losing shoes, belt or dignity"
+    },
+    "promise": {
+      "line": "Barefoot Earl versus perfect Gary at TSA on Christmas Eve",
+      "payoff": "s7"
+    },
+    "characters": [],
+    "sources": [],
+    "claims": [],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "Barefoot, belt in teeth, beepers scream your name.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_scanner",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "BAREFOOT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_scanner",
+              "cam": "whip",
+              "hi": "BELT IN TEETH"
+            },
+            {
+              "head": "BEEPERS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.5
+              },
+              "bg": "toon_scanner",
+              "cam": "orbit",
+              "hi": "SCREAM YOU",
+              "on": "beepers"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s2",
+        "narration": "Rewind. You wanted Christmas home, genius.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_tsa",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "REWIND",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_tsa",
+              "cam": "dutch",
+              "hi": "CHRISTMAS HOME"
+            },
+            {
+              "head": "YOU WANTED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "scared",
+                "x": 0.5
+              },
+              "bg": "toon_tsa",
+              "cam": "track",
+              "hi": "HOME GENIUS",
+              "on": "wanted"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s3",
+        "narration": "I stripped shoes, watch in forty seconds.",
+        "speaker": "secondary",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_tsa",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "GARY STRIPPED",
+              "graphic": {
+                "type": "mascot",
+                "who": "secondary",
+                "pose": "flex",
+                "mood": "smug",
+                "x": 0.7,
+                "prop": "none"
+              },
+              "bg": "toon_tsa",
+              "cam": "crane",
+              "hi": "FORTY SECONDS"
+            },
+            {
+              "head": "SHOES OFF",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_tsa",
+              "cam": "spin",
+              "hi": "WATCH TOO",
+              "on": "shoes"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s4",
+        "narration": "Your tray escapes; coins beep three pockets.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_tsa",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "TRAY ESCAPES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_tsa",
+              "cam": "vertigo",
+              "hi": "SLIDING AWAY"
+            },
+            {
+              "head": "COINS BEEP",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "tread",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "bg": "toon_tsa",
+              "cam": "whip",
+              "hi": "THREE POCKETS",
+              "on": "coins"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s5",
+        "narration": "Squats. Fruitcake brick with bow.",
+        "speaker": "secondary",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_scanner",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SQUATS NOW",
+              "graphic": {
+                "type": "mascot",
+                "who": "secondary",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.7,
+                "prop": "none"
+              },
+              "bg": "toon_scanner",
+              "cam": "orbit",
+              "hi": "BRICK BOW"
+            },
+            {
+              "head": "FRUITCAKE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_bench",
+              "cam": "dutch",
+              "hi": "BRICK WITH BOW",
+              "on": "Fruitcake"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s6",
+        "narration": "Agent pushes PreCheck: $189, repeat problem.",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_bench",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "AGENT PUSHES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "bg": "toon_bench",
+              "cam": "track",
+              "hi": "PRECHECK DEAL"
+            },
+            {
+              "head": "189 OFFER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.5
+              },
+              "bg": "toon_bench",
+              "cam": "crane",
+              "hi": "REPEAT PROBLEM",
+              "on": "repeat"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast"
+      },
+      {
+        "id": "s7",
+        "narration": "Gate far away, boarding barefoot. Part 2?",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_gate",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "GATE FAR",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "bg": "toon_gate",
+              "cam": "spin",
+              "hi": "BOARDING NOW"
+            },
+            {
+              "head": "BOARDING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "tread",
+                "mood": "fear",
+                "x": 0.5
+              },
+              "bg": "toon_gate",
+              "cam": "vertigo",
+              "hi": "BAREFOOT",
+              "on": "boarding"
+            },
+            {
+              "head": "PART 2",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.62
+              },
+              "bg": "toon_gate",
+              "cam": "whip",
+              "hi": "RUN NOW",
+              "on": "Part"
+            }
+          ]
+        },
+        "framing": true,
+        "pace": "fast",
+        "reveal": true
+      }
+    ],
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_tsa",
+      "descripcion": "Checkpoint aeroportuario completo en 3D: pared frontal con cinta transportadora metálica, escáner de equipaje, bandejas grises vacías y letreros de seguridad; pared trasera con fila de viajeros, mostradores y puertas de acceso; paredes laterales con ventanales altos, carteles navideños y máquinas de rayos X; techo con paneles luminosos, cámaras y altavoces. Por las ventanas se ven la pista nevada, aviones, torres de control y cielo invernal, con exteriores continuos en todas direcciones."
+    },
+    {
+      "id": "toon_scanner",
+      "descripcion": "Arco de escáner corporal completo en 3D: pared frontal con el arco luminoso rojo y amarillo, sensores verticales y plataformas para pies descalzos; pared trasera con cabina de revisión, cortinas y señal de alarma; paredes laterales con paneles técnicos, conos, carteles de instrucciones y luces parpadeantes; techo con focos, cámaras y conductos. Por los ventanales laterales y traseros se ven la terminal, la pista, aviones despegando y exteriores nevados en todas direcciones."
+    },
+    {
+      "id": "toon_bench",
+      "descripcion": "Banco de recomposición completo en 3D: pared frontal con mesa larga de acero cubierta de cinturones, portátiles, zapatos, monedas y bandejas; pared trasera con estanterías de equipaje retenido, maletas abiertas y un fruitcake con lazo; paredes laterales con bancos, papeleras, carteles de PreCheck y ventanales; techo con luces fluorescentes y cámaras. Por las ventanas se ven la pista, aviones, autobuses de terminal y cielo de Nochebuena, con exteriores en todas direcciones."
+    },
+    {
+      "id": "toon_gate",
+      "descripcion": "Sala de embarque completa en 3D: pared frontal con mostrador de puerta, pantalla de vuelos y puerta de embarque al fondo; pared trasera con pasillo largo, tiendas cerradas y carteles direccionales; paredes laterales con filas de asientos, un pequeño árbol de Navidad con luces y ventanales enormes; techo con vigas, paneles luminosos y altavoces. Por las ventanas se ven aviones en la pista nevada, torres, vehículos de servicio y el cielo invernal, con exteriores continuos en todas direcciones."
+    }
+  ],
+  "errores": [],
+  "modelo": "openrouter/meta/muse-ember-1.1:free",
+  "intentos": 1,
+  "idea": {
+    "title": "POV: You're in TSA Line on Christmas Eve",
+    "premise": "What if your Christmas Eve flight home turned into a TSA strip search for your belt, coins, and dignity while everyone behind you sighs in rhythm?",
+    "format": "pov",
+    "cold_open": "Mid-action: Earl is shoeless, belt in his teeth, holding a tray of coins, a laptop, and Grandma's fruitcake as the alarm beeps. 'You just wanted to fly home for Christmas, genius.'",
+    "beats": [
+      "You take off your shoes, belt, watch, and hoodie, and the tray starts sliding away without you.",
+      "You beep once for the coins you forgot in three pockets, and now you are doing squats for a pat-down.",
+      "The guy behind you has already taken off everything except his confidence, and he is somehow through in 40 seconds.",
+      "Your carry-on gets pulled because the fruitcake looks exactly like a brick with a bow on it.",
+      "An agent offers you TSA PreCheck right there for $189 because, quote, 'you look like a repeat problem.'",
+      "You finally reach the gate barefoot and beltless, holding warm fruitcake, and your flight is boarding at the far end of the airport."
+    ],
+    "sets": [
+      "airport security checkpoint with conveyor belt and shoe trays",
+      "full-body scanner archway with beeping lights",
+      "repacking bench covered in belts and laptops",
+      "departure gate seating area with a small Christmas tree"
+    ],
+    "topical": "2026-12-24 Christmas Eve travel",
+    "why_viral": "Everyone has lived the shoe-belt-laptop ritual; barefoot Earl at the scanner is instantly recognizable and shareable for holiday travelers."
+  },
+  "por_que": "Mecánica 'POV rítmico': institución (TSA) reacciona desproporcionada (cacheo por monedas) y la gente suspira a compás, gag visual y sonoro escalable.",
+  "revisor": {
+    "nota": 4,
+    "problemas": [
+      "No hay escalada absurda: se queda en molestias reales (TSA, PreCheck, puerta lejos) sin derivar en lo imposible (FBI, secta, dragón, caja Kansas, funeral).",
+      "Estructura 'Rewind' frena el arranque: empiezas en el clímax visual (s1) y bajamos a anécdota lineal sin subir la apuesta.",
+      "Final en 'Part 2?': Luis veta segundas partes; el vídeo debe cerrar con remate físico cerrado y definitivo.",
+      "Chistes sueltos sin mecánica única: squats con fruitcake, bandeja escapa, upsell PreCheck... no hay una 'regla del juego' que se rompa hasta lo físico e imparable.",
+      "Poco 'Earl': suena a stand-up observacional genérico, no a 'What if...' con consecuencia desproporcionada e institucional."
+    ],
+    "arreglos": [
+      "Elige una mecánica única: ej. 'El fruitcake es arma densa → TSA lo clasifica WMD → evacuación terminal → dron te lleva al avión → aterriza en chimenea de tu suegra'.",
+      "Corta el 'Rewind': arranca en la fila y sube la apuesta en CADA frase (objeto → reacción institución → consecuencia física → final absurdo).",
+      "Remate físico cerrado sin 'Part 2': tú, descalzo, en trineo de bandejas TSA tirado por perros detectores, entrando por la chimenea con el fruitcake intacto y el cinturón en los dientes.",
+      "Que la institución reaccione desproporcionada: el fruitcake activa alarma nuclear, SWAT te envuelve en papel burbuja, te facturan como equipaje especial.",
+      "Usa gesto cotidiano muy americano (TSA, fruitcake, PreCheck) pero llévalo al límite físico: la banda transportadora te traga y te escupe en el Polo Norte."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "revisar humor"
+}
