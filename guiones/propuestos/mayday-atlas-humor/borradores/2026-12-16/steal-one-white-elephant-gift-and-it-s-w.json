@@ -1,0 +1,518 @@
+{
+  "episode": {
+    "episode_id": "2026-12-16-office-candle-war-01-en",
+    "title": "What If You Started an Office Gift War Over a Candle?",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "upgrades": [
+      "pop_words"
+    ],
+    "captions_style": "karaoke",
+    "loop": true,
+    "experiment": "Espiral two_sides (Accounting vs HR) con bold_claim en 2ª persona, loop final, stadium, pop_words, sin dato real",
+    "exp": {
+      "opening": "bold_claim",
+      "format": "spiral",
+      "ending": "loop",
+      "fact": "none",
+      "length": "long",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "build",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "what_if",
+      "cast": "solo",
+      "upgrade": "pop_words",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "protagonist": {
+      "name": "Earl",
+      "goal": "Ganarle la guerra de regalos a Gary y quedarse la vela"
+    },
+    "promise": {
+      "line": "You'll see which side actually wins the office candle war.",
+      "payoff": "s9"
+    },
+    "characters": [],
+    "claims": [],
+    "sources": [],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "You are officially at war with Gary over a candle.",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_officefloor",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "AT WAR",
+              "hi": "OVER A CANDLE",
+              "bg": "toon_officefloor",
+              "cam": "whip",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "angry",
+                "x": 0.36
+              },
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "It was one candle. Gary had already named it Gerald.",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cubicle",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "ONE CANDLE",
+              "hi": "GARY'S DESK",
+              "bg": "toon_cubicle",
+              "cam": "orbit",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.42
+              },
+              "on": "It"
+            },
+            {
+              "head": "HE NAMED IT",
+              "hi": "GERALD",
+              "bg": "toon_officefloor",
+              "cam": "dutch",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "pain",
+                "x": 0.5
+              },
+              "on": "Gary"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "By lunch, Accounting picks a side. HR digs a trench through the copy room.",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_breakroom",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "ACCOUNTING",
+              "hi": "PICKS A SIDE",
+              "bg": "toon_breakroom",
+              "cam": "track",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "smug",
+                "x": 0.38
+              },
+              "on": "By"
+            },
+            {
+              "head": "HR DIGS A",
+              "hi": "TRENCH",
+              "bg": "toon_copyroom",
+              "cam": "crane",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "panic",
+                  "mood": "scared",
+                  "x": 0.5
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "DIG",
+                    "DIG",
+                    "DIG"
+                  ]
+                }
+              ],
+              "on": "HR",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "Thursday, you send a fruitcake peace offering. Accounting eats it. HR takes shrapnel.",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_boardroom",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PEACE OFFER",
+              "hi": "FRUITCAKE",
+              "bg": "toon_boardroom",
+              "cam": "spin",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "on": "Thursday"
+            },
+            {
+              "head": "EATEN IN",
+              "hi": "NINE BITES",
+              "bg": "toon_copyroom",
+              "cam": "vertigo",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.5
+              },
+              "on": "Accounting"
+            },
+            {
+              "head": "HR TAKES",
+              "hi": "SHRAPNEL",
+              "bg": "toon_breakroom",
+              "cam": "whip",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "fall",
+                  "mood": "pain",
+                  "x": 0.44
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "CLACK",
+                    "THWIP",
+                    "TINK"
+                  ]
+                }
+              ],
+              "on": "HR"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "Friday, the candle smoke relocates your liver to your shoulder.",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cubicle",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "LIVER MOVED",
+              "hi": "TO SHOULDER",
+              "bg": "toon_cubicle",
+              "cam": "orbit",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "on": "Friday",
+              "hi_tone": "red"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s6",
+        "narration": "Sales builds a Gerald statue out of staplers. It's taller than HR.",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_officefloor",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "GERALD STATUE",
+              "hi": "STAPLERS",
+              "bg": "toon_officefloor",
+              "cam": "track",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "shrug",
+                  "mood": "smug",
+                  "x": 0.4
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "CLACK",
+                    "CLACK"
+                  ]
+                }
+              ],
+              "on": "Sales"
+            },
+            {
+              "head": "TALLER THAN",
+              "hi": "TALLER THAN HR",
+              "bg": "toon_copyroom",
+              "cam": "crane",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "on": "It's"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s7",
+        "narration": "Eight days to Christmas. The trench is load-bearing now.",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cubicle",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "8 DAYS LEFT",
+              "hi": "TO CHRISTMAS",
+              "bg": "toon_cubicle",
+              "cam": "dutch",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "fear",
+                "x": 0.36
+              },
+              "on": "Eight"
+            },
+            {
+              "head": "TRENCH IS",
+              "hi": "LOAD-BEARING",
+              "bg": "toon_copyroom",
+              "cam": "vertigo",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "flex",
+                  "mood": "shock",
+                  "x": 0.5
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "CREEEAK",
+                    "CRACK"
+                  ]
+                }
+              ],
+              "on": "The"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s8",
+        "narration": "Nobody wins. Gerald wins. Gerald is scented.",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_boardroom",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "NOBODY WINS",
+              "hi": "",
+              "bg": "toon_boardroom",
+              "cam": "spin",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "shock",
+                "x": 0.42
+              },
+              "on": "Nobody"
+            },
+            {
+              "head": "GERALD WINS",
+              "hi": "SCENTED",
+              "bg": "toon_cubicle",
+              "cam": "orbit",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "on": "Gerald",
+              "hi_tone": "red"
+            }
+          ]
+        },
+        "pace": "fast"
+      },
+      {
+        "id": "s9",
+        "narration": "You light Gerald in the parking lot at 5 p.m., and every December the whole office whispers it with you.",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_parkinglot",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "5 P.M.",
+              "hi": "PARKING LOT",
+              "bg": "toon_parkinglot",
+              "cam": "crane",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "smug",
+                "x": 0.4
+              },
+              "on": "You"
+            },
+            {
+              "head": "SAY IT WITH",
+              "hi": "EVERYONE",
+              "bg": "toon_officefloor",
+              "cam": "whip",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "wave",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "on": "and"
+            }
+          ]
+        },
+        "reveal": true,
+        "pace": "fast"
+      }
+    ]
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_officefloor",
+      "descripcion": "Planta abierta de oficina, viernes antes de Navidad. Suelo de moqueta gris con cables de red asomando por escotillas; techo de falsos techos con paneles fluorescentes parpadeantes, rejillas de ventilación y una guirnalda colgada torcida. Pared norte: cristal de suelo a techo con vistas al aparcamiento nevado, el edificio de ladrillo de enfrente y un camión de reparto descargando. Pared sur: muro beige con tres pósters motivacionales enmarcados, un reloj de pared gigante y la máquina expendedora que traga monedas. Pared este: mamparo de cristal con la puerta de la sala de juntas, filas de escritorios con monitores y la mesa del amigo invisible atiborrada de paquetes con lazo rojo. Pared oeste: pasillo a los banquillos de ascensores, carteles de 'Employee of the Month' y el árbol de la oficina con luces intermitentes. Piezas a escala: 24 cubículos de separata azul-gris, sillas giratorias, plantas mortecinas, rotulador con 'SECRET SANTA' escrito en el cristal, confeti de papel y una pila de correos internos sin abrir."
+    },
+    {
+      "id": "toon_cubicle",
+      "descripcion": "Isla de cubículo en la esquina noreste de la planta, el territorio de Gary. Tres separatas de tela gris azulada de metro y medio, pinchadas de chinchetas y post-its de colores; la cuarta pared es un cristal interior con una pizarra blanca donde alguien escribió 'GERALD 2026' en rotulador azul. Techo: falsos techos con un panel fluorescente que zumba y un detector de humo parpadeando. Por el cristal se ve la planta abierta, la mesa del amigo invisible y, al fondo, el cristal norte con el aparcamiento nevado y los coches con escarcha. Piezas: escritorio laminado con monitor, teclado con migas, portamuestras de perfumes, la vela envuelta en papel de seda, una etiqueta de mesa con nombre, caja de bolígrafos, taza con el logo de la empresa y una foto familiar enmarcada demasiado grande."
+    },
+    {
+      "id": "toon_copyroom",
+      "descripcion": "Habitación pequeña de copistería convertida en trinchera. Paredes de bloque pintadas de blanco con manchas de tóner y marcas de altura hechas con rotulador; techo bajo con tubo fluorescente y un conducto de ventilación que gotea polvo. No hay ventana al exterior: hay una ventana alta y esmerilada que da al pasillo y, entreabierta, se ve la planta abierta y el cristal norte con el aparcamiento. En el centro, una zanja de medio metro excavada en la moqueta con sacos hechos de resmas de papel A4, la copiadora multifunción volcada como búnker y una caja de cartón con 'RRHH' pintado en el lateral. Piezas: estanterías metálicas con tóner y cartuchos, cubos llenos de papel atascado, cables de red por el suelo, un ventilador de sobremesa que mueve la nube de polvo, y una bandera blanca hecha con una hoja impresa 'Reminder: update your timesheet'."
+    },
+    {
+      "id": "toon_boardroom",
+      "descripcion": "Sala de juntas usada para negociaciones de paz. Mesa de nogal larga con diez sillas giratorias de cuero negro; pared norte con persianas de lama semicerradas que dejan entrar la luz anaranjada de las cinco y, entre las lamas, las cubiertas del aparcamiento y la antena de telefonía del edificio vecino. Pared sur con pizarra blanca donde se lee 'ARMISTICE? (TAL VEZ)' y un soporte con la televisión apagada; pared este con credenza de madera, florero de plástico y el dispensador de agua con el botellín tambaleando; pared oeste con puerta de doble hoja y el cartel 'NO PHONES IN THE ROOM'. Techo con paneles LED y una pantalla de proyector bajada a medio camino. Sobre la mesa: un pastel de navidad cortado en nueve porciones desiguales, dos cafés derramados, un puzla de 1000 piezas sin terminar y dos sillas volcadas."
+    },
+    {
+      "id": "toon_breakroom",
+      "descripcion": "Zona de comedor fortificada. Paredes de azulejo blanco con salpicaduras de café y una grieta en la esquina; techo con lámpara empotrada y un altavoz que suena el mismo jingle desde 2019. Pared norte con ventana grande al aparcamiento nevado y a los coches con escarcha; pared sur con la nevera abarrotada de táperes de comida china y la máquina de café industrial goteando; pared este con el microondas, el fregadero lleno y una torre de bolsas de basura; pared oeste con las expendedoras y la pizarra del 'Menú del mes' borrosa. En el centro, un muro de sacos construido con tazas de cerámica y manuales de procedimientos, y la mesa de微观... corregido: sobre la mesa redonda, un tablero de ajedrez con piezas de goma EVA y dos sillas arrastradas como troneras."
+    },
+    {
+      "id": "toon_parkinglot",
+      "descripcion": "Aparcamiento de la oficina a las 17:00 de diciembre. Asfalto gris con líneas pintadas descoloridas, manchas de agua congelada y nieve sucia apilada en los bordes; farolas de poste alto con luz anaranjada ya encendida y cielo de invierno con franja naranja en el horizonte y nubes grises arriba. Al norte, la fachada de ladrillo y cristal del edificio de oficinas con la puerta giratoria, la bandera de la empresa y el letrero de parodia 'GLOBEX OFFICE PARK'. Al sur, la calle con tráfico pasando, un semáforo y el bordillo con el contenedor de reciclaje. Al este, un centro comercial de una planta con cartel de neón 'PRETZEL 24H' y el aparcamiento de dos plantas. Al oeste, una gasolinera con el rótulo encendido y un banco de madera con charco congelado. Piezas: cuatro coches berreados con escarcha, un carrito de la compra suelto, un cono naranja caído y huellas de botas cruzándolo todo en diagonal."
+    }
+  ],
+  "errores": [],
+  "modelo": "nvidia/qwen/qwen4-35b-a3b",
+  "intentos": 1,
+  "idea": {
+    "title": "Steal one White Elephant gift, and it's war",
+    "format": "story",
+    "premise": "Earl le quita un regalo a Gary en el amigo invisible de la oficina y los dos acaban en guerra declarada por una vela.",
+    "cold_open": "Earl con una vela en las manos y toda la oficina en silencio: «Steal one gift, and it's war.»",
+    "beats": [
+      "Steal one gift, and it's war.",
+      "It was a candle. Gary had already named it.",
+      "By lunch, accounting picked a side. HR dug a trench.",
+      "They sent a peace offer. It was a fruitcake. We took heavy damage.",
+      "I won the candle. It's scented. It smells like Gary."
+    ],
+    "sets": [
+      "toon_office",
+      "toon_boardroom",
+      "toon_war_yard"
+    ],
+    "topical": "fiestas de oficina, antes del 24-12",
+    "why_viral": "Todo el mundo ha vivido el regalo robado de la oficina.",
+    "claude": "RECOMENDADA 1 (Claude 16-12): gesto mínimo → consecuencia enorme, con Gary; 15–20 s."
+  },
+  "por_que": "Gesto cotidiano (White Elephant) que escala a consecuencia física absurda (guerra declarada por vela) con secundario recurrente (Gary/vecino), mecánica de escalada bélica por objeto tonto.",
+  "revisor": {
+    "nota": 6,
+    "problemas": [
+      "Arranque lento: tres frases de setup 'The Office' estándar sin remate visual ni voz Earl (s1-s3).",
+      "Earl es espectador pasivo: del s3 al s7 le pasan cosas (hígado, trinchera, estatua) sin que él actúe, reaccione con su paletismo o sufra el objeto rebelde en carne propia.",
+      "Final verbal/lore ('susurran'), no gag físico/visual: falta el escape en canoa, la prisión miniatura o el fee del abrazo.",
+      "Gary (rival secundario) desaparece en s2: se vende 'Earl vs Gary' y se entrega 'Departamentos vs Vela', rompe el cast 'secondary'.",
+      "Mecánica 'oficina se radicaliza' genérica: falta el toque 'objeto/tech se rebela contra Earl específicamente' (el humo mueve su hígado bien, pero el resto es ruido de fondo)."
+    ],
+    "arreglos": [
+      "s1: Earl enciende vela 'Gerald' → sensor de humo le cobra alquiler por 'apartamento aromático'.",
+      "s2: Gary secuestra a Gerald → Earl firma declaración de guerra en formulario HR-666 con crayón.",
+      "s3: Contabilidad congela su nómina en cera derretida; RRHH cava trinchera *con la fotocopiadora* (objeto rebelde).",
+      "s4: Earl contraataca con fruitcake radiactivo de gasolinera; Contabilidad lo come y brillan en la oscuridad.",
+      "s5: Humo de Gerald mueve su hígado al hombro *y le susurra tips de cripto* (consecuencia física + absurdo).",
+      "s6: Ventas erige estatua de grapas que cobra vida, pide ascenso y denuncia a Earl por acoso olfativo.",
+      "s7: Trinchera se vuelve estructural: el CEO entra a la oficina *por la trinchera* a lomos de la fotocopiadora.",
+      "s8: Earl apaga a Gerald con café quemado de gasolinera → la vela resucita en el parking con llama azul.",
+      "s9: Loop: cada 5 p.m. diciembre Earl y la estatua de grapas encienden a Gerald; el humo escribe su bonus anual en la nieve del parking."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "revisar humor"
+}

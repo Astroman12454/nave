@@ -86,6 +86,144 @@
       "topical": "",
       "why_viral": "Vergüenza que todos han pasado.",
       "claude": "Buena (Claude 16-12): vergüenza social reconocible; el saludo vuelve como callback. No pasar de 30 s."
+    },
+    {
+      "title": "What if you struck gold in 1849 and lost it to coffee?",
+      "premise": "Earl cuenta su vida en saltos de época: encuentra oro en 1849 y cada década aparece una ventanilla de café que se lleva una fortuna entera.",
+      "format": "life_story (saltos de tiempo + gag recurrente)",
+      "cold_open": "Fotograma: Earl con sombrero de payés minero en un arroyo de 1849, un pepita del tamaño de un jamón en la mano. Primera frase: \"I pulled enough gold in 1849 to buy a mountain — and I was broke by Tuesday.\"",
+      "beats": [
+        "1849: Earl saca una pepita del tamaño de un jamón, la llama Kevin y la llama 'mi jubilación'; la jubilación dura nueve días.",
+        "1852: compra una mina, una mula y un sombrero; la mula cuesta más que la mina y el sombrero cuesta más que la mula.",
+        "1893: en la Feria Mundial cambia la mina entera por un cono de azúcar y un paseo: \"un dólar por azúcar, y dije que sí dos veces\".",
+        "1957: en el drive-in paga con la pepita, la camarera le devuelve 38 céntimos, un pitillo y un batido que no pidió.",
+        "1998: en el food court del centro comercial la pepita ya son cuatro pretzels y una fuente sin sirope.",
+        "2026: última pepita, cola del drive-thru, el cartel dice $18 y Earl lo suelta sin decir ni una palabra.",
+        "Hoy él es el que cobra en esa ventanilla, el cartel sigue diciendo $18, y detrás hay una pepita del tamaño de un jamón llamada Kevin."
+      ],
+      "sets": [
+        "Campamento aurífero de 1849: arroyo, batea, tienda de lona y cartel parodia 'Gold Creek Co.'",
+        "Alameda de feria de 1893: noria parodia, carrito de azúcar de algodón, globos",
+        "Drive-in de 1957: capós de coche, ventanilla de neón con camarera, jukebox",
+        "Food court de 1998: puesto de pretzels parodia y máquina de sirope sin sirope",
+        "Carril de drive-thru de café 2026 con logo parodia y cartel de $18"
+      ],
+      "topical": "",
+      "why_viral": "El formato 'tu vida entera en un minuto' ya funcionó con países, y aquí el salto de época viene con dinero, precios inflados y un gag que cierra en bucle con el primer fotograma."
+    },
+    {
+      "title": "What if aliens abducted you and you sold them a timeshare?",
+      "premise": "Earl es abducido a las 2 de la mañana, pero en vez de entrar en pánico saca folletos y les vende tres semanas en un lago que no existe.",
+      "format": "story (in medias res, giro final en corte seco)",
+      "cold_open": "Fotograma: Earl flotando dentro de un haz de luz verde sobre un maizal, con un folleto plastificado en la mano. Primera frase: \"They took me at 2 a.m., and by 2:20 I'd put them on a payment plan.\"",
+      "beats": [
+        "El haz lo levanta a las 2 a.m. y lo primero que piensa no es el miedo, es '¿esta operación tiene un responsable?'.",
+        "Les hace una sola pregunta —'¿y aquí qué hacéis por diversión?'— y veinte minutos después ya tiene un folleto plastificado.",
+        "Oferta uno: vista al lago, tres semanas al año y desayuno gratis; el alienígena dice 'nosotros no comemos' y Earl responde 'mejor, eso es un descuento'.",
+        "Oferta dos: la madre del alienígena entra en una pantalla gigante y Earl suelta la frase de siempre: 'es el momento que no vas a tener dos veces'.",
+        "Oferta tres: regala un barco, preguntan qué es un barco, y Earl lo explica como en 2009 y sigue pagándolo.",
+        "Firman con un tentáculo: 400 años luz, cero entrada, los intereses se pagan con una luna pequeña.",
+        "Corte seco: un barco más grande se posa sobre el maizal, un traje baja con un folleto y dice 'señor, ¿le interesa un lago en—'"
+      ],
+      "sets": [
+        "Maizal de noche con haz de tractor verde y la vaquilla de Earl tirada en el suelo",
+        "Sala de ventas improvisada: sillas plegables, folletos plastificados y holograma de un lago",
+        "Cubierta de nave alienígena con pantallas verdes y una mesa de plegable en medio",
+        "Plataforma de aterrizaje con una nave del tamaño de una ciudad al fondo"
+      ],
+      "topical": "",
+      "why_viral": "Ciencia ficción cotidiana más el vendedor más odiado de EE. UU.; el papelito se invierte (él vende) y el remate corta a mitad de frase, lo que obliga a repetir."
+    },
+    {
+      "title": "Fake Ad: Earl vs. Dale — Christmas Eve Yard War PPV",
+      "premise": "Un falso anuncio de pago por visión narra la guerra de inflables de Nochebuena entre Earl y su vecino Dale, y cada asalto sale más caro que el anterior.",
+      "format": "fake_ad (anuncio de PPV con narración y subidas de precio)",
+      "cold_open": "Fotograma: gráfica de boxeo parodia con un Santa inflable y un muñeco de nieve frente a frente y el precio parpadeando. Voz de narrador: \"This Christmas Eve: one driveway, two inflatables, and a buy rate you'll think about.\"",
+      "beats": [
+        "Asalto uno: Dale cuelga un muñeco de nueve pies; Earl responde con Santa, y ese Santa tiene chimenea funcional.",
+        "Asalto dos: Dale añade renos; Earl añade un Santa que saluda, y el saludo derriba un buzón que no es de él.",
+        "Corte de patrocinador: 'Esta guerra la trae Bargain Barn Inflatables: envío en tres días, arrepentimiento en uno'.",
+        "Asalto tres: contratan a la misma empresa de inflables y los dos aparecen delante del mismo camión con treinta Santas dentro.",
+        "Subida de precio: '$49,99 te da los Santas; $89,99 te da la venganza del muñeco; $129,99 y lo ves con anuncios'.",
+        "Asalto final, 23:40: los dos inflables se enredan en el mismo arce y toda la calle sale con los móviles en la mano.",
+        "Por la mañana están fusionados en un Santa-muñeco, la calle se le saca fotos y Earl pone una caja: '$12,99 y no lo toques'."
+      ],
+      "sets": [
+        "Entrada suburbana con dos casas enfrente y un camino compartido en el centro",
+        "Jardín de Earl abarrotado de inflables con logo parodia 'Bargain Barn'",
+        "Jardín de Dale con su muñeco, renos y un medidor de ruido",
+        "Salón con televisor mostrando la gráfica del PPV y un cuenco de palomitas",
+        "La calle al amanecer con el Santa-muñeco fusionado y una cajita de donativos"
+      ],
+      "topical": "Christmas Eve (24-12-2026): guerra de decoraciones inflables de jardín",
+      "why_viral": "El envoltorio de PPV da remate cada tres segundos y sube la apuesta visual; la guerra de inflables es ritual americano de diciembre y el final físico es compartible."
+    },
+    {
+      "title": "Top 3 Guys Who Think a Four-Way Stop Is a Suggestion",
+      "premise": "Earl presenta su top 3 de conductores antisociales en un cruce de cuatro 'pare' y termina descubriendo que el número uno es él.",
+      "format": "top_list (cuenta atrás con giro de identidad)",
+      "cold_open": "Fotograma: Earl al volante señalando a cámara mientras cuatro coches llegan al cruce a la vez. Primera frase: \"Three guys who treat a four-way stop like a suggestion, and number one is driving this car.\"",
+      "beats": [
+        "Número 3: el que pasa lento justo para decir 'ups' — técnicamente paró, espiritualmente no paró.",
+        "Número 2: la camioneta que llega la última y conduce como si hubiera llegado la primera, porque su retrovisor mide más que tu coche.",
+        "Número 1: el que ya está en medio de la intersección con las intermitentes de emergencia puestas, esperando a que pases tú.",
+        "Revelación: el número 1 es Earl, y su defensa es 'tenía el intermitente puesto, eso es casi un permiso'.",
+        "Los cuatro coches se quedan en un pulso, luego desfilan, y luego hay un cumpleaños con tarta en mitad de la calzada.",
+        "El pueblo instala una rotonda y Earl la trata como un cruce de cuatro 'pare' y sale directo a un campo de maíz."
+      ],
+      "sets": [
+        "Cruce suburbano de cuatro 'stop' con cuatro coches de marcas parodia",
+        "Interior del coche de Earl: volante, intermitentes, GPS parodia",
+        "Vista aérea del atasco que se convierte en procesión",
+        "Ayuntamiento con el plano de una rotonda sobre la mesa",
+        "Campo de maíz con un coche de Earl atascado entre mazorcas"
+      ],
+      "topical": "",
+      "why_viral": "Todos han sufrido un cruce sin reglas y el giro 'el número uno eres tú' provoca comentarios con el propio top de cada espectador."
+    },
+    {
+      "title": "POV: You're Riding Shotgun While Earl Parallel Parks",
+      "premise": "El espectador va de copiloto mientras Earl aparca en paralelo y cada minuto hay más conos, más coches y más público.",
+      "format": "pov (reloj en pantalla + el espectador como rehén)",
+      "cold_open": "Fotograma: vista desde el asiento del copiloto de un hueco de aparcamiento ridículamente pequeño, con un cono naranja ya colocado fuera. Primera frase: \"Okay, we've got like thirty seconds.\"",
+      "beats": [
+        "Minuto uno: dice 'watch this' y aparca de reversa contra un cubo de basura que estaba ahí legalmente.",
+        "Minuto cuatro: conos en la calzada, las dos puertas abiertas y un señor en la acera que ya es árbitro oficial.",
+        "Minuto once: se forma gentío, tres móviles grabando y un crío le ofrece un dólar si gira el volante al revés.",
+        "Minuto diecinueve: llega un regulador de tráfico con chaleco porque la manzana entera está parada y un autobús está furioso.",
+        "Minuto veintiséis: lo clava perfecto, baja a celebrar y se come otro coche al aparcar hacia atrás.",
+        "Minuto treinta: pasa de largo porque 'ese hueco tenía un golpe', y la multitud aplaude como si hubiera ganado algo."
+      ],
+      "sets": [
+        "Calle del centro con hueco de aparcamiento y coches de marcas parodia",
+        "Interior del coche de Earl: volante, palanca de cambios y GPS parodia",
+        "Acera con cono, gentío creciente y un regulador con chaleco",
+        "Parquímetro y un autobús atrapado al fondo de la manzana"
+      ],
+      "topical": "",
+      "why_viral": "El POV con contador de minutos en pantalla retiene de principio a fin y el remate es un corte seco sin explicación, del tipo que se vuelve a ver."
+    },
+    {
+      "title": "How to Take a Test Drive Without Leaving With a Truck",
+      "premise": "Earl graba un falso tutorial sobre cómo hacer una prueba de conducción sin acabar comprándose una camioneta, y cada paso le compromete más.",
+      "format": "fake_tutorial (pasos que se acumulan en objetos y llaves)",
+      "cold_open": "Fotograma: Earl con los codos sobre el capó de una camioneta de logo parodia y la corbata aflojada. Primera frase: \"Step one: don't make eye contact with the keys. Step two: it's already too late.\"",
+      "beats": [
+        "Paso 1: entra y di 'solo estoy mirando' — esa es la segunda frase; la tercera siempre es un café que te regalan.",
+        "Paso 2: en la prueba menciona que tu camioneta vieja 'tiene problemas de espacio' — enhorabuena, acabas de pedir asientos.",
+        "Paso 3: preguntan si 'les calculamos los números', Earl dice que sí, y ya tiene una cuota por un camión del que hizo un discurso.",
+        "Paso 4: llega el gerente, le llama 'jefe' y Earl firma más rápido de lo que ha firmado en su vida, incluido su nombre.",
+        "Paso 5: regalos gratis — forro de caja, estribos y una garantía que cubre una radio que nunca pidió.",
+        "Paso final: llega a casa y en la entrada ya hay tres camionetas, un remolque de barco y un señor montando el enganche."
+      ],
+      "sets": [
+        "Salón de concesionario con pared de camionetas y lazos rojos, logo parodia",
+        "Pista de pruebas con conos y un vendedor con portapapeles",
+        "Oficina de financiación con cuarenta bolígrafos y una calculadora gigante",
+        "Entrada de la casa de Earl con tres camionetas, un remolque y un vecino curioseando"
+      ],
+      "topical": "",
+      "why_viral": "El tutorial falso da un remate por paso y el contador de llaves y objetos que se acumula en pantalla hace que la gente se quede a ver el desastre final."
     }
   ]
 }

@@ -23,16 +23,16 @@
   "estadistico": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-15 16:00",
+    "ultima": "2026-12-16 10:15",
     "ok": true,
-    "nota": "ánimo 🙂 (16.4 %)"
+    "nota": "ánimo 🙂 (17.7 %)"
   },
   "ideas-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-15 16:01",
+    "ultima": "2026-12-16 10:22",
     "ok": true,
-    "nota": "6 ideas (openrouter/meta/muse-ember-1.1:free)"
+    "nota": "6 ideas (nvidia/qwen/qwen4-35b-a3b)"
   },
   "guionista-humor": {
     "fallos_seguidos": 0,
