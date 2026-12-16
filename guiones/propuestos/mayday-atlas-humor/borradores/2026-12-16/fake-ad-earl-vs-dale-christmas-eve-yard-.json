@@ -1,0 +1,453 @@
+{
+  "episode": {
+    "episode_id": "2026-12-16-snowman-landlord-01-en",
+    "title": "POV: Your Neighbor's Snowman Is Earl's Landlord",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "upgrades": [
+      "rim_light"
+    ],
+    "captions_style": "karaoke",
+    "loop": false,
+    "experiment": "Espiral PPV navideño: bold_claim + two_sides con Gary + xray + remate en la calle, 48 palabras",
+    "exp": {
+      "opening": "bold_claim",
+      "format": "spiral",
+      "ending": "twist",
+      "fact": "none",
+      "length": "short",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "fast",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "secondary",
+      "upgrade": "rim_light",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "protagonist": {
+      "name": "Earl",
+      "goal": "Ganar la guerra de inflables de Nochebuena gastando menos que Gary"
+    },
+    "promise": {
+      "line": "Lo único que queda en medio del camino el 25 de diciembre cuesta $12,99 y no se toca.",
+      "payoff": "s7"
+    },
+    "claims": [],
+    "sources": [],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "Your neighbor's snowman is Earl's landlord now.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_driveway",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "NEW LANDLORD",
+              "hi": "IS SNOWMAN",
+              "bg": "toon_driveway",
+              "cam": "whip",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "shrug",
+                  "mood": "shock",
+                  "x": 0.36
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "RIIIIIP"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Earl answers with a Santa. Its chimney works.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_inflatableyard",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL ANSWERS",
+              "hi": "SANTA UP",
+              "bg": "toon_inflatableyard",
+              "cam": "track",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "smug",
+                "x": 0.36
+              }
+            },
+            {
+              "head": "CHIMNEY",
+              "hi": "IT WORKS",
+              "bg": "toon_inflatableyard",
+              "cam": "crane",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "point",
+                  "mood": "happy",
+                  "x": 0.36
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "FWOOSH"
+                  ]
+                }
+              ],
+              "on": "chimney",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "Nine feet, Earl. Well within code.",
+        "framing": true,
+        "pace": "fast",
+        "speaker": "secondary",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_reindeeryard",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "NINE FEET",
+              "hi": "WELL WITHIN",
+              "bg": "toon_reindeeryard",
+              "cam": "orbit",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "secondary",
+                  "pose": "point",
+                  "mood": "smug",
+                  "x": 0.7,
+                  "prop": "clipboard"
+                },
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "facepalm",
+                  "mood": "angry",
+                  "x": 0.36
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "X-ray: your lawn is sixty percent Santa.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_payperview",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "X-RAY",
+              "hi": "60% SANTA",
+              "bg": "toon_payperview",
+              "cam": "vertigo",
+              "graphic": [
+                {
+                  "type": "xray",
+                  "who": "earl",
+                  "label": "60% SANTA",
+                  "x": 0.45
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "BEEP",
+                    "BEEP"
+                  ]
+                }
+              ],
+              "hi_tone": "red"
+            },
+            {
+              "head": "LAWN DATA",
+              "hi": "SIXTY PERCENT",
+              "bg": "toon_payperview",
+              "cam": "dutch",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "shrug",
+                  "mood": "shock",
+                  "x": 0.36
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "INFLATE"
+                  ]
+                }
+              ],
+              "on": "sixty"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "Twelve tourists adopt Earl and charge admission.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_sidewalkcrowd",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "12 TOURISTS",
+              "hi": "ADOPT EARL",
+              "bg": "toon_sidewalkcrowd",
+              "cam": "spin",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "wave",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "extras": [
+                "karen"
+              ]
+            },
+            {
+              "head": "SOLD OUT",
+              "hi": "NO REFUNDS",
+              "bg": "toon_sidewalkcrowd",
+              "cam": "track",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "flex",
+                  "mood": "smug",
+                  "x": 0.36
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "CHA-CHING"
+                  ]
+                }
+              ],
+              "on": "charge"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Dawn: the street photographs your snowman.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_dawnstreet",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "6 A.M.",
+              "hi": "ONE SHAPE",
+              "bg": "toon_dawnstreet",
+              "cam": "crane",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              }
+            },
+            {
+              "head": "SNOWMAN SANTA",
+              "hi": "FUSED",
+              "bg": "toon_dawnstreet",
+              "cam": "orbit",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "shrug",
+                  "mood": "shock",
+                  "x": 0.36
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "CLICK",
+                    "CLICK"
+                  ]
+                }
+              ],
+              "on": "photographs",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "Earl charges you twelve ninety. Don't touch.",
+        "framing": true,
+        "pace": "fast",
+        "reveal": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_dawnstreet",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "DONATION BOX",
+              "hi": "$12.99",
+              "bg": "toon_dawnstreet",
+              "cam": "track",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "smug",
+                "x": 0.36
+              }
+            },
+            {
+              "head": "DO NOT",
+              "hi": "TOUCH IT",
+              "bg": "toon_dawnstreet",
+              "cam": "vertigo",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "on": "Don't",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_driveway",
+      "descripcion": "Exterior de entrada suburbana en 3D: camino de hormigón agrietado con matas de hierba seca cuajada de hielo, marcado por una línea central-shared. A la izquierda la casa de Earl: frontón de madera con adornos de plástico torcidos, garaje cerrado con una lata de refresco clavada, portal con un cartón parodia 'Bargain Barn' y albornoz colgado de la barandilla. Enfrente a la derecha la casa de Gary: fachada simétrica, persianas exactas, corona de Adviento y un muñeco de nieve de nueve pies con sombrero de copa plantado en su cota. Al fondo la calle en cuesta con buzones alineados, farolas y un contenedor de reciclaje; a ambos lados setos nevados y aparcamiento vacío. Cielo de Nochebuena, nieve cayendo en plano vertical y luces de ventana parpadeando en las cuatro fachadas."
+    },
+    {
+      "id": "toon_inflatableyard",
+      "descripcion": "Exterior: jardín delantero de Earl atiborrado de inflables. En el centro un Santa de dos pisos con chimenea de fuelle que echa aire por un tubo, a su lado doce renos hinchables desalineados, un belén inflable del tamaño de un furgón y un trineo que zumba. Cables de extensión cruzando el césped como escayolas, un soplador de hojas, estacas torcidas y una lona parodia 'Bargain Barn Inflatables' colgada de la valla con el logo descolgado. Detrás la fachada de Earl con porche nevado y puerta entornada; a la izquierda el garaje con la puerta a medio abrir y cajas de cartón; a la derecha la valla de tabla y el camino hacia la casa de Gary; al fondo el seto cubierto de luces y la calle vacía. Noche con nieve y resplandor naranja de farola sobre el vinilo."
+    },
+    {
+      "id": "toon_reindeeryard",
+      "descripcion": "Exterior: jardín de Gary, perfectamente simétrico y medido. Césped de plastilina cortado a regla con surcos paralelos; en el eje central el muñeco de nieve de nueve pies con bufanda, sombrero de copa y brazos de escoba; a su alrededor seis renos inflables alineados como guardia de honor, un medidor de decibelios de pie con la aguja clavada en rojo y una placa metálica de la asociación de vecinos. Detrás la fachada impecable de Gary con persianas, alfombra frita y corona de Adviento; a la izquierda el camino compartido hacia la casa de Earl y su desastre de luces; a la derecha seto exacto y buzón con banderita subida; al fondo la calle nevada y la farola fría. Nieve cayendo en filas ordenadas."
+    },
+    {
+      "id": "toon_payperview",
+      "descripcion": "Interior: salón con cuatro paredes de paneles de madera, techo de escamas y cenefa. Televisor gigante colgado de la pared del fondo emitiendo la gráfica del combate (Santa contra muñeco de nieve, precio parpadeando en rojo). Sofá de dos plazas con manta de cuadros, butaca reclinable con reposacabezas, mesa de centro con cuenco de palomitas y mando de refresco. Pared izquierda con estantería de DVDs y un reloj de péndulo; pared derecha con la puerta de la cocina y la nevera llena de posos; ventana trasera entre cortinas por la que se ven las dos casas enfrente con sus inflables iluminados y la nieve cayendo. Luz azul de televisor parpadeando sobre las caras de plastilina."
+    },
+    {
+      "id": "toon_sidewalkcrowd",
+      "descripcion": "Exterior: acera y calzada residencial de noche. Acera de losetas heladas con cuneta y bordes de nieve pisoteada; a la izquierda las fachadas de las casas con porches, ventanazos iluminados y puertas abiertas; a la derecha setos, aparcamiento con coches cubiertos de lona y un buzón reventado de flyers; al fondo la calle en cuesta con farolas, un camión de reparto aparcado en doble línea y cables de luces cruzando. Caricaturas de vecinos asomados a puertas y ventanazos con los móviles en alto grabando, bufandas al viento y vapor de respiración. Nieve cayendo y charcos reflectando los focos naranjas."
+    },
+    {
+      "id": "toon_dawnstreet",
+      "descripcion": "Exterior: calle residencial al amanecer. Asfalto despejado con escarcha, dos aceras con bordes de nieve sucia, cables de luces colgados entre postes y tapas de registro heladas. En el centro, sobre la línea del camino compartido, la figura fusionada: mitad muñeco de nieve derretido y mitad Santa inflable, con una cuerda de publicidad y un cartón de donativos delante. A la izquierda la casa de Earl con sus inflables desinflándose y la chimenea todavía soplando; a la derecha la casa de Gary impecable con el medidor de decibelios en el portal; al fondo la calle vacía con el sol saliendo entre tejados y un camión de barrido acercándose. Luz azul-anaranjada, nieve derritiendo y vapor saliendo de la figura."
+    }
+  ],
+  "errores": [],
+  "modelo": "nvidia/qwen/qwen4-35b-a3b",
+  "intentos": 2,
+  "idea": {
+    "title": "Fake Ad: Earl vs. Dale — Christmas Eve Yard War PPV",
+    "premise": "Un falso anuncio de pago por visión narra la guerra de inflables de Nochebuena entre Earl y su vecino Dale, y cada asalto sale más caro que el anterior.",
+    "format": "fake_ad (anuncio de PPV con narración y subidas de precio)",
+    "cold_open": "Fotograma: gráfica de boxeo parodia con un Santa inflable y un muñeco de nieve frente a frente y el precio parpadeando. Voz de narrador: \"This Christmas Eve: one driveway, two inflatables, and a buy rate you'll think about.\"",
+    "beats": [
+      "Asalto uno: Dale cuelga un muñeco de nueve pies; Earl responde con Santa, y ese Santa tiene chimenea funcional.",
+      "Asalto dos: Dale añade renos; Earl añade un Santa que saluda, y el saludo derriba un buzón que no es de él.",
+      "Corte de patrocinador: 'Esta guerra la trae Bargain Barn Inflatables: envío en tres días, arrepentimiento en uno'.",
+      "Asalto tres: contratan a la misma empresa de inflables y los dos aparecen delante del mismo camión con treinta Santas dentro.",
+      "Subida de precio: '$49,99 te da los Santas; $89,99 te da la venganza del muñeco; $129,99 y lo ves con anuncios'.",
+      "Asalto final, 23:40: los dos inflables se enredan en el mismo arce y toda la calle sale con los móviles en la mano.",
+      "Por la mañana están fusionados en un Santa-muñeco, la calle se le saca fotos y Earl pone una caja: '$12,99 y no lo toques'."
+    ],
+    "sets": [
+      "Entrada suburbana con dos casas enfrente y un camino compartido en el centro",
+      "Jardín de Earl abarrotado de inflables con logo parodia 'Bargain Barn'",
+      "Jardín de Dale con su muñeco, renos y un medidor de ruido",
+      "Salón con televisor mostrando la gráfica del PPV y un cuenco de palomitas",
+      "La calle al amanecer con el Santa-muñeco fusionado y una cajita de donativos"
+    ],
+    "topical": "Christmas Eve (24-12-2026): guerra de decoraciones inflables de jardín",
+    "why_viral": "El envoltorio de PPV da remate cada tres segundos y sube la apuesta visual; la guerra de inflables es ritual americano de diciembre y el final físico es compartible.",
+    "claude": "Reserva (Claude 16-12 tarde): buen envoltorio, pero el vecino es Gary, no Dale, y caduca el 24-12. Empezar por los dos inflables ya fusionados y cortar a 3 asaltos."
+  },
+  "por_que": "Es la guerra de vecino que Luis quiere probar, con formato de PPV falso y una escalada que se paga en efectivo en cada asalto (inflables, excavadora, la casa de Dale).",
+  "revisor": {
+    "nota": 4,
+    "problemas": [
+      "El giro (el muñeco de nieve del vecino es ahora el casero) sí es de los que a Luis le interesan —objeto que se rebela + vecino como secundario—, pero se gasta en la frase 1 y no se vuelve a usar: el vecino desaparece y el muñeco deja de tener poder. No hay escalera, hay siete fotos sueltas.",
+      "Escenas sin remate: s1 es enunciado de premisa, s2 es confuso ('Earl answers with a Santa' no se ve: ¿lo construye? ¿aparece?), s6 ('the street photographs your snowman') es pasiva y sin chiste, s4 es una estadística sin agente ('X-ray' ¿quién rayos X a un césped?).",
+      "Escalada no física: 'sixty percent Santa' y 'twelve tourists adopt Earl' son datos, no imágenes. Luis quiere que la consecuencia SE VEA y crezca hasta un final absurdo y físico (caja de Kansas, canoa, dragón). Aquí el final es un precio en un cartel.",
+      "El remate de s7 es circular, no ascendente: Earl cobra él mismo = vuelve a ser casero, que es donde empezó el chiste. Cierre de bucle, no escalada.",
+      "'Twelve ninety' sale de la nada: no hay números de renta que suban, así que el chiste del dinero no pica.",
+      "Falta el anclaje de la casa: ni 'POV:', ni 'Real fact:', ni 'Rewind'. Los tres vídeos aprobados lo llevan y es lo que fija el chiste en la primera frase.",
+      "POV incoherente: s1 y s3 hablan de Earl en tercera persona, s4, s5 y s7 saltan a 'you'. El espectador no sabe a quién le miran las costillas.",
+      "Rozar el 'No' de Luis: 'alguien se muda a su casa / jefe'. El muñeco-casero se salva porque es objeto absurdo, pero hay que empujarlo hacia lo americano reconocible (HOA, multas, medidor de césped) para que no se lea como 'el jefe se mudó a mi casa'.",
+      "No hay pregunta final al espectador ('Would you build it at midnight?', 'Part two?'). Sin eso el vídeo no cierra el bucle con la audiencia."
+    ],
+    "arreglos": [
+      "Unifica el POV en 'you' y abre con anclaje: 'POV: you shovel your neighbor's snowman. By morning it owns the deed. Real fact: the average American HOA fine is $230. Yours is snow.'",
+      "Convierte al vecino en secundario recurrente con escalera visible: cada frase el vecino saca un muñeco más grande (3 ft → 9 ft → 20 ft con pértiga y placa de notario). El chiste crece por comparación, no por estadísticas.",
+      "Da al muñeco un mecanismo físico de casero: golfea la puerta con una rama, deja una inquilina de hielo bajo la puerta, teEmbarga el césped con una cinta métrica, anota la renta en su propia barriga con un zanahoria.",
+      "s3 con agente y número que suba: 'County inspector. Nine feet. That's a two-bedroom. Rent: one shovel of snow. Next month: $12.90. Next month: $129.'",
+      "Cambia el 'X-ray' por acción: 'A county truck drives a probe into your lawn. Reads: sixty percent Santa. That's a load-bearing Santa. Move out.'",
+      "s5 con imagen concreta y negocio físico: 'Twelve tourists buy you as a roadside attraction. Gift shop in your ribcage. T-shirt with your face. The snowman takes forty percent.'",
+      "Final absurdo y físico, no un cartel: 'Spring comes. The snowman melts. You still pay rent. Every month you stack your furniture on the lawn and the puddle signs for it.' (o: 'Your chest gets a brass plaque: LANDLORD.')",
+      "Cierra con pregunta al espectador: 'Would you shovel rent to a snowman?' y deja el gancho del vecino para la parte dos: 'His nephew's snowman is a lawyer.'",
+      "Recorta a 6 frases: mata s6 (dawn/photograph) y reparte ese hueco para que la renta suba un peldaño más. Cada frase debe terminar en un golpe, no en una descripción."
+    ],
+    "modelo": "nvidia/qwen/qwen4-35b-a3b"
+  },
+  "estado": "revisar humor"
+}

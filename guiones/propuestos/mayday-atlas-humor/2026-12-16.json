@@ -228,6 +228,146 @@
       "topical": "",
       "why_viral": "El tutorial falso da un remate por paso y el contador de llaves y objetos que se acumula en pantalla hace que la gente se quede a ver el desastre final.",
       "claude": "RECOMENDADA 5 (Claude 16-12 tarde, reescrita): gesto mínimo → consecuencia enorme, objeto conocido en el fotograma 0 y Gary en el remate; 20–25 s."
+    },
+    {
+      "title": "What if you returned a Christmas gift on December 26th?",
+      "premise": "Earl tries to return one boxed blender on the most chaotic shopping day of the year, and every store out-does the last one with bigger store credit.",
+      "format": "story",
+      "cold_open": "First frame: Earl slaps a boxed blender on a returns counter, snow melting off his hat, line of 20 boxes behind him. 'This blender has been used twice. One of those times was water.'",
+      "beats": [
+        "Clerk asks for the receipt — Earl says the gift card IS the receipt; clerk says the gift card is in that pile behind him, being returned by the guy who got it. 'Everybody's coming down, buddy.'",
+        "Store offers $19 in store credit. Earl asks for cash. They give him $19 in credit and a sticker. He takes the sticker like a medal and puts it on the blender box.",
+        "He drives to the next mall: same blender, same aisle, clerk offers $60 in credit and a warm pretzel. Earl now owns credit for three blenders and zero blenders.",
+        "Big-box store offers him a gift card for the entire chain plus a job application 'for future returns needs.' Earl fills it out in the parking lot with a crayon and gets a pen he didn't ask for.",
+        "Cutaway gag: the returns pile in the back room is sorted by 'still works', 'works differently', and 'this is a cake pan'.",
+        "He gets home and the box in his arms is the one he returned — somebody returned it right back to him. He tapes a bow on it and puts it under the tree anyway.",
+        "Loop ending: exact same frame as the cold open, same line, and then he adds '…again.'"
+      ],
+      "sets": [
+        "Returns counter with a mountain of unopened boxes and a 'NO RECEIPT? NO PROBLEM?' sign",
+        "Mall food-court parking lot with a snowbank",
+        "Big-box store aisle with a pallet of the same blender",
+        "Back room sorted by gift categories",
+        "Earl's front porch under a dead porch light"
+      ],
+      "topical": "December 26 return rush (posts Dec 25–26)",
+      "why_viral": "Everybody does this exact ritual, the credit keeps climbing so people stay for the biggest offer, and the loop ending makes them watch it twice."
+    },
+    {
+      "title": "How to Cancel Your Gym Membership (Earl's 7-Step Method)",
+      "premise": "Earl makes a fake tutorial on quitting the gym, and every step of his own method costs him more money than staying.",
+      "format": "fake_tutorial",
+      "cold_open": "First frame: Earl behind a folding table in a gym lobby next to a laminated sign reading 'STEP 1: BE BRAVE.' 'Canceling a gym is easy. It takes eleven months and a letter you have to stare at.'",
+      "beats": [
+        "Step 1: never call, go in person — the phone line tells him his call is important to someone for 40 minutes and then hangs up on a compliment.",
+        "Step 2: the retention guy, Chad, offers two free months; Earl says no; Chad offers six months, a smoothie, and a smoothie-shaped trophy with Chad's face on it.",
+        "Step 3: they need proof he moved — Earl moved 400 feet to the apartments by the burger place, which counts as 'out of market' and costs a $35 relocation review.",
+        "Step 4: the cancellation form only exists in the gym's app, and the app only unlocks inside the gym, so he has to keep paying to be allowed to leave.",
+        "Step 5: they agree to cancel it, but only with a $9 a month Non-Member Access Fee so he can still use the parking lot. 'It's basically friendship.'",
+        "Step 6: one last workout to prove he doesn't need the gym — he benches, the whole floor claps, then they charge a $49 graduation fee and hand him a 'Certified Quitter' lanyard.",
+        "Final: Earl works out in the parking lot on a stolen tire, and the lanyard gets him into every store on the strip except the gym."
+      ],
+      "sets": [
+        "Gym lobby with folding table and laminated step signs",
+        "Retention office with a smoothie blender and a wall of upgrade posters",
+        "Phone screen with a hold-timer parody app",
+        "Gym parking lot with a truck tire and barbell"
+      ],
+      "topical": "Gym cancellation dark patterns / 'click to cancel' rules",
+      "why_viral": "Steps format holds attention to the end, and everyone on the internet has a subscription they're scared to kill — comment bait is guaranteed."
+    },
+    {
+      "title": "What if your $1 lived from 1962 to 2026?",
+      "premise": "One single dollar bill narrates Earl's whole life as it buys less and less, jumping decades at every price jump.",
+      "format": "life_story",
+      "cold_open": "First frame: a crisp dollar bill in the hand of 8-year-old Earl at a diner counter. 'This dollar bought a whole milkshake in 1962. Hang on to it. It's gonna go through stuff.'",
+      "beats": [
+        "1962: 15-cent milkshake, 85 cents left over; Earl tells the soda jerk he's 'basically a owner' and gets refilled on ice cream anyway.",
+        "1974: gas at 39 cents — the dollar fills the tank and Earl gets promoted to supervisor who is allowed to sit in the driver's seat.",
+        "1989: mall food court, slice and soda for $1.89; Earl adds two quarters from his own pocket and it's still the best day of his childhood.",
+        "2003: the dollar buys one gumball and a handshake; Earl negotiates a second handshake and considers himself a negotiator.",
+        "2015: the dollar gets him one ninth of a coffee; the barista writes EARL on a bucket-sized cup and he pays $1 for the cup and $6 for the coffee inside it.",
+        "2026: airport concourse, $14 hot dog; Earl pays without flinching and tells the camera 'still cheaper than the parking.'",
+        "Final: he pulls out the last surviving dollar, now framed in plastic, and it buys him a single napkin — and he tips the napkin."
+      ],
+      "sets": [
+        "1962 diner counter with stool and chrome",
+        "1974 gas station pump with air hose",
+        "1989 mall food court with fountain and planter",
+        "2015 coffee shop counter with handwriting cups",
+        "2026 airport concourse concession stand"
+      ],
+      "topical": "Inflation / hot dog and coffee prices (real CPI comparison can go on screen)",
+      "why_viral": "Same 'your whole life in a minute' hook that's popping right now, plus nostalgia and price rage in one — people tag their parents in the comments."
+    },
+    {
+      "title": "Top 3 Times My Alien In-Law Out-Americaned Me",
+      "premise": "Earl's wife's dad fell out of a UFO in 2019 and keeps beating the world's most intense fan at being American.",
+      "format": "top_list",
+      "cold_open": "First frame: Earl sitting in a truck bed under a parody flag banner while a countdown graphic slides in. 'My wife's dad landed in a cornfield in 2019 and he has a bigger truck than me. Number three.'",
+      "beats": [
+        "#3 — He tipped 400% at a diner and left a thank-you note in cursive; the waitress framed it by the register. Earl tipped 22% and got a 'have a good one' and a bruise.",
+        "#2 — He recited the national anthem in all fourteen verses including the 1918 version nobody remembers; the stadium handed him a mic. Earl got a hat that says 'Game Day' in August.",
+        "Cutaway gag: the in-law's UFO parked double across two spaces at the warehouse store, hazards on, engine idling, zero regrets.",
+        "#1 — He took a whole cart of free samples without making eye contact with a single employee. That's not shopping, Earl says, that's confidence.",
+        "Earl's comeback: he waits 19 hours in a parking-lot sale line and comes home with a $12 candle and a lawn chair scar. The in-law calls it 'the most American thing I've ever seen' and takes notes on a clipboard.",
+        "Final: the in-law offers him a ride home in the ship, and the ship has a bigger truck bed than the truck."
+      ],
+      "sets": [
+        "Diner booth with pie case and tip jar",
+        "Stadium concourse with parody team banner",
+        "Warehouse store parking lot with a cart of samples",
+        "Earl's driveway with a saucer-shaped truck bed"
+      ],
+      "topical": "Tipping creep + warehouse-store sample culture",
+      "why_viral": "Aliens plus American customs one-upmanship, and the rival is a father-in-law, so half the comments are people describing their own in-law."
+    },
+    {
+      "title": "Rules of the Self-Storage Facility (Do Not Read Rule 9)",
+      "premise": "Earl reads the rule sheet at a storage facility out loud, and every rule he breaks is a rule he already broke while reading.",
+      "format": "rules",
+      "cold_open": "First frame: Earl holding a laminated sheet in front of a roll-up door. 'Rule 1: don't open your unit unless you need something. Rule 2: if you need something, don't open it.'",
+      "beats": [
+        "Rule 3: Aisle 6 is a quiet zone. Earl whispers 'hello' to a box and the manager points at a wall sign that says violations are handled by the fan.",
+        "Rule 4: one lock per unit, and the lock must be newer than your vehicle. Earl's padlock is older than his truck, his truck, and one of his kids.",
+        "Rule 5: no storing living things — Earl asks about the grass in his lawnmower, and the manager says since 2021 the mower counts as a dependent.",
+        "Rule 7: if your unit is opened more than four times a month we assume you live there and charge rent. Earl has opened his eleven times, but only to look at the other stuff.",
+        "Rule 9, which the office says never to read out loud, the manager reads anyway: units untouched for 12 months get opened, inventoried, and re-homed. Earl hasn't opened unit 12 since 2014.",
+        "He rents a second unit to protect the first, which now counts as living there, so he rents a third and gets a loyalty discount on the anxiety.",
+        "Final: the facility auctions unit 12 and Earl wins it back — from himself — for $612, in cash, because the card reader 'has fees.'"
+      ],
+      "sets": [
+        "Storage aisle with numbered roll-up doors",
+        "Rental office with a box fan and a bowl of pens",
+        "Auction lot with a clipboard guy and a forklift",
+        "Earl's truck bed stacked with unlabeled boxes"
+      ],
+      "topical": "",
+      "why_viral": "Rules formats are bingeable and the specificity is the joke — plus everybody knows a unit they haven't opened since the last election."
+    },
+    {
+      "title": "What if your credit score dropped by 1 point?",
+      "premise": "Earl's score drops by a single point and the bank treats it as a crime wave, repossessing bigger and bigger things every sentence.",
+      "format": "what_if_escalation",
+      "cold_open": "First frame: Earl's phone on a kitchen table lighting up — 'Your score changed: -1.' 'One point. That's it. That's the whole crime.'",
+      "beats": [
+        "The bank calls in four seconds and says they need to 'talk about the truck' — not take it, talk, with a clipboard and a nice tie.",
+        "They repossess the cup holders first, then the truck, then the driveway, because the driveway is sold as a separate product.",
+        "They take the dog because the dog has a rewards card with the same bank — the dog's fine, the dog got upgraded to a better plan with a higher limit.",
+        "They take the recliner as collateral for the point, and his mother-in-law thanks them because she wanted out anyway and now it's on paper.",
+        "He opens a piece of mail and drops another point, so they take the mailbox, the house numbers, and eventually the idea of his street.",
+        "Now he pays $12.99 a month to keep the air in his own living room, autopay enrolled, plus $3 if he wants the bill on paper like a animal.",
+        "Final: the bank repossesses the '1 point' itself and hands him back a 3 — Earl celebrates, because at least it's a number, and applies for their rewards card in the same breath."
+      ],
+      "sets": [
+        "Kitchen table with phone and a mountain of unopened mail",
+        "Driveway with an empty square where the truck was",
+        "Living room with one recliner-shaped hole in the rug",
+        "Front yard with a floating mailbox and a street sign",
+        "Bank branch counter with a tie-wearing repo guy"
+      ],
+      "topical": "Credit score paranoia / reward-card saturation",
+      "why_viral": "Every single sentence adds a new item to the pile, so viewers stay to see what gets taken next, and the ending is a physical punchline plus a callback to the first frame."
     }
   ]
 }
