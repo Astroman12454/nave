@@ -5,3 +5,4 @@
 2026-12-12 20:01:42 prueba 4 sala de guionistas
 2026-12-13T13:45 (Madrid) · relanzado por Claude, revisión 13-12 tarde: el cron de 06:23 no se ha disparado (nunca lo ha hecho por horario; los otros crons llegan con ~15 h de retraso) y las producciones de las 19:00 necesitan las ideas y borradores de hoy
 2026-12-15T08:50 (Madrid) · relanzado por Claude, revisión 15-12 mañana: el cron de 20:23 UTC no se ha disparado y el 14-12 no hubo Diario; estrena la medición de ORYNAX y el tema fijado en las ideas
+2026-12-16T13:45 (Madrid) · relanzado por Claude, revisión 16-12 tarde: la sala de guionistas se cortó a los 35 min; comprueba el presupuesto de tiempo nuevo

@@ -7,21 +7,22 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 | Explorador | OK (cron 03:17; ayer llegó a las 22:41) | 2026-12-15 22:41 ✓ (9 virales: 7 Earl, 2 ORYNAX) |
 | Analista | OK (tras el Explorador); 0 fallos | 2026-12-15 22:45 ✓ (5 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-16 03:23 ✓ (pausado) |
-| ChatGPT · subjefe | 🔴 11 días sin informe (comprobado 16-12 08:45) — revisar el Mac | — (sin informes aún) |
+| ChatGPT · subjefe | 🔴 11 días sin informe (comprobado 16-12 13:45) — revisar el Mac | — (sin informes aún) |
 | Revisor de calidad | Pendiente (fase 5) | — |
 | Productor | Pendiente (fase 5) | — |
-| Estadístico | OK; mide los dos canales | 2026-12-15 16:00 ✓ (ánimo 🙂 16,4 %) |
-| Ideas de humor | OK; desde 16-12, como mucho 2 ideas de la misma fiesta | 2026-12-15 16:01 ✓ (6 ideas, 5 de Nochebuena) |
-| Sala de guionistas (Earl) | 🟠 Ya pasan el validador (0 errores), pero flojos (notas 5, 4 y 3); desde 16-12 reescribe los flojos una vez. Comprobar con el próximo Diario | 2026-12-15 16:08 ✓ (0 de 3 listos) |
+| Estadístico | OK; mide los dos canales | 2026-12-16 10:15 ✓ (ánimo 🙂 17,7 %) |
+| Ideas de humor | OK; como mucho 2 ideas de la misma fiesta | 2026-12-16 10:22 ✓ (6 ideas, solo 1 de Navidad) |
+| Sala de guionistas (Earl) | 🟠 Cortada a los 35 min sin informe; arreglada el 16-12 por la tarde (presupuesto de 29 min). Diario relanzado: comprobar el 17-12 | 2026-12-16 10:57 ✗ (1 borrador, descartado) |
 
 ## Vídeos del día (humor)
 
 - 15-12 · ORYNAX: 18:00 mamá contra la app ✓ · 20:30 sujetar la puerta ✓ · 23:00 la maleta perdida ✓.
 - 15-12 · Earl: 19:00 tasas del avión ✓ (YouTube a las 19:36: Buffer lo rechazó por límite diario) · 21:30 la casita y el manual ✓ · 00:00 la albóndiga gratis ✓.
 - 15-12 · Pruebas: Earl Walmart ✓ y Times Square ✓, 18:00 perdida · ORYNAX 13:00 perdida, entrenador alienígena ✓, 17:00 perdida.
-- 16-12 · Pruebas: ORYNAX 13:00, 15:00 y 17:00 · Earl 14:00, 16:00 y 18:00. Riesgo: sin cuota de Gemini no hay guion (no hay otra IA con clave en esos repos).
+- 16-12 · Pruebas: ORYNAX 13:00 jengibre ✓, 15:00 y 17:00 pendientes · Earl 14:00 piso en Nueva York (programada en Buffer), 16:00 y 18:00 pendientes.
 - 16-12 · Por producir: ORYNAX 18:00, 20:30 y 23:00 · Earl 19:00, 21:30 y 00:00. Ojo con YouTube de Earl a las 19:00: 3 Shorts en las 24 h anteriores.
-  Ideas recomendadas: Earl en `mayday-atlas-humor/2026-12-16.json` (White Elephant, parquímetro); ORYNAX en `orynax/2026-12-15.json` (Papá Noel, fiesta de la oficina) y `orynax/2026-12-16.json` (ascensor).
+  Ideas recomendadas: Earl en `mayday-atlas-humor/2026-12-16.json` (White Elephant, parquímetro, multipropiedad para alienígenas, prueba de conducción);
+  ORYNAX en `orynax/2026-12-15.json` (Papá Noel, fiesta de la oficina) y `orynax/2026-12-16.json` (ascensor).
 
 ## Revisiones de Claude
 

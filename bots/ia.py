@@ -19,6 +19,8 @@ import http.client
 import json
 import os
 import re
+import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -40,10 +42,24 @@ PREFIERE = {
     "mistral": ["mistral-large", "mistral-medium", "mistral-small"],
 }
 _cache_modelos: dict[str, list[str]] = {}
+# Claude 16-12-2026: la sala de guionistas perdía ~5 min por intento volviendo a esperar a las mismas IAs sin cuota o colgadas.
+DESCANSO_S = 600            # un modelo que falla por cuota, corte o espera agotada descansa 10 min en esta ejecución
+_descansa: dict[str, float] = {}
 
 
 class SinCuota(RuntimeError):
     pass
+
+
+def _despiertos(prov: str, modelos: list[str]) -> list[str]:
+    return [m for m in modelos if _descansa.get(f"{prov}/{m}", 0) <= time.time()]
+
+
+def _fallo(prov: str, modelo: str, e: Exception, t0: float) -> None:
+    """Deja el fallo en el registro (sin claves: los mensajes nunca llevan la URL) y pone a descansar al modelo."""
+    print(f"    ia · {prov}/{modelo} falló en {time.time() - t0:.0f} s: {str(e)[:100]}", file=sys.stderr, flush=True)
+    if isinstance(e, SinCuota) or str(e).startswith("conexión"):
+        _descansa[f"{prov}/{modelo}"] = time.time() + DESCANSO_S
 
 
 def disponibles() -> list[str]:
@@ -104,27 +120,31 @@ def _gemini(texto: str, modelos: list[str], video_url: str | None, buscar: bool,
     if buscar:
         cuerpo["tools"] = [{"google_search": {}}]
     errores = []
-    for m in modelos:
+    for m in _despiertos("gemini", modelos):
+        t0 = time.time()
         try:
             r = _peticion(f"{GEMINI}/{m}:generateContent?key={key}", cuerpo, {}, timeout)
             c = r["candidates"][0]
             return "".join(x.get("text", "") for x in c["content"]["parts"]).strip(), f"gemini/{m}", c
         except (SinCuota, RuntimeError, KeyError) as e:
             errores.append(f"{m}: {str(e)[:120]}")
-    raise SinCuota(" | ".join(errores))
+            _fallo("gemini", m, e, t0)
+    raise SinCuota(" | ".join(errores) or "modelos en descanso")
 
 
 def _openai(p: str, texto: str, timeout: int) -> tuple[str, str, dict]:
     base, var = OPENAI_COMPAT[p]
     errores = []
-    for m in _modelos(p):
+    for m in _despiertos(p, _modelos(p)):
+        t0 = time.time()
         try:
             r = _peticion(f"{base}/chat/completions", {"model": m, "messages": [{"role": "user", "content": texto}], "temperature": 0.7},
                           {"Authorization": f"Bearer {os.environ[var].strip()}"}, timeout)
             return r["choices"][0]["message"]["content"].strip(), f"{p}/{m}", r
         except (SinCuota, RuntimeError, KeyError) as e:
             errores.append(f"{m}: {str(e)[:120]}")
-    raise SinCuota(" | ".join(errores) or "sin modelos gratuitos")
+            _fallo(p, m, e, t0)
+    raise SinCuota(" | ".join(errores) or "sin modelos gratuitos, o en descanso")
 
 
 def preguntar(texto: str, *, gemini_modelos: list[str] | None = None, video_url: str | None = None,
@@ -135,15 +155,23 @@ def preguntar(texto: str, *, gemini_modelos: list[str] | None = None, video_url:
     buscar: búsqueda de Google (solo Gemini); si Gemini no está o no tiene cuota, los demás escriben sin ella.
     """
     gm = gemini_modelos or ["gemini-3.5-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite"]
-    errores = []
     hay = disponibles()
-    for p in ([x for x in solo if x in hay] if solo else hay):   # con «solo», en ese orden (p. ej. revisor distinto del guionista)
-        try:
-            if p == "gemini":
-                return _gemini(texto, gm, video_url, buscar, timeout)
-            return _openai(p, texto, timeout)
-        except (SinCuota, RuntimeError) as e:
-            errores.append(f"{p}: {str(e)[:160]}")
+    cadena = ([x for x in solo if x in hay] if solo else hay)   # con «solo», en ese orden (p. ej. revisor distinto del guionista)
+    errores: list[str] = []
+    for vuelta in (1, 2):
+        habia_descanso = any(t > time.time() and k.split("/", 1)[0] in cadena for k, t in _descansa.items())
+        errores = []
+        for p in cadena:
+            try:
+                if p == "gemini":
+                    return _gemini(texto, gm, video_url, buscar, timeout)
+                return _openai(p, texto, timeout)
+            except (SinCuota, RuntimeError) as e:
+                errores.append(f"{p}: {str(e)[:160]}")
+        if vuelta == 2 or not habia_descanso:
+            break
+        for k in [k for k in _descansa if k.split("/", 1)[0] in cadena]:   # no quedaba ninguna despierta: última vuelta con todas
+            del _descansa[k]
     if not errores:
         raise RuntimeError("No hay ninguna IA configurada (faltan los secretos GEMINI_API_KEY, GROQ_API_KEY…)")
     raise RuntimeError("Todas las IAs gratuitas fallaron o sin cuota — " + " || ".join(errores))

@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-16",
   "modelo": "Claude (revisión 08:40; el subjefe sigue sin dejar propuestas)",
-  "nota": "Rocco, no Earl. Todos los escenarios existen en el kit del motor. No cambiar el orden (las pruebas guardan el número).",
+  "nota": "Rocco, no Earl. Todos los escenarios existen en el kit del motor. No cambiar el orden (las pruebas guardan el número). Revisión de Claude (16-12 tarde): para las producciones de hoy siguen valiendo 1) Papá Noel de centro comercial, 2) fiesta de la oficina (las dos en 2026-12-15.json) y 3) ascensor. Cada chiste, nuevo: nada de órganos que se mudan al hombro.",
   "ideas": [
     {
       "title": "Eat One Gingerbread Window and You Owe Rent",
@@ -21,7 +21,8 @@
       ],
       "topical": "Navidad",
       "why_viral": "",
-      "claude": "Buena (Claude 16-12): antes del 24; mecánica distinta a las demás de Navidad."
+      "claude": "Hecha a medias (prueba del 16-12, 13:00): conserva la ventana y el alquiler, pero el resto lo cambió por la app de citas y la madre (vídeo del 15-12) y el hígado en el hombro, gag ya usado. Si la prueba destaca, rehacerla con estos beats.",
+      "usado_por": "2026-12-16-gingerbread-date-01-en"
     },
     {
       "title": "Press Every Elevator Button and You're Their Leader",

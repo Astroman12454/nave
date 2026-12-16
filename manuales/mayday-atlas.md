@@ -111,3 +111,7 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   cobran la misma tarifa. El primer fotograma es la cifra (la báscula marcando 51 lb). Encaja con la sátira de EE. UU. y con Earl, que pierde por
   cabezota; no se copian ni los tacos en pantalla ni el personaje. Una sola muestra: hay una idea lista (parquímetro) en `2026-12-16.json`.
   [Semigenius, 400 k vistas, 41 likes por mil](https://www.youtube.com/shorts/6KV6XoLZRL4)
+- 2026-12-16 · **En TikTok, comparar por SEGUNDOS vistos, no por porcentaje** (vale para los dos canales). El porcentaje sube solo con acortar el vídeo: en ORYNAX, ovni (16 s),
+  guerra de nieve (23 s) y cubo de basura (30 s) retienen lo mismo, 5,3–5,6 s, y marcan 33 %, 24 % y 19 %. En Earl, lo que pasa de 5 s es
+  «bless you» 7,7, CAPTCHA 6,4, la prueba de Walmart 5,8 (solo 65 visitas) y pedidas de matrimonio 5,3; la megadiscoteca se queda en 2,3, la peor.
+  [Guerra de nieve](https://www.youtube.com/shorts/wW3rNJkVeyU) · [Megadiscoteca](https://www.youtube.com/shorts/UHlrVjuIQNI)

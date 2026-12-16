@@ -52,3 +52,31 @@ def test_nvidia_entra_en_la_cadena_tras_groq(monkeypatch):
         return {"choices": [{"message": {"content": "ok"}}]}
     monkeypatch.setattr(ia, "_peticion", falsa)
     assert ia.preguntar("x")[1] == "nvidia/meta/llama-3.3-70b-instruct"
+
+
+def test_una_ia_sin_cuota_o_colgada_no_se_vuelve_a_esperar_enseguida(monkeypatch):
+    """Claude 16-12-2026: cada intento de la sala de guionistas volvía a esperar a las mismas IAs y el Diario se cortó a los 35 min."""
+    for v in ("NVIDIA_API_KEY", "CEREBRAS_API_KEY", "OPENROUTER_API_KEY", "MISTRAL_API_KEY"):
+        monkeypatch.delenv(v, raising=False)
+    monkeypatch.setenv("GEMINI_API_KEY", "x"); monkeypatch.setenv("GROQ_API_KEY", "y")
+    ia._cache_modelos.clear(); ia._descansa.clear()
+    llamadas, caida = [], []
+
+    def falsa(url, cuerpo, cab, timeout):
+        if url.endswith("/models"):
+            return {"data": [{"id": "llama-3.3-70b-versatile"}]}
+        llamadas.append("gemini" if "generativelanguage" in url else "groq")
+        if "generativelanguage" in url and not caida:
+            raise RuntimeError("conexión: TimeoutError: timed out")
+        if "groq" in url and caida:
+            raise ia.SinCuota("HTTP 429")
+        if "generativelanguage" in url:
+            return {"candidates": [{"content": {"parts": [{"text": "vuelta"}]}}]}
+        return {"choices": [{"message": {"content": "hola"}}]}
+    monkeypatch.setattr(ia, "_peticion", falsa)
+    assert ia.preguntar("a")[0] == "hola"
+    n = llamadas.count("gemini")
+    assert ia.preguntar("b")[0] == "hola" and llamadas.count("gemini") == n     # la segunda vez no espera a Gemini
+    caida.append(1)
+    assert ia.preguntar("c")[0] == "vuelta"                                      # si no queda ninguna despierta, se prueban todas
+    ia._descansa.clear()

@@ -101,3 +101,27 @@ def test_mejorar_humor_reescribe_una_vez_y_se_queda_el_mejor(monkeypatch):
     monkeypatch.setattr(g, "revisar", lambda ep, n: {"nota": 3})
     assert g.mejorar_humor(flojo, rev, {}, {}, [], {}, 7) == (flojo, rev)      # peor: se queda el primero
     assert g.mejorar_humor(flojo, {"nota": 9}, {}, {}, [], {}, 7)[0] is flojo and len(avisos) == 2   # bueno: no se toca
+
+
+def test_el_gag_del_organo_en_el_hombro_esta_gastado():
+    import guionista_humor as gh
+    ep = {"scenes": [{"narration": "Friday, the candle smoke relocates your liver to your shoulder."}]}
+    assert gh.chistes_gastados(ep)
+    assert not gh.chistes_gastados({"scenes": [{"narration": "You shrug one shoulder. Then Gary brings liver."}]})
+
+
+def test_sin_tiempo_guarda_lo_hecho_y_deja_informe(monkeypatch, tmp_path):
+    """Claude 16-12-2026: el Diario cortó la sala a los 35 min y no quedó ni informe."""
+    import guionista_humor as gh
+    (tmp_path / "2099-01-01.json").write_text(json.dumps({"ideas": [{"title": "Uno"}, {"title": "Dos"}]}), encoding="utf-8")
+    monkeypatch.setattr(gh, "CARPETA", tmp_path)
+    monkeypatch.setattr(gh, "normas_motor", lambda: {"gustos": "", "estilo": ""})
+    monkeypatch.setattr(gh, "episodios_humor", lambda n=3: [{"scenes": []}])
+    monkeypatch.setattr(gh.ia, "preguntar", lambda *a, **k: ('{"elegidas": [{"n": 1}, {"n": 2}]}', "x/y", {}))
+    monkeypatch.setattr(gh, "escribir", lambda *a, **k: {"episode": {"scenes": []}, "sets_nuevos": [], "errores": [], "modelo": "m", "intentos": 1})
+    monkeypatch.setattr(gh, "revisar", lambda *a: {"nota": 4, "problemas": [], "arreglos": []})
+    monkeypatch.setattr(gh, "queda_tiempo", lambda *a: False)
+    informe = {}
+    monkeypatch.setattr(gh, "escribir_informe", lambda bot, d: informe.update(d))
+    assert gh.run() == "0/2 borradores listos (1 sin tiempo)"
+    assert [f.name for f in (tmp_path / "borradores").glob("*/*.json")] == ["uno.json"] and "Dos" in informe["Problemas"][0]

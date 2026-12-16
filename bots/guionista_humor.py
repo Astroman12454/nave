@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 from pathlib import Path
 
@@ -31,6 +32,27 @@ MOODS = "smug shock happy scared angry fear pain"
 CAMS = "whip orbit spin track crane dutch vertigo (crash y push solo en beats con \"insert\")"
 ESCRITORES = ["gemini", "groq", "openrouter", "nvidia"]      # Gemini primero: es el único que busca fuentes en Google
 REVISORES = ["groq", "nvidia", "openrouter", "gemini"]      # otra IA distinta revisa
+
+# Claude 16-12-2026: el Diario cortó la sala a los 35 min (2 de 3 ideas a medias, sin informe). Presupuesto propio, por debajo del corte:
+PRESUPUESTO_S = 29 * 60     # no se empieza nada que no quepa; el informe y los borradores hechos se guardan siempre
+INTENTO_S = 6 * 60          # lo que ha llegado a tardar un intento (≈5 min el 16-12)
+_inicio = time.monotonic()
+
+
+def queda_tiempo(necesario: float = INTENTO_S) -> bool:
+    return time.monotonic() - _inicio + necesario <= PRESUPUESTO_S
+
+
+# Gags ya gastados: la IA los copia de los ejemplos (16-12-2026: el órgano que se muda al hombro salió en 4 guiones en 3 días).
+GASTADOS = {
+    "el órgano que se muda de sitio (hígado al hombro)":
+        r"\b(liver|stomach|kidneys?|organs?|spleen)\b[^.!?]*\b(shoulders?|brooklyn|elbows?|knees?|neck)\b",
+}
+
+
+def chistes_gastados(ep: dict) -> list[str]:
+    texto = " ".join(s.get("narration") or "" for s in ep.get("scenes") or []).lower()
+    return [f"chiste gastado: {n}; ya salió en vídeos recientes, cámbialo por uno propio de esta historia" for n, p in GASTADOS.items() if re.search(p, texto)]
 
 
 def _seccion(texto: str, desde: str, hasta: str) -> str:
@@ -131,6 +153,7 @@ REGLAS QUE EL VALIDADOR COMPRUEBA (si fallas una, el guion se rechaza):
 - Todas las escenas con "transition": "cut". La escena del desenlace (promise.payoff) lleva "reveal": true.
 - Escenarios: todos NUEVOS y de esta historia, con nombre "toon_<sitio>" (y variantes "toon_<sitio>_<algo>"). No uses ninguno de estos ya usados: {usados}.
   Describe cada escenario nuevo COMPLETO en 3D (las 4 paredes, techo y lo que se ve por las ventanas; exteriores en todas direcciones).
+- Chistes propios de ESTA historia: no copies gags de los ejemplos ni de las normas. Prohibidos por repetidos: {gastados}.
 - Cada ≤11 palabras de narración cambia el titular (un beat nuevo); cada beat menos el primero lleva "on": la palabra de la narración donde empieza, en orden.
 - Beats: "head" y "hi" en MAYÚSCULAS (≤14 caracteres cada uno), "graphic": {{"type": "mascot", "who": "earl", "pose": …, "mood": …, "x": 0.36}}, "bg", "cam".
   Poses: {poses}. Moods: {moods}. Cámaras (varía en cada beat): {cams}. Un plano nuevo cambia de escenario u objeto, no solo de cámara.
@@ -276,7 +299,7 @@ def validar(ep: dict, sets_nuevos: list[str]) -> list[str]:
     from cutaway.engine import validate as V   # noqa: E402
     nuevos = set(sets_nuevos)
     return [e for e in V.validate(ep)
-            if not (" no existe" in e and any(f"'{s}'" in e for s in nuevos))] + comprobar_fuentes(ep)
+            if not (" no existe" in e and any(f"'{s}'" in e for s in nuevos))] + comprobar_fuentes(ep) + chistes_gastados(ep)
 
 
 def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intentos: int = 2, correcciones: str = "") -> dict:
@@ -284,10 +307,13 @@ def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intento
     plan = plan_motor(idea)
     plan_txt = "\n".join(f"- {d}: {o} — {plan['how'][d]}" for d, o in plan["exp"].items())
     for intento in range(1, intentos + 1):
+        if ultimo and not queda_tiempo():
+            print("  guionista · sin tiempo para otro intento", flush=True)
+            break
         texto = PROMPT_GUION.format(idea=json.dumps(idea, ensure_ascii=False), estilo=normas["estilo"][:3500], usados=", ".join(usados) or "(ninguno)",
                                     poses=POSES, moods=MOODS, cams=CAMS, tono=ejemplos_tono(), ejemplo=json.dumps(ejemplo, ensure_ascii=False)[:9000],
                                     plan=plan_txt, pal_min=plan["palabras"][0], pal_max=plan["palabras"][1],
-                                    correcciones=correcciones, fecha=hoy())
+                                    correcciones=correcciones, fecha=hoy(), gastados="; ".join(GASTADOS))
         print(f"  guionista · intento {intento} · {idea.get('title')}", flush=True)
         try:
             salida, modelo, _ = ia.preguntar(texto, buscar=True, solo=ESCRITORES, timeout=150)
@@ -328,6 +354,9 @@ def mejorar_humor(b: dict, rev: dict, idea: dict, normas: dict, usados: list[str
     nota = rev.get("nota")
     if b["errores"] or not isinstance(nota, (int, float)) or nota >= minima:
         return b, rev
+    if not queda_tiempo():
+        print("  guionista · sin tiempo para reescribir el borrador flojo", flush=True)
+        return b, rev
     narr = "\n".join(f"{s.get('id')}: {s.get('narration', '')}" for s in b["episode"].get("scenes", []))
     aviso = ("\nTU BORRADOR ANTERIOR ERA VÁLIDO PERO POCO GRACIOSO (nota " + f"{nota}/10). Narración anterior:\n{narr}\n"
              "Reescríbelo entero aplicando esto, con una escalada absurda y física:\n"
@@ -340,7 +369,18 @@ def mejorar_humor(b: dict, rev: dict, idea: dict, normas: dict, usados: list[str
     return (b2, rev2) if mejor else (b, rev)
 
 
+def _guardar(destino: Path, b: dict, rev: dict, idea: dict, por_que: str, minima: float) -> str:
+    nota_ok = isinstance(rev.get("nota"), (int, float)) and rev["nota"] >= minima
+    solo_fuentes = bool(b["errores"]) and all(e.startswith("claim ") or "claim" in e and "fuente" in e for e in b["errores"])
+    estado = ("listo para Claude" if nota_ok else "revisar humor") if not b["errores"] else ("falta fuente" if solo_fuentes else "con errores")
+    b.update({"idea": idea, "por_que": por_que, "revisor": rev, "estado": estado})
+    (destino / f"{_slug(idea.get('title', 'earl'))}.json").write_text(json.dumps(b, ensure_ascii=False, indent=2), encoding="utf-8")
+    return estado
+
+
 def run() -> str:
+    global _inicio
+    _inicio = time.monotonic()
     cfg = config().get("guionista_humor", {"guiones_por_dia": 3, "nota_minima": 7})
     fichero = sorted(CARPETA.glob("20*.json"))[-1] if list(CARPETA.glob("20*.json")) else None
     if not fichero:
@@ -359,27 +399,29 @@ def run() -> str:
 
     destino = CARPETA / "borradores" / hoy()
     destino.mkdir(parents=True, exist_ok=True)
-    filas, listos = [], 0
+    filas, listos, hechos, aplazadas = [], 0, 0, []
     for e in elegidas:
         idea = ideas[int(e["n"]) - 1]
+        if hechos and not queda_tiempo():
+            aplazadas.append(idea.get("title"))
+            continue
         b = escribir(idea, normas, usados, previos[0])
+        hechos += 1
         print(f"  revisor · {idea.get('title')} · {len(b['errores'])} errores", flush=True)
         rev = revisar(b["episode"], normas) if b["episode"] else {"nota": None, "problemas": ["sin episodio"], "arreglos": []}
+        _guardar(destino, b, rev, idea, e.get("por_que", ""), cfg["nota_minima"])   # antes de reescribir: si algo corta el bot, no se pierde
         b, rev = mejorar_humor(b, rev, idea, normas, usados, previos[0], cfg["nota_minima"])
-        nota_ok = isinstance(rev.get("nota"), (int, float)) and rev["nota"] >= cfg["nota_minima"]
-        solo_fuentes = bool(b["errores"]) and all(e.startswith("claim ") or "claim" in e and "fuente" in e for e in b["errores"])
-        estado = ("listo para Claude" if nota_ok else "revisar humor") if not b["errores"] else ("falta fuente" if solo_fuentes else "con errores")
+        estado = _guardar(destino, b, rev, idea, e.get("por_que", ""), cfg["nota_minima"])
         listos += estado == "listo para Claude"
-        b.update({"idea": idea, "por_que": e.get("por_que", ""), "revisor": rev, "estado": estado})
-        (destino / f"{_slug(idea.get('title', 'earl'))}.json").write_text(json.dumps(b, ensure_ascii=False, indent=2), encoding="utf-8")
         usados += [s.get("id", "") for s in b["sets_nuevos"]]     # los siguientes borradores tampoco repiten
         filas.append(f"- **{idea.get('title')}** → {estado} · nota {rev.get('nota')} · {len(b['errores'])} errores · "
                      f"{len(b['sets_nuevos'])} escenarios nuevos · {b['modelo']} ({b['intentos']} intentos)")
     escribir_informe("guionista-humor", {
         "Hecho": [f"- Juez ({modelo_juez}) eligió {len(elegidas)} de {len(ideas)} premisas; guionista y revisor con IAs gratuitas distintas."],
         "Encontrado": filas or ["- Ninguna premisa elegida."],
-        "Propongo": [f"- Claude revisa los borradores de `guiones/propuestos/mayday-atlas-humor/borradores/{hoy()}/`, construye los escenarios nuevos y produce."]})
-    return f"{listos}/{len(elegidas)} borradores listos"
+        "Propongo": [f"- Claude revisa los borradores de `guiones/propuestos/mayday-atlas-humor/borradores/{hoy()}/`, construye los escenarios nuevos y produce."],
+        "Problemas": [f"- Sin tiempo para: {t}" for t in aplazadas] or ["Nada."]})
+    return f"{listos}/{len(elegidas)} borradores listos" + (f" ({len(aplazadas)} sin tiempo)" if aplazadas else "")
 
 
 if __name__ == "__main__":

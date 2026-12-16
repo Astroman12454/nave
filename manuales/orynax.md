@@ -46,6 +46,8 @@ Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.
 - 2026-12-16 · **Dos aprendizajes comunes con Earl** (detalle y cifras en `manuales/mayday-atlas.md`): abrir con «gesto mínimo → consecuencia enorme» en
   una frase ([puerta](https://www.youtube.com/shorts/JjsPol_2U18), 850 visitas en unas 5 h) y no pasar de ~32 s salvo experimento a propósito
   ([mamá contra la app](https://www.youtube.com/shorts/ceVKBRlgoys), 37 s, 334 visitas, la más floja del canal en humor).
+- 2026-12-16 · **En TikTok, comparar por segundos vistos, no por porcentaje** (cifras en `manuales/mayday-atlas.md`): los vídeos de 16, 23 y 30 s
+  retienen 5,3–5,6 s por igual. [Guerra de nieve](https://www.youtube.com/shorts/wW3rNJkVeyU)
 
 ## Archivo: aprendizajes de virales de terror (hasta el 13-12-2026)
 

@@ -22,7 +22,7 @@
       ],
       "topical": "fiestas de oficina, antes del 24-12",
       "why_viral": "Todo el mundo ha vivido el regalo robado de la oficina.",
-      "claude": "RECOMENDADA 1 (Claude 16-12): gesto mínimo → consecuencia enorme, con Gary; 15–20 s."
+      "claude": "RECOMENDADA 1 (Claude 16-12): gesto mínimo → consecuencia enorme, con Gary; 15–20 s. El borrador de la sala del 16-12 está descartado: escribir desde esta premisa, con Gary de rival hasta el final."
     },
     {
       "title": "What if you refused to pay $2 for parking?",
@@ -64,7 +64,7 @@
       ],
       "topical": "",
       "why_viral": "La llamada más famosa de EE. UU., al revés.",
-      "claude": "RECOMENDADA 4 (Claude 16-12): objeto conocido a pantalla llena y final con vuelta."
+      "claude": "RECOMENDADA 6 (Claude 16-12; era la 4): objeto conocido a pantalla llena y final con vuelta."
     },
     {
       "title": "Wave at the wrong person, and you're in the wedding",
@@ -109,30 +109,30 @@
         "Carril de drive-thru de café 2026 con logo parodia y cartel de $18"
       ],
       "topical": "",
-      "why_viral": "El formato 'tu vida entera en un minuto' ya funcionó con países, y aquí el salto de época viene con dinero, precios inflados y un gag que cierra en bucle con el primer fotograma."
+      "why_viral": "El formato 'tu vida entera en un minuto' ya funcionó con países, y aquí el salto de época viene con dinero, precios inflados y un gag que cierra en bucle con el primer fotograma.",
+      "claude": "Reserva (Claude 16-12 tarde): encaja en «vida en otra época», pero son 7 saltos (más de 32 s) y se acerca a «historia de EE. UU.», que Luis descartó. Solo con 4 saltos y si la pepita Kevin es el único gag que vuelve."
     },
     {
       "title": "What if aliens abducted you and you sold them a timeshare?",
       "premise": "Earl es abducido a las 2 de la mañana, pero en vez de entrar en pánico saca folletos y les vende tres semanas en un lago que no existe.",
       "format": "story (in medias res, giro final en corte seco)",
-      "cold_open": "Fotograma: Earl flotando dentro de un haz de luz verde sobre un maizal, con un folleto plastificado en la mano. Primera frase: \"They took me at 2 a.m., and by 2:20 I'd put them on a payment plan.\"",
+      "cold_open": "Earl flotando en el haz verde con un folleto plastificado en la mano: «Get abducted by aliens, and you sell them a timeshare.»",
       "beats": [
-        "El haz lo levanta a las 2 a.m. y lo primero que piensa no es el miedo, es '¿esta operación tiene un responsable?'.",
-        "Les hace una sola pregunta —'¿y aquí qué hacéis por diversión?'— y veinte minutos después ya tiene un folleto plastificado.",
-        "Oferta uno: vista al lago, tres semanas al año y desayuno gratis; el alienígena dice 'nosotros no comemos' y Earl responde 'mejor, eso es un descuento'.",
-        "Oferta dos: la madre del alienígena entra en una pantalla gigante y Earl suelta la frase de siempre: 'es el momento que no vas a tener dos veces'.",
-        "Oferta tres: regala un barco, preguntan qué es un barco, y Earl lo explica como en 2009 y sigue pagándolo.",
-        "Firman con un tentáculo: 400 años luz, cero entrada, los intereses se pagan con una luna pequeña.",
-        "Corte seco: un barco más grande se posa sobre el maizal, un traje baja con un folleto y dice 'señor, ¿le interesa un lago en—'"
+        "Get abducted by aliens, and you sell them a timeshare.",
+        "They open the probe drawer. You open a laminated brochure.",
+        "Three weeks a year, lake view. They ask what a lake is. You say, exactly.",
+        "The mothership signs. Then the mothership's mother.",
+        "They want to cancel. Nobody cancels. You don't even know how.",
+        "Now the whole galaxy's parked on your lawn. It's their week."
       ],
       "sets": [
-        "Maizal de noche con haz de tractor verde y la vaquilla de Earl tirada en el suelo",
-        "Sala de ventas improvisada: sillas plegables, folletos plastificados y holograma de un lago",
-        "Cubierta de nave alienígena con pantallas verdes y una mesa de plegable en medio",
-        "Plataforma de aterrizaje con una nave del tamaño de una ciudad al fondo"
+        "toon_farm (de noche, con el haz)",
+        "nave alienígena con mesa plegable (nuevo)",
+        "toon_backyard (lleno de platillos)"
       ],
       "topical": "",
-      "why_viral": "Ciencia ficción cotidiana más el vendedor más odiado de EE. UU.; el papelito se invierte (él vende) y el remate corta a mitad de frase, lo que obliga a repetir."
+      "why_viral": "Ciencia ficción cotidiana más el vendedor más odiado de EE. UU.; el papelito se invierte (él vende) y el remate corta a mitad de frase, lo que obliga a repetir.",
+      "claude": "RECOMENDADA 4 (Claude 16-12 tarde, reescrita): una sola frase de apertura, vendedor odiado al revés y final físico; unos 20 s. ORYNAX ya hizo «robar un ovni» el 14-12: aquí los timados son los alienígenas."
     },
     {
       "title": "Fake Ad: Earl vs. Dale — Christmas Eve Yard War PPV",
@@ -156,7 +156,8 @@
         "La calle al amanecer con el Santa-muñeco fusionado y una cajita de donativos"
       ],
       "topical": "Christmas Eve (24-12-2026): guerra de decoraciones inflables de jardín",
-      "why_viral": "El envoltorio de PPV da remate cada tres segundos y sube la apuesta visual; la guerra de inflables es ritual americano de diciembre y el final físico es compartible."
+      "why_viral": "El envoltorio de PPV da remate cada tres segundos y sube la apuesta visual; la guerra de inflables es ritual americano de diciembre y el final físico es compartible.",
+      "claude": "Reserva (Claude 16-12 tarde): buen envoltorio, pero el vecino es Gary, no Dale, y caduca el 24-12. Empezar por los dos inflables ya fusionados y cortar a 3 asaltos."
     },
     {
       "title": "Top 3 Guys Who Think a Four-Way Stop Is a Suggestion",
@@ -179,7 +180,8 @@
         "Campo de maíz con un coche de Earl atascado entre mazorcas"
       ],
       "topical": "",
-      "why_viral": "Todos han sufrido un cruce sin reglas y el giro 'el número uno eres tú' provoca comentarios con el propio top de cada espectador."
+      "why_viral": "Todos han sufrido un cruce sin reglas y el giro 'el número uno eres tú' provoca comentarios con el propio top de cada espectador.",
+      "claude": "Floja (Claude 16-12 tarde): el giro «el número 1 eres tú» ya está en la cola de Nochebuena del 15-12 y los beats son observaciones sin consecuencia física."
     },
     {
       "title": "POV: You're Riding Shotgun While Earl Parallel Parks",
@@ -201,29 +203,31 @@
         "Parquímetro y un autobús atrapado al fondo de la manzana"
       ],
       "topical": "",
-      "why_viral": "El POV con contador de minutos en pantalla retiene de principio a fin y el remate es un corte seco sin explicación, del tipo que se vuelve a ver."
+      "why_viral": "El POV con contador de minutos en pantalla retiene de principio a fin y el remate es un corte seco sin explicación, del tipo que se vuelve a ver.",
+      "claude": "Reserva (Claude 16-12 tarde): el contador de minutos funciona; falta que cada minuto sea imposible (minuto 40: le nombran monumento y hay tienda de recuerdos)."
     },
     {
       "title": "How to Take a Test Drive Without Leaving With a Truck",
       "premise": "Earl graba un falso tutorial sobre cómo hacer una prueba de conducción sin acabar comprándose una camioneta, y cada paso le compromete más.",
       "format": "fake_tutorial (pasos que se acumulan en objetos y llaves)",
-      "cold_open": "Fotograma: Earl con los codos sobre el capó de una camioneta de logo parodia y la corbata aflojada. Primera frase: \"Step one: don't make eye contact with the keys. Step two: it's already too late.\"",
+      "cold_open": "La llave de la camioneta a pantalla llena; Earl la coge: «Test drive one truck, and you own four.»",
       "beats": [
-        "Paso 1: entra y di 'solo estoy mirando' — esa es la segunda frase; la tercera siempre es un café que te regalan.",
-        "Paso 2: en la prueba menciona que tu camioneta vieja 'tiene problemas de espacio' — enhorabuena, acabas de pedir asientos.",
-        "Paso 3: preguntan si 'les calculamos los números', Earl dice que sí, y ya tiene una cuota por un camión del que hizo un discurso.",
-        "Paso 4: llega el gerente, le llama 'jefe' y Earl firma más rápido de lo que ha firmado en su vida, incluido su nombre.",
-        "Paso 5: regalos gratis — forro de caja, estribos y una garantía que cubre una radio que nunca pidió.",
-        "Paso final: llega a casa y en la entrada ya hay tres camionetas, un remolque de barco y un señor montando el enganche."
+        "Test drive one truck, and you own four.",
+        "The salesman hands you a free coffee. That was the down payment.",
+        "You said, just looking. He wrote that down. It's a contract.",
+        "You ask for the bathroom. It comes with heated seats and eighty-four payments.",
+        "You drive off to escape. That's a test drive. That's another truck.",
+        "You get home. There's no home. There's a truck. Gary's in it. He's the warranty."
       ],
       "sets": [
-        "Salón de concesionario con pared de camionetas y lazos rojos, logo parodia",
-        "Pista de pruebas con conos y un vendedor con portapapeles",
-        "Oficina de financiación con cuarenta bolígrafos y una calculadora gigante",
-        "Entrada de la casa de Earl con tres camionetas, un remolque y un vecino curioseando"
+        "toon_carshow",
+        "toon_homeoffice (como oficina de financiación)",
+        "toon_downtown",
+        "toon_backyard (camionetas donde estaba la casa)"
       ],
       "topical": "",
-      "why_viral": "El tutorial falso da un remate por paso y el contador de llaves y objetos que se acumula en pantalla hace que la gente se quede a ver el desastre final."
+      "why_viral": "El tutorial falso da un remate por paso y el contador de llaves y objetos que se acumula en pantalla hace que la gente se quede a ver el desastre final.",
+      "claude": "RECOMENDADA 5 (Claude 16-12 tarde, reescrita): gesto mínimo → consecuencia enorme, objeto conocido en el fotograma 0 y Gary en el remate; 20–25 s."
     }
   ]
 }

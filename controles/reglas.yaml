@@ -92,6 +92,14 @@ mayday-atlas:
       (duración, idioma, tema, pocas vistas), para saber si el filtro es demasiado estricto.
     origen: "Claude 2026-12-06 tarde: Mayday Atlas con 0 virales el 06-12 y solo 2 el 05-12; el Analista se quedó sin vídeos del canal"
     aplica_a: [exploracion]
+  - id: chiste-gastado
+    descripcion: >
+      Un gag que ya salió en vídeos recientes no se repite en otro guion, aunque esté en los ejemplos o en las normas del motor (el órgano que se
+      muda al hombro). Lista GASTADOS y chistes_gastados() en bots/guionista_humor.py; en las pruebas automáticas del motor aún no hay control.
+    origen: >
+      Claude 2026-12-16: el órgano que acaba en el hombro salió en nachos (ORYNAX, 14-12), Times Square (prueba de Earl, 15-12),
+      jengibre (prueba de ORYNAX, 16-12) y el borrador del regalo robado (sala de Earl, 16-12). Está en la ficha `xray` del motor y la IA lo copia.
+    aplica_a: [guion]
   - id: ideas-misma-fiesta
     descripcion: Como mucho 2 de las ideas de humor del día dependen de la misma fiesta; lo comprueba variedad() en bots/ideas_humor.py (un reintento)
     origen: "Claude 2026-12-16: 5 de las 6 ideas del 15-12 eran «Christmas Eve», casi todas una cola"
@@ -111,5 +119,5 @@ orynax:
     aplica_a: [guion, video]
   - id: guion-fiel-a-su-idea
     descripcion: El guion (también el corregido tras un rechazo) cuenta la idea de la que parte; si cambia de historia, se apunta como idea nueva y se comprueba que no esté hecha en ninguno de los dos canales
-    origen: "Claude 2026-12-15: office-party-r2 de ORYNAX salió sobre la DMV, tema ya hecho por Earl el 12-12, y apuntado como la fiesta de Navidad. Repetido el mismo día: las normas del hotel acabaron en «alien coach» (ORYNAX, prueba de las 15:00). Falta el control en el motor"
+    origen: "Claude 2026-12-15: office-party-r2 de ORYNAX salió sobre la DMV, tema ya hecho por Earl el 12-12, y apuntado como la fiesta de Navidad. Repetido el mismo día: las normas del hotel acabaron en «alien coach» (ORYNAX, prueba de las 15:00). Tercera vez el 16-12: la ventana de jengibre acabó en la app de citas contra la madre, del vídeo del 15-12 (prueba de las 13:00). Falta el control en el motor"
     aplica_a: [guion]
