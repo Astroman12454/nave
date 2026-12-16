@@ -2,16 +2,16 @@
   "explorador": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-15 22:41",
+    "ultima": "2026-12-16 14:28",
     "ok": true,
-    "nota": "9 virales guardados"
+    "nota": "14 virales guardados"
   },
   "analista": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-15 22:45",
+    "ultima": "2026-12-16 14:31",
     "ok": true,
-    "nota": "5 vídeos analizados"
+    "nota": "6 vídeos analizados"
   },
   "guionista-mayday-atlas": {
     "fallos_seguidos": 0,
