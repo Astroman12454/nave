@@ -106,6 +106,7 @@ NORMAS FIJAS DE LUIS:
 - Cada vídeo con escenarios PROPIOS de su historia (no repetir casa, Casa Blanca, salón… de vídeos anteriores).
 - Gag que irrumpe cada pocos segundos cuando encaje. Temas de actualidad de EE. UU. bienvenidos.
 - Nada de pregunta final de dos opciones.
+- Como mucho DOS premisas atadas a la misma fecha o fiesta (Navidad, Nochevieja, Super Bowl…); el resto sirve cualquier día.
 - Como mucho UNA premisa de «una máquina o aparato se vuelve contra Earl» (altavoz, sensor, termostato, autocorrector…):
   el 13-12 fueron 4 de 6 y es la mecánica del vídeo ya hecho del self-checkout.
 - No metas la misma muletilla («buddy», «y'all»…) en todos los beats: como mucho en uno de cada tres.
@@ -136,6 +137,21 @@ Propón {n} premisas NUEVAS. Devuelve SOLO un JSON:
 MULETILLAS = ("buddy", "y'all", "pal", "partner")
 
 
+FIESTAS = {"Navidad": r"christmas|xmas|santa\b|12-2[45]", "Nochevieja": r"new year|12-31|01-01", "Super Bowl": r"super bowl",
+           "Acción de Gracias": r"thanksgiving|black friday", "Halloween": r"halloween"}
+
+
+def misma_fiesta(ideas: list[dict]) -> list[str]:
+    """Control del 16-12-2026 (Claude): el 15-12, 5 de las 6 ideas eran «Christmas Eve» y casi todas una cola; caducan el mismo día."""
+    textos = [f"{i.get('title', '')} {i.get('topical', '')} {i.get('premise', '')}".lower() for i in ideas]
+    out = []
+    for nombre, patron in FIESTAS.items():
+        n = sum(re.search(patron, t) is not None for t in textos)
+        if n > 2:
+            out.append(f"{n} de {len(ideas)} ideas son de {nombre}: como mucho 2.")
+    return out
+
+
 def variedad(ideas: list[dict]) -> list[str]:
     """Control del 14-12-2026 (Claude): el 13-12 las 6 ideas salieron con el mismo formato y «buddy» en cada beat.
     Devuelve los fallos: formato que falta, formatos repetidos (más de 2 iguales o menos de la mitad distintos) o muletilla
@@ -154,7 +170,7 @@ def variedad(ideas: list[dict]) -> list[str]:
         n = sum(re.search(rf"\b{re.escape(mu)}\b", b) is not None for b in beats)
         if beats and n > len(beats) / 3:
             fallos.append(f"la muletilla «{mu}» sale en {n} de {len(beats)} beats.")
-    return fallos
+    return fallos + misma_fiesta(ideas)
 
 
 def run() -> str:

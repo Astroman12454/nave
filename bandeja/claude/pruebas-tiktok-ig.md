@@ -8,6 +8,9 @@
 - **Sin gastar uso de Claude:** todo lo hace el motor en GitHub (idea → guion → escenarios → render → QA → Buffer).
 - Si una prueba del día no llega a subirse a su hora, se sube en cuanto esté (p. ej. a las 14:00), solo esa.
 
+> **Horas actuales (Luis, 15-12-2026: «una hora cada uno»): Earl 14:00, 16:00 y 18:00 · ORYNAX 13:00, 15:00 y 17:00.** El sistema ya está construido y
+> funcionando (`pruebas-auto.yml` y `motor-pruebas-auto.yml`); lo de abajo queda como referencia del encargo.
+
 **Qué falta construir** (necesita una sesión con acceso a disaster-shorts-lab/disaster-autopilot y
 Astroman12454/YouTube-autopilot; esta revisión no lo tiene):
 1. Un flujo de GitHub por canal (`pruebas-auto.yml`, cron ~2 h 30 min antes de cada hora, teniendo en cuenta el retraso

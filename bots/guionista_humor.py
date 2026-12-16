@@ -148,6 +148,7 @@ Gustos de Luis:
 Así suenan los vídeos de Earl ya aprobados (el listón):
 {tono}
 
+Final pedido por el experimento (no lo critiques, juzga si está bien hecho): {final}
 Narración del borrador (escena por escena):
 {narracion}
 
@@ -278,8 +279,8 @@ def validar(ep: dict, sets_nuevos: list[str]) -> list[str]:
             if not (" no existe" in e and any(f"'{s}'" in e for s in nuevos))] + comprobar_fuentes(ep)
 
 
-def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intentos: int = 2) -> dict:
-    correcciones, ultimo = "", None
+def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intentos: int = 2, correcciones: str = "") -> dict:
+    ultimo = None
     plan = plan_motor(idea)
     plan_txt = "\n".join(f"- {d}: {o} — {plan['how'][d]}" for d, o in plan["exp"].items())
     for intento in range(1, intentos + 1):
@@ -312,12 +313,31 @@ def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intento
 def revisar(ep: dict, normas: dict) -> dict:
     narr = "\n".join(f"{s.get('id')}: {s.get('narration', '')}" for s in ep.get("scenes", []))
     try:
-        salida, modelo, _ = ia.preguntar(PROMPT_REVISOR.format(gustos=normas["gustos"][:3000], tono=ejemplos_tono(3), narracion=narr), solo=REVISORES, timeout=120)
+        salida, modelo, _ = ia.preguntar(PROMPT_REVISOR.format(gustos=normas["gustos"][:3000], tono=ejemplos_tono(3), narracion=narr,
+                                        final=(ep.get("exp") or {}).get("ending", "libre")), solo=REVISORES, timeout=120)
         r = _json(salida)
         r["modelo"] = modelo
         return r
     except Exception as e:   # noqa: BLE001
         return {"nota": None, "problemas": [f"revisor sin respuesta: {str(e)[:120]}"], "arreglos": []}
+
+
+def mejorar_humor(b: dict, rev: dict, idea: dict, normas: dict, usados: list[str], ejemplo: dict, minima: float) -> tuple[dict, dict]:
+    """Un borrador válido pero flojo se reescribe UNA vez con los arreglos del revisor; se queda el mejor de los dos.
+    Claude 16-12-2026: los 3 borradores del 15-12 pasaron el validador con notas 5, 4 y 3 y nadie aplicaba los arreglos."""
+    nota = rev.get("nota")
+    if b["errores"] or not isinstance(nota, (int, float)) or nota >= minima:
+        return b, rev
+    narr = "\n".join(f"{s.get('id')}: {s.get('narration', '')}" for s in b["episode"].get("scenes", []))
+    aviso = ("\nTU BORRADOR ANTERIOR ERA VÁLIDO PERO POCO GRACIOSO (nota " + f"{nota}/10). Narración anterior:\n{narr}\n"
+             "Reescríbelo entero aplicando esto, con una escalada absurda y física:\n"
+             + "\n".join(f"- {x}" for x in [*rev.get("problemas", []), *rev.get("arreglos", [])][:10]) + "\n")
+    b2 = escribir(idea, normas, usados, ejemplo, correcciones=aviso)
+    if b2["errores"] or not b2["episode"]:
+        return b, rev
+    rev2 = revisar(b2["episode"], normas)
+    mejor = isinstance(rev2.get("nota"), (int, float)) and rev2["nota"] > nota
+    return (b2, rev2) if mejor else (b, rev)
 
 
 def run() -> str:
@@ -345,6 +365,7 @@ def run() -> str:
         b = escribir(idea, normas, usados, previos[0])
         print(f"  revisor · {idea.get('title')} · {len(b['errores'])} errores", flush=True)
         rev = revisar(b["episode"], normas) if b["episode"] else {"nota": None, "problemas": ["sin episodio"], "arreglos": []}
+        b, rev = mejorar_humor(b, rev, idea, normas, usados, previos[0], cfg["nota_minima"])
         nota_ok = isinstance(rev.get("nota"), (int, float)) and rev["nota"] >= cfg["nota_minima"]
         solo_fuentes = bool(b["errores"]) and all(e.startswith("claim ") or "claim" in e and "fuente" in e for e in b["errores"])
         estado = ("listo para Claude" if nota_ok else "revisar humor") if not b["errores"] else ("falta fuente" if solo_fuentes else "con errores")

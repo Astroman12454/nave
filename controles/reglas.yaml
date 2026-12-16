@@ -92,6 +92,10 @@ mayday-atlas:
       (duración, idioma, tema, pocas vistas), para saber si el filtro es demasiado estricto.
     origen: "Claude 2026-12-06 tarde: Mayday Atlas con 0 virales el 06-12 y solo 2 el 05-12; el Analista se quedó sin vídeos del canal"
     aplica_a: [exploracion]
+  - id: ideas-misma-fiesta
+    descripcion: Como mucho 2 de las ideas de humor del día dependen de la misma fiesta; lo comprueba variedad() en bots/ideas_humor.py (un reintento)
+    origen: "Claude 2026-12-16: 5 de las 6 ideas del 15-12 eran «Christmas Eve», casi todas una cola"
+    aplica_a: [guion]
 
 orynax:
   # Desde el 13-12-2026 ORYNAX es humor con Rocco (Luis); «miedo-por-plano» queda retirada con el terror.
@@ -107,5 +111,5 @@ orynax:
     aplica_a: [guion, video]
   - id: guion-fiel-a-su-idea
     descripcion: El guion (también el corregido tras un rechazo) cuenta la idea de la que parte; si cambia de historia, se apunta como idea nueva y se comprueba que no esté hecha en ninguno de los dos canales
-    origen: "Claude 2026-12-15: office-party-r2 de ORYNAX salió sobre la DMV, tema ya hecho por Earl el 12-12, y apuntado como la fiesta de Navidad"
+    origen: "Claude 2026-12-15: office-party-r2 de ORYNAX salió sobre la DMV, tema ya hecho por Earl el 12-12, y apuntado como la fiesta de Navidad. Repetido el mismo día: las normas del hotel acabaron en «alien coach» (ORYNAX, prueba de las 15:00). Falta el control en el motor"
     aplica_a: [guion]

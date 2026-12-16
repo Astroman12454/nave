@@ -1,0 +1,91 @@
+{
+  "fecha": "2026-12-16",
+  "modelo": "Claude (revisión 08:40)",
+  "nota": "El bot de ideas añade las suyas detrás; no cambiar el orden.",
+  "ideas": [
+    {
+      "title": "Steal one White Elephant gift, and it's war",
+      "format": "story",
+      "premise": "Earl le quita un regalo a Gary en el amigo invisible de la oficina y los dos acaban en guerra declarada por una vela.",
+      "cold_open": "Earl con una vela en las manos y toda la oficina en silencio: «Steal one gift, and it's war.»",
+      "beats": [
+        "Steal one gift, and it's war.",
+        "It was a candle. Gary had already named it.",
+        "By lunch, accounting picked a side. HR dug a trench.",
+        "They sent a peace offer. It was a fruitcake. We took heavy damage.",
+        "I won the candle. It's scented. It smells like Gary."
+      ],
+      "sets": [
+        "toon_office",
+        "toon_boardroom",
+        "toon_war_yard"
+      ],
+      "topical": "fiestas de oficina, antes del 24-12",
+      "why_viral": "Todo el mundo ha vivido el regalo robado de la oficina.",
+      "claude": "RECOMENDADA 1 (Claude 16-12): gesto mínimo → consecuencia enorme, con Gary; 15–20 s."
+    },
+    {
+      "title": "What if you refused to pay $2 for parking?",
+      "format": "spiral",
+      "premise": "Earl se niega a pagar 2 dólares de parquímetro y la broma le cuesta la camioneta, la casa y seis años.",
+      "cold_open": "Parquímetro a pantalla llena: «$2.00». Earl: «Two dollars? Not today.»",
+      "beats": [
+        "Refuse to pay two dollars, and you park in Nevada.",
+        "You walk back. Four days. You saved two dollars.",
+        "A scorpion wants rent. You respect that.",
+        "Your truck got towed, sold, and elected mayor.",
+        "Six years later, you're home. The meter's still running. It says two dollars. Each."
+      ],
+      "sets": [
+        "toon_downtown",
+        "toon_desert",
+        "toon_townsquare"
+      ],
+      "topical": "",
+      "why_viral": "La tacañería absurda y la vuelta al mismo parquímetro.",
+      "claude": "RECOMENDADA 2 (Claude 16-12): lógica de tacaño con final circular, del viral de la maleta (400 k vistas)."
+    },
+    {
+      "title": "Answer one car warranty call, and you're family",
+      "format": "what_if_escalation",
+      "premise": "Earl contesta por fin a la llamada de la garantía del coche: llevaban nueve años intentando hablar con él.",
+      "cold_open": "Móvil a pantalla llena: «WARRANTY · CALL 4,000». Earl lo coge.",
+      "beats": [
+        "Answer one warranty call, and they cry.",
+        "Nine years they've been trying to reach you. There's a cake.",
+        "The whole call center has your picture on the wall. It's a bad picture.",
+        "You say you don't own a car. The room goes silent. Somebody drops the cake.",
+        "Now you work there. You're calling Gary. He's not picking up."
+      ],
+      "sets": [
+        "toon_cubicle",
+        "toon_office",
+        "toon_backyard"
+      ],
+      "topical": "",
+      "why_viral": "La llamada más famosa de EE. UU., al revés.",
+      "claude": "RECOMENDADA 4 (Claude 16-12): objeto conocido a pantalla llena y final con vuelta."
+    },
+    {
+      "title": "Wave at the wrong person, and you're in the wedding",
+      "format": "life_story",
+      "premise": "Earl devuelve un saludo que no era para él y, por no quedar mal, sigue fingiendo hasta el altar.",
+      "cold_open": "Earl saluda en el súper; detrás de él, la persona a la que iba el saludo.",
+      "beats": [
+        "Wave at the wrong person, and you're in the wedding.",
+        "You could've said sorry. You said, how's your mom.",
+        "His mom is great. She's knitting you a sweater. It says Kevin.",
+        "You're the best man now. Your speech is eleven minutes. You know nothing.",
+        "The real Kevin walks in. You wave."
+      ],
+      "sets": [
+        "toon_grocery",
+        "toon_dining",
+        "toon_church"
+      ],
+      "topical": "",
+      "why_viral": "Vergüenza que todos han pasado.",
+      "claude": "Buena (Claude 16-12): vergüenza social reconocible; el saludo vuelve como callback. No pasar de 30 s."
+    }
+  ]
+}

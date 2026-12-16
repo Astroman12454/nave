@@ -99,3 +99,15 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   (17,4 %) y propina 3,9 s (13,1 %). Los siete que abren de otra forma, casi todos con dos frases («Your HOA paved your lawn. Now you pay to park there»),
   se quedan en 3,1–3,6 s. Son pocos vídeos y cambian también el tema y el día: usarlo cuando la entrada del experimento lo permita y medirlo.
   [Bless you](https://www.youtube.com/shorts/iKD_Ix33gtE) · [CAPTCHA](https://www.youtube.com/shorts/Jgx79MyJ-vA)
+- 2026-12-16 · **«Gesto mínimo → consecuencia enorme» también arranca más rápido en YouTube.** «One free meatball» llegó a 999 visitas en 3,5 h;
+  a esa edad, los otros dos vídeos de Earl con cifra llevaban 730 (césped asfaltado) y 248 (megadiscoteca). En ORYNAX, «Hold one door open» sumó 850 en unas 5 h.
+  Los dos duran 15 s, así que puede ser la frase o la duración: probar la frase también en vídeos de 25–30 s.
+  [Albóndiga](https://youtube.com/shorts/EGwq9LaKSG4) · [Puerta](https://www.youtube.com/shorts/JjsPol_2U18)
+- 2026-12-16 · **Pasar de 35 s está saliendo caro en YouTube.** De los vídeos de humor con cifra desde el 13-12, los dos únicos de más de 35 s
+  son los dos peores: megadiscoteca (35 s) 303 visitas y mamá contra la app (37 s, ORYNAX) 334 en sus primeras horas; los de 15 a 32 s están entre 712 y 1.188.
+  Son dos vídeos y los dos llevan música `club`. La duración sigue siendo un experimento (15–45 s): pasar de 32 s solo a propósito y medirlo.
+  [Megadiscoteca](https://www.youtube.com/shorts/UHlrVjuIQNI)
+- 2026-12-16 · **Lógica de tacaño con final circular:** por no pagar una tarifa pequeña, el protagonista sufre una odisea de años y al final le
+  cobran la misma tarifa. El primer fotograma es la cifra (la báscula marcando 51 lb). Encaja con la sátira de EE. UU. y con Earl, que pierde por
+  cabezota; no se copian ni los tacos en pantalla ni el personaje. Una sola muestra: hay una idea lista (parquímetro) en `2026-12-16.json`.
+  [Semigenius, 400 k vistas, 41 likes por mil](https://www.youtube.com/shorts/6KV6XoLZRL4)

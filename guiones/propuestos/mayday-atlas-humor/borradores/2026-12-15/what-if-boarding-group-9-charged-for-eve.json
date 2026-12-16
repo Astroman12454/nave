@@ -480,5 +480,6 @@
     ],
     "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
   },
-  "estado": "con errores"
+  "estado": "con errores",
+  "usado_por": "2026-12-15-airline-fees-01-en"
 }

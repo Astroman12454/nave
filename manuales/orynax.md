@@ -43,6 +43,9 @@ Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.
   cero, donde va el giro. Con Rocco, en gamberro y con un sitio por cifra, nunca tierno. Una sola muestra: es un experimento
   (hay una idea lista en `guiones/propuestos/orynax/2026-12-15.json`).
   [Tuck & Pocket, 184 k vistas, 74 likes por mil](https://www.youtube.com/shorts/J84Y1iTVCJg)
+- 2026-12-16 · **Dos aprendizajes comunes con Earl** (detalle y cifras en `manuales/mayday-atlas.md`): abrir con «gesto mínimo → consecuencia enorme» en
+  una frase ([puerta](https://www.youtube.com/shorts/JjsPol_2U18), 850 visitas en unas 5 h) y no pasar de ~32 s salvo experimento a propósito
+  ([mamá contra la app](https://www.youtube.com/shorts/ceVKBRlgoys), 37 s, 334 visitas, la más floja del canal en humor).
 
 ## Archivo: aprendizajes de virales de terror (hasta el 13-12-2026)
 

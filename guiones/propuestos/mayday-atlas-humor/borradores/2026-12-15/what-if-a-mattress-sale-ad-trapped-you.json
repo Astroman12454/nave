@@ -14,7 +14,7 @@
     "exp": {
       "opening": "mid_action",
       "format": "spiral",
-      "ending": "cliffhanger",
+      "ending": "hard_cut",
       "fact": "none",
       "length": "short",
       "pov": "second",
@@ -228,7 +228,7 @@
       },
       {
         "id": "s5",
-        "narration": "Pillows avalanche. You give a muffled thumbs-up. Part 2?",
+        "narration": "Pillows avalanche. You give a muffled thumbs-up. Sale ends never. Neither do",
         "visual": {
           "kind": "info",
           "bg": "toon_mattressceiling",
@@ -263,7 +263,7 @@
               "on": "You"
             },
             {
-              "head": "PART 2?",
+              "head": "SALE ENDS",
               "graphic": {
                 "type": "mascot",
                 "who": "earl",
@@ -273,8 +273,8 @@
               },
               "bg": "toon_mattressceiling",
               "cam": "crane",
-              "hi": "TOMORROW",
-              "on": "Part",
+              "hi": "NEVER",
+              "on": "Sale",
               "hi_tone": "red"
             }
           ]
@@ -348,5 +348,6 @@
     ],
     "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
   },
-  "estado": "revisar humor"
+  "estado": "revisar humor",
+  "nota_claude": "Claude 16-12: final «Part 2?» cambiado por corte seco (hard_cut). La letra pequeña debe atarle los tobillos a Earl."
 }

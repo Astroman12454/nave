@@ -32,7 +32,8 @@
       ],
       "sets_nuevos": [],
       "ready": true,
-      "claude": "RECOMENDADA 2: actualidad (16 días para Nochevieja); abrir con la valla cerrándose sobre Earl. (Claude 15-12)"
+      "claude": "Usada por la prueba de las 15:00 del 15-12. Floja en TikTok (12,6 % visto) e Instagram (18,4 %): no rehacer por ahora. (Claude 16-12)",
+      "usado_por": "2026-12-15-times-square-war-01-en"
     },
     {
       "title": "What if you rented an apartment in New York?",
@@ -46,7 +47,7 @@
       ],
       "sets_nuevos": [],
       "ready": true,
-      "claude": "RECOMENDADA 3: un solo objeto absurdo en el primer fotograma (la cama pegada al horno). (Claude 15-12)"
+      "claude": "Próxima PRUEBA (la coge sola el carril): la cama pegada al horno en el primer fotograma. El 15-12 perdió su hueco por falta de cuota de IA. (Claude 16-12)"
     },
     {
       "title": "What if you got caught on the kiss cam?",
@@ -58,7 +59,7 @@
       ],
       "sets_nuevos": [],
       "ready": true,
-      "claude": "RECOMENDADA 4: la pantalla gigante llena el fotograma 0, como el CAPTCHA. (Claude 15-12)"
+      "claude": "Siguiente PRUEBA tras el piso de Nueva York: la pantalla gigante llena el fotograma 0. Las producciones, mejor con 2026-12-16.json para no coincidir. (Claude 16-12)"
     },
     {
       "title": "What if you went to Costco for the free samples?",
@@ -71,7 +72,8 @@
       ],
       "sets_nuevos": [],
       "ready": true,
-      "claude": "RECOMENDADA 5: plan de atraco para comer muestras; buen formato de POV paranoia. (Claude 15-12)"
+      "claude": "Hecha el 15-12 (00:00). La que mejor ha arrancado en YouTube: 999 visitas en 3,5 h. (Claude 16-12)",
+      "usado_por": "2026-12-15-free-meatball-01-en"
     },
     {
       "title": "What if you ate gas station sushi?",
@@ -338,7 +340,9 @@
         "toon_warehouse"
       ],
       "sets_nuevos": [],
-      "ready": true
+      "ready": true,
+      "usado_por": "2026-12-15-free-meatball-01-en",
+      "claude": "Descartada (Claude 16-12): Earl ya vivió en el almacén gigante, entre el papel higiénico."
     },
     {
       "title": "What if you moved to Texas?",
@@ -635,7 +639,9 @@
         "toon_timesquare"
       ],
       "sets_nuevos": [],
-      "ready": true
+      "ready": true,
+      "usado_por": "2026-12-15-times-square-war-01-en",
+      "claude": "Descartada (Claude 16-12): misma historia que la prueba de Times Square."
     },
     {
       "title": "What if you lived in Minnesota in January?",

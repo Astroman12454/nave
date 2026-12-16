@@ -61,3 +61,12 @@ def test_estadistico_usa_el_canal_del_video_de_referencia(monkeypatch):
     assert "id=UCpropio" in urls[-1] and "forHandle" not in urls[-1]
     es.canal_stats("@otro", "k")
     assert "forHandle=otro" in urls[-1]
+
+
+def test_variedad_detecta_demasiadas_ideas_de_la_misma_fiesta():
+    import ideas_humor as ih
+    formatos = ["pov", "fake_ad", "rules", "diary"]
+    navidad = [{"title": f"Christmas Eve {f}", "format": f, "beats": ["a"]} for f in formatos]
+    assert any("Navidad" in x for x in ih.variedad(navidad))
+    mezcla = navidad[:2] + [{"title": f"Parking {f}", "format": f, "beats": ["a"]} for f in formatos[2:]]
+    assert ih.variedad(mezcla) == []

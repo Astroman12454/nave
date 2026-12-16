@@ -412,5 +412,6 @@
     ],
     "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
   },
-  "estado": "revisar humor"
+  "estado": "revisar humor",
+  "usado_por": "descartado (Claude 16-12): nota 4, repite aeropuerto y Nochebuena del 15-12"
 }

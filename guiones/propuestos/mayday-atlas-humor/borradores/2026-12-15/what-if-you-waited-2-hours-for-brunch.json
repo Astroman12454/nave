@@ -378,5 +378,6 @@
     ],
     "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
   },
-  "estado": "con errores"
+  "estado": "con errores",
+  "usado_por": "descartado (Claude 16-12): nota 3, 4 errores y sin escalada"
 }

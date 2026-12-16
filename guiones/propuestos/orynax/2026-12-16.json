@@ -1,0 +1,91 @@
+{
+  "fecha": "2026-12-16",
+  "modelo": "Claude (revisión 08:40; el subjefe sigue sin dejar propuestas)",
+  "nota": "Rocco, no Earl. Todos los escenarios existen en el kit del motor. No cambiar el orden (las pruebas guardan el número).",
+  "ideas": [
+    {
+      "title": "Eat One Gingerbread Window and You Owe Rent",
+      "format": "what_if_escalation",
+      "premise": "Rocco se come una ventana de una casita de jengibre y resulta que estaba alquilada.",
+      "cold_open": "Rocco con la boca llena; un hombrecillo de jengibre le enseña un contrato.",
+      "beats": [
+        "Eat one window, and you owe rent.",
+        "The tenant is four inches tall. He has a lawyer. She's a gumdrop.",
+        "I offered to fix it. I fixed it. I ate the door.",
+        "The neighborhood held a meeting. I attended. There is no neighborhood.",
+        "Now I'm the landlord. The heat's broken. It's an oven."
+      ],
+      "sets": [
+        "toon_bakery",
+        "toon_dining"
+      ],
+      "topical": "Navidad",
+      "why_viral": "",
+      "claude": "Buena (Claude 16-12): antes del 24; mecánica distinta a las demás de Navidad."
+    },
+    {
+      "title": "Press Every Elevator Button and You're Their Leader",
+      "format": "diary",
+      "premise": "Rocco pulsa todos los botones del ascensor y los pasajeros atrapados fundan una sociedad, piso a piso.",
+      "cold_open": "Panel del ascensor a pantalla llena, los 40 botones encendidos y la pata de Rocco encima.",
+      "beats": [
+        "Press every button, and they follow you now.",
+        "Floor three. Nobody speaks. A man loosens his tie.",
+        "Floor nine. We have laws. Doug broke one.",
+        "Floor twenty. There's a flag. It's Doug's tie.",
+        "Floor forty. The doors open. Nobody leaves. Except Doug. We don't talk about Doug."
+      ],
+      "sets": [
+        "toon_elevator",
+        "toon_rooftop"
+      ],
+      "topical": "",
+      "why_viral": "",
+      "claude": "RECOMENDADA 3 (Claude 16-12): gesto mínimo → consecuencia enorme y objeto conocido en el fotograma 0; 15–20 s. Reservada para una producción: ready:false solo hace que las pruebas no la cojan.",
+      "ready": false
+    },
+    {
+      "title": "How to Return a Gift Without a Receipt",
+      "format": "fake_tutorial",
+      "premise": "Tutorial falso: Rocco devuelve un regalo sin tique y sale de la tienda debiendo dinero y con contrato.",
+      "cold_open": "Rocco deja sobre el mostrador una tostadora mordida: «Step one: confidence.»",
+      "beats": [
+        "Step one: confidence. The bite marks were already there.",
+        "Step two: cry. I cried. The cashier cried. Security cried.",
+        "Step three: ask for the manager. I'm the manager now. He ran.",
+        "Forty people in line. No receipts. I denied them all. Power is ugly.",
+        "I kept the toaster."
+      ],
+      "sets": [
+        "toon_techstore",
+        "toon_mall",
+        "toon_warehouse"
+      ],
+      "topical": "devoluciones del 26-12",
+      "why_viral": "",
+      "claude": "Guardar para el 25–27 de diciembre (Claude 16-12). ready:false hasta esa fecha, para que una prueba no la gaste antes.",
+      "ready": false
+    },
+    {
+      "title": "3 New Year's Resolutions I Broke by 12:04",
+      "format": "top_list",
+      "premise": "Los tres propósitos de Año Nuevo que Rocco rompe en cuatro minutos, con el reloj en pantalla.",
+      "cold_open": "Reloj gigante en 12:00 y Rocco con confeti y un cubo de alitas.",
+      "beats": [
+        "Number three: eat clean. Twelve-oh-one. I ate a candle. It said vanilla.",
+        "Number two: save money. Twelve-oh-two. I own a boat. Half a boat.",
+        "Number one: be a better person. I'm a raccoon. That one was never on me.",
+        "It's twelve-oh-four. See you next year."
+      ],
+      "sets": [
+        "toon_rooftop",
+        "toon_diner",
+        "toon_harbor"
+      ],
+      "topical": "Nochevieja, 31-12",
+      "why_viral": "",
+      "claude": "Guardar para el 30-12 a 1-1 (Claude 16-12). ready:false hasta esa fecha, para que una prueba no la gaste antes.",
+      "ready": false
+    }
+  ]
+}

@@ -86,3 +86,18 @@ def test_el_exp_lo_pone_el_plan_del_motor_y_no_la_ia():
 def test_los_episodios_de_prueba_no_sirven_de_ejemplo():
     import guionista_humor as gh
     assert all(ep.get("lane") != "test" for ep in gh.episodios_humor(5))
+
+
+def test_mejorar_humor_reescribe_una_vez_y_se_queda_el_mejor(monkeypatch):
+    import guionista_humor as g
+    flojo = {"episode": {"scenes": [{"id": "s1", "narration": "meh"}]}, "errores": []}
+    bueno = {"episode": {"scenes": [{"id": "s1", "narration": "ja"}]}, "errores": []}
+    avisos = []
+    monkeypatch.setattr(g, "escribir", lambda *a, correcciones="", **k: avisos.append(correcciones) or bueno)
+    monkeypatch.setattr(g, "revisar", lambda ep, n: {"nota": 8})
+    rev = {"nota": 4, "arreglos": ["más absurdo"]}
+    assert g.mejorar_humor(flojo, rev, {}, {}, [], {}, 7) == (bueno, {"nota": 8})
+    assert "más absurdo" in avisos[0] and len(avisos) == 1
+    monkeypatch.setattr(g, "revisar", lambda ep, n: {"nota": 3})
+    assert g.mejorar_humor(flojo, rev, {}, {}, [], {}, 7) == (flojo, rev)      # peor: se queda el primero
+    assert g.mejorar_humor(flojo, {"nota": 9}, {}, {}, [], {}, 7)[0] is flojo and len(avisos) == 2   # bueno: no se toca
