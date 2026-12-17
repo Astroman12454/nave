@@ -1,0 +1,359 @@
+{
+  "episode": {
+    "episode_id": "2026-12-17-parking-meter-spiral-01-en",
+    "title": "POV: What If You Refused Two Dollars Parking?",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "upgrades": [],
+    "captions_style": "karaoke",
+    "loop": false,
+    "experiment": "Absurd question + spiral: $2 meter → Nevada walk → scorpion landlord → truck elected mayor → 6yr loop",
+    "exp": {
+      "opening": "absurd_question",
+      "format": "spiral",
+      "ending": "twist",
+      "fact": "none",
+      "length": "short",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "build",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "solo",
+      "upgrade": "none",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "claims": [],
+    "sources": [],
+    "protagonist": {
+      "name": "Earl",
+      "goal": "avoid paying two dollars for parking"
+    },
+    "promise": {
+      "line": "A two-dollar meter spawns a six-year odyssey and a loop that never closes.",
+      "payoff": "s6"
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "What if you refused to pay two dollars?",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_parkingmeter",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "TWO BUCKS",
+              "hi": "NO WAY",
+              "cam": "track",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "bg": "toon_parkingmeter",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "You park in Nevada. Four days walking.",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_nevadadesert",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "NEVADA",
+              "hi": "OR BUST",
+              "cam": "whip",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "happy",
+                "x": 0.5
+              },
+              "bg": "toon_nevadadesert",
+              "hi_tone": "red"
+            },
+            {
+              "head": "FOUR DAYS",
+              "hi": "WALKING BACK",
+              "cam": "crane",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.5
+              },
+              "on": "Four",
+              "bg": "toon_nevadadesert"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "A scorpion demands rent. You respect that.",
+        "framing": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_scorpioncave",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SCORPION",
+              "hi": "WANTS RENT",
+              "cam": "orbit",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "recoil",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "bg": "toon_scorpioncave",
+              "hi_tone": "red"
+            },
+            {
+              "head": "YOU PAY",
+              "hi": "WITH RESPECT",
+              "cam": "dutch",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "on": "respect",
+              "bg": "toon_scorpioncave"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "Your truck gets towed, sold, elected mayor.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_towlot",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "TOW TRUCK",
+              "hi": "TAKES IT",
+              "cam": "spin",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "fear",
+                "x": 0.5
+              },
+              "bg": "toon_towlot",
+              "hi_tone": "red"
+            },
+            {
+              "head": "SOLD OFF",
+              "hi": "MAYOR NOW",
+              "cam": "vertigo",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "facepalm",
+                  "mood": "shock",
+                  "x": 0.5
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "VOTE",
+                    "TRUCK",
+                    "VOTE"
+                  ]
+                }
+              ],
+              "on": "elected",
+              "bg": "toon_mayoroffice"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "Six years later the meter still runs.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_futuremeter",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SIX YEARS",
+              "hi": "LATER NOW",
+              "cam": "track",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "bg": "toon_futuremeter",
+              "hi_tone": "red"
+            },
+            {
+              "head": "METER STILL",
+              "hi": "BLINKING RED",
+              "cam": "orbit",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "scared",
+                "x": 0.5
+              },
+              "on": "still",
+              "bg": "toon_futuremeter"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "It says two dollars each. You pay.",
+        "framing": true,
+        "reveal": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_futuremeter",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "TWO BUCKS",
+              "hi": "EACH NOW",
+              "cam": "whip",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "recoil",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "bg": "toon_futuremeter",
+              "hi_tone": "red"
+            },
+            {
+              "head": "YOU PAY",
+              "hi": "THE METER",
+              "cam": "crane",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "on": "pay",
+              "bg": "toon_futuremeter"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_parkingmeter",
+      "descripcion": "Downtown street corner at noon. One digital meter ($2.00) on a post beside a faded blue curb. Brick buildings three stories tall line both sides: coffee shop awning, tattoo parlor neon, laundromat windows. Fire hydrant, bike rack, storm drain. Overhead: power lines, pigeons, pale blue sky. Distant traffic hum. Earl-height view shows meter screen filling frame."
+    },
+    {
+      "id": "toon_nevadadesert",
+      "descripcion": "Endless two-lane highway slicing through sagebrush flats. Heat shimmer rises. Joshua trees punctuate horizon. Guardrail rusts along shoulder. Mile marker 47. Sun bleached billboard: 'ELKO 112 MI'. No cars. Sky a washed-out turquoise. Earl walks center stripe, shadow long. Distant mountains purple haze. Ground: cracked asphalt, gravel, tumbleweed."
+    },
+    {
+      "id": "toon_scorpioncave",
+      "descripcion": "Desert burrow entrance framed by sandstone slabs. Inside: cool dim chamber, walls ribbed with fossil shells. Bioluminescent fungi glow teal on ceiling. Scorpion the size of a chihuahua sits on a flat rock throne, tiny ledger carved in stone. Pebble floor. Side tunnels disappear into dark. Air shimmers dry. Earl kneels, hat tipped back."
+    },
+    {
+      "id": "toon_towlot",
+      "descripcion": "Chain-link fenced acre of impounded vehicles stacked three high by a yellow crane. Mud ruts. Guard shack with blinking neon 'CASH ONLY'. Tow trucks idling. Stacked sedans, a boat, a pink flamingo float. Sky low grey. Earl presses face to fence, fingers hooked in diamond mesh. Distant city smudge."
+    },
+    {
+      "id": "toon_mayoroffice",
+      "descripcion": "Wood-paneled chamber. Desk made from truck hood, gavel a tire iron. Portraits of former mayors (all trucks) in gold frames. Flag: checkered race flag. Window shows town square: tiny city hall, gazebo, truck-shaped fountain. Earl's truck wears a sash 'MAYOR' across grille, engine purring. Earl stands below, arms crossed."
+    },
+    {
+      "id": "toon_futuremeter",
+      "descripcion": "Same downtown corner, six years older. Meter now solar-paneled, holographic display: '$2.00 EACH'. Bricks darker, graffiti layered. Coffee shop now 'ARTISINAL BEANS'. Tattoo parlor 'LASER REMOVAL'. Laundromat 'CRYPTO MINING'. Pigeons roost on meter. Hover-scooter zips past. Earl older, stubble, same hat. Sky same pale blue."
+    }
+  ],
+  "errores": [],
+  "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+  "intentos": 2,
+  "idea": {
+    "title": "What if you refused to pay $2 for parking?",
+    "format": "spiral",
+    "premise": "Earl se niega a pagar 2 dólares de parquímetro y la broma le cuesta la camioneta, la casa y seis años.",
+    "cold_open": "Parquímetro a pantalla llena: «$2.00». Earl: «Two dollars? Not today.»",
+    "beats": [
+      "Refuse to pay two dollars, and you park in Nevada.",
+      "You walk back. Four days. You saved two dollars.",
+      "A scorpion wants rent. You respect that.",
+      "Your truck got towed, sold, and elected mayor.",
+      "Six years later, you're home. The meter's still running. It says two dollars. Each."
+    ],
+    "sets": [
+      "toon_downtown",
+      "toon_desert",
+      "toon_townsquare"
+    ],
+    "topical": "",
+    "why_viral": "La tacañería absurda y la vuelta al mismo parquímetro.",
+    "claude": "RECOMENDADA 2 (Claude 16-12): lógica de tacaño con final circular, del viral de la maleta (400 k vistas)."
+  },
+  "por_que": "Mecánica «bola de nieve institucional»: una nimiedad (2$) detona una escalada burocrática absurda (camioneta, casa, 6 años) que encaja en «reacción desproporcionada» y «consecuencia crece cada frase» sin tocar sanidad ni juicios.",
+  "revisor": {
+    "nota": 5,
+    "problemas": [
+      "El final (s6) es plano y anti-climático: 'You pay' no es un final absurdo ni físico (Earl no sufre transformación, encierro ni persecución), rompe la regla de 'consecuencia crece hasta final absurdo'.",
+      "Salto lógico s1-s2: ¿por qué negarse a pagar 2$ te deja caminando 4 días por Nevada? Falta el eslabón causal absurdo (ej. la grúa se lleva la casa, el coche se niega a arrancar, el asfalto te traga).",
+      "Riesgo 'meterse con un estado' (s2): mencionar Nevada como 'lugar donde caminas 4 días' suena a chiste barato sobre el estado, no a consecuencia narrativa.",
+      "El medidor 'sigue corriendo 6 años' (s5) es buen gag visual, pero se desperdicia en s6 sin payoff físico (ej. Earl *es* el medidor, o el medidor le come la pierna).",
+      "Falta 'gesto cotidiano muy americano' claro: ¿parquímetro? ¿peaje? ¿propina? Defínelo en s1 para anclar lo reconocible."
+    ],
+    "arreglos": [
+      "Reescribe s6: el medidor exige pago en órganos/vida/alma, o Earl se convierte en el nuevo medidor (físico), o el camión-alcalde (s4) vuelve a por él con una grúa municipal.",
+      "Conecta s1-s2: 'Te niegas a pagar 2$ -> el parquímetro te clampa la pierna -> caminas 4 días cojeando por el desierto'.",
+      "Borra 'Nevada' o cámbialo por 'el desierto' / 'la Interestatal 80' para evitar veto geográfico; el gag es la distancia, no el estado.",
+      "Aprovecha s4 (camión alcalde): que en s6 el camión-alcalde te embargue la sombra o te nombre 'Ciudadano Moroso Permanente' con ceremonia ridícula.",
+      "Especifica s1: 'What if you refused to pay two dollars *at a meter / for a tip / at a toll*?' para activar el 'gesto reconocible'."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "revisar humor"
+}

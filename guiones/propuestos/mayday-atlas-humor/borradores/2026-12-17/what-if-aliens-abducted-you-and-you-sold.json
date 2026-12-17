@@ -1,0 +1,287 @@
+{
+  "episode": {
+    "episode_id": "2026-12-17-aliens-timeshare-01-en",
+    "title": "POV: Aliens Abduct You And You Close The Sale",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "upgrades": [],
+    "captions_style": "karaoke",
+    "loop": false,
+    "experiment": "Absurd question spiral: abduction turns timeshare pitch, mothership mom co-signs, lawn becomes spaceport, callback to brochure deed.",
+    "exp": {
+      "opening": "absurd_question",
+      "format": "spiral",
+      "ending": "callback",
+      "fact": "none",
+      "length": "short",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "fast",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "solo",
+      "upgrade": "none",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "claims": [],
+    "sources": [],
+    "promise": {
+      "line": "What if aliens abduct you and you close the sale?",
+      "payoff": "s6"
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "What if aliens abduct you and you close the sale?",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_abduction_zone",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOU SELL",
+              "hi": "THE ABDUCTION",
+              "cam": "track",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "bg": "toon_abduction_zone",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Probe drawer opens. You pitch lake view.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_mothership_briefing",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PROBE OPENS",
+              "hi": "YOU PITCH",
+              "cam": "whip",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "happy",
+                "x": 0.5
+              },
+              "bg": "toon_mothership_briefing",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "They ask what a lake is. You say exactly.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_mothership_briefing",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WHAT IS",
+              "hi": "A LAKE",
+              "cam": "dutch",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "bg": "toon_mothership_briefing",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "Mothership signs. Then the mother ship co-signs.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_mothership_bridge",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "MOM SHIP",
+              "hi": "CO-SIGNS",
+              "cam": "crane",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "bg": "toon_mothership_bridge",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "They beg to cancel. No refunds. Fleet parks lawn.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_suburban_landing_strip",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "NO REFUNDS",
+              "hi": "FLEET LANDS",
+              "cam": "orbit",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "flex",
+                  "mood": "happy",
+                  "x": 0.5
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "THUD",
+                    "THUD",
+                    "THUD"
+                  ]
+                }
+              ],
+              "bg": "toon_suburban_landing_strip",
+              "hi_tone": "red"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Brochure becomes deed. Welcome to Spaceport Earl.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_suburban_landing_strip",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "BROCHURE IS",
+              "hi": "THE DEED",
+              "cam": "vertigo",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "cheer",
+                  "mood": "happy",
+                  "x": 0.5
+                },
+                {
+                  "type": "sfx_words",
+                  "words": [
+                    "WELCOME"
+                  ]
+                }
+              ],
+              "bg": "toon_suburban_landing_strip",
+              "hi_tone": "red"
+            }
+          ]
+        },
+        "reveal": true
+      }
+    ]
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_abduction_zone",
+      "descripcion": "Night farm field. Four walls: dense corn rows left and right (2m tall), weathered red barn back wall with hayloft door, gravel road front with mailbox. Roof: open starfield, thick conical green tractor beam descending from off-screen top center, illuminating dust motes. Windows/Views: distant grain silo horizon line left, herd of cow silhouettes right, farmhouse porch light flickering far back."
+    },
+    {
+      "id": "toon_mothership_briefing",
+      "descripcion": "Sterile alien briefing room. Four walls: curved riveted metal panels with recessed cyan light strips, seamless corners. Floor: hexagonal grill grating over glowing coolant pipes. Ceiling: low exposed ductwork with pulse jets. Front wall: fold-down metal table bolted to hull, probe drawer slot glowing amber. Back wall: iris airlock door. Viewports: two round windows showing hyperspace streaks (blue/red shift). Props: laminated brochure floating on table."
+    },
+    {
+      "id": "toon_mothership_bridge",
+      "descripcion": "Hexagonal command bridge. Six walls: floor-to-ceiling holographic star maps (wireframe sectors), touch-active. Floor: raised central dais with captain's chair (biomechanical), navigation pit sunken. Ceiling: geodesic dome screen projecting external view. Center: massive main viewscreen showing colossal 'Mother Ship' (planet-sized sphere with docking rings). Side walls: turbo-lift doors, weapon consoles. Lighting: cool white panels, red alert strobe ready."
+    },
+    {
+      "id": "toon_suburban_landing_strip",
+      "descripcion": "Suburban cul-de-sac at twilight. Earl's lawn: seven classic saucers parked haphazardly (crushed azaleas, one on driveway). Four boundaries: left neighbor white picket fence (Gary's yard, garden gnome army), right neighbor chain-link (RV parked), back: Earl's ranch house (porch light on, screen door), front: asphalt street with storm drain. Roof: purple-orange gradient sky, saucer running lights painting grass neon. Windows: house living room shows TV glow, neighbor Gary's window shows binoculars silhouette."
+    }
+  ],
+  "errores": [],
+  "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+  "intentos": 1,
+  "idea": {
+    "title": "What if aliens abducted you and you sold them a timeshare?",
+    "premise": "Earl es abducido a las 2 de la mañana, pero en vez de entrar en pánico saca folletos y les vende tres semanas en un lago que no existe.",
+    "format": "story (in medias res, giro final en corte seco)",
+    "cold_open": "Earl flotando en el haz verde con un folleto plastificado en la mano: «Get abducted by aliens, and you sell them a timeshare.»",
+    "beats": [
+      "Get abducted by aliens, and you sell them a timeshare.",
+      "They open the probe drawer. You open a laminated brochure.",
+      "Three weeks a year, lake view. They ask what a lake is. You say, exactly.",
+      "The mothership signs. Then the mothership's mother.",
+      "They want to cancel. Nobody cancels. You don't even know how.",
+      "Now the whole galaxy's parked on your lawn. It's their week."
+    ],
+    "sets": [
+      "toon_farm (de noche, con el haz)",
+      "nave alienígena con mesa plegable (nuevo)",
+      "toon_backyard (lleno de platillos)"
+    ],
+    "topical": "",
+    "why_viral": "Ciencia ficción cotidiana más el vendedor más odiado de EE. UU.; el papelito se invierte (él vende) y el remate corta a mitad de frase, lo que obliga a repetir.",
+    "claude": "RECOMENDADA 4 (Claude 16-12 tarde, reescrita): una sola frase de apertura, vendedor odiado al revés y final físico; unos 20 s. ORYNAX ya hizo «robar un ovni» el 14-12: aquí los timados son los alienígenas."
+  },
+  "por_que": "Mecánica «inversión de roles sci-fi»: Earl domina la abducción vendiendo multipropiedad a aliens; usa el «personaje secundario imposible» y «relación imposible» del banco de ideas locas, con final físico (lago inexistente) y sin historia de EE. UU.",
+  "revisor": {
+    "nota": 9,
+    "problemas": [
+      "s3: 'You say exactly' suena a error de traducción o frase incompleta; no remata la gracia del 'lake view'",
+      "s4: repetición 'Mothership' / 'mother ship' rompe el ritmo; el juego 'co-signs' (avalar/co-firmar) se pierde si no se distingue quién firma qué",
+      "s5: 'Fleet parks lawn' es buena imagen física pero le falta el toque 'Earl' de consecuencia doméstica (HOA, césped quemado, vecino molesto)",
+      "Falta el 'gancho' sensorial/visceral de los aprobados (ej. '40% marinara', 'llave Allen tamaño muñeca')"
+    ],
+    "arreglos": [
+      "s3: 'They ask what a lake is. You say: \"Wet dirt with a mortgage.\"' (define 'lago' con cinismo inmobiliario yanqui)",
+      "s4: 'Captain signs. The Mother Ship co-signs.' (separas rangos; 'co-signs' suena a aval bancario, muy Earl)",
+      "s5: 'They beg to cancel. No refunds. Fleet parks lawn. HOA fines the aliens. Earl collects.' (escalada burocrática + vecindario)",
+      "s6: 'Brochure becomes deed. You charge landing fees per acre. Welcome to Spaceport Earl.' (cierre con Earl dueño del chiringuito, cobrando)"
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "listo para Claude"
+}
