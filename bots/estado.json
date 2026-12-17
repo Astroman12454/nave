@@ -2,14 +2,14 @@
   "explorador": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-16 14:28",
+    "ultima": "2026-12-17 09:27",
     "ok": true,
-    "nota": "14 virales guardados"
+    "nota": "16 virales guardados"
   },
   "analista": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-16 14:31",
+    "ultima": "2026-12-17 09:36",
     "ok": true,
     "nota": "6 vídeos analizados"
   },
