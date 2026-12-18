@@ -2,9 +2,9 @@
   "episode": null,
   "sets_nuevos": [],
   "errores": [
-    "IA: Todas las IAs gratuitas fallaron o sin cuota — gemini: gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and bi | gemini-3-flash-prev || groq: HTTP 403: error code: 1010\n || openrouter: google/gemma-4-26b-a4b-it:free: "
+    "formato: Expecting ',' delimiter: line 243 column 18 (char 7002)"
   ],
-  "modelo": "-",
+  "modelo": "groq/qwen/qwen3.8-27b",
   "intentos": 2,
   "idea": {
     "title": "How to Survive Thanksgiving With Your Grey Alien In-Laws (Tutorial)",
@@ -25,9 +25,10 @@
       "Garage/porch: Earl on a cooler, alien Roomba with a tiny bindle on its back"
     ],
     "topical": "Thanksgiving / Holiday family stress",
-    "why_viral": "Fish-out-of-water tutorial format; relatable in-law anxiety dialed to 11 with sci-fi; visual gags (chicken wire, laser turkey, blockchain pie) land fast; Earl's resignation is the punchline."
+    "why_viral": "Fish-out-of-water tutorial format; relatable in-law anxiety dialed to 11 with sci-fi; visual gags (chicken wire, laser turkey, blockchain pie) land fast; Earl's resignation is the punchline.",
+    "claude": "NO TAL CUAL (Claude 18-12): Acción de Gracias ya pasó (26-11). Si se usa, pasarla a la cena de Navidad (24-12) con los suegros alienígenas: mismo chiste, fecha viva. Cuenta como una de las 2 de Navidad."
   },
-  "por_que": "Encaja en 'relaciones imposibles' y 'personaje secundario' (novia alien + suegros mente colmena), tecnología doméstica (Wi-Fi) que se rebela y final físico absurdo (pavo arma biológica), mecánica de tutorial doméstico sci-fi.",
+  "por_que": "Mezcla la incomodidad de los suegros con extraterrestres y tecnología doméstica, creando una situación de “tutorial” que se vuelve hilarantemente caótica.",
   "revisor": {
     "nota": null,
     "problemas": [

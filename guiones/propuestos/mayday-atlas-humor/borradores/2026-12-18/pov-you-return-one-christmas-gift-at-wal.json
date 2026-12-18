@@ -1,0 +1,39 @@
+{
+  "episode": null,
+  "sets_nuevos": [],
+  "errores": [
+    "formato: la IA no devolvió JSON"
+  ],
+  "modelo": "groq/openai/gpt-oss-120b",
+  "intentos": 2,
+  "idea": {
+    "title": "POV: You return ONE Christmas gift at Walmart on Dec 26",
+    "format": "pov",
+    "premise": "Earl intenta devolver un jersey feo el 26-12 y la cola de devoluciones se convierte en una expedición al Everest con sherpas, campamentos base y un bebé que nace en la cola.",
+    "cold_open": "Fotograma 0: Earl en plena carrera con el jersey en alto, chocando contra el final de una cola infinita (action_open).",
+    "beats": [
+      "I only had one sweater to return.",
+      "The line had a base camp.",
+      "Day two, we ate the gift cards.",
+      "A baby was born. In line. They named him Receipt.",
+      "I reached the desk. 'No receipt?' I'm keeping the sweater."
+    ],
+    "sets": [
+      "toon_bigbox",
+      "toon_returns_line",
+      "toon_snow_camp"
+    ],
+    "topical": "devoluciones de Navidad (26-12)",
+    "why_viral": "Todo EE. UU. vive la cola de devoluciones post-Navidad; escalada física clara.",
+    "claude": "IDEA DE CLAUDE 18-12, recomendada para el 25–27-12 (no antes: el chiste es de después de Navidad)."
+  },
+  "por_que": "Transforma una simple devolución de Navidad en una odisea al Everest, usando la mecánica de “tarea cotidiana → expedición épica” que genera sorpresa y escalada visual.",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "sin episodio"
+    ],
+    "arreglos": []
+  },
+  "estado": "con errores"
+}
