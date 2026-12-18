@@ -16,28 +16,28 @@
   "guionista-mayday-atlas": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-17 14:13",
+    "ultima": "2026-12-18 14:20",
     "ok": true,
     "nota": "pausado: Pausado 12-12-2026: Mayday Atlas solo hace humor con Earl (norma de Luis); las ideas salen de ideas_humor.py"
   },
   "estadistico": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-18 13:47",
+    "ultima": "2026-12-18 08:45",
     "ok": true,
     "nota": "ánimo 🙂 (19.1 %)"
   },
   "ideas-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-18 13:54",
-    "ok": true,
-    "nota": "6 ideas (nvidia/qwen/qwen4-35b-a3b)"
+    "ultima": "2026-12-18 08:46",
+    "ok": false,
+    "nota": "Arreglado 18-12 13:40 (Claude): JSON con comillas sin escapar + reintento con otro proveedor; ideas del día ya estaban (00:44)"
   },
   "guionista-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-18 14:20",
+    "ultima": "2026-12-18 08:56",
     "ok": true,
     "nota": "0/3 borradores listos"
   }
