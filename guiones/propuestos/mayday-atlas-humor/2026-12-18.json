@@ -1,0 +1,133 @@
+{
+  "fecha": "2026-12-18",
+  "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+  "ideas": [
+    {
+      "title": "What If You Were Born a Serf in 1347… and Invented Indoor Plumbing?",
+      "premise": "Earl jumps from medieval muck to the throne via a ditch-digging hustle, only to meet his match: a 14th-century HOA board.",
+      "format": "life_story",
+      "cold_open": "Extreme close-up on a mud-caked face. Earl spits: \"I was born knee-deep in plague mud, buddy. Literally.\" Jump cut to a crown falling on his head — then a scroll slapping his face: 'VIOLATION: MOAT DEPTH EXCEEDS CODE.'",
+      "beats": [
+        "1347: Earl digs a latrine trench, hits a geyser, calls it 'artesian well service.' Peasants line up; he charges turnips. Punchline: \"First subscription model in history, baby. Recurring revenue.\"",
+        "1349: Lord drops dead of dysentery. Earl installs a 'throne' with a flush lever made of a wishbone. Villagers cheer. Punchline: \"I didn't seize power. I just had the only seat with a handle.\"",
+        "1350: Coronation. Earl wears a toilet-brush scepter. The Bishop anoints him with scented oil. Punchline: \"Smelled like Pine-Sol. Holy? Maybe. Fresh? Absolutely.\"",
+        "1351: The 'Guild of Thatched Roofs & Aesthetic Consistency' serves a scroll. Violation 1: Moat not 'period appropriate.' Violation 2: Castle paint 'too glossy.' Punchline: \"HOAs are eternal, buddy. They survived the Black Death.\"",
+        "1352: Earl flees on a raft made of doors. Peasants wave torches. He yells back: \"ENJOY YOUR CHAMBER POTS!\" Final beat: Modern Earl in a suburb, reading a violation notice for 'grass 0.2 inches tall.' \"Same energy. Different century.\""
+      ],
+      "sets": [
+        "Muddy medieval village square (muck, pigs, wattle huts)",
+        "Throne room with a stone toilet rigged to a rope-pulley flush",
+        "Court yard: Bishop, nobles, and a scribe holding a giant 'VIOLATION' parchment",
+        "Modern suburban cul-de-sac (Earl's current driveway) with a HOA notice on his mailbox"
+      ],
+      "topical": "",
+      "why_viral": "Epic time-lapse arc (rags to riches to HOA victim) hooks history buffs and suburb-haters alike; visual gag of medieval HOA is instantly shareable; loop ending ties past to present."
+    },
+    {
+      "title": "How to Survive Thanksgiving With Your Grey Alien In-Laws (Tutorial)",
+      "premise": "Earl's girlfriend Zyx is a 4-foot Grey; her hive-mind parents communicate via the home Wi-Fi and think the turkey is a biological weapon.",
+      "format": "fake_tutorial",
+      "cold_open": "Earl in a 'Kiss the Cook' apron, frantic, holding a raw turkey. \"Step one: Unplug the router. If the mothership downloads Dad's consciousness into the smart fridge, you're cooking for 12,000.\"",
+      "beats": [
+        "Step 1: Faraday-cage the dining room. Earl staples chicken wire to drywall. Punchline: \"Cost me $400. Dad still pinged the toaster. Ate the heating element. Called it 'crunchy.'\"",
+        "Step 2: Don't say 'Grace.' Say 'System Update.' They bow. Punchline: \"I thanked the cloud for 5G. Mom downloaded a patch. Now she speaks fluent Klingon.\"",
+        "Step 3: The turkey. Zyx's dad scans it: 'High salmonella probability.' He zaps it with a finger laser. Instant jerky. Punchline: \"Driest bird since the Pilgrims. We ate the packaging. Tasted like static.\"",
+        "Step 4: Politics. Don't. They vote via neural consensus. Earl asks for the Wi-Fi password. Punchline: \"They changed it to 'HumanCollarProtocol.' I'm on the guest network. In my own house.\"",
+        "Step 5: Leftovers. They don't eat. They 'archive.' Earl opens the fridge — it's a server rack humming. Punchline: \"My leftover pie is now a blockchain token. I can't even taste it. Just… hodl.\"",
+        "Final beat: Earl on the porch, eating a sandwich. Zyx phases through the wall. \"Honey, the Roomba just asked for asylum.\" Earl: \"Tell it the password. It's 'HumanCollarProtocol.'\""
+      ],
+      "sets": [
+        "Earl's kitchen/dining room: chicken-wire walls, turkey on a laser-scorched platter",
+        "Living room: Family sitting in a circle, eyes glowing, router centerpiece with candles",
+        "Garage/porch: Earl on a cooler, alien Roomba with a tiny bindle on its back"
+      ],
+      "topical": "Thanksgiving / Holiday family stress",
+      "why_viral": "Fish-out-of-water tutorial format; relatable in-law anxiety dialed to 11 with sci-fi; visual gags (chicken wire, laser turkey, blockchain pie) land fast; Earl's resignation is the punchline."
+    },
+    {
+      "title": "Earl's War With Dale: Day 1 to Day 47 (The Inch That Started a Drone War)",
+      "premise": "A property-line dispute over one inch escalates from passive-aggressive signs to HOA nukes and UN sanctions.",
+      "format": "diary",
+      "cold_open": "Day 1. Earl plants a garden gnome. Dale moves it one inch. Earl: \"That gnome has squatter's rights, Dale. I have the deed.\" Text: DAY 1 — THE INCH.",
+      "beats": [
+        "Day 3: Dale builds a 6-ft privacy fence — on Earl's flower bed. Earl paints his side: 'DALE'S MOM WEIGHS 300 LBS.' Punchline: \"Dale's mom weighs 115. She thanked me for the cardio.\"",
+        "Day 7: Earl installs a motion-sensor sprinkler. Dale counters with a tarp. Earl dyes the water neon green. Punchline: \"Dale looked like the Hulk's vomit. HOA fined me 'biohazard.'\"",
+        "Day 14: Drone warfare. Earl's 'SprinklerCam' vs Dale's 'TarpDrone 3000.' They dogfight over the petunias. Punchline: \"FAA sent a cease-and-desist. To the drones. They have lawyers now.\"",
+        "Day 21: Dale calls the HOA. Earl calls the National Guard (his buddy Greg in a Humvee). Greg gets stuck on the curb. Punchline: \"Greg's Humvee is now a lawn ornament. Dale charges admission.\"",
+        "Day 30: UN Peacekeepers (two guys in blue helmets from the VFW) draw a DMZ line with chalk. Punchline: \"They took the gnome as a hostage. It's in Geneva. Getting better healthcare than me.\"",
+        "Day 47: Earl sells the house to a developer. Dale buys it. Final shot: Dale mowing the lawn, gnome back in place. Earl drives by in an RV: \"Worth it. The view from the RV park is better anyway.\""
+      ],
+      "sets": [
+        "Suburban front yards (split screen): gnome, fence line, neon-green grass",
+        "Sky view: two toy drones buzzing, one with a sprinkler head, one with a tarp",
+        "Curb: Greg's Humvee high-centered on grass, VFW guys measuring chalk line",
+        "RV park lot: Earl grilling, Dale waving from the 'won' house"
+      ],
+      "topical": "",
+      "why_viral": "Diary format = built-in retention (day counters); escalation ladder is visual and absurd; neighbor wars are universally relatable; callback to gnome pays off; ends on Earl 'winning' by leaving."
+    },
+    {
+      "title": "Rules of the Jury Room (Do Not Read Rule 7)",
+      "premise": "Earl gets seated on a trial about a stolen lawn gnome; the deliberation room descends into a snack-fueled dictatorship.",
+      "format": "rules",
+      "cold_open": "Earl in a plastic chair, fluorescent buzz. He holds a laminated card: 'RULE 1: THE FOREMAN CONTROLS THE VENDING MACHINE.' He grins. \"I'm the Foreman. Bring me the Funyuns.\"",
+      "beats": [
+        "Rule 2: 'Evidence is whatever the Foreman says it is.' Earl holds up a gnome photo: \"Exhibit A: Cute. Exhibit B: Guilty.\" Juror 4 objects. Earl eats his Twizzler. \"Objection sustained. Bailiff, remove the licorice.\"",
+        "Rule 3: 'Bathroom breaks require a 2/3 majority and a note from your mom.' Juror 7 (a mom) writes a note. Earl stamps it 'DENIED — INSUFFICIENT CRAYON.' Punchline: \"She peed in the deliberation jar. We called it 'Exhibit C.'\"",
+        "Rule 4: 'Verdicts are delivered via interpretive dance.' Earl pirouettes. \"Guilty. With jazz hands.\" Judge walks in. Punchline: \"Judge joined the conga line. We got a mistrial and a pizza party.\"",
+        "Rule 5: 'The defendant is the guy who took the last Diet Coke.' Cut to defendant: a vending machine. Earl: \"It knew what it did.\" Punchline: \"Sentenced to life in the break room. No parole. No change for a $20.\"",
+        "Rule 6: 'If deliberations exceed 4 hours, we form a government.' Earl wears a tie as a sash. \"I'm President. Vice President is the stenographer. She types 'guilty' 400 times.\"",
+        "Rule 7 (redacted): Earl peels the sticker. \"RULE 7: THE GNOME WAS AN FBI INFORMANT.\" Siren wail. Bailiffs tackle Earl. Final beat: Earl in the hallway, gnome on his shoulder. \"Appeal filed. My lawyer's a vending machine. He owes me a Diet Coke.\""
+      ],
+      "sets": [
+        "Windowless jury room: long table, water pitchers, vending machine glowing in corner",
+        "Same room: jurors dancing, one peeing in a jar, Earl on table with tie-sash",
+        "Courthouse hallway: Earl handcuffed to a garden gnome wearing a tiny FBI badge"
+      ],
+      "topical": "",
+      "why_viral": "Rules format = rapid-fire visual list; jury duty is shared misery; absurd power grab (vending machine foreman) escalates fast; redacted Rule 7 twist rewards re-watches; callback to Diet Coke closes loop."
+    },
+    {
+      "title": "Top 3 People You Meet at Rope Drop (Disney Adult Edition)",
+      "premise": "Earl hits a parody theme park at 7 AM; the cast members are more intense than the rides.",
+      "format": "top_list",
+      "cold_open": "Earl at 'Mauschwitz' gates (parody castle), rope across chest. \"Rope drop isn't a time, buddy. It's a blood sport. Number 3: The Matching-Shirt Battalion.\"",
+      "beats": [
+        "#3: Matching-Shirt Battalion. 47 people in 'BRIDE TRIBE 2026' tees. They move as one organism. Earl tries to cut through. Punchline: \"They absorbed my churro. I'm now 'UNCLE CHURRO.' I pay their FastPass.\"",
+        "#2: The Vlog Family. Dad holds a gimbal like a rifle. Kids recite sponsorship scripts in sleep. Earl photobombs with a 'HI MOM' sign. Punchline: \"Their editor blurred my face. My sign. My soul. Sponsor: 'Raid: Shadow Legends.'\"",
+        "#1: The Cast Member Cult. Underground tunnels (Utilidoors). They chant 'Have a Magical Day' in Latin. Earl asks for directions. Punchline: \"They initiated me. I now operate the 'It's a Small World' boat. I hate the song. I am the song.\"",
+        "Bonus: Earl on the ride, dead-eyed, boat moving. Animatronics sing. Earl mouths words perfectly. \"Exit through the gift shop. I own the gift shop. I *am* the gift shop.\""
+      ],
+      "sets": [
+        "Parody park entrance: rope, castle spires with mouse-ear silhouettes, crowd surge",
+        "Main Street parody: Matching-shirt horde swallowing a churro cart",
+        "Utilidor tunnel: dim, steam pipes, cast members in robes chanting, Earl in costume",
+        "Small World boat: Earl surrounded by singing dolls, gift shop conveyor belt behind him"
+      ],
+      "topical": "Summer travel / Theme park season",
+      "why_viral": "Top 3 = clear structure; 'Disney Adults' are a massive meme target; visual contrast (Earl vs hyper-organized fans); cult twist on cast members; final loop (Earl trapped in IP) is perfect short-form irony."
+    },
+    {
+      "title": "What If You Drove an EV from LA to Vegas in July? (POV)",
+      "premise": "Earl's 'eco road trip' becomes a survival horror: $50/kWh, fighting for Level 2 chargers, sleeping in the frunk.",
+      "format": "what_if_escalation",
+      "cold_open": "Earl in a silent EV, sweating. Dashboard: 'RANGE: 12 MI — CHARGING: $4.99/kWh.' He whispers: \"I paid less for my first kidney.\"",
+      "beats": [
+        "Stop 1: Desert Supercharger (parody 'Electron'). Line of 40 cars. A guy in a Cybertruck knifes Earl. Earl: \"Buddy, that truck's panel gaps have panel gaps.\" Punchline: \"He charged to 100%. I got 12%. And a static shock from the handle.\"",
+        "Stop 2: Abandoned Mall Food Court. Level 2 charger by Sbarro. Earl sleeps on a booth. Wakes up to a security guard: \"Sir, the charger's 6.6 kW. You've added 4 miles. Since Tuesday.\" Punchline: \"I ate a 3-week-old pretzel. It had more charge than the car.\"",
+        "Stop 3: Hoover Dam Gift Shop. Earl begs for a 110V outlet. Cashier: \"That's for the snow globes, sir.\" Earl plugs in under the 'Dam Fine Coffee' sign. Punchline: \"Gained 1 mile per hour. At this rate I'll reach Vegas for New Year's 2034.\"",
+        "Climax: Earl pushes the car the last 5 miles. A gas-guzzler pulls up. Driver: \"Need a tow?\" Earl: \"Need a charger?\" Driver laughs. Punchline: \"I stole his gas cap. Now *he's* stuck. Karma's a hybrid, baby.\"",
+        "Final beat: Earl at a Vegas buffet, plate piled high. Phone buzzes: 'Your vehicle has finished charging. $3,412.19.' Earl: \"Worth it. The shrimp was frozen. The bill? That's hot.\""
+      ],
+      "sets": [
+        "EV interior: dashboard close-up, sweat, charging cable",
+        "Desert charging parody: long line, Cybertruck, dust devils",
+        "Dead mall food court: flickering neon, Sbarro, Earl asleep on sticky booth",
+        "Hoover Dam gift shop: snow globes, outlet strip, Earl crouched",
+        "Vegas buffet table: mountain of shrimp, phone screen with absurd charge"
+      ],
+      "topical": "EV adoption pain points / Summer road trips / Gas vs Electric culture war",
+      "why_viral": "POV escalation = visceral; EV range anxiety is hot topic; each stop escalates misery visually; gas-cap theft is physical comedy; buffet punchline lands the 'American excess' satire."
+    }
+  ]
+}

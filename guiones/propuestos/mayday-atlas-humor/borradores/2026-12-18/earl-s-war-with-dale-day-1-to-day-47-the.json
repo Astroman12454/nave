@@ -1,0 +1,40 @@
+{
+  "episode": null,
+  "sets_nuevos": [],
+  "errores": [
+    "IA: Todas las IAs gratuitas fallaron o sin cuota — gemini: gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and bi | gemini-3-flash-prev || groq: HTTP 403: error code: 1010\n || openrouter: google/gemma-4-26b-a4b-it:free: "
+  ],
+  "modelo": "-",
+  "intentos": 1,
+  "idea": {
+    "title": "Earl's War With Dale: Day 1 to Day 47 (The Inch That Started a Drone War)",
+    "premise": "A property-line dispute over one inch escalates from passive-aggressive signs to HOA nukes and UN sanctions.",
+    "format": "diary",
+    "cold_open": "Day 1. Earl plants a garden gnome. Dale moves it one inch. Earl: \"That gnome has squatter's rights, Dale. I have the deed.\" Text: DAY 1 — THE INCH.",
+    "beats": [
+      "Day 3: Dale builds a 6-ft privacy fence — on Earl's flower bed. Earl paints his side: 'DALE'S MOM WEIGHS 300 LBS.' Punchline: \"Dale's mom weighs 115. She thanked me for the cardio.\"",
+      "Day 7: Earl installs a motion-sensor sprinkler. Dale counters with a tarp. Earl dyes the water neon green. Punchline: \"Dale looked like the Hulk's vomit. HOA fined me 'biohazard.'\"",
+      "Day 14: Drone warfare. Earl's 'SprinklerCam' vs Dale's 'TarpDrone 3000.' They dogfight over the petunias. Punchline: \"FAA sent a cease-and-desist. To the drones. They have lawyers now.\"",
+      "Day 21: Dale calls the HOA. Earl calls the National Guard (his buddy Greg in a Humvee). Greg gets stuck on the curb. Punchline: \"Greg's Humvee is now a lawn ornament. Dale charges admission.\"",
+      "Day 30: UN Peacekeepers (two guys in blue helmets from the VFW) draw a DMZ line with chalk. Punchline: \"They took the gnome as a hostage. It's in Geneva. Getting better healthcare than me.\"",
+      "Day 47: Earl sells the house to a developer. Dale buys it. Final shot: Dale mowing the lawn, gnome back in place. Earl drives by in an RV: \"Worth it. The view from the RV park is better anyway.\""
+    ],
+    "sets": [
+      "Suburban front yards (split screen): gnome, fence line, neon-green grass",
+      "Sky view: two toy drones buzzing, one with a sprinkler head, one with a tarp",
+      "Curb: Greg's Humvee high-centered on grass, VFW guys measuring chalk line",
+      "RV park lot: Earl grilling, Dale waving from the 'won' house"
+    ],
+    "topical": "",
+    "why_viral": "Diary format = built-in retention (day counters); escalation ladder is visual and absurd; neighbor wars are universally relatable; callback to gnome pays off; ends on Earl 'winning' by leaving."
+  },
+  "por_que": "Es la 'guerra con el vecino Dale' pedida (rivalry + secondary), escalada día a día de una pulgada a drones/ONU, consecuencia visible y desproporcionada en cada corte, mecánica de montaje temporal acelerado.",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "sin episodio"
+    ],
+    "arreglos": []
+  },
+  "estado": "con errores"
+}

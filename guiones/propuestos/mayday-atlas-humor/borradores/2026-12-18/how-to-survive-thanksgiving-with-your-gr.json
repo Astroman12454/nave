@@ -1,0 +1,39 @@
+{
+  "episode": null,
+  "sets_nuevos": [],
+  "errores": [
+    "IA: Todas las IAs gratuitas fallaron o sin cuota — gemini: gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and bi | gemini-3-flash-prev || groq: HTTP 403: error code: 1010\n || openrouter: google/gemma-4-26b-a4b-it:free: "
+  ],
+  "modelo": "-",
+  "intentos": 2,
+  "idea": {
+    "title": "How to Survive Thanksgiving With Your Grey Alien In-Laws (Tutorial)",
+    "premise": "Earl's girlfriend Zyx is a 4-foot Grey; her hive-mind parents communicate via the home Wi-Fi and think the turkey is a biological weapon.",
+    "format": "fake_tutorial",
+    "cold_open": "Earl in a 'Kiss the Cook' apron, frantic, holding a raw turkey. \"Step one: Unplug the router. If the mothership downloads Dad's consciousness into the smart fridge, you're cooking for 12,000.\"",
+    "beats": [
+      "Step 1: Faraday-cage the dining room. Earl staples chicken wire to drywall. Punchline: \"Cost me $400. Dad still pinged the toaster. Ate the heating element. Called it 'crunchy.'\"",
+      "Step 2: Don't say 'Grace.' Say 'System Update.' They bow. Punchline: \"I thanked the cloud for 5G. Mom downloaded a patch. Now she speaks fluent Klingon.\"",
+      "Step 3: The turkey. Zyx's dad scans it: 'High salmonella probability.' He zaps it with a finger laser. Instant jerky. Punchline: \"Driest bird since the Pilgrims. We ate the packaging. Tasted like static.\"",
+      "Step 4: Politics. Don't. They vote via neural consensus. Earl asks for the Wi-Fi password. Punchline: \"They changed it to 'HumanCollarProtocol.' I'm on the guest network. In my own house.\"",
+      "Step 5: Leftovers. They don't eat. They 'archive.' Earl opens the fridge — it's a server rack humming. Punchline: \"My leftover pie is now a blockchain token. I can't even taste it. Just… hodl.\"",
+      "Final beat: Earl on the porch, eating a sandwich. Zyx phases through the wall. \"Honey, the Roomba just asked for asylum.\" Earl: \"Tell it the password. It's 'HumanCollarProtocol.'\""
+    ],
+    "sets": [
+      "Earl's kitchen/dining room: chicken-wire walls, turkey on a laser-scorched platter",
+      "Living room: Family sitting in a circle, eyes glowing, router centerpiece with candles",
+      "Garage/porch: Earl on a cooler, alien Roomba with a tiny bindle on its back"
+    ],
+    "topical": "Thanksgiving / Holiday family stress",
+    "why_viral": "Fish-out-of-water tutorial format; relatable in-law anxiety dialed to 11 with sci-fi; visual gags (chicken wire, laser turkey, blockchain pie) land fast; Earl's resignation is the punchline."
+  },
+  "por_que": "Encaja en 'relaciones imposibles' y 'personaje secundario' (novia alien + suegros mente colmena), tecnología doméstica (Wi-Fi) que se rebela y final físico absurdo (pavo arma biológica), mecánica de tutorial doméstico sci-fi.",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "sin episodio"
+    ],
+    "arreglos": []
+  },
+  "estado": "con errores"
+}
