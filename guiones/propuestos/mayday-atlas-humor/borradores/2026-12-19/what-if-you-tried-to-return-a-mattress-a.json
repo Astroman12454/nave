@@ -1,0 +1,40 @@
+{
+  "episode": null,
+  "sets_nuevos": [],
+  "errores": [
+    "formato: Expecting ',' delimiter: line 103 column 14 (char 2784)"
+  ],
+  "modelo": "groq/openai/gpt-oss-120b",
+  "intentos": 2,
+  "idea": {
+    "title": "What If You Tried to Return a Mattress After 364 Nights?",
+    "premise": "Earl attempts the '365-night trial' return on night 364, triggering a corporate retrieval operation that treats the used mattress like a biohazard.",
+    "format": "what_if_escalation",
+    "cold_open": "Earl dragging a king-size mattress wrapped in duct tape out his front door at 3 AM. \"So the trial ends at midnight. Technically I'm early.\"",
+    "beats": [
+      "The mattress store manager arrives in a hazmat suit with a Geiger counter. \"Sir, this unit has absorbed 14,000 night sweats. It's classified.\"",
+      "A SWAT team rappels from a 'Sleep Number' helicopter. \"We're taking the box spring. The frame knows too much.\"",
+      "Earl's credit score drops 200 points instantly. \"The algorithm saw you fold a fitted sheet. Impossible. Flagged for fraud.\"",
+      "The mattress is loaded into a rocket labeled 'Disposal: The Sun'. \"Your refund? Store credit. For a pillow. Expires yesterday.\"",
+      "Earl sleeps on the lawn. A sprinkler hits him. \"Even the grass has a firmer return policy, buddy.\""
+    ],
+    "sets": [
+      "Earl's Bedroom (mattress taped up)",
+      "Suburban Lawn (3 AM, hazmat lights)",
+      "Mattress Store Loading Dock (parody 'Mattress Firmament' logo)",
+      "Mission Control Center (sleep technicians)",
+      "Earl's Lawn (dawn, sprinklers)"
+    ],
+    "topical": "",
+    "why_viral": "Universal rage at return policies + absurd militarization of retail + visual gag of mattress rocket."
+  },
+  "por_que": "Gesto cotidiano (devolución) que escala a una reacción institucional desproporcionada (tratamiento como biohazard), cumpliendo la regla de consecuencia física creciente.",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "sin episodio"
+    ],
+    "arreglos": []
+  },
+  "estado": "con errores"
+}

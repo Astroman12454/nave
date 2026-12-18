@@ -23,21 +23,21 @@
   "estadistico": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-18 08:45",
+    "ultima": "2026-12-19 00:45",
     "ok": true,
     "nota": "ánimo 🙂 (19.1 %)"
   },
   "ideas-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-18 08:46",
-    "ok": false,
-    "nota": "Arreglado 18-12 13:40 (Claude): JSON con comillas sin escapar + reintento con otro proveedor; ideas del día ya estaban (00:44)"
+    "ultima": "2026-12-19 00:47",
+    "ok": true,
+    "nota": "6 ideas (nvidia/nvidia/nemotron-3-ultra-550b-a55b)"
   },
   "guionista-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-18 08:56",
+    "ultima": "2026-12-19 00:55",
     "ok": true,
     "nota": "0/3 borradores listos"
   }

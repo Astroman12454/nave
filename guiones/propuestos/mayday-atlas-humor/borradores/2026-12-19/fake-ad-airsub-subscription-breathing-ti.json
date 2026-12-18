@@ -1,0 +1,366 @@
+{
+  "episode": {
+    "episode_id": "2026-12-19-airsub-01-en",
+    "title": "POV: You Subscribed To Breathing",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "upgrades": [
+      "punch_sfx"
+    ],
+    "captions_style": "karaoke",
+    "loop": false,
+    "experiment": "Tests spiral subscription satire with helium voice gag and punch_sfx.",
+    "exp": {
+      "opening": "absurd_question",
+      "format": "spiral",
+      "ending": "twist",
+      "fact": "none",
+      "length": "short",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "fast",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "solo",
+      "upgrade": "punch_sfx",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke",
+      "mix": "quiet",
+      "places": "many"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "claims": [],
+    "sources": [],
+    "promise": {
+      "line": "Earl tries the Earl Tier and loses his truck.",
+      "payoff": "s5"
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "What if you subscribed to breathing?",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_airsub_studio",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WHAT IF YOU",
+              "hi": "SUBSCRIBED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "bored",
+                "x": 0.5
+              },
+              "cam": "whip",
+              "time_of_day": "day",
+              "bg": "toon_airsub_studio"
+            },
+            {
+              "head": "TO",
+              "hi": "BREATHING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "cam": "orbit",
+              "on": "to",
+              "time_of_day": "day",
+              "bg": "toon_airsub_studio"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Free tier sixteen percent oxygen ads every four breaths.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_living_room_vents",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FREE TIER",
+              "hi": "16% OXYGEN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "confused",
+                "x": 0.4
+              },
+              "cam": "track",
+              "time_of_day": "evening",
+              "bg": "toon_living_room_vents"
+            },
+            {
+              "head": "ADS EVERY",
+              "hi": "FOUR BREATHS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "fear",
+                "x": 0.6
+              },
+              "cam": "dutch",
+              "on": "ads",
+              "time_of_day": "evening",
+              "bg": "toon_living_room_vents"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "Premium adds scents family plan pauses oxygen for fridge.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_kitchen_fridge",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PREMIUM ADDS",
+              "hi": "SCENTS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.35
+              },
+              "cam": "crane",
+              "time_of_day": "evening",
+              "bg": "toon_kitchen_fridge"
+            },
+            {
+              "head": "FAMILY PLAN",
+              "hi": "PAUSES OXYGEN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "angry",
+                "x": 0.5
+              },
+              "cam": "spin",
+              "on": "family",
+              "time_of_day": "evening",
+              "bg": "toon_kitchen_fridge"
+            },
+            {
+              "head": "FOR",
+              "hi": "FRIDGE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "pain",
+                "x": 0.55
+              },
+              "cam": "vertigo",
+              "on": "for",
+              "time_of_day": "evening",
+              "bg": "toon_kitchen_fridge"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "Earl tier pure helium voice becomes soprano truck sues.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_truck_interior",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "EARL TIER",
+              "hi": "PURE HELIUM",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.4
+              },
+              "cam": "orbit",
+              "time_of_day": "night",
+              "bg": "toon_truck_interior"
+            },
+            {
+              "head": "VOICE BECOMES",
+              "hi": "SOPRANO",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "happy",
+                "x": 0.5
+              },
+              "cam": "track",
+              "on": "voice",
+              "time_of_day": "night",
+              "bg": "toon_truck_interior"
+            },
+            {
+              "head": "TRUCK",
+              "hi": "SUES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "shock",
+                "x": 0.6
+              },
+              "cam": "whip",
+              "on": "truck",
+              "time_of_day": "night",
+              "bg": "toon_truck_interior"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "Cancel needs four-hundred breath hold birds nest in lungs.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_terms_void",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "CANCEL NEEDS",
+              "hi": "400 BREATH HOLD",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "confused",
+                "x": 0.45
+              },
+              "cam": "crane",
+              "time_of_day": "night",
+              "bg": "toon_terms_void"
+            },
+            {
+              "head": "BIRDS NEST",
+              "hi": "IN LUNGS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.5
+              },
+              "cam": "dutch",
+              "on": "birds",
+              "time_of_day": "night",
+              "reveal": true,
+              "bg": "toon_terms_void"
+            }
+          ]
+        },
+        "reveal": true
+      }
+    ]
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_airsub_studio",
+      "descripcion": "Fake infomercial studio: four walls with curved LED panels showing AirSub logo and breathing waveforms. Polished concrete floor. Ceiling rigged with moving lights and a grid of spotlights. Large window wall reveals a stylized city skyline at dusk. Podium center with holographic air molecule. Audience risers empty but lit."
+    },
+    {
+      "id": "toon_living_room_vents",
+      "descripcion": "Earl's living room: beige walls, one large bay window showing suburban street at evening. Ceiling has four smart vents glowing soft blue. Gray sectional couch, coffee table, 65-inch TV on media console. HVAC return vent near floor. Front door closed. Hallway leads to kitchen."
+    },
+    {
+      "id": "toon_kitchen_fridge",
+      "descripcion": "Modern kitchen: white shaker cabinets, quartz island. Smart fridge dominates far wall with glowing touchscreen showing AirSub sync icon. Window above sink overlooks fenced backyard with grill. Pendant lights over island. Tile floor. Dishwasher humming. Fridge vents pulsing."
+    },
+    {
+      "id": "toon_truck_interior",
+      "descripcion": "Pickup truck cabin: bench seat, worn steering wheel, dashboard with analog gauges. Driver-side vent blasting visible helium shimmer. Rear window shows night highway. Bird halfway inside vent. Cup holder with coffee. Floor mats dirty. Dome light on."
+    },
+    {
+      "id": "toon_terms_void",
+      "descripcion": "Abstract void: infinite dark background with faint floating legal text scrolling. Earl's translucent lungs visible in center, two small birds perched inside bronchial tubes. HVAC duct sound faint. No walls, floor, or ceiling — just suspended biological horror. Particles drift."
+    }
+  ],
+  "errores": [
+    "escena s1: time_of_day «day» no existe (hay: ['night', 'sunset'])",
+    "escena s1: time_of_day «day» no existe (hay: ['night', 'sunset'])",
+    "escena s2: time_of_day «evening» no existe (hay: ['night', 'sunset'])",
+    "escena s2: time_of_day «evening» no existe (hay: ['night', 'sunset'])",
+    "escena s3: time_of_day «evening» no existe (hay: ['night', 'sunset'])",
+    "escena s3: time_of_day «evening» no existe (hay: ['night', 'sunset'])",
+    "escena s3: time_of_day «evening» no existe (hay: ['night', 'sunset'])"
+  ],
+  "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+  "intentos": 2,
+  "idea": {
+    "title": "Fake Ad: 'AirSub' - Subscription Breathing (Tier: Oxygen+)",
+    "premise": "A slick infomercial for tiered air: Free tier is 16% O2 with ads; Premium adds nitrogen; 'Earl Tier' pumps pure helium into his HVAC.",
+    "format": "fake_ad",
+    "cold_open": "Slick studio. Host in a turtleneck. \"Tired of breathing for free? Introducing AirSub. The air you deserve. Monthly.\"",
+    "beats": [
+      "Free Tier: \"16% Oxygen. Unskippable 30-sec ads every 4 breaths. 'This inhale brought to you by Raid: Shadow Legends.'\"",
+      "Premium ($19.99/mo): \"21% Oxygen. Ad-free. Choice of scent: 'Pine', 'New Car', or 'Grandma's Cookies (Artificial).'\"",
+      "Family Plan: \"Syncs with smart fridge. Fridge door opens? Oxygen pauses. 'Please close door to resume respiration.'\"",
+      "Earl Tier ($499/mo): \"100% Helium. Voice pitch shifted to soprano. Earl sings 'Happy Birthday' to his truck. Truck files restraining order.\"",
+      "Terms flash: \"AirSub not liable for hypoxia, voice changes, or birds nesting in your lungs. Cancel anytime (requires 400 breaths hold).\""
+    ],
+    "sets": [
+      "Fake Infomercial Studio (parody 'AirSub' logo)",
+      "Earl's Living Room (smart vents glowing)",
+      "Earl's Truck Interior (helium voice, bird entering vent)"
+    ],
+    "topical": "",
+    "why_viral": "Satire of subscription creep applied to biological necessity; visual gag of helium Earl; fake ad format high shareability."
+  },
+  "por_que": "Falso anuncio de suscripción (gesto americano) donde la tecnología se rebela de forma física y absurda (helio en el HVAC), evitando el tema prohibido de salud/médicos.",
+  "revisor": {
+    "nota": 4,
+    "problemas": [
+      "La premisa 'suscripción al aire' es tecnológica pero genérica, no un gesto 'muy americano y reconocible' (propinas, Costco, 'no ice', gender reveal).",
+      "No hay reacción desproporcionada de instituciones ni gente (FBI, cura, secta, vecinos): solo una app y un camión que demanda (¿?).",
+      "La escalada no es visible ni física hasta el final: 'anuncios cada 4 respiraciones' -> 'pausa oxígeno por nevera' -> 'helio/voz soprano' -> 'camión demanda' -> 'nido en pulmones'. Saltos lógicos rotos, no consecuencia encadenada.",
+      "El final 'pájaros anidan en pulmones' es visceral/asqueroso, no 'absurdo y físico' estilo Earl (caja tamaño Kansas, dragón, emperador de latas).",
+      "Falta el conflicto interno característico (Heart/Brain/Stomach/Ego/Wallet) que da voz a Earl y estructura el caos.",
+      "Formato 's1, s2...' rompe la narración fluida POV 'You did X. Organ says Y. Organ wins. Consequence escalates.'"
+    ],
+    "arreglos": [
+      "Cambia el gancho a un gesto americano puro: 'What if you tipped 19%?' / 'What if you said no ice?' / 'What if you tried to cancel the gym?'.",
+      "Usa la estructura Heart vs [Órgano] para decidir la acción inicial y que gane el impulso tonto.",
+      "Que la consecuencia escale en el mundo real con instituciones/vecinos: el camarero te persigue -> el FBI te ficha -> una secta te adora -> despiertas alcalde de Ohio.",
+      "El 'Earl tier' suena a chiste de 'premium', quítalo. Que el objeto/tech se rebele: la nevera te denuncia a la EPA, el GPS te manda a un lago, el timbre Ring no te deja entrar a TU casa.",
+      "Final físico, visual y absurdo: 'Despiertas casado con una lata de refresco', 'Tu camión pide el divorcio', 'Una caja del tamaño de Kansas aplasta tu porche'.",
+      "Escribe en segunda persona, presente, frases cortas encadenadas sin etiquetas de escena."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "con errores"
+}

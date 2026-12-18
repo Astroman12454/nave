@@ -1,0 +1,348 @@
+{
+  "episode": {
+    "episode_id": "2026-12-19-neighborhood-app-01-en",
+    "title": "POV: You Check the Neighborhood App",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "upgrades": [
+      "punch_sfx"
+    ],
+    "captions_style": "karaoke",
+    "loop": false,
+    "experiment": "Espiral de reglas absurdas de app vecinal: coyote borroso, gato Amber Alert, mapache terrorista, fontanero fantasma, tres Barbs te banean, despiertas en búnker, la galleta dice que eres el lobo",
+    "exp": {
+      "opening": "absurd_question",
+      "format": "spiral",
+      "ending": "twist",
+      "fact": "none",
+      "length": "short",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "fast",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "solo",
+      "upgrade": "punch_sfx",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke",
+      "mix": "quiet",
+      "places": "many"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "claims": [],
+    "sources": [],
+    "protagonist": {
+      "name": "Earl",
+      "goal": "Survive the neighborhood app rules"
+    },
+    "promise": {
+      "line": "You wake in mod bunker. Fortune says you're wolf.",
+      "payoff": "s8"
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "What if you check the app?",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_porch_phone",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WHAT IF YOU",
+              "hi": "CHECK APP",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "cam": "whip",
+              "time_of_day": "night",
+              "on": "What",
+              "bg": "toon_porch_phone"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Rule one: blurry coyote called wolf.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_coyote_alert",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "RULE ONE",
+              "hi": "BLURRY COYOTE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "cam": "orbit",
+              "time_of_day": "night",
+              "on": "Rule",
+              "bg": "toon_coyote_alert"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "Rule two: cat missing triggers Amber Alert.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_cat_amber",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "RULE TWO",
+              "hi": "CAT AMBER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.5
+              },
+              "cam": "spin",
+              "time_of_day": "night",
+              "on": "Rule",
+              "bg": "toon_cat_amber"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "Rule three: raccoon noise sparks terror alert.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_raccoon_terror",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "RULE THREE",
+              "hi": "RACCOON TERROR",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "fear",
+                "x": 0.5
+              },
+              "cam": "track",
+              "time_of_day": "night",
+              "on": "Rule",
+              "bg": "toon_raccoon_terror"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "Rule four: plumber thread summons ghost Dave.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_plumber_ghost",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "RULE FOUR",
+              "hi": "GHOST DAVE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "cam": "crane",
+              "time_of_day": "night",
+              "on": "Rule",
+              "bg": "toon_plumber_ghost"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Three Barbs ban you.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_barb_bunker",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "THREE BARBS",
+              "hi": "BAN YOU",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "angry",
+                "x": 0.5
+              },
+              "cam": "dutch",
+              "time_of_day": "night",
+              "on": "Three",
+              "bg": "toon_barb_bunker"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "You wake in mod bunker.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_mod_bunker",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOU WAKE",
+              "hi": "IN BUNKER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "sit",
+                "mood": "pain",
+                "x": 0.5
+              },
+              "cam": "vertigo",
+              "time_of_day": "night",
+              "on": "You",
+              "bg": "toon_mod_bunker"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s8",
+        "narration": "Fortune says you're wolf.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fortune_room",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FORTUNE SAYS",
+              "hi": "YOU'RE WOLF",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "cam": "whip",
+              "time_of_day": "sunset",
+              "on": "Fortune",
+              "bg": "toon_fortune_room",
+              "reveal": true
+            }
+          ]
+        },
+        "reveal": true
+      }
+    ]
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_porch_phone",
+      "descripcion": "Porche de Earl al anochecer: suelo de madera, barandilla, puerta principal, calle suburbana con farolas, césped, buzón. Modelo 3D de teléfono en mano con pantalla UI visible como textura."
+    },
+    {
+      "id": "toon_coyote_alert",
+      "descripcion": "Habitación de alerta: foto borrosa de coyote ampliada en pared, luces de emergencia rojas, silueta de lobo proyectada, suelo de baldosas, techo con conductos."
+    },
+    {
+      "id": "toon_cat_amber",
+      "descripcion": "Tablero estilo Amber Alert: foto de gato en centro, banner rojo parpadeante 'MISSING', luces estroboscópicas, paredes grises, suelo de hormigón."
+    },
+    {
+      "id": "toon_raccoon_terror",
+      "descripcion": "Escena de crimen suburbana: cubo de basura volcado, mapache 3D, cinta policial amarilla, sirenas giratorias, gráficos de alerta terrorista en pantallas flotantes, noche."
+    },
+    {
+      "id": "toon_plumber_ghost",
+      "descripcion": "Baño etéreo: fontanero fantasma Dave translúcido con llave inglesa, tuberías flotantes, brillo espectral, azulejos, espejo, luz verdosa."
+    },
+    {
+      "id": "toon_barb_bunker",
+      "descripcion": "Búnker oscuro: 50 monitores mostrando feeds, tres ancianas (Barbs) en sillas de mando, martillos de banear, consolas, paredes de servidor, luces parpadeantes."
+    },
+    {
+      "id": "toon_mod_bunker",
+      "descripcion": "Mismo búnker pero Earl en suelo despertando, Barbs alrededor, pantallas muestran su foto, ambiente opresivo, noche."
+    },
+    {
+      "id": "toon_fortune_room",
+      "descripcion": "Fábrica de galletas de la fortuna: galleta gigante en cinta transportadora, fortunes flotando, hornos, cajas, luz naranja de atardecer por ventanales."
+    }
+  ],
+  "errores": [
+    "experiment: qué prueba este vídeo frente a los anteriores (8–140 caracteres), p. ej. «gancho ending_first + titular fijo en corte»",
+    "scenes[6]: objeto 2D «sentado sin asiento 3D (flotaría): de pie» en un vídeo con escenarios 3D (tiene que estar en el escenario 3D)"
+  ],
+  "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+  "intentos": 2,
+  "idea": {
+    "title": "Rules of the Neighborhood Nextdoor App (Do Not Read Rule 4)",
+    "premise": "Earl scrolls the HOA's digital panic room where a lost cat triggers a terror alert and a suspicious sprinkler pattern calls for the National Guard.",
+    "format": "rules",
+    "cold_open": "Phone screen close-up: 'Nextdoor: Where 'Suspicious Person' means a guy walking a dog.' Earl's thumb hovers. \"Rule 1: You must post a blurry photo of a coyote. Label it 'Wolf?'.\"",
+    "beats": [
+      "Rule 2: \"Lost Cat posts require Amber Alert formatting. 'MISSING: Mittens. Last seen: My lap. Armed & dangerous (claws).'\"",
+      "Rule 3: \"Any noise after 8 PM is a 'Explosion? Gunshots? Transformer?' thread. It's always a raccoon on a trash can.\"",
+      "Rule 4: \"DO NOT READ. (Scroll pauses). 'Recommend a plumber.' 400 replies. Zero plumbers. Only 'I use a guy named Dave. He's dead. But his ghost fixes leaks.'\"",
+      "Rule 5: \"The 'Suspicious Vehicle' is always the Amazon driver. License plate posted. Doxxed. He delivers your package. You one-star him for 'looking shifty'.\"",
+      "Rule 6: \"The mods are three retirees named Barb. They ban you for saying 'actually'. Your appeal goes to a tribunal of cats.\""
+    ],
+    "sets": [
+      "Earl's Porch (phone POV)",
+      "Nextdoor Feed UI (parody 'NeighborHood' logo)",
+      "The 'Barb' Mod Bunker (dark room, 50 monitors)"
+    ],
+    "topical": "",
+    "why_viral": "Nextdoor paranoia is universal US suburbia; escalating absurdity of rules format; visual UI gags."
+  },
+  "por_que": "Objeto tecnológico (app vecinal) que se rebela y causa una reacción desproporcionada de instituciones serias (Guardia Nacional) por un gato, encajando en la mecánica de escalada absurda.",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "revisor sin respuesta: Unterminated string starting at: line 1 column 553 (char 552)"
+    ],
+    "arreglos": []
+  },
+  "estado": "con errores"
+}
