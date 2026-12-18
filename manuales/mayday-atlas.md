@@ -115,3 +115,8 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   guerra de nieve (23 s) y cubo de basura (30 s) retienen lo mismo, 5,3–5,6 s, y marcan 33 %, 24 % y 19 %. En Earl, lo que pasa de 5 s es
   «bless you» 7,7, CAPTCHA 6,4, la prueba de Walmart 5,8 (solo 65 visitas) y pedidas de matrimonio 5,3; la megadiscoteca se queda en 2,3, la peor.
   [Guerra de nieve](https://www.youtube.com/shorts/wW3rNJkVeyU) · [Megadiscoteca](https://www.youtube.com/shorts/UHlrVjuIQNI)
+- 2026-12-18 · **El antagonista sufre su propio plan, con rótulos de reacción de 1–3 palabras.** El viral del día (7,9 M visitas, 119.700/h,
+  25 s) repite un patrón fijo: el malo prepara la trampa («HE'S FINISHED»), la trampa le cae a él y remata con un rótulo corto («I HATE THIS JOB»);
+  cortes cada 1,5–2,5 s. Para nosotros: Gary (o el vecino) prepara la jugada contra Earl y le sale a él, con rótulos de 1–3 palabras en el remate,
+  no frases. No se copian personajes ni metraje real. Una muestra fuerte (y el episodio 97 del mismo canal, 298 k): experimento, no norma.
+  [Grim Reaper Vs The Angel 96](https://www.youtube.com/shorts/-HuLvbMtxo8)

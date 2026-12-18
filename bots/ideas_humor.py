@@ -11,7 +11,7 @@ import json
 import re
 
 import ia
-from comun import MADRID, RAIZ, config, ejecutar, escribir_informe, hoy
+from comun import MADRID, RAIZ, config, ejecutar, escribir_informe, hoy, json_ia
 
 # Fechas fijas de EE. UU. que dan para humor (las móviles se calculan abajo). Mes, día, nombre.
 FIJAS = [(1, 1, "New Year's Day"), (2, 2, "Groundhog Day"), (2, 14, "Valentine's Day"), (3, 17, "St. Patrick's Day"),
@@ -141,6 +141,29 @@ FIESTAS = {"Navidad": r"christmas|xmas|santa\b|12-2[45]", "Nochevieja": r"new ye
            "Acción de Gracias": r"thanksgiving|black friday", "Halloween": r"halloween"}
 
 
+# Temporada de cada fiesta (mes, día) inclusive. Control del 18-12-2026 (Claude): el bot propuso Acción de Gracias el 18-12.
+TEMPORADA = {"Navidad": ((11, 15), (12, 27)), "Nochevieja": ((12, 15), (1, 3)), "Super Bowl": ((1, 15), (2, 15)),
+             "Acción de Gracias": ((11, 1), (11, 30)), "Halloween": ((10, 1), (11, 2))}
+
+
+def _en_temporada(nombre: str, dia: dt.date) -> bool:
+    (m1, d1), (m2, d2) = TEMPORADA[nombre]
+    a, b, x = (m1, d1), (m2, d2), (dia.month, dia.day)
+    return a <= x <= b if a <= b else (x >= a or x <= b)
+
+
+def fiesta_pasada(ideas: list[dict], dia: dt.date | None = None) -> list[str]:
+    """Ideas de una fiesta fuera de su temporada (ya pasó o queda lejos): caducan antes de producirse."""
+    dia = dia or dt.datetime.now(MADRID).date()
+    out = []
+    for i in ideas:
+        t = f"{i.get('title', '')} {i.get('topical', '')} {i.get('premise', '')}".lower()
+        for nombre, patron in FIESTAS.items():
+            if re.search(patron, t) and not _en_temporada(nombre, dia):
+                out.append(f"«{i.get('title', '')}» es de {nombre}, fuera de temporada: cámbiala de fecha o de tema.")
+    return out
+
+
 def misma_fiesta(ideas: list[dict]) -> list[str]:
     """Control del 16-12-2026 (Claude): el 15-12, 5 de las 6 ideas eran «Christmas Eve» y casi todas una cola; caducan el mismo día."""
     textos = [f"{i.get('title', '')} {i.get('topical', '')} {i.get('premise', '')}".lower() for i in ideas]
@@ -170,7 +193,7 @@ def variedad(ideas: list[dict]) -> list[str]:
         n = sum(re.search(rf"\b{re.escape(mu)}\b", b) is not None for b in beats)
         if beats and n > len(beats) / 3:
             fallos.append(f"la muletilla «{mu}» sale en {n} de {len(beats)} beats.")
-    return fallos + misma_fiesta(ideas)
+    return fallos + misma_fiesta(ideas) + fiesta_pasada(ideas)
 
 
 def run() -> str:
@@ -184,14 +207,17 @@ def run() -> str:
                           foco=foco_motor() or "(ninguno: tema libre)",
                           n=cfg["ideas_por_dia"])
     salida, modelo, _ = ia.preguntar(texto, solo=["groq", "openrouter", "nvidia", "gemini"])   # guarda la cuota de Gemini para el guionista (busca fuentes)
-    m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
-    ideas = json.loads(m.group(1))["ideas"]
+    try:
+        ideas = json_ia(salida)["ideas"]
+    except (ValueError, KeyError):   # control 18-12-2026: JSON roto → un reintento antes de fallar
+        salida, modelo, _ = ia.preguntar(texto + "\n\nDevuelve SOLO JSON válido (sin barras invertidas sueltas).",
+                                         solo=["groq", "openrouter", "nvidia", "gemini"])
+        ideas = json_ia(salida)["ideas"]
     fallos = variedad(ideas)
     if fallos:   # control 14-12-2026: un reintento con el problema dicho
         salida, modelo, _ = ia.preguntar(texto + "\n\nTU PROPUESTA ANTERIOR NO VALE: " + " ".join(fallos) + " Corrígelo.",
                                          solo=["groq", "openrouter", "nvidia", "gemini"])
-        m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
-        ideas = json.loads(m.group(1))["ideas"]
+        ideas = json_ia(salida)["ideas"]
         fallos = variedad(ideas)
     vistos = {t.strip().lower() for t in hechos + previas}
     ideas = [i for i in ideas if i.get("title") and i["title"].strip().lower() not in vistos]

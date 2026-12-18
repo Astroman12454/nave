@@ -23,7 +23,7 @@ import urllib.request
 from pathlib import Path
 
 import ia
-from comun import RAIZ, config, ejecutar, escribir_informe, hoy
+from comun import RAIZ, config, ejecutar, escribir_informe, hoy, json_ia
 
 MOTOR = Path(os.environ.get("MOTOR_DIR", RAIZ / "motor"))
 CARPETA = RAIZ / "guiones" / "propuestos" / "mayday-atlas-humor"
@@ -107,10 +107,7 @@ def ejemplos_tono(n: int = 5) -> str:
 
 
 def _json(salida: str) -> dict:
-    m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
-    if not m:
-        raise ValueError("la IA no devolvió JSON")
-    return json.loads(m.group(1))
+    return json_ia(salida)
 
 
 def _slug(t: str) -> str:

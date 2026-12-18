@@ -14,6 +14,20 @@ MADRID = ZoneInfo("Europe/Madrid")
 ESTADO = RAIZ / "bots" / "estado.json"
 
 
+def json_ia(salida: str) -> dict:
+    """JSON de la respuesta de una IA. Tolera barras invertidas sueltas (\\e, \\$…), que tumbaron Ideas de humor el 17-12-2026."""
+    import re
+    m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
+    if not m:
+        raise ValueError("la IA no devolvió JSON")
+    texto = m.group(1)
+    try:
+        return json.loads(texto)
+    except json.JSONDecodeError:
+        arreglado = re.sub(r'\\(?![\\"/bfnrtu])', r"\\\\", texto)
+        return json.loads(arreglado, strict=False)
+
+
 def hoy() -> str:
     return dt.datetime.now(MADRID).strftime("%Y-%m-%d")
 

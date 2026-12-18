@@ -121,3 +121,11 @@ orynax:
     descripcion: El guion (también el corregido tras un rechazo) cuenta la idea de la que parte; si cambia de historia, se apunta como idea nueva y se comprueba que no esté hecha en ninguno de los dos canales
     origen: "Claude 2026-12-15: office-party-r2 de ORYNAX salió sobre la DMV, tema ya hecho por Earl el 12-12, y apuntado como la fiesta de Navidad. Repetido el mismo día: las normas del hotel acabaron en «alien coach» (ORYNAX, prueba de las 15:00). Tercera vez el 16-12: la ventana de jengibre acabó en la app de citas contra la madre, del vídeo del 15-12 (prueba de las 13:00). Falta el control en el motor"
     aplica_a: [guion]
+  - id: fiesta-en-temporada
+    descripcion: Una idea de fiesta solo se propone dentro de su temporada (Navidad 15-11→27-12, Nochevieja 15-12→3-1, Acción de Gracias en noviembre, Halloween 1-10→2-11, Super Bowl 15-1→15-2); fuera de ella se cambia de fecha o de tema
+    origen: "Claude 2026-12-18: Ideas de humor propuso «Thanksgiving» el 18-12. Control en bots/ideas_humor.py (fiesta_pasada)"
+    aplica_a: [idea]
+  - id: json-de-ia-tolerante
+    descripcion: Los bots leen el JSON de las IAs con comun.json_ia (tolera barras invertidas sueltas) y reintentan una vez antes de fallar
+    origen: "Claude 2026-12-18: Ideas de humor cayó el 17-12 por «Invalid \\escape» y no hubo ideas ese día"
+    aplica_a: [bot]

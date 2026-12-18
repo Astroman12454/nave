@@ -80,3 +80,20 @@ def test_una_ia_sin_cuota_o_colgada_no_se_vuelve_a_esperar_enseguida(monkeypatch
     caida.append(1)
     assert ia.preguntar("c")[0] == "vuelta"                                      # si no queda ninguna despierta, se prueban todas
     ia._descansa.clear()
+
+
+def test_peticion_lleva_agente_propio(monkeypatch):   # Groq/Cloudflare 1010 con el agente de urllib (18-12-2026)
+    import ia
+    visto = {}
+
+    class R:
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def read(self): return b"{}"
+
+    def falso(req, timeout=0):
+        visto["ua"] = req.get_header("User-agent")
+        return R()
+    monkeypatch.setattr(ia.urllib.request, "urlopen", falso)
+    ia._peticion("https://x.invalid/v1", {"a": 1}, {}, 5)
+    assert visto["ua"] and "urllib" not in visto["ua"].lower()

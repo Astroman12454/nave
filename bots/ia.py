@@ -72,9 +72,13 @@ def disponibles() -> list[str]:
     return out
 
 
+# Groq (Cloudflare) devuelve «HTTP 403: error code: 1010» al agente por defecto de urllib (18-12-2026): agente propio.
+UA = "nave-bots/1.0 (+https://github.com/Astroman12454/nave)"
+
+
 def _peticion(url: str, cuerpo: dict | None, cabeceras: dict, timeout: int) -> dict:
     datos = json.dumps(cuerpo).encode() if cuerpo is not None else None
-    req = urllib.request.Request(url, data=datos, headers={"Content-Type": "application/json", **cabeceras})
+    req = urllib.request.Request(url, data=datos, headers={"Content-Type": "application/json", "User-Agent": UA, **cabeceras})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return json.loads(r.read().decode())

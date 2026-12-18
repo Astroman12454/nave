@@ -70,3 +70,19 @@ def test_variedad_detecta_demasiadas_ideas_de_la_misma_fiesta():
     assert any("Navidad" in x for x in ih.variedad(navidad))
     mezcla = navidad[:2] + [{"title": f"Parking {f}", "format": f, "beats": ["a"]} for f in formatos[2:]]
     assert ih.variedad(mezcla) == []
+
+
+def test_json_ia_tolera_barras_sueltas():   # fallo del 17-12-2026: «Invalid \escape»
+    from comun import json_ia
+    salida = '```json\n{"ideas": [{"title": "Pay \\$2 for \\parking", "premise": "ok\\nline"}]}\n```'
+    ideas = json_ia(salida)["ideas"]
+    assert ideas[0]["title"].endswith("parking") and "\n" in ideas[0]["premise"]
+
+
+def test_fiesta_fuera_de_temporada():   # 18-12-2026: Acción de Gracias propuesta en diciembre
+    import datetime as dt
+    import ideas_humor as ih
+    ideas = [{"title": "How to Survive Thanksgiving With Aliens"}, {"title": "Christmas gift war"}]
+    fallos = ih.fiesta_pasada(ideas, dt.date(2026, 12, 18))
+    assert len(fallos) == 1 and "Thanksgiving" in fallos[0]
+    assert ih.fiesta_pasada([{"title": "New Year resolution"}], dt.date(2027, 1, 2)) == []

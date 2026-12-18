@@ -21,7 +21,8 @@
         "Modern suburban cul-de-sac (Earl's current driveway) with a HOA notice on his mailbox"
       ],
       "topical": "",
-      "why_viral": "Epic time-lapse arc (rags to riches to HOA victim) hooks history buffs and suburb-haters alike; visual gag of medieval HOA is instantly shareable; loop ending ties past to present."
+      "why_viral": "Epic time-lapse arc (rags to riches to HOA victim) hooks history buffs and suburb-haters alike; visual gag of medieval HOA is instantly shareable; loop ending ties past to present.",
+      "claude": "RECOMENDADA 2 (Claude 18-12): vida entera con ascenso épico (idea que Luis pidió). Quitar la peste/disentería como chiste (muerte real masiva): el señor se va «de cruzada» y Earl hereda el trono. Remate fuerte: la HOA medieval. Encaja con action_open: fotograma 0 con Earl cavando y el chorro del géiser saliendo."
     },
     {
       "title": "How to Survive Thanksgiving With Your Grey Alien In-Laws (Tutorial)",
@@ -42,7 +43,8 @@
         "Garage/porch: Earl on a cooler, alien Roomba with a tiny bindle on its back"
       ],
       "topical": "Thanksgiving / Holiday family stress",
-      "why_viral": "Fish-out-of-water tutorial format; relatable in-law anxiety dialed to 11 with sci-fi; visual gags (chicken wire, laser turkey, blockchain pie) land fast; Earl's resignation is the punchline."
+      "why_viral": "Fish-out-of-water tutorial format; relatable in-law anxiety dialed to 11 with sci-fi; visual gags (chicken wire, laser turkey, blockchain pie) land fast; Earl's resignation is the punchline.",
+      "claude": "NO TAL CUAL (Claude 18-12): Acción de Gracias ya pasó (26-11). Si se usa, pasarla a la cena de Navidad (24-12) con los suegros alienígenas: mismo chiste, fecha viva. Cuenta como una de las 2 de Navidad."
     },
     {
       "title": "Earl's War With Dale: Day 1 to Day 47 (The Inch That Started a Drone War)",
@@ -64,7 +66,8 @@
         "RV park lot: Earl grilling, Dale waving from the 'won' house"
       ],
       "topical": "",
-      "why_viral": "Diary format = built-in retention (day counters); escalation ladder is visual and absurd; neighbor wars are universally relatable; callback to gnome pays off; ends on Earl 'winning' by leaving."
+      "why_viral": "Diary format = built-in retention (day counters); escalation ladder is visual and absurd; neighbor wars are universally relatable; callback to gnome pays off; ends on Earl 'winning' by leaving.",
+      "claude": "RECOMENDADA 1 (Claude 18-12): guerra con el vecino (idea de Luis), diario con escalada clara. Usar a Gary como el vecino (personaje fijo) en lugar de un «Dale» nuevo. 20–25 s; final físico (dron derribando el árbol de Navidad de Earl)."
     },
     {
       "title": "Rules of the Jury Room (Do Not Read Rule 7)",
@@ -85,7 +88,8 @@
         "Courthouse hallway: Earl handcuffed to a garden gnome wearing a tiny FBI badge"
       ],
       "topical": "",
-      "why_viral": "Rules format = rapid-fire visual list; jury duty is shared misery; absurd power grab (vending machine foreman) escalates fast; redacted Rule 7 twist rewards re-watches; callback to Diet Coke closes loop."
+      "why_viral": "Rules format = rapid-fire visual list; jury duty is shared misery; absurd power grab (vending machine foreman) escalates fast; redacted Rule 7 twist rewards re-watches; callback to Diet Coke closes loop.",
+      "claude": "Válida, pero el formato reglas ya salió flojo en la sala (sin escalada). Solo si cada regla empeora la anterior."
     },
     {
       "title": "Top 3 People You Meet at Rope Drop (Disney Adult Edition)",
@@ -105,7 +109,8 @@
         "Small World boat: Earl surrounded by singing dolls, gift shop conveyor belt behind him"
       ],
       "topical": "Summer travel / Theme park season",
-      "why_viral": "Top 3 = clear structure; 'Disney Adults' are a massive meme target; visual contrast (Earl vs hyper-organized fans); cult twist on cast members; final loop (Earl trapped in IP) is perfect short-form irony."
+      "why_viral": "Top 3 = clear structure; 'Disney Adults' are a massive meme target; visual contrast (Earl vs hyper-organized fans); cult twist on cast members; final loop (Earl trapped in IP) is perfect short-form irony.",
+      "claude": "RECOMENDADA 3 (Claude 18-12): top 3 aún sin datos en el banco; parque temático de parodia (sitio del kit). Sin personajes ni logos de Disney reales: parque inventado."
     },
     {
       "title": "What If You Drove an EV from LA to Vegas in July? (POV)",
@@ -127,7 +132,29 @@
         "Vegas buffet table: mountain of shrimp, phone screen with absurd charge"
       ],
       "topical": "EV adoption pain points / Summer road trips / Gas vs Electric culture war",
-      "why_viral": "POV escalation = visceral; EV range anxiety is hot topic; each stop escalates misery visually; gas-cap theft is physical comedy; buffet punchline lands the 'American excess' satire."
+      "why_viral": "POV escalation = visceral; EV range anxiety is hot topic; each stop escalates misery visually; gas-cap theft is physical comedy; buffet punchline lands the 'American excess' satire.",
+      "claude": "Floja de fecha (julio); pasarla a un viaje de Navidad con el coche eléctrico a casa de la familia y la cola del cargador el 23-12. Suplente."
+    },
+    {
+      "title": "POV: You return ONE Christmas gift at Walmart on Dec 26",
+      "format": "pov",
+      "premise": "Earl intenta devolver un jersey feo el 26-12 y la cola de devoluciones se convierte en una expedición al Everest con sherpas, campamentos base y un bebé que nace en la cola.",
+      "cold_open": "Fotograma 0: Earl en plena carrera con el jersey en alto, chocando contra el final de una cola infinita (action_open).",
+      "beats": [
+        "I only had one sweater to return.",
+        "The line had a base camp.",
+        "Day two, we ate the gift cards.",
+        "A baby was born. In line. They named him Receipt.",
+        "I reached the desk. 'No receipt?' I'm keeping the sweater."
+      ],
+      "sets": [
+        "toon_bigbox",
+        "toon_returns_line",
+        "toon_snow_camp"
+      ],
+      "topical": "devoluciones de Navidad (26-12)",
+      "why_viral": "Todo EE. UU. vive la cola de devoluciones post-Navidad; escalada física clara.",
+      "claude": "IDEA DE CLAUDE 18-12, recomendada para el 25–27-12 (no antes: el chiste es de después de Navidad)."
     }
   ]
 }
