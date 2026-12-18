@@ -9,15 +9,15 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-17 14:13 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe (más de 13 días) — revisar el Mac | — |
 | Estadístico | OK | 2026-12-18 00:41 ✓ (ánimo 🙂 19,0 %) |
-| Ideas de humor | 🟠 Cayó el 17-12 (JSON roto); arreglado y relanzado el 18-12 | 2026-12-18 00:44 ✓ (6 ideas) |
-| Sala de guionistas (Earl) | 🟠 0/3 el 18-12 (Groq bloqueado por Cloudflare, Gemini sin cuota); arreglado y relanzado | 2026-12-18 01:08 ✓ |
+| Ideas de humor | 🟠 El relanzamiento de las 08:45 volvió a caer (JSON con comillas sin escapar); arreglado a las 13:40 y relanzado | 2026-12-18 00:44 ✓ (6 ideas) |
+| Sala de guionistas (Earl) | 🟠 0/3 otra vez a las 08:56 (todas las IAs con 429 y respuestas vacías de gpt-oss); arreglado a las 13:40 y relanzado | 2026-12-18 08:56 ✓ (0/3) |
 
 ## Vídeos del día (humor)
 
-- 🔴 17-12: ningún vídeo de verdad en los dos canales: las tareas programadas de Claude se quedaron sin uso (USAGE_LIMIT_REACHED).
-- 17-12 · Pruebas: solo ORYNAX 15:00 (lujo en el contenedor) programada; Earl 16:00 falló 3 veces; el resto no se lanzó.
+- 18-12 · Pruebas: ORYNAX 13:00 (emperador por accidente, 2.º intento; el 1.º cayó por titulares solapados) programada en Buffer a las 12:59 · Earl 14:00 (Slurpee y motor a reacción) programada 13:58 en TikTok e IG.
+- 18-12 · Por producir: ORYNAX 18:00, 20:30 y 23:00 · Earl 19:00, **20:15 (Zaza, aprobado por Luis)**, 21:30 y 00:00. Ojo: 4 Shorts de Earl a YouTube hoy → el 3.º y 4.º deben ir por la API.
+- 🔴 17-12: ningún vídeo de verdad en los dos canales (tareas de Claude sin uso). Pruebas: solo ORYNAX 15:00; Earl 16:00 falló 3 veces.
 - 16-12 · Earl 19:00 White Elephant (TikTok e IG; YouTube en error) · ORYNAX 18:00 nevera ✓, 20:30 termostato atascado en «queued».
-- 18-12 · Por producir: ORYNAX 18:00, 20:30 y 23:00 · Earl 19:00, 21:30 y 00:00 (si hay uso de Claude). Ideas: Earl en `mayday-atlas-humor/2026-12-18.json`; ORYNAX en `orynax/2026-12-15.json` y `2026-12-16.json`.
 
 ## Revisiones de Claude
 

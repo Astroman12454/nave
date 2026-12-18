@@ -97,3 +97,20 @@ def test_peticion_lleva_agente_propio(monkeypatch):   # Groq/Cloudflare 1010 con
     monkeypatch.setattr(ia.urllib.request, "urlopen", falso)
     ia._peticion("https://x.invalid/v1", {"a": 1}, {}, 5)
     assert visto["ua"] and "urllib" not in visto["ua"].lower()
+
+
+def test_respuesta_vacia_pasa_al_siguiente_modelo(monkeypatch):   # 18-12-2026: gpt-oss devolvió contenido vacío
+    monkeypatch.setenv("GROQ_API_KEY", "y")
+    for v in ("GEMINI_API_KEY", "NVIDIA_API_KEY", "CEREBRAS_API_KEY", "OPENROUTER_API_KEY", "MISTRAL_API_KEY"):
+        monkeypatch.delenv(v, raising=False)
+    ia._cache_modelos.clear(); ia._descansa.clear()
+
+    def falsa(url, cuerpo, cab, timeout):
+        if url.endswith("/models"):
+            return {"data": [{"id": "openai/gpt-oss-120b"}, {"id": "llama-3.3-70b-versatile"}]}
+        if cuerpo["model"] == "openai/gpt-oss-120b":
+            return {"choices": [{"message": {"content": None}, "finish_reason": "length"}]}
+        return {"choices": [{"message": {"content": "{}"}}]}
+    monkeypatch.setattr(ia, "_peticion", falsa)
+    texto, modelo, _ = ia.preguntar("prueba")
+    assert texto == "{}" and modelo.endswith("llama-3.3-70b-versatile")

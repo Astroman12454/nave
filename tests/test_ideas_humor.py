@@ -86,3 +86,23 @@ def test_fiesta_fuera_de_temporada():   # 18-12-2026: Acción de Gracias propues
     fallos = ih.fiesta_pasada(ideas, dt.date(2026, 12, 18))
     assert len(fallos) == 1 and "Thanksgiving" in fallos[0]
     assert ih.fiesta_pasada([{"title": "New Year resolution"}], dt.date(2027, 1, 2)) == []
+
+
+def test_json_ia_comillas_sin_escapar():   # fallo del 18-12-2026: «Expecting ',' delimiter»
+    from comun import json_ia
+    salida = '{\n  "ideas": [\n    {\n      "title": "Earl\'s "perfect" Christmas",\n      "format": "pov",\n    }\n  ]\n}'
+    assert json_ia(salida)["ideas"][0]["title"] == 'Earl\'s "perfect" Christmas'
+
+
+def test_pedir_cambia_de_proveedor_si_el_json_llega_roto(monkeypatch):
+    import ideas_humor
+    llamadas = []
+
+    def falsa(texto, solo=None, **kw):
+        llamadas.append(solo[0])
+        if len(llamadas) == 1:
+            return '{"ideas": [ {"title": "a" "b"} ]}', "groq/x", {}
+        return '{"ideas": [{"title": "ok"}]}', "openrouter/y", {}
+    monkeypatch.setattr(ideas_humor.ia, "preguntar", falsa)
+    ideas, modelo = ideas_humor._pedir("p")
+    assert ideas == [{"title": "ok"}] and llamadas == ["groq", "openrouter"]

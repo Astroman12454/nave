@@ -25,7 +25,23 @@ def json_ia(salida: str) -> dict:
         return json.loads(texto)
     except json.JSONDecodeError:
         arreglado = re.sub(r'\\(?![\\"/bfnrtu])', r"\\\\", texto)
-        return json.loads(arreglado, strict=False)
+        try:
+            return json.loads(arreglado, strict=False)
+        except json.JSONDecodeError:   # 18-12-2026 «Expecting ',' delimiter»: comillas sin escapar dentro de un texto o coma final
+            return json.loads(_comillas_internas(arreglado), strict=False)
+
+
+def _comillas_internas(texto: str) -> str:
+    """Escapa comillas dobles sueltas dentro de valores de una línea («"title": "Earl's "best" day",») y quita comas finales."""
+    import re
+    lineas = []
+    for linea in texto.splitlines():
+        m = re.match(r'^(\s*(?:"[^"\n]*"\s*:\s*)?)"(.*)"(\s*,?\s*)$', linea)
+        if m and '"' in m.group(2).replace('\\"', "") and not re.search(r'"\s*[:,]\s*"', m.group(2)):
+            interior = re.sub(r'(?<!\\)"', r'\\"', m.group(2))
+            linea = f'{m.group(1)}"{interior}"{m.group(3)}'
+        lineas.append(linea)
+    return re.sub(r",(\s*[}\]])", r"\1", "\n".join(lineas))
 
 
 def hoy() -> str:

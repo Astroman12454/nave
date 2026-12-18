@@ -196,6 +196,24 @@ def variedad(ideas: list[dict]) -> list[str]:
     return fallos + misma_fiesta(ideas) + fiesta_pasada(ideas)
 
 
+ORDENES = (["groq", "openrouter", "nvidia", "gemini"],   # guarda la cuota de Gemini para el guionista (busca fuentes)
+           ["openrouter", "nvidia", "groq", "gemini"],   # control 18-12-2026: si el JSON llega roto, otro modelo en el reintento
+           ["gemini", "nvidia", "openrouter", "groq"])
+
+
+def _pedir(texto: str) -> tuple[list[dict], str]:
+    """Ideas en JSON; hasta 3 intentos, cada uno empezando por otro proveedor (el 18-12 el mismo modelo devolvió JSON roto dos veces)."""
+    error: Exception | None = None
+    for orden in ORDENES:
+        extra = "" if error is None else f"\n\nTu respuesta anterior no era JSON válido ({error}). Devuelve SOLO JSON válido, con las comillas de dentro de los textos escapadas."
+        salida, modelo, _ = ia.preguntar(texto + extra, solo=orden)
+        try:
+            return json_ia(salida)["ideas"], modelo
+        except (ValueError, KeyError) as e:
+            error = e
+    raise ValueError(f"JSON roto en 3 intentos: {error}")
+
+
 def run() -> str:
     cfg = config().get("ideas_humor", {"ideas_por_dia": 6})
     previas = []
@@ -206,19 +224,14 @@ def run() -> str:
                           hechos="\n".join(f"- {t}" for t in hechos + previas) or "(ninguno)", gustos=gustos or "(sin el motor)",
                           foco=foco_motor() or "(ninguno: tema libre)",
                           n=cfg["ideas_por_dia"])
-    salida, modelo, _ = ia.preguntar(texto, solo=["groq", "openrouter", "nvidia", "gemini"])   # guarda la cuota de Gemini para el guionista (busca fuentes)
-    try:
-        ideas = json_ia(salida)["ideas"]
-    except (ValueError, KeyError):   # control 18-12-2026: JSON roto → un reintento antes de fallar
-        salida, modelo, _ = ia.preguntar(texto + "\n\nDevuelve SOLO JSON válido (sin barras invertidas sueltas).",
-                                         solo=["groq", "openrouter", "nvidia", "gemini"])
-        ideas = json_ia(salida)["ideas"]
+    ideas, modelo = _pedir(texto)
     fallos = variedad(ideas)
     if fallos:   # control 14-12-2026: un reintento con el problema dicho
-        salida, modelo, _ = ia.preguntar(texto + "\n\nTU PROPUESTA ANTERIOR NO VALE: " + " ".join(fallos) + " Corrígelo.",
-                                         solo=["groq", "openrouter", "nvidia", "gemini"])
-        ideas = json_ia(salida)["ideas"]
-        fallos = variedad(ideas)
+        try:
+            ideas2, modelo2 = _pedir(texto + "\n\nTU PROPUESTA ANTERIOR NO VALE: " + " ".join(fallos) + " Corrígelo.")
+            ideas, modelo, fallos = ideas2, modelo2, variedad(ideas2)
+        except (ValueError, KeyError):   # 18-12-2026: si el reintento llega roto, se quedan las ideas de la primera vuelta
+            pass
     vistos = {t.strip().lower() for t in hechos + previas}
     ideas = [i for i in ideas if i.get("title") and i["title"].strip().lower() not in vistos]
     carpeta = RAIZ / "guiones" / "propuestos" / "mayday-atlas-humor"

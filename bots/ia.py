@@ -144,7 +144,10 @@ def _openai(p: str, texto: str, timeout: int) -> tuple[str, str, dict]:
         try:
             r = _peticion(f"{base}/chat/completions", {"model": m, "messages": [{"role": "user", "content": texto}], "temperature": 0.7},
                           {"Authorization": f"Bearer {os.environ[var].strip()}"}, timeout)
-            return r["choices"][0]["message"]["content"].strip(), f"{p}/{m}", r
+            contenido = (r["choices"][0]["message"].get("content") or "").strip()
+            if not contenido:   # 18-12-2026: gpt-oss gastó los tokens razonando y devolvió vacío → «la IA no devolvió JSON» en la sala
+                raise RuntimeError(f"respuesta vacía (finish_reason={r['choices'][0].get('finish_reason')})")
+            return contenido, f"{p}/{m}", r
         except (SinCuota, RuntimeError, KeyError) as e:
             errores.append(f"{m}: {str(e)[:120]}")
             _fallo(p, m, e, t0)
