@@ -2,10 +2,10 @@
   "episode": null,
   "sets_nuevos": [],
   "errores": [
-    "IA: Todas las IAs gratuitas fallaron o sin cuota — gemini: gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and bi | gemini-3-flash-prev || groq: HTTP 403: error code: 1010\n || openrouter: google/gemma-4-26b-a4b-it:free: "
+    "formato: Expecting ',' delimiter: line 256 column 4 (char 6872)"
   ],
-  "modelo": "-",
-  "intentos": 1,
+  "modelo": "groq/qwen/qwen3.8-27b",
+  "intentos": 2,
   "idea": {
     "title": "Earl's War With Dale: Day 1 to Day 47 (The Inch That Started a Drone War)",
     "premise": "A property-line dispute over one inch escalates from passive-aggressive signs to HOA nukes and UN sanctions.",
@@ -26,9 +26,10 @@
       "RV park lot: Earl grilling, Dale waving from the 'won' house"
     ],
     "topical": "",
-    "why_viral": "Diary format = built-in retention (day counters); escalation ladder is visual and absurd; neighbor wars are universally relatable; callback to gnome pays off; ends on Earl 'winning' by leaving."
+    "why_viral": "Diary format = built-in retention (day counters); escalation ladder is visual and absurd; neighbor wars are universally relatable; callback to gnome pays off; ends on Earl 'winning' by leaving.",
+    "claude": "RECOMENDADA 1 (Claude 18-12): guerra con el vecino (idea de Luis), diario con escalada clara. Usar a Gary como el vecino (personaje fijo) en lugar de un «Dale» nuevo. 20–25 s; final físico (dron derribando el árbol de Navidad de Earl)."
   },
-  "por_que": "Es la 'guerra con el vecino Dale' pedida (rivalry + secondary), escalada día a día de una pulgada a drones/ONU, consecuencia visible y desproporcionada en cada corte, mecánica de montaje temporal acelerado.",
+  "por_que": "Introduce la mecánica de 'rivalidad' con un personaje secundario (Dale) y escalará desde un gesto cotidiano (límite de propiedad) hasta consecuencias institucionales absurdas (sanciones de la ONU).",
   "revisor": {
     "nota": null,
     "problemas": [

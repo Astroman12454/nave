@@ -2,9 +2,9 @@
   "episode": null,
   "sets_nuevos": [],
   "errores": [
-    "formato: la IA no devolvió JSON"
+    "formato: Expecting ',' delimiter: line 250 column 14 (char 6824)"
   ],
-  "modelo": "groq/openai/gpt-oss-120b",
+  "modelo": "groq/qwen/qwen3.8-27b",
   "intentos": 2,
   "idea": {
     "title": "What If You Were Born a Serf in 1347… and Invented Indoor Plumbing?",
@@ -28,7 +28,7 @@
     "why_viral": "Epic time-lapse arc (rags to riches to HOA victim) hooks history buffs and suburb-haters alike; visual gag of medieval HOA is instantly shareable; loop ending ties past to present.",
     "claude": "RECOMENDADA 2 (Claude 18-12): vida entera con ascenso épico (idea que Luis pidió). Quitar la peste/disentería como chiste (muerte real masiva): el señor se va «de cruzada» y Earl hereda el trono. Remate fuerte: la HOA medieval. Encaja con action_open: fotograma 0 con Earl cavando y el chorro del géiser saliendo."
   },
-  "por_que": "Combina anacronismo medieval con una burocracia moderna (HOA) y escalada absurda en cada frase, ofreciendo una mecánica de choque cultural único.",
+  "por_que": "Combina la nueva mecánica de 'vida alternativa' (siervo medieval) con la reacción desproporcionada de una HOA del siglo XIV, creando un arco de ascenso físico y absurdo.",
   "revisor": {
     "nota": null,
     "problemas": [

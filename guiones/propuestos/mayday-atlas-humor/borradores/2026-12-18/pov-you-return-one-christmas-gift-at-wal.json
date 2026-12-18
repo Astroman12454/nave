@@ -2,10 +2,10 @@
   "episode": null,
   "sets_nuevos": [],
   "errores": [
-    "formato: la IA no devolvió JSON"
+    "IA: Todas las IAs gratuitas fallaron o sin cuota — gemini: gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and bi | gemini-3-flash-prev || groq: qwen/qwen3.8-27b: HTTP 429: {\"error\":{\"message\":\"Request too large for mode"
   ],
-  "modelo": "groq/openai/gpt-oss-120b",
-  "intentos": 2,
+  "modelo": "-",
+  "intentos": 1,
   "idea": {
     "title": "POV: You return ONE Christmas gift at Walmart on Dec 26",
     "format": "pov",
@@ -27,7 +27,7 @@
     "why_viral": "Todo EE. UU. vive la cola de devoluciones post-Navidad; escalada física clara.",
     "claude": "IDEA DE CLAUDE 18-12, recomendada para el 25–27-12 (no antes: el chiste es de después de Navidad)."
   },
-  "por_que": "Transforma una simple devolución de Navidad en una odisea al Everest, usando la mecánica de “tarea cotidiana → expedición épica” que genera sorpresa y escalada visual.",
+  "por_que": "Toma un gesto cotidiano muy americano (devolver regalos en Walmart) y lo lleva a una consecuencia física desproporcionada (expedición al Everest con nacimiento), cumpliendo el requisito de crecimiento visual.",
   "revisor": {
     "nota": null,
     "problemas": [
