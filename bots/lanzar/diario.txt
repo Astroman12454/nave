@@ -1,1 +1,1 @@
-2026-12-18 12:50 UTC (Claude 18-12 13:40: respuesta vacía de la IA = fallo, JSON con comillas sin escapar, ideas con otro proveedor)
+2026-12-19T08:55 (Madrid) · relanzado por Claude, revisión 08:40: la sala de guionistas dio 0/3 (clima/hora inventados, experiment vacío, coma olvidada); arreglado en el bot

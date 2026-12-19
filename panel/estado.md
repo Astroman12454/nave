@@ -7,15 +7,16 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 | Explorador | OK | 2026-12-17 09:27 ✓ (16 virales) |
 | Analista | OK | 2026-12-17 09:36 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-17 14:13 ✓ (pausado) |
-| ChatGPT · subjefe | 🔴 Sin ningún informe (más de 13 días) — revisar el Mac | — |
-| Estadístico | OK | 2026-12-18 00:41 ✓ (ánimo 🙂 19,0 %) |
-| Ideas de humor | 🟠 El relanzamiento de las 08:45 volvió a caer (JSON con comillas sin escapar); arreglado a las 13:40 y relanzado | 2026-12-18 00:44 ✓ (6 ideas) |
-| Sala de guionistas (Earl) | 🟠 0/3 otra vez a las 08:56 (todas las IAs con 429 y respuestas vacías de gpt-oss); arreglado a las 13:40 y relanzado | 2026-12-18 08:56 ✓ (0/3) |
+| ChatGPT · subjefe | 🔴 Sin ningún informe (más de dos semanas) — revisar el Mac | — |
+| Estadístico | OK | 2026-12-19 00:45 ✓ (ánimo 🙂 19,1 %) |
+| Ideas de humor | OK | 2026-12-19 00:47 ✓ (6 ideas + 2 de Claude) |
+| Sala de guionistas (Earl) | 🟠 0/3 a las 00:55 (clima/hora inventados, experiment vacío, coma olvidada); arreglado a las 08:40 y relanzado | 2026-12-19 00:55 ✓ (0/3) |
 
 ## Vídeos del día (humor)
 
-- 18-12 · Pruebas: ORYNAX 13:00 (emperador por accidente, 2.º intento; el 1.º cayó por titulares solapados) programada en Buffer a las 12:59 · Earl 14:00 (Slurpee y motor a reacción) programada 13:58 en TikTok e IG.
-- 18-12 · Por producir: ORYNAX 18:00, 20:30 y 23:00 · Earl 19:00, **20:15 (Zaza, aprobado por Luis)**, 21:30 y 00:00. Ojo: 4 Shorts de Earl a YouTube hoy → el 3.º y 4.º deben ir por la API.
+- 19-12 · Por producir: ORYNAX 18:00, 20:30 y 23:00 · Earl 19:00, 21:30 y 00:00 · Pruebas 13:00–18:00.
+- 18-12 · Earl: 20:15 Zaza ✓ y 21:30 ejército de cervezas ✓ (3 redes); 00:00 cita con zaza solo IG y TikTok (**YouTube: límite diario de Buffer**); 19:00 no salió (QA de composición). Pruebas 14:00 ✓, 16:00 ✓, 18:00 no se hizo.
+- 18-12 · ORYNAX: 18:00, 20:30 y 23:00 publicadas; pruebas 13:00 ✓, 15:00 (sin confirmar), 17:00 ✓.
 - 🔴 17-12: ningún vídeo de verdad en los dos canales (tareas de Claude sin uso). Pruebas: solo ORYNAX 15:00; Earl 16:00 falló 3 veces.
 - 16-12 · Earl 19:00 White Elephant (TikTok e IG; YouTube en error) · ORYNAX 18:00 nevera ✓, 20:30 termostato atascado en «queued».
 

@@ -129,3 +129,7 @@ orynax:
     descripcion: Los bots leen el JSON de las IAs con comun.json_ia (tolera barras invertidas sueltas, comillas sin escapar y comas finales); Ideas reintenta hasta 3 veces empezando cada vez por otro proveedor; una respuesta vacía de la IA cuenta como fallo y pasa al siguiente modelo (ia._openai)
     origen: "Claude 2026-12-18: Ideas de humor cayó el 17-12 por «Invalid \\escape» y no hubo ideas ese día; el 18-12 cayó otra vez por «Expecting ',' delimiter» y la sala dio 0/3 con «la IA no devolvió JSON» (gpt-oss devolvía vacío)"
     aplica_a: [bot]
+  - id: atmos-y-experiment-del-guion
+    descripcion: La sala de guionistas traduce o quita sola los valores de clima y hora que el motor no tiene (time_of_day solo sunset|night; weather solo rain|snow|storm|wind; «day», «evening», «sunny»… se traducen o se quitan) y rellena «experiment» con el plan del motor si la IA lo deja vacío (guionista_humor.limpiar_atmos / arreglar). json_ia pone también las comas olvidadas entre campos
+    origen: "Claude 2026-12-19: la sala dio 0/3 el 19-12; un borrador cayó con 7 errores de time_of_day «day/evening», otro por «experiment» vacío y el tercero por una coma olvidada (gpt-oss)"
+    aplica_a: [bot]

@@ -114,3 +114,11 @@ def test_respuesta_vacia_pasa_al_siguiente_modelo(monkeypatch):   # 18-12-2026: 
     monkeypatch.setattr(ia, "_peticion", falsa)
     texto, modelo, _ = ia.preguntar("prueba")
     assert texto == "{}" and modelo.endswith("llama-3.3-70b-versatile")
+
+
+def test_json_ia_pone_comas_olvidadas():
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "bots"))
+    from comun import json_ia
+    assert json_ia('{"a": 1\n "b": [\n {"x": 1}\n {"y": "q"}\n ]\n}') == {"a": 1, "b": [{"x": 1}, {"y": "q"}]}

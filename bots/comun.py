@@ -28,7 +28,16 @@ def json_ia(salida: str) -> dict:
         try:
             return json.loads(arreglado, strict=False)
         except json.JSONDecodeError:   # 18-12-2026 «Expecting ',' delimiter»: comillas sin escapar dentro de un texto o coma final
-            return json.loads(_comillas_internas(arreglado), strict=False)
+            try:
+                return json.loads(_comillas_internas(arreglado), strict=False)
+            except json.JSONDecodeError:   # 19-12-2026: coma olvidada entre dos campos u objetos (gpt-oss, sala de guionistas)
+                return json.loads(_comas_que_faltan(_comillas_internas(arreglado)), strict=False)
+
+
+def _comas_que_faltan(texto: str) -> str:
+    """Pone la coma que la IA olvidó al final de una línea cuando la siguiente abre otro campo u objeto."""
+    import re
+    return re.sub(r'(["}\]]|\d|true|false|null)(\s*\n\s*)(?=["{\[])', r"\1,\2", texto)
 
 
 def _comillas_internas(texto: str) -> str:

@@ -125,3 +125,14 @@ def test_sin_tiempo_guarda_lo_hecho_y_deja_informe(monkeypatch, tmp_path):
     monkeypatch.setattr(gh, "escribir_informe", lambda bot, d: informe.update(d))
     assert gh.run() == "0/2 borradores listos (1 sin tiempo)"
     assert [f.name for f in (tmp_path / "borradores").glob("*/*.json")] == ["uno.json"] and "Dos" in informe["Problemas"][0]
+
+
+def test_atmos_y_experiment_se_normalizan():
+    import guionista_humor as G
+    ep = {"scenes": [{"id": "s1", "visual": {"bg": "toon_x", "beats": [
+        {"time_of_day": "day", "weather": "sunny"}, {"time_of_day": "evening", "weather": "Rainy"}, {"time_of_day": "night"}]}}]}
+    G.arreglar(ep, {"opening": "absurd_question", "format": "spiral"})
+    b = ep["scenes"][0]["visual"]["beats"]
+    assert "time_of_day" not in b[0] and "weather" not in b[0]
+    assert b[1] == {"time_of_day": "sunset", "weather": "rain"} and b[2] == {"time_of_day": "night"}
+    assert 8 <= len(ep["experiment"]) <= 140

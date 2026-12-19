@@ -123,6 +123,54 @@
       ],
       "topical": "",
       "why_viral": "Satire of subscription creep applied to biological necessity; visual gag of helium Earl; fake ad format high shareability."
+    },
+    {
+      "title": "POV: You Have 6 Days Left to Buy Christmas Gifts",
+      "premise": "Earl walks into a parody mall on Dec 19 for 'one quick gift' and the last-minute shopping spiral turns him into a mall warlord.",
+      "format": "pov_spiral",
+      "cold_open": "Earl sprinting through mall doors holding an empty shopping bag. \"One gift. Five minutes. Easy.\"",
+      "beats": [
+        "The only thing left on the shelf is a singing fish with a face, and three moms are fighting for it. \"Ma'am, the fish chose ME.\"",
+        "Real fact slipped in: about 1 in 4 Americans still has gifts to buy in the last week before Christmas. \"Statistically, I'm the majority. Unfortunately.\"",
+        "He wins the fish, which immediately starts a union with the mall mannequins. \"They want dental.\"",
+        "Food-court Santa crowns him King of Aisle 9 after he settles a parking-lot war with a gift-wrap sword.",
+        "Christmas morning: his mom unwraps the singing fish. It's holding a resignation letter. \"Even the gift quit, Earl.\""
+      ],
+      "sets": [
+        "Parody mall entrance (snow, wreaths, crowds)",
+        "Gift aisle with one shelf left (fans fighting, toys with faces)",
+        "Mall food court with parody Santa throne",
+        "Snowy mall parking lot (party lights)",
+        "Earl's living room, Christmas morning (family: mom)"
+      ],
+      "topical": "Última semana de compras navideñas (19-12-2026)",
+      "why_viral": "Todo el mundo está ahora mismo en esa situación; gag de objeto con cara (pez cantante) y final con la madre.",
+      "autor": "Claude (revisión 08:40)",
+      "fuente_dato": "Comprobar antes de usar: encuestas de la NRF sobre compras de última hora (si no se confirma, quitar el dato)."
+    },
+    {
+      "title": "Fake Ad: The Ugly Christmas Sweater That Unionized",
+      "premise": "Infomercial for a sweater so ugly it becomes self-aware, demands PTO and starts its own sweater gang at the office party.",
+      "format": "fake_ad",
+      "cold_open": "Earl in a blinking reindeer sweater, the reindeer turns its head and stares at the camera. \"Is it supposed to blink at me?\"",
+      "beats": [
+        "'Introducing SweatShock 3000: so ugly it wins the contest before you arrive.' The reindeer winks.",
+        "Side effects may include: your boss crying, the dog filing a complaint, and the sweater asking for PTO.",
+        "At the office party the sweater recruits all the other sweaters. They form a gang. They dance-battle HR.",
+        "Order now and get a second sweater free. The second sweater is the first sweater's lawyer.",
+        "Earl wakes up in January. The sweater is wearing HIM. \"Returns not accepted. It returns you.\""
+      ],
+      "sets": [
+        "Infomercial studio (bright, parody logo)",
+        "Earl's living room with dog",
+        "Office Christmas party (party lights, coworkers in sweaters)",
+        "Office break room courtroom",
+        "Earl's bedroom, January snow outside"
+      ],
+      "topical": "Fiestas de oficina y concurso de jerséis feos (semana del 19-12)",
+      "why_viral": "Formato anuncio falso, objeto con cara, fiesta de oficina reconocible en EE. UU.",
+      "autor": "Claude (revisión 08:40)"
     }
-  ]
+  ],
+  "revision_claude": "19-12 08:40 · Recomiendo para las producciones: 1) «POV: 6 Days Left to Buy Christmas Gifts» (Claude, de temporada: usar ya), 2) «What If You Tried to Return a Mattress After 364 Nights?», 3) «What If You Were Born in Aisle 4 at Home Despot?» (vida entera en 45 s, idea que pide Luis), 4) «Fake Ad: The Ugly Christmas Sweater That Unionized» (Claude). Flojas: Hurricane Publix (no es temporada de huracanes en diciembre) y AirSub (el chiste se agota en la premisa). Rules of Nextdoor: buena, pero «mapache terrorista» choca con Rocco de ORYNAX: cambiar el animal."
 }

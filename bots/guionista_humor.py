@@ -250,6 +250,24 @@ def pistas_fuentes(ep: dict, n: int = 3) -> list[str]:
 MUSICA = ["pursuit", "tension_v2", "mystery", "conspiracy", "dread", "cold_case"]
 
 
+HORAS = {"sunset": "sunset", "evening": "sunset", "dusk": "sunset", "golden_hour": "sunset", "sundown": "sunset",
+         "night": "night", "midnight": "night", "late_night": "night", "nighttime": "night"}
+CLIMAS = {"rain": "rain", "rainy": "rain", "raining": "rain", "snow": "snow", "snowy": "snow", "snowing": "snow",
+          "storm": "storm", "stormy": "storm", "thunderstorm": "storm", "wind": "wind", "windy": "wind"}
+
+
+def limpiar_atmos(b: dict) -> None:
+    """time_of_day solo sunset|night y weather solo rain|snow|storm|wind (motor 18-12-2026). La IA escribe «day», «evening»,
+    «sunny»…: se traducen a lo que existe o se quitan (de día y sin clima es lo normal). 19-12-2026: 7 errores de esto en un borrador."""
+    for campo, tabla in (("time_of_day", HORAS), ("weather", CLIMAS)):
+        if campo in b:
+            v = tabla.get(str(b[campo]).strip().lower().replace(" ", "_").replace("-", "_"))
+            if v:
+                b[campo] = v
+            else:
+                b.pop(campo)
+
+
 def arreglar(ep: dict, exp: dict | None = None) -> dict:
     """Campos fijos del humor que no dependen de la IA: se ponen bien siempre (menos errores tontos, menos reintentos).
     Con `exp` (plan del motor) también los que dicta el experimento y no tocan el guion."""
@@ -281,6 +299,12 @@ def arreglar(ep: dict, exp: dict | None = None) -> dict:
         if exp.get("fact") == "none":
             sc.pop("claim_ids", None)
             sc["framing"] = True
+    for sc in escenas:
+        for b in ((sc.get("visual") or {}).get("beats") or []):
+            limpiar_atmos(b)
+    if not isinstance(ep.get("experiment"), str) or not 8 <= len(ep["experiment"]) <= 140:
+        partes = [f"{k} {v}" for k, v in exp.items() if k in ("opening", "format", "ending", "changed") and v]
+        ep["experiment"] = ("Plan del motor: " + ", ".join(partes))[:140] if partes else "Humor: espiral de giros absurdos"
     if exp.get("fact") == "none":
         ep["sources"], ep["claims"] = [], []
     if exp.get("pace") == "beat_pause" and escenas:
