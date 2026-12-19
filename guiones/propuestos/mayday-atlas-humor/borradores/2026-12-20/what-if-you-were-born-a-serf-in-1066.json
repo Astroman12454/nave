@@ -1,0 +1,1191 @@
+{
+  "episode": {
+    "episode_id": "2026-12-20-serf-hoa-1066-01-en",
+    "title": "POV: You Were Born a Serf in 1066",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "upgrades": [
+      "punch_sfx"
+    ],
+    "captions_style": "karaoke",
+    "loop": true,
+    "experiment": "Espiral medieval HOA: siervo de nabos a Rey por multas de césped; pala contra portapapeles; final en bucle; único cambio punch_sfx",
+    "exp": {
+      "opening": "absurd_question",
+      "format": "spiral",
+      "ending": "loop",
+      "fact": "none",
+      "length": "free",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "fast",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "solo",
+      "upgrade": "punch_sfx",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke",
+      "mix": "quiet",
+      "places": "many"
+    },
+    "protagonist": {
+      "name": "Earl",
+      "goal": "Rise from turnip serf to clipboard king by turning feudal lawns into citations."
+    },
+    "promise": {
+      "line": "From mud farmer to HOA king, one citation at a time.",
+      "payoff": "s6"
+    },
+    "characters": [],
+    "claims": [],
+    "sources": [],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "What if you were born a serf in 1066? You're shoveling turnips in the mud when Lord William's moat grass reads two inches too tall. Your shovel says dig. Your clipboard says fine. Clipboard wins.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_turnippatch",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WHAT IF",
+              "hi": "YOU",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "bg": "toon_turnippatch"
+            },
+            {
+              "head": "WERE BORN",
+              "hi": "A SERF",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "were",
+              "bg": "toon_turnippatch"
+            },
+            {
+              "head": "IN",
+              "hi": "1066?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "spin",
+              "on": "in",
+              "bg": "toon_turnippatch"
+            },
+            {
+              "head": "YOU'RE",
+              "hi": "SHOVELING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "tread",
+                "mood": "pain",
+                "x": 0.36,
+                "prop": "rake"
+              },
+              "cam": "track",
+              "on": "You're",
+              "bg": "toon_turnippatch"
+            },
+            {
+              "head": "TURNIPS IN",
+              "hi": "THE MUD",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "tread",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "cam": "crane",
+              "on": "turnips",
+              "bg": "toon_turnippatch"
+            },
+            {
+              "head": "WHEN LORD",
+              "hi": "WILLIAM'S",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "dutch",
+              "on": "when",
+              "bg": "toon_turnippatch"
+            },
+            {
+              "head": "MOAT GRASS",
+              "hi": "READS TWO",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "cam": "vertigo",
+              "on": "moat",
+              "bg": "toon_turnippatch"
+            },
+            {
+              "head": "INCHES TOO",
+              "hi": "TALL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shock",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "on": "inches",
+              "bg": "toon_turnippatch"
+            },
+            {
+              "head": "YOUR SHOVEL",
+              "hi": "SAYS DIG",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "anger",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "Your",
+              "bg": "toon_turnippatch"
+            },
+            {
+              "head": "YOUR CLIPBOARD",
+              "hi": "SAYS FINE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36,
+                "prop": "clipboard"
+              },
+              "cam": "track",
+              "on": "Your",
+              "bg": "toon_turnippatch"
+            },
+            {
+              "head": "CLIPBOARD",
+              "hi": "WINS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "cam": "crane",
+              "on": "Clipboard",
+              "bg": "toon_turnippatch"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "1070: you issue the world's first grass citation. The baron pays three cows in fines. Your shovel says barbecue. Your clipboard says receipt. Clipboard wins. The cows unionize anyway.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_baronmanor",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "1070:",
+              "hi": "YOU ISSUE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "bg": "toon_baronmanor"
+            },
+            {
+              "head": "THE WORLD'S",
+              "hi": "FIRST GRASS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "the",
+              "bg": "toon_baronmanor"
+            },
+            {
+              "head": "CITATION",
+              "hi": "SERVED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "spin",
+              "on": "citation",
+              "bg": "toon_baronmanor"
+            },
+            {
+              "head": "THE BARON",
+              "hi": "PAYS THREE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "anger",
+                "x": 0.36
+              },
+              "cam": "track",
+              "on": "The",
+              "bg": "toon_baronmanor"
+            },
+            {
+              "head": "COWS IN",
+              "hi": "FINES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shock",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "cam": "crane",
+              "on": "cows",
+              "bg": "toon_baronmanor"
+            },
+            {
+              "head": "YOUR SHOVEL",
+              "hi": "SAYS BARBECUE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "cam": "dutch",
+              "on": "Your",
+              "bg": "toon_baronmanor"
+            },
+            {
+              "head": "YOUR CLIPBOARD",
+              "hi": "SAYS RECEIPT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36,
+                "prop": "clipboard"
+              },
+              "cam": "vertigo",
+              "on": "Your",
+              "bg": "toon_baronmanor"
+            },
+            {
+              "head": "CLIPBOARD",
+              "hi": "WINS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "on": "Clipboard",
+              "bg": "toon_baronmanor"
+            },
+            {
+              "head": "THE COWS",
+              "hi": "UNIONIZE ANYWAY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "The",
+              "bg": "toon_baronmanor"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "1082: jurisdiction expands. Knights park warhorses on the drawbridge. Your shovel says neigh. Your clipboard says tow. Clipboard wins. The horses appeal in oats. You fine oats for unlicensed currency.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_moatgatehouse",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "1082:",
+              "hi": "JURISDICTION",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "bg": "toon_moatgatehouse"
+            },
+            {
+              "head": "EXPANDS KNIGHTS",
+              "hi": "PARK WARHORSES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "expands",
+              "bg": "toon_moatgatehouse"
+            },
+            {
+              "head": "ON THE",
+              "hi": "DRAWBRIDGE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "anger",
+                "x": 0.36
+              },
+              "cam": "spin",
+              "on": "on",
+              "bg": "toon_moatgatehouse"
+            },
+            {
+              "head": "YOUR SHOVEL",
+              "hi": "SAYS NEIGH",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "cam": "track",
+              "on": "Your",
+              "bg": "toon_moatgatehouse"
+            },
+            {
+              "head": "YOUR CLIPBOARD",
+              "hi": "SAYS TOW",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "smug",
+                "x": 0.36,
+                "prop": "clipboard"
+              },
+              "cam": "crane",
+              "on": "Your",
+              "bg": "toon_moatgatehouse"
+            },
+            {
+              "head": "CLIPBOARD",
+              "hi": "WINS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "dutch",
+              "on": "Clipboard",
+              "bg": "toon_moatgatehouse"
+            },
+            {
+              "head": "THE HORSES",
+              "hi": "APPEAL IN OATS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "cam": "vertigo",
+              "on": "The",
+              "bg": "toon_moatgatehouse"
+            },
+            {
+              "head": "YOU FINE",
+              "hi": "OATS FOR",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "on": "You",
+              "bg": "toon_moatgatehouse"
+            },
+            {
+              "head": "UNLICENSED",
+              "hi": "CURRENCY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "anger",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "unlicensed",
+              "bg": "toon_moatgatehouse"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "1095: late fees on unwashed armor compound daily. Your signing thumb calcifies into a gavel. X-ray confirms gavel. You buy out the castle with the interest. The lord faints into the armor pile. Unwashed violation.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_castleyard",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "1095:",
+              "hi": "LATE FEES ON",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "bg": "toon_castleyard"
+            },
+            {
+              "head": "UNWASHED ARMOR",
+              "hi": "COMPOUND DAILY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shock",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "unwashed",
+              "bg": "toon_castleyard"
+            },
+            {
+              "head": "YOUR SIGNING",
+              "hi": "THUMB CALCIFIES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "pain",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "cam": "spin",
+              "on": "Your",
+              "bg": "toon_castleyard"
+            },
+            {
+              "head": "INTO A",
+              "hi": "GAVEL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "smug",
+                "x": 0.36,
+                "prop": "gavel"
+              },
+              "cam": "track",
+              "on": "into",
+              "bg": "toon_castleyard"
+            },
+            {
+              "head": "X-RAY",
+              "hi": "CONFIRMS GAVEL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "cam": "crane",
+              "on": "X-ray",
+              "bg": "toon_castleyard"
+            },
+            {
+              "head": "YOU BUY",
+              "hi": "OUT THE CASTLE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "cam": "dutch",
+              "on": "You",
+              "bg": "toon_castleyard"
+            },
+            {
+              "head": "WITH THE",
+              "hi": "INTEREST",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "smug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "vertigo",
+              "on": "with",
+              "bg": "toon_castleyard"
+            },
+            {
+              "head": "THE LORD",
+              "hi": "FAINTS INTO",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "on": "The",
+              "bg": "toon_castleyard"
+            },
+            {
+              "head": "THE ARMOR",
+              "hi": "PILE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "the",
+              "bg": "toon_castleyard"
+            },
+            {
+              "head": "UNWASHED",
+              "hi": "VIOLATION",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "anger",
+                "x": 0.36
+              },
+              "cam": "spin",
+              "on": "Unwashed",
+              "bg": "toon_castleyard"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "1100: crowned King of Suburban Feudalism. Yellow banners outlawed. Thatch roofing uniform. Your shovel says party. Your clipboard says the crown's trim is non-compliant. Clipboard wins. The royal florist weeps into the regulation bucket.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_thronehoa",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "1100:",
+              "hi": "CROWNED KING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36,
+                "prop": "crown"
+              },
+              "cam": "whip",
+              "bg": "toon_thronehoa"
+            },
+            {
+              "head": "OF SUBURBAN",
+              "hi": "FEUDALISM",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "smug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "of",
+              "bg": "toon_thronehoa"
+            },
+            {
+              "head": "YELLOW BANNERS",
+              "hi": "OUTLAWED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "anger",
+                "x": 0.36
+              },
+              "cam": "spin",
+              "on": "Yellow",
+              "bg": "toon_thronehoa"
+            },
+            {
+              "head": "THATCH ROOFING",
+              "hi": "UNIFORM",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "track",
+              "on": "Thatch",
+              "bg": "toon_thronehoa"
+            },
+            {
+              "head": "YOUR SHOVEL",
+              "hi": "SAYS PARTY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "wave",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "cam": "crane",
+              "on": "Your",
+              "bg": "toon_thronehoa"
+            },
+            {
+              "head": "YOUR CLIPBOARD",
+              "hi": "SAYS THE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36,
+                "prop": "clipboard"
+              },
+              "cam": "dutch",
+              "on": "Your",
+              "bg": "toon_thronehoa"
+            },
+            {
+              "head": "CROWN'S TRIM",
+              "hi": "NON-COMPLIANT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "anger",
+                "x": 0.36
+              },
+              "cam": "vertigo",
+              "on": "crown's",
+              "bg": "toon_thronehoa"
+            },
+            {
+              "head": "CLIPBOARD",
+              "hi": "WINS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "on": "Clipboard",
+              "bg": "toon_thronehoa"
+            },
+            {
+              "head": "THE ROYAL",
+              "hi": "FLORIST WEEPS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "The",
+              "bg": "toon_thronehoa"
+            },
+            {
+              "head": "INTO",
+              "hi": "THE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "cam": "spin",
+              "on": "into",
+              "bg": "toon_thronehoa"
+            },
+            {
+              "head": "REGULATION",
+              "hi": "BUCKET",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "cam": "track",
+              "on": "regulation",
+              "bg": "toon_thronehoa"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Now the French army can't invade. Form 1066-B, architectural review, six weeks in advance. Your sword says fight. Your stamp says denied. Stamp wins. They turn the fleet around. Normandy never stood a chance against wet ink. They send a raven to negotiate. You fine the raven for loitering. The raven appeals in French. Nobody wins. The kingdom is safe, the grass is regulation height, and that's exactly why",
+        "framing": true,
+        "pace": "fast",
+        "reveal": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_castlecoast",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "NOW THE",
+              "hi": "FRENCH",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "ARMY CAN'T",
+              "hi": "INVADE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "army",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "FORM 1066-B",
+              "hi": "ARCHITECTURAL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "spin",
+              "on": "Form",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "REVIEW SIX",
+              "hi": "WEEKS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "think",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "track",
+              "on": "review",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "IN",
+              "hi": "ADVANCE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "crane",
+              "on": "in",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "YOUR SWORD",
+              "hi": "SAYS FIGHT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "anger",
+                "x": 0.36
+              },
+              "cam": "dutch",
+              "on": "Your",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "YOUR STAMP",
+              "hi": "SAYS DENIED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "punch",
+                "mood": "smug",
+                "x": 0.36,
+                "prop": "stamp"
+              },
+              "cam": "vertigo",
+              "on": "Your",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "STAMP",
+              "hi": "WINS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "on": "Stamp",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "THEY TURN",
+              "hi": "THE FLEET AROUND",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "They",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "NORMANDY NEVER",
+              "hi": "STOOD A CHANCE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shock",
+                "mood": "shock",
+                "x": 0.36
+              },
+              "cam": "spin",
+              "on": "Normandy",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "AGAINST WET",
+              "hi": "INK",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "cam": "track",
+              "on": "against",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "THEY SEND",
+              "hi": "A RAVEN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "crane",
+              "on": "They",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "TO",
+              "hi": "NEGOTIATE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "dutch",
+              "on": "to",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "YOU FINE THE",
+              "hi": "RAVEN FOR",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "vertigo",
+              "on": "You",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "FOR",
+              "hi": "LOITERING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "anger",
+                "x": 0.36
+              },
+              "cam": "whip",
+              "on": "for",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "THE RAVEN",
+              "hi": "APPEALS IN FRENCH",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "pain",
+                "x": 0.36
+              },
+              "cam": "orbit",
+              "on": "The",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "NOBODY",
+              "hi": "WINS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "spin",
+              "on": "Nobody",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "THE KINGDOM",
+              "hi": "IS SAFE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.36
+              },
+              "cam": "track",
+              "on": "The",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "THE GRASS IS",
+              "hi": "REGULATION HEIGHT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "crane",
+              "on": "the",
+              "bg": "toon_castlecoast"
+            },
+            {
+              "head": "AND THAT'S",
+              "hi": "EXACTLY WHY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "dutch",
+              "on": "and",
+              "bg": "toon_castlecoast"
+            }
+          ]
+        }
+      }
+    ],
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_turnippatch",
+      "descripcion": "Exterior de campo de nabos medieval. Centro: choza de barro con paredes de adobe agrietado y techo de paja inclinado, puerta de madera entreabierta; delante, hileras de nabos hundidos en barro negro con charcos y huellas. Norte: bosque de robles denso al fondo. Sur: colina con el manor de Lord William a lo lejos, torres pequeñas recortadas contra el cielo. Este: cerca de estacas con cerdos y un carro volcado. Oeste: camino de tierra hacia el pueblo. Cielo gris nublado con niebla baja, suelo embarrado en todas direcciones."
+    },
+    {
+      "id": "toon_baronmanor",
+      "descripcion": "Exterior del patio del manor del barón. Centro: manor de piedra gris con tejado de pizarra y césped delante crecido dos pulgadas de más; foso estrecho con agua verde a la izquierda. Norte: verja de hierro con el escudo del barón. Sur: establos de madera con corral donde pastan tres vacas. Este: muro bajo de piedra con rosales sin podar. Oeste: camino empedrado al pueblo con carreta. Cielo azul, sol alto, banderas rojas ondeando en las torres."
+    },
+    {
+      "id": "toon_moatgatehouse",
+      "descripcion": "Exterior de la puerta del castillo con foso. Centro: torre de guardia de piedra con rastrillo medio subido y puente levadizo de tablones bajado sobre el foso verde. Norte: muralla almenada con dos torres redondas. Sur: camino de tierra con caballos de guerra atados al puente, crines al viento. Este: foso ancho con agua verde y patos. Oeste: pradera con tiendas de campaña de caballeros. Cielo naranja de atardecer, gaviotas lejanas."
+    },
+    {
+      "id": "toon_castleyard",
+      "descripcion": "Patio interior del castillo a cielo abierto. Centro: mesa de roble con libro de cuentas abierto, montón de armaduras sucias a la derecha y baúl de monedas. Norte: puerta del torreón abierta. Sur: pozo de piedra con cubo. Este: escalinata al gran salón con tapices rojos en la pared. Oeste: arco que deja ver el foso. Techo: cielo con nubes blancas. Suelo de losas con paja suelta."
+    },
+    {
+      "id": "toon_thronehoa",
+      "descripcion": "Salón del trono real con portapapeles. Centro: trono de roble con cojín verde y atril delante con portapapeles apilados y sello de cera. Norte: pared de piedra con banderas blancas (las amarillas prohibidas) y ventana estrecha que ve el patio. Sur: pared con tapiz de cosecha y puerta doble de roble. Este: estanterías con pergaminos de multas ordenados. Oeste: ventana que ve la muralla almenada. Techo: vigas con paja dorada uniforme. Suelo de losas limpias."
+    },
+    {
+      "id": "toon_castlecoast",
+      "descripcion": "Acantilado costero bajo el castillo. Centro: Earl sobre hierba corta y reglamentaria al borde del acantilado. Norte: mar gris con la flota francesa girando las velas para dar la vuelta. Sur: acantilado de rocas con gaviotas. Este: playa de arena con un cuervo posado en una roca. Oeste: colina con las torres del castillo recortadas. Cielo con tormenta lejos en el horizonte, olas rompiendo abajo en todas direcciones visibles."
+    }
+  ],
+  "errores": [
+    "escena s2: la narración dice «receipt» y no se ve: pon \"stage\": \"checkout\" en el beat de esa frase (caja: cajera tras el mostrador con su caja registradora; el tique kilométrico de cerca; paga; pasos scan, receipt, pay: un beat por paso para cambiar de plano)",
+    "escena s2: la narración dice «barbecue» y no se ve: pon \"stage\": \"bbq\" en el beat de esa frase (barbacoa: parrilla humeando al lado, vecinos con vasos, él con la comida; pasos grill, food, cheer: un beat por paso para cambiar de plano)",
+    "escena s4: la narración dice «x-ray» y no se ve: pon \"stage\": \"doctor\" en el beat de esa frase (médico: doctora con bata y fonendo le da el diagnóstico con su carpeta; radiografía en la pared; pasos exam, chart, news: un beat por paso para cambiar de plano)",
+    "escena s5: la narración dice «party» y no se ve: pon \"stage\": \"party\" en el beat de esa frase (fiesta: gente bailando alrededor, cabina de DJ y luces de colores; pasos dance, peak: un beat por paso para cambiar de plano)",
+    "escena s6: la narración dice «army» y no se ve: pon \"stage\": \"army\" en el beat de esa frase (ejército a sus órdenes: soldados en dos filas que le saludan y marchan; él les da órdenes; pasos command, march: un beat por paso para cambiar de plano)",
+    "scenes[0] (s1): el gancho tiene 35 palabras (máximo 22)",
+    "scenes[0] (s1).visual: máximo 8 beats por escena",
+    "scenes[1] (s2).visual: máximo 8 beats por escena",
+    "scenes[2] (s3).visual: máximo 8 beats por escena",
+    "scenes[3] (s4).visual: máximo 8 beats por escena",
+    "scenes[4] (s5).visual: máximo 8 beats por escena",
+    "scenes[5] (s6): narración de 69 palabras (entre 3 y 40)",
+    "scenes[5] (s6).visual: máximo 8 beats por escena"
+  ],
+  "modelo": "openrouter/prime-intellect/intellect-4:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What If You Were Born a Serf in 1066?",
+    "premise": "Earl starts as a medieval mud farmer and rises to King by inventing HOA lawn fines for neighboring lords.",
+    "format": "alt_life",
+    "cold_open": "Earl in a mud hut holding a wooden rake. Earl: '1066 AD. I was shoveling turnips until I noticed Lord William's moat grass was two inches too tall.'",
+    "beats": [
+      "1070: Earl issues the world's first grass citation, forcing the local baron to pay three cows in fines.",
+      "1082: He expands his jurisdiction, fining neighboring knights for parking their warhorses on the drawbridge.",
+      "1095: Earl buys out the castle using accumulated late fees on unwashed armor.",
+      "1100: Crowned King of Suburban Feudalism, he outlaws yellow banners and mandates uniform thatch roofing.",
+      "Now the French army can't invade because they failed to submit an architectural review form six weeks in advance."
+    ],
+    "sets": [
+      "Muddy Turnip Patch",
+      "Feudal Castle Moat Gatehouse",
+      "Royal Throne Room with HOA Clipboards"
+    ],
+    "topical": "",
+    "why_viral": "Fuses historical time-skipping with every American's deep-seated rivalry with suburban HOA rules."
+  },
+  "por_que": "Cumple la premisa de 'vida alternativa ascendente' (de siervo a rey) inventando una mecánica moderna (multas de HOA) que escala hasta el trono, sin tocar temas sensibles.",
+  "revisor": {
+    "nota": 9,
+    "problemas": [
+      "El final 'Nobody wins' rompe ligeramente la regla de 'consecuencia física absurda' al quedarse en un juego de palabras legalista, aunque funciona como remate cómico.",
+      "Falta el cierre explícito del loop ('...exactly why [you're doing X]'), pero al ser un borrador de narración, se asume que la estructura está pensada para ello."
+    ],
+    "arreglos": [
+      "Mantener el arco 'de siervo a rey' con mecánica de multas/burocracia (tema 'alt_life' aprobado).",
+      "El final es fuerte y físico (el cuervo multado por merodear), encaja perfecto con el estilo de 'consecuencia visible y creciente'."
+    ],
+    "modelo": "groq/qwen/qwen3.8-27b"
+  },
+  "estado": "con errores"
+}

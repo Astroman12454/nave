@@ -1,0 +1,559 @@
+{
+  "episode": {
+    "episode_id": "2026-12-20-rules-100-pump-gas-station-01-en",
+    "title": "POV: Rules Of The 100-Pump Gas Station",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "upgrades": [
+      "punch_sfx"
+    ],
+    "captions_style": "karaoke",
+    "loop": true,
+    "experiment": "Espiral de reglas en la mega-gasolinera: jerky contra castor por Earl, bucle sin punto final, único cambio punch_sfx.",
+    "exp": {
+      "opening": "absurd_question",
+      "format": "spiral",
+      "ending": "loop",
+      "fact": "none",
+      "length": "free",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "fast",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "solo",
+      "upgrade": "punch_sfx",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke",
+      "mix": "quiet",
+      "places": "many"
+    },
+    "characters": [],
+    "claims": [],
+    "sources": [],
+    "protagonist": {
+      "name": "Earl",
+      "goal": "Earl tries to buy one bottle of water at America's largest roadside mega-store without losing his car to the beaver mascot."
+    },
+    "promise": {
+      "line": "Rule 7: never trust a beaver with your keys.",
+      "payoff": "s7"
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "What if you got lost at the 100-pump gas station?",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_megapumps",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WHAT IF",
+              "hi": "YOU GOT LOST",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "cam": "whip",
+              "time_of_day": "night",
+              "hi_tone": "red",
+              "bg": "toon_megapumps",
+              "prop": "soda"
+            },
+            {
+              "head": "AT THE",
+              "hi": "100-PUMP",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "shock",
+                "x": 0.45
+              },
+              "cam": "orbit",
+              "on": "at",
+              "time_of_day": "night",
+              "bg": "toon_megapumps"
+            },
+            {
+              "head": "GAS",
+              "hi": "STATION?",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "shock",
+                "x": 0.55
+              },
+              "cam": "crane",
+              "on": "gas",
+              "time_of_day": "sunset",
+              "bg": "toon_megapumps"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "You park at pump eighty-eight Friday for one bottle of water. By Tuesday the beaver mascot has your car listed as his lake house.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_pumpmaze",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOU PARK AT",
+              "hi": "EIGHTY-EIGHT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "smug",
+                "x": 0.4
+              },
+              "cam": "track",
+              "time_of_day": "night",
+              "bg": "toon_pumpmaze"
+            },
+            {
+              "head": "BY TUESDAY",
+              "hi": "BEAVER MASCOT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.5
+              },
+              "cam": "whip",
+              "on": "By",
+              "time_of_day": "sunset",
+              "bg": "toon_pumpmaze"
+            },
+            {
+              "head": "LISTED AS",
+              "hi": "LAKE HOUSE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "pain",
+                "x": 0.55
+              },
+              "cam": "dutch",
+              "on": "listed",
+              "time_of_day": "night",
+              "bg": "toon_pumpmaze"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "At 3 a.m. you make eye contact with the forty-pound teriyaki man, and two Texans knight you Sir Trail Mix, heir to the smoke.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_jerkywall",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "AT 3 A.M.",
+              "hi": "EYE CONTACT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "scared",
+                "x": 0.45
+              },
+              "cam": "spin",
+              "time_of_day": "night",
+              "hi_tone": "red",
+              "bg": "toon_jerkywall"
+            },
+            {
+              "head": "FORTY-POUND",
+              "hi": "TERIYAKI MAN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "fear",
+                "x": 0.55
+              },
+              "cam": "whip",
+              "on": "with",
+              "time_of_day": "night",
+              "bg": "toon_jerkywall"
+            },
+            {
+              "head": "TWO TEXANS",
+              "hi": "SIR TRAIL MIX",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "smug",
+                "x": 0.5,
+                "prop": "jerky"
+              },
+              "cam": "crane",
+              "on": "two",
+              "time_of_day": "night",
+              "bg": "toon_jerkywall"
+            },
+            {
+              "head": "HEIR TO",
+              "hi": "THE SMOKE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.6
+              },
+              "cam": "track",
+              "on": "heir",
+              "time_of_day": "night",
+              "bg": "toon_jerkywall"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "You cut the line at the sacred wall of brisket, get exiled to the next state, and the beaver repossesses your car by sundown.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_brisketwall",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOU CUT",
+              "hi": "THE LINE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "run",
+                "mood": "scared",
+                "x": 0.4,
+                "path": [
+                  [
+                    0.2,
+                    -3
+                  ],
+                  [
+                    0.6,
+                    -8
+                  ]
+                ]
+              },
+              "cam": "track",
+              "time_of_day": "night",
+              "bg": "toon_brisketwall"
+            },
+            {
+              "head": "GET EXILED",
+              "hi": "NEXT STATE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "pain",
+                "x": 0.5
+              },
+              "cam": "whip",
+              "on": "get",
+              "time_of_day": "night",
+              "bg": "toon_brisketwall"
+            },
+            {
+              "head": "BEAVER",
+              "hi": "YOUR CAR",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "angry",
+                "x": 0.55
+              },
+              "cam": "dutch",
+              "on": "beaver",
+              "time_of_day": "sunset",
+              "bg": "toon_brisketwall"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "The fudge section makes you swear allegiance to the kingdom of samples, and the x-ray shows your tongue waving like a flag.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fudgecounter",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FUDGE SECTION",
+              "hi": "SWEAR",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.45
+              },
+              "cam": "orbit",
+              "time_of_day": "night",
+              "hi_tone": "red",
+              "bg": "toon_fudgecounter"
+            },
+            {
+              "head": "KINGDOM OF",
+              "hi": "SAMPLES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "happy",
+                "x": 0.55
+              },
+              "cam": "crane",
+              "on": "to",
+              "time_of_day": "night",
+              "bg": "toon_fudgecounter"
+            },
+            {
+              "head": "X-RAY SHOWS",
+              "hi": "TONGUE WAVING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shock",
+                "mood": "shock",
+                "x": 0.5
+              },
+              "cam": "vertigo",
+              "on": "the",
+              "time_of_day": "sunset",
+              "bg": "toon_fudgecounter"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Your keys drop in the surgical bathroom, the plumbing gods side with the beaver, and you baptize yourself in hand sanitizer to mourn.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_surgbath",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOUR KEYS",
+              "hi": "SURGICAL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "fear",
+                "x": 0.4
+              },
+              "cam": "whip",
+              "time_of_day": "night",
+              "bg": "toon_surgbath"
+            },
+            {
+              "head": "PLUMBING GODS",
+              "hi": "BEAVER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "scared",
+                "x": 0.5
+              },
+              "cam": "dutch",
+              "on": "plumbing",
+              "time_of_day": "night",
+              "bg": "toon_surgbath"
+            },
+            {
+              "head": "YOU BAPTIZE",
+              "hi": "HAND SANITIZER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "pain",
+                "x": 0.55
+              },
+              "cam": "crane",
+              "on": "you",
+              "time_of_day": "sunset",
+              "bg": "toon_surgbath"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "Neither the jerky wall nor the beaver remembers winning, and you walk out in Luling owning a custom smoker and a giant beaver hat, because",
+        "framing": true,
+        "pace": "fast",
+        "reveal": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_lulingroad",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "NEITHER THE",
+              "hi": "JERKY WALL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "shock",
+                "x": 0.45
+              },
+              "cam": "track",
+              "time_of_day": "sunset",
+              "hi_tone": "red",
+              "bg": "toon_lulingroad"
+            },
+            {
+              "head": "AND YOU WALK",
+              "hi": "OUT IN LULING",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "walk",
+                "mood": "happy",
+                "x": 0.5,
+                "path": [
+                  [
+                    0.3,
+                    -2
+                  ],
+                  [
+                    0.7,
+                    -6
+                  ]
+                ]
+              },
+              "cam": "crane",
+              "on": "and",
+              "time_of_day": "sunset",
+              "bg": "toon_lulingroad"
+            },
+            {
+              "head": "A GIANT BEAVER",
+              "hi": "HAT BECAUSE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.55
+              },
+              "cam": "whip",
+              "on": "a",
+              "time_of_day": "sunset",
+              "bg": "toon_lulingroad"
+            }
+          ]
+        }
+      }
+    ],
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_megapumps",
+      "descripcion": "Forecourt exterior de la mega-gasolinera de 120 surtidores. Suelo de asfalto agrietado con marcas de carriles amarillas y manchas de aceite; filas de surtidores rojos y plateados recediendo hacia el horizonte en todas direcciones. Techo: marquesina corrugada de acero sobre las islas con luces de vapor naranjas colgadas. Pared norte: fachada de la tienda con puertas de cristal y neón de parodia de castor sonriente; pared sur: autopista interestatal con camiones y un cartel de salida; este y oeste: más filas de surtidores hasta el infinito con campos de Texas al fondo, una torre de agua y un silo. Ventanas de la tienda: estanterías de aperitivos iluminadas. Exteriores en todas direcciones: carretera, campos, cercas de alambre."
+    },
+    {
+      "id": "toon_pumpmaze",
+      "descripcion": "Laberinto de surtidores de noche. Mismo asfalto, pero los surtidores forman un laberinto con conos naranjas, vallas plegables y barriles azules; el cielo arriba cambia de noche a amanecer en loop (estrellas que se apagan, sol que asoma por el este). Pared norte: la tienda lejana con su neón; pared sur: carretera vacía; este y oeste: muros de surtidores idénticos que confunden. Techo: cielo abierto con nubes que pasan rápido. Exteriores: campos oscuros, un letrero de 'salida' parpadeando en rojo al fondo."
+    },
+    {
+      "id": "toon_jerkywall",
+      "descripcion": "Pasillo interior del muro de cecina. Pared este y oeste: estanterías metálicas del suelo al techo repletas de paquetes de jerky de parodia (teriyaki, picante, original) con precios gigantes; pared norte: mostrador de muestras con un señor cargando cuarenta libras de jerky teriyaki a las 3 a.m.; pared sur: puerta batiente hacia el fudge. Techo: placas acústicas con tubos fluorescentes que parpadean. Sin ventanas, pero la puerta sur deja ver el pasillo de brisket. Suelo: linóleo rojo brillante con marcas de carrito."
+    },
+    {
+      "id": "toon_brisketwall",
+      "descripcion": "Muro sagrado del brisket. Pared norte: vitrina de cristal con humo saliendo de un ahumador gigante y una fila de clientes con cuerdas de terciopelo; pared este y oeste: estanterías de salsa barbacoa y cintas de 'no cortar la línea' colgadas; pared sur: ventana de la tienda que deja ver el aparcamiento y el neón del castor. Techo: campana extractora industrial de acero con luces cálidas. Suelo: loseta de barro rojo con una alfombra ceremonial delante de la vitrina. Exteriores por la ventana sur: surtidores y la interestatal al fondo."
+    },
+    {
+      "id": "toon_fudgecounter",
+      "descripcion": "Zona del mostrador de fudge. Pared norte: mostrador de mármol blanco con bandejas de fudge de parodia y palillos de muestras en vasitos; pared este: estantería de chocolates con un cartel de 'Reino de las muestras'; pared oeste: espejo con luces de camerino; pared sur: arco de entrada con cortina de cuentas doradas. Techo: lámparas colgadas de latón con luz ámbar. Suelo: tablero de damero blanco y negro. Sin ventanas; por el arco sur se ve el pasillo de jerky."
+    },
+    {
+      "id": "toon_surgbath",
+      "descripcion": "Baño quirúrgico. Pared norte: lavabos de acero inoxidable impecables y dispensadores de jabón; pared este: espejo sin manchas y secamanos de aire; pared oeste: cabinas de puertas blancas relucientes; pared sur: puerta con picaporte dorado y cartel de 'plomería bendita'. Techo: placas blancas con luz de quirófano sin sombras. Suelo: blanco brillante con desagüe central de cromo. Sin ventanas; rejilla del desagüe en el centro con vapor saliendo."
+    },
+    {
+      "id": "toon_lulingroad",
+      "descripcion": "Carretera de salida junto a Luling, Texas, al atardecer. Pared norte: campos de maíz con una torre de agua 'LULING' al fondo; pared sur: la mega-gasolinera alejándose con su neón de castor; este: la carretera recta hacia el horizonte con un cartel verde de salida; oeste: gasolinera rival diminuta con un solo surtidor. Techo: cielo naranja con nubes de humo de barbacoa. Suelo: asfalto con línea discontinua blanca. Exteriores en todas direcciones: campos, valla publicitaria de parodia de jerky y el sol poniéndose."
+    }
+  ],
+  "errores": [
+    "escena s5: la narración dice «x-ray» y no se ve: pon \"stage\": \"doctor\" en el beat de esa frase (médico: doctora con bata y fonendo le da el diagnóstico con su carpeta; radiografía en la pared; pasos exam, chart, news: un beat por paso para cambiar de plano)",
+    "scenes[4] (s5).visual: 14 palabras sin cambiar de titular (máximo 11; añade un beat)"
+  ],
+  "modelo": "openrouter/prime-intellect/intellect-4:free",
+  "intentos": 1,
+  "idea": {
+    "title": "Rules of the 100-Pump Gas Station",
+    "premise": "Earl tries to navigate America's largest roadside mega-store where beef jerky rules the economy.",
+    "format": "rules",
+    "cold_open": "Earl holding a two-gallon soda cup in front of 120 gas pumps. Earl: 'Rule 1: If you lose your car here, it belongs to the beaver mascot now.'",
+    "beats": [
+      "Rule 2: Never make eye contact with the man buying forty pounds of teriyaki beef jerky at 3:00 a.m.",
+      "Rule 3: The wall of brisket is sacred ground; cutting the line results in immediate exile to the next state.",
+      "Rule 4: If you enter the fudge section, you must swear allegiance to the kingdom of samples.",
+      "Rule 5: The bathroom is cleaner than a surgical room, but if you drop your keys, they belong to the plumbing gods.",
+      "Earl tried buying a single bottle of water and somehow walked out owning a custom smoker and a giant beaver hat."
+    ],
+    "sets": [
+      "100-Pump Gas Station Forecourt",
+      "Jerky Wall Aisle",
+      "Fudge Counter Area"
+    ],
+    "topical": "",
+    "why_viral": "Taps into the cult-like obsession over giant southern gas station chains and extreme roadside culture."
+  },
+  "por_que": "Aprovecha un ritual muy americano (la gasolinera gigante) y la rebelión de un objeto/economía local (la carne seca) para crear una consecuencia física y absurda.",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "revisor sin respuesta: Expecting ':' delimiter: line 13 column 5 (char 1331)"
+    ],
+    "arreglos": []
+  },
+  "estado": "con errores"
+}

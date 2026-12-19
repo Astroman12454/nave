@@ -1,0 +1,38 @@
+{
+  "episode": null,
+  "sets_nuevos": [],
+  "errores": [
+    "formato: Expecting ',' delimiter: line 236 column 8 (char 6866)"
+  ],
+  "modelo": "groq/qwen/qwen3.8-27b",
+  "intentos": 2,
+  "idea": {
+    "title": "How to Win a Garage Sale War (Tutorial)",
+    "premise": "Earl teaches a step-by-step tactical guide to out-negotiating his neighbor Dale over a 1990s lawn mower.",
+    "format": "fake_tutorial",
+    "cold_open": "Earl crouching behind a stack of old plastic chairs in his driveway wearing aviator sunglasses. Earl: 'Step 1: Treat neighbor Dale's garage sale like an armed negotiation.'",
+    "beats": [
+      "Step 2: Inspect the rusted blender for three minutes, then offer him forty cents and a half-eaten pretzel.",
+      "Step 3: Establish dominance by lowballing his prized 1994 riding mower before he even sets out the price tag.",
+      "Step 4: When Dale refuses, deploy your secret weapon—a rival buyer who happens to be your cousin in a fake mustache.",
+      "Step 5: Secure the perimeter when the local yard sale hoarders try to outbid you on vintage Tupperware.",
+      "Result: Earl spent twelve dollars, gained three broken weedwhackers, and annexed Dale's driveway space."
+    ],
+    "sets": [
+      "Suburban Driveway Garage Sale",
+      "Cardboard Fort Command Center",
+      "Front Lawn Lawn-Mower Standoff"
+    ],
+    "topical": "2026-12-24 Christmas Eve",
+    "why_viral": "Exaggerates suburban neighbor pettiness and hyper-competitive secondhand shopping."
+  },
+  "por_que": "Usa un personaje secundario recurrente (el vecino Dale) y una escalada física absurdos en la guerra por el cortacésped, encajando con el nuevo formato de rivalidad.",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "sin episodio"
+    ],
+    "arreglos": []
+  },
+  "estado": "con errores"
+}

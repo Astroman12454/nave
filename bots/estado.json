@@ -23,21 +23,21 @@
   "estadistico": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-19 08:46",
+    "ultima": "2026-12-20 00:12",
     "ok": true,
-    "nota": "ánimo 🙂 (19.1 %)"
+    "nota": "ánimo 🙂 (20.3 %)"
   },
   "ideas-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-19 08:50",
+    "ultima": "2026-12-20 00:18",
     "ok": true,
-    "nota": "6 ideas (nvidia/nvidia/nemotron-3-ultra-550b-a55b)"
+    "nota": "6 ideas (gemini/gemini-3.5-flash)"
   },
   "guionista-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-19 09:07",
+    "ultima": "2026-12-20 00:45",
     "ok": true,
     "nota": "0/3 borradores listos"
   }

@@ -1,0 +1,126 @@
+{
+  "fecha": "2026-12-20",
+  "modelo": "gemini/gemini-3.5-flash",
+  "ideas": [
+    {
+      "title": "What If You Dated a 14th Century Knight?",
+      "premise": "Earl goes on a Hinge date with a medieval knight who treats a fast-food drive-thru like a royal siege.",
+      "format": "absurd_dating",
+      "cold_open": "Earl sitting in a pickup truck next to a guy in full shining armor shouting at a drive-thru speaker. Earl: 'She said she liked retro guys, but this is ridiculous.'",
+      "beats": [
+        "First date at the drive-thru, and Sir Reginald draws a broadsword because the intercom voice lacks a face.",
+        "He demands twenty chicken nuggets in exchange for three stolen sheep and a pouch of dubious silver coins.",
+        "The automated window slides open, and Reginald knighted the teenager working the fry station on the spot.",
+        "By dessert, he challenges a rival pickup truck in the lane to a joust over the last curly fry.",
+        "Earl tries to explain spicy mayo, but Reginald declares it a potion of dark sorcery and annexes the passenger seat."
+      ],
+      "sets": [
+        "Fast Food Drive-Thru Lane",
+        "Pickup Truck Interior",
+        "Medieval Feast Table inside a Fast Food Booth"
+      ],
+      "topical": "",
+      "why_viral": "Combines absurd historical romance with the universally chaotic experience of awkward fast-food dates."
+    },
+    {
+      "title": "Rules of the 100-Pump Gas Station",
+      "premise": "Earl tries to navigate America's largest roadside mega-store where beef jerky rules the economy.",
+      "format": "rules",
+      "cold_open": "Earl holding a two-gallon soda cup in front of 120 gas pumps. Earl: 'Rule 1: If you lose your car here, it belongs to the beaver mascot now.'",
+      "beats": [
+        "Rule 2: Never make eye contact with the man buying forty pounds of teriyaki beef jerky at 3:00 a.m.",
+        "Rule 3: The wall of brisket is sacred ground; cutting the line results in immediate exile to the next state.",
+        "Rule 4: If you enter the fudge section, you must swear allegiance to the kingdom of samples.",
+        "Rule 5: The bathroom is cleaner than a surgical room, but if you drop your keys, they belong to the plumbing gods.",
+        "Earl tried buying a single bottle of water and somehow walked out owning a custom smoker and a giant beaver hat."
+      ],
+      "sets": [
+        "100-Pump Gas Station Forecourt",
+        "Jerky Wall Aisle",
+        "Fudge Counter Area"
+      ],
+      "topical": "",
+      "why_viral": "Taps into the cult-like obsession over giant southern gas station chains and extreme roadside culture."
+    },
+    {
+      "title": "What If You Were Born a Serf in 1066?",
+      "premise": "Earl starts as a medieval mud farmer and rises to King by inventing HOA lawn fines for neighboring lords.",
+      "format": "alt_life",
+      "cold_open": "Earl in a mud hut holding a wooden rake. Earl: '1066 AD. I was shoveling turnips until I noticed Lord William's moat grass was two inches too tall.'",
+      "beats": [
+        "1070: Earl issues the world's first grass citation, forcing the local baron to pay three cows in fines.",
+        "1082: He expands his jurisdiction, fining neighboring knights for parking their warhorses on the drawbridge.",
+        "1095: Earl buys out the castle using accumulated late fees on unwashed armor.",
+        "1100: Crowned King of Suburban Feudalism, he outlaws yellow banners and mandates uniform thatch roofing.",
+        "Now the French army can't invade because they failed to submit an architectural review form six weeks in advance."
+      ],
+      "sets": [
+        "Muddy Turnip Patch",
+        "Feudal Castle Moat Gatehouse",
+        "Royal Throne Room with HOA Clipboards"
+      ],
+      "topical": "",
+      "why_viral": "Fuses historical time-skipping with every American's deep-seated rivalry with suburban HOA rules."
+    },
+    {
+      "title": "Fake Ad: DoorDash Quantum Tier",
+      "premise": "An infomercial for a delivery service that teleports fast food directly from future parallel universes.",
+      "format": "fake_ad",
+      "cold_open": "Earl in a sci-fi infomercial suit holding a glowing blue taco. Earl: 'Tired of lukewarm fries? Upgrade to DoorDash Quantum!'",
+      "beats": [
+        "Our cybernetic drivers break the space-time continuum to deliver your burritos five minutes before you even ordered them.",
+        "Tier 1 gets you instant delivery; Tier 3 opens a localized wormhole straight into your kitchen recliner.",
+        "Warning: Minor side effects include your delivery driver accidentally swapping places with your grandfather from 1952.",
+        "If your burger arrives cold, our customer service will re-write the history of thermal dynamics.",
+        "Order now and get free delivery across three dimensions, or your money back in timeline credits."
+      ],
+      "sets": [
+        "High-Tech Infomercial Studio",
+        "Earl's Living Room Recliner with Wormhole",
+        "Futuristic Cyberpunk Alleyway"
+      ],
+      "topical": "",
+      "why_viral": "Satirizes ridiculous delivery app subscription tiers and extreme convenience culture using sci-fi tropes."
+    },
+    {
+      "title": "How to Win a Garage Sale War (Tutorial)",
+      "premise": "Earl teaches a step-by-step tactical guide to out-negotiating his neighbor Dale over a 1990s lawn mower.",
+      "format": "fake_tutorial",
+      "cold_open": "Earl crouching behind a stack of old plastic chairs in his driveway wearing aviator sunglasses. Earl: 'Step 1: Treat neighbor Dale's garage sale like an armed negotiation.'",
+      "beats": [
+        "Step 2: Inspect the rusted blender for three minutes, then offer him forty cents and a half-eaten pretzel.",
+        "Step 3: Establish dominance by lowballing his prized 1994 riding mower before he even sets out the price tag.",
+        "Step 4: When Dale refuses, deploy your secret weapon—a rival buyer who happens to be your cousin in a fake mustache.",
+        "Step 5: Secure the perimeter when the local yard sale hoarders try to outbid you on vintage Tupperware.",
+        "Result: Earl spent twelve dollars, gained three broken weedwhackers, and annexed Dale's driveway space."
+      ],
+      "sets": [
+        "Suburban Driveway Garage Sale",
+        "Cardboard Fort Command Center",
+        "Front Lawn Lawn-Mower Standoff"
+      ],
+      "topical": "2026-12-24 Christmas Eve",
+      "why_viral": "Exaggerates suburban neighbor pettiness and hyper-competitive secondhand shopping."
+    },
+    {
+      "title": "Top 3 Guys at Target on Christmas Eve",
+      "premise": "Earl ranks the desperate last-minute shoppers sprinting through Aisle 7 at 11:58 PM.",
+      "format": "top_list",
+      "cold_open": "Earl standing under harsh fluorescent store lights holding a lone pink plastic toy. Earl: 'Number 3: The Panicked Dad in Aisle 4.'",
+      "beats": [
+        "He's been staring at a wall of defective dollhouses for forty minutes pretending he has a strategic plan.",
+        "Number 2: The Coupon Commando who brought three binders to fight the cashier over a four-dollar discount.",
+        "Number 1: The Guy Who Came for Light Bulbs and somehow has a cart full of patio furniture and three throw blankets.",
+        "Honorable mention: Earl himself, currently trying to trade a pack of batteries for the last wrapping paper roll.",
+        "The store closes in two minutes, and the checkout line is legally recognized as a international border."
+      ],
+      "sets": [
+        "Target Toy Aisle at Midnight",
+        "Clearance Endcap Display",
+        "Checkout Register Bay"
+      ],
+      "topical": "2026-12-24 Christmas Eve",
+      "why_viral": "Highly relatable last-minute holiday panic satire focused on iconic American retail rituals."
+    }
+  ]
+}
