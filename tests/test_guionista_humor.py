@@ -136,3 +136,14 @@ def test_atmos_y_experiment_se_normalizan():
     assert "time_of_day" not in b[0] and "weather" not in b[0]
     assert b[1] == {"time_of_day": "sunset", "weather": "rain"} and b[2] == {"time_of_day": "night"}
     assert 8 <= len(ep["experiment"]) <= 140
+
+
+def test_drop_inventado_y_guiones_sueltos_se_arreglan():
+    """19-12-2026: «drop: yogurt/lox» y «—» suelto tumbaron el borrador de la secta de los snacks."""
+    import guionista_humor as G
+    ep = {"scenes": [{"id": "s1", "narration": "Fake death — Rabbi winks & leaves.",
+                      "visual": {"beats": [{"drop": "yogurt"}, {"drop": "Gifts"}, {"drop": "cans"}]}}]}
+    G.arreglar(ep)
+    sc = ep["scenes"][0]
+    assert sc["narration"] == "Fake death, Rabbi winks and leaves."
+    assert [b.get("drop") for b in sc["visual"]["beats"]] == [None, "presents", "cans"]

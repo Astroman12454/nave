@@ -133,3 +133,7 @@ orynax:
     descripcion: La sala de guionistas traduce o quita sola los valores de clima y hora que el motor no tiene (time_of_day solo sunset|night; weather solo rain|snow|storm|wind; «day», «evening», «sunny»… se traducen o se quitan) y rellena «experiment» con el plan del motor si la IA lo deja vacío (guionista_humor.limpiar_atmos / arreglar). json_ia pone también las comas olvidadas entre campos
     origen: "Claude 2026-12-19: la sala dio 0/3 el 19-12; un borrador cayó con 7 errores de time_of_day «day/evening», otro por «experiment» vacío y el tercero por una coma olvidada (gpt-oss)"
     aplica_a: [bot]
+  - id: drop-y-guiones-del-guion
+    descripcion: La sala de guionistas deja «drop» solo en balls|boxes|cans|money|pizza|presents (traduce plurales y sinónimos; quita lo inventado como «yogurt» o «lox») y cambia guiones o «&» sueltos de la narración por coma o «and» (guionista_humor.limpiar_drop / limpiar_narracion)
+    origen: "Claude 2026-12-19 tarde: el borrador de la secta de los snacks cayó por «drop: yogurt/lox» y un «—» suelto; las pruebas de Earl de las 14:00 cayeron también por «drop: stars»"
+    aplica_a: [bot]

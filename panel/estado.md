@@ -4,17 +4,17 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | OK | 2026-12-17 09:27 ✓ (16 virales) |
-| Analista | OK | 2026-12-17 09:36 ✓ (6 vídeos) |
-| Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-17 14:13 ✓ (pausado) |
+| Explorador | OK | 2026-12-19 09:08 ✓ (20 virales) |
+| Analista | OK | 2026-12-19 09:13 ✓ (6 vídeos) |
+| Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-19 13:18 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe (más de dos semanas) — revisar el Mac | — |
-| Estadístico | OK | 2026-12-19 00:45 ✓ (ánimo 🙂 19,1 %) |
-| Ideas de humor | OK | 2026-12-19 00:47 ✓ (6 ideas + 2 de Claude) |
-| Sala de guionistas (Earl) | 🟠 0/3 a las 00:55 (clima/hora inventados, experiment vacío, coma olvidada); arreglado a las 08:40 y relanzado | 2026-12-19 00:55 ✓ (0/3) |
+| Estadístico | OK | 2026-12-19 08:46 ✓ (ánimo 🙂 19,1 %) |
+| Ideas de humor | OK | 2026-12-19 08:50 ✓ (6 ideas + 2 de Claude) |
+| Sala de guionistas (Earl) | 🟠 1/3 a las 09:07 (drop inventado, «—» suelto, coma); arreglado a las 13:40 | 2026-12-19 09:07 ✓ (1/3) |
 
 ## Vídeos del día (humor)
 
-- 19-12 · Por producir: ORYNAX 18:00, 20:30 y 23:00 · Earl 19:00, 21:30 y 00:00 · Pruebas 13:00–18:00.
+- 19-12 · Resubidas a YouTube: cita con zaza (11:01) y White Elephant (12:02). Pruebas: ORYNAX 13:00 programada; **Earl 14:00 perdida** (guion inválido). Por producir: ORYNAX 18:00, 20:30 y 23:00 · Earl 19:00, 21:30 y 00:00 · resto de pruebas.
 - 18-12 · Earl: 20:15 Zaza ✓ y 21:30 ejército de cervezas ✓ (3 redes); 00:00 cita con zaza solo IG y TikTok (**YouTube: límite diario de Buffer**); 19:00 no salió (QA de composición). Pruebas 14:00 ✓, 16:00 ✓, 18:00 no se hizo.
 - 18-12 · ORYNAX: 18:00, 20:30 y 23:00 publicadas; pruebas 13:00 ✓, 15:00 (sin confirmar), 17:00 ✓.
 - 🔴 17-12: ningún vídeo de verdad en los dos canales (tareas de Claude sin uso). Pruebas: solo ORYNAX 15:00; Earl 16:00 falló 3 veces.

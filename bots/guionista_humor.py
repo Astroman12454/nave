@@ -268,6 +268,30 @@ def limpiar_atmos(b: dict) -> None:
                 b.pop(campo)
 
 
+DROPS = {"balls", "boxes", "cans", "money", "pizza", "presents"}
+
+
+def limpiar_drop(b: dict) -> None:
+    """drop solo balls|boxes|cans|money|pizza|presents (motor 18-12-2026). La IA inventa «yogurt», «lox»…: plural/sinónimo
+    al que existe o fuera (19-12-2026, borrador de la secta de los snacks)."""
+    if "drop" not in b:
+        return
+    v = str(b["drop"]).strip().lower()
+    v = {"ball": "balls", "box": "boxes", "can": "cans", "beer": "cans", "beers": "cans", "cash": "money", "dollars": "money",
+         "bills": "money", "gift": "presents", "gifts": "presents", "present": "presents", "pizzas": "pizza"}.get(v, v)
+    if v in DROPS:
+        b["drop"] = v
+    else:
+        b.pop("drop")
+
+
+def limpiar_narracion(t: str) -> str:
+    """Guiones y símbolos sueltos («—», «-», «&») son tokens sin letras para el validador: pasan a coma o a «and»."""
+    t = re.sub(r"\s+&\s+", " and ", t)
+    t = re.sub(r"\s*[—–]\s*|\s+-\s+", ", ", t)
+    return re.sub(r",\s*([,.!?])", r"\1", t).strip()
+
+
 def arreglar(ep: dict, exp: dict | None = None) -> dict:
     """Campos fijos del humor que no dependen de la IA: se ponen bien siempre (menos errores tontos, menos reintentos).
     Con `exp` (plan del motor) también los que dicta el experimento y no tocan el guion."""
@@ -300,8 +324,11 @@ def arreglar(ep: dict, exp: dict | None = None) -> dict:
             sc.pop("claim_ids", None)
             sc["framing"] = True
     for sc in escenas:
+        if isinstance(sc.get("narration"), str):
+            sc["narration"] = limpiar_narracion(sc["narration"])
         for b in ((sc.get("visual") or {}).get("beats") or []):
             limpiar_atmos(b)
+            limpiar_drop(b)
     if not isinstance(ep.get("experiment"), str) or not 8 <= len(ep["experiment"]) <= 140:
         partes = [f"{k} {v}" for k, v in exp.items() if k in ("opening", "format", "ending", "changed") and v]
         ep["experiment"] = ("Plan del motor: " + ", ".join(partes))[:140] if partes else "Humor: espiral de giros absurdos"
