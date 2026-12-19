@@ -170,6 +170,138 @@
       "topical": "Fiestas de oficina y concurso de jerséis feos (semana del 19-12)",
       "why_viral": "Formato anuncio falso, objeto con cara, fiesta de oficina reconocible en EE. UU.",
       "autor": "Claude (revisión 08:40)"
+    },
+    {
+      "title": "What If You Were Born a Peasant in 800 AD… and Invented the Subscription Model?",
+      "premise": "Earl starts as a turnip farmer, introduces 'Air+ Premium: Breathing Tier', becomes Holy Roman Emperor taxing oxygen, and ends up in 2026 charging elves for cloud storage.",
+      "format": "life_story",
+      "cold_open": "Extreme close-up on a muddy turnip. Earl (peasant rags): 'You\\'re eating dirt soup in 800 AD, buddy. Then you realize air is free — biggest market gap in history.'",
+      "beats": [
+        "You trademark 'Inhale™' and 'Exhale Pro™'; the King pays your fee in gold crowns. Punchline: 'First DLC: \"Not Dying of Plague\" — seasonal exclusive.'",
+        "Jump to 950: You own the atmosphere. Peasants tap 'Accept Cookies' on oxygen molecules. Punchline: 'The Pope excommunicates you; you buy the Vatican, rename it Vatican Prime.'",
+        "Jump to 1215: Magna Carta signing. You add Clause 69: 'The King inhales, Earl gets 20%.' Punchline: 'Lawyers are just NPCs with better dialogue trees.'",
+        "Jump to 2026: You run a server farm in a volcano. Elves pay rent for cloud saves. Punchline: 'Your AI asks for a raise; you download its soul into a toaster. Crunchy.'",
+        "Final jump: You die, meet St. Peter at the Pearly Gates. He scans a QR code on your halo. Punchline: '\"Sir, your \\'Eternal Life\\' trial expired. Want the Family Plan for $14.99/mo?\"'"
+      ],
+      "sets": [
+        "Mud hut village (fog, turnip piles)",
+        "Stone castle throne room (gold vents pumping air)",
+        "Magna Carta tent (parchment, quill the size of a beam)",
+        "Volcanic server farm (lava cooling racks, elf avatars)",
+        "Pearly Gates kiosk (cloud POS terminal, halo scanner)"
+      ],
+      "topical": "",
+      "why_viral": "History-time-jump escalation + modern SaaS satire + Earl's greed = visual feast; each era one-ups the last with a physical gag (gold quill, toaster soul, QR halo)."
+    },
+    {
+      "title": "Earl's Diary: My Girlfriend Is an NPC From a Dating Sim (And She's Glitching)",
+      "premise": "Earl dates a girl who speaks in dialogue options, clips through floors, and her dad is a Level 99 Raid Boss; server maintenance deletes her mid-argument.",
+      "format": "diary",
+      "cold_open": "Diary UI slams open: 'Day 1.' Earl in truck: 'She spawned in my passenger seat. Dialogue box: \"Option A: Kiss. Option B: Ask about loot.\" I picked C: Drive-thru. She clipped through the dash.'",
+      "beats": [
+        "Day 3: Her dad loads in — health bar over his head, nameplate 'Dad_Of_The_Year_LVL99'. Punchline: 'He one-shot my truck with a glare. I respawned at the Waffle House.'",
+        "Day 7: Dinner glitch. She T-poses, repeats 'I love you' at 4x speed. Punchline: 'I tried to patch her with a sandwich; she ate the plate. Texture missing.'",
+        "Day 14: Quest marker: 'Marriage Event (Requires 50k Gold Ring)'. Punchline: 'I grinded overtime at the warehouse; she speedran the wedding in 4 minutes. No cutscenes skipped.'",
+        "Day 30: Server maintenance hits. She freezes mid-fight, then despawns. Punchline: 'Patch notes drop: \"Removed Earl's Girlfriend — Reason: Unrealistic Hitbox.\"'",
+        "Day 31: New DLC drops. Earl swipes a card: 'Pre-ordering Girlfriend 2.0 — now with ray-traced tears.' Punchline: 'System: \"Insufficient Wallet. Insert Credit Card or Watch Ad.\"'"
+      ],
+      "sets": [
+        "Earl's truck interior (dialogue boxes floating, clipping assets)",
+        "Waffle House booth (respawn particle effects, dad's health bar)",
+        "Diner table (T-pose girlfriend, missing plate texture)",
+        "Wedding altar (speedrun timer, gold ring loot beam)",
+        "Patch notes screen (dark mode, Earl's reflection crying)"
+      ],
+      "topical": "",
+      "why_viral": "Gaming tropes IRL (clipping, health bars, patch notes) + absurd romance + visual glitch gags every beat; 'Crazy Idea' sci-fi romance mechanic."
+    },
+    {
+      "title": "Fake Ad: 'FenceBot 3000' — The Drone That Sues Your Neighbor For You",
+      "premise": "Earl buys a drone that files micro-lawsuits for grass blades crossing the line; neighbor counters with a drone army; HOA becomes a warlord; ends in PPV orbital strike.",
+      "format": "fake_ad",
+      "cold_open": "Slick infomercial lighting. Earl in camo: 'Tired of Dale\\'s crabgrass violating your sovereignty? Meet FenceBot 3000 — the only drone with a law degree and a vendetta.'",
+      "beats": [
+        "Demo: FenceBot scans Dale's lawn, detects 'Aggressive Crabgrass', serves subpoena via air-drop. Punchline: 'Dale gets served by a missile-locked envelope. Objection overruled — by physics.'",
+        "Dale deploys 'SprinklerBot 9000' — waters his grass AND your open windows. Punchline: 'FenceBot retaliates: \"Property Line Adjusted. Your bedroom is now Dale's. Pay rent in beef jerky.\"'",
+        "HOA drops 'JudgeBot Supreme' — a Roomba with a gavel. Punchline: 'It fines Earl for \"Illegal Breathing in Shared Airspace\", fines Dale for \"Ugly Shirt — Visual Pollution.\"'",
+        "Escalation: FenceBot calls orbital strike on the property line. Punchline: 'The missile is a giant surveyor\\'s stake; it splits the county in two. New border: \"East Earl\" vs \"West Dale.\"'",
+        "PPV graphic: 'Earl vs. Dale: The Final Zoning — $79.99'. Punchline: 'Referee is a satellite laser; winner gets the septic tank. You both lose. Dale\\'s lawyer is a raccoon.'"
+      ],
+      "sets": [
+        "Infomercial studio (parody 'As Seen On TV' logos, FenceBot spinning)",
+        "Suburban trench warfare (lawn mines, legal doc confetti)",
+        "HOA bunker (JudgeBot Roomba on red carpet, gavel soundwaves)",
+        "Orbital view (satellite laser drawing line, county split)",
+        "PPV poster art (Earl & Dale in wrestling poses, raccoon referee)"
+      ],
+      "topical": "",
+      "why_viral": "Fake ad format + escalating neighbor war (Crazy Idea) + drone/legal absurdity + physical stakes (bedroom loss, orbital stake); Dale cameo rewards loyal viewers."
+    },
+    {
+      "title": "Rules of the 'Tip-For-Everything' Café (Do Not Read Rule 4)",
+      "premise": "Earl hits a hipster café where Rule 1 charges tip on the door handle, Rule 2 taxes eye contact, Rule 3 meters oxygen, Rule 4 sends the barista to live in his crawlspace until 50% is hit.",
+      "format": "rules",
+      "cold_open": "Chalkboard menu slams into frame: 'Welcome to FourBucks™.' Earl reads Rule 1: 'Entry Fee: 18% Tip on the Door Handle.' He pulls — handle detaches, Venmo request screams.",
+      "beats": [
+        "Rule 2: 'Eye Contact Surcharge: 5% per Second.' Earl blinks; barista charges 'Visual Data Usage'. Punchline: 'He wears sunglasses indoors; they hit him with \"Accessory Fee: $12 — Indoors Douche Multiplier.\"'",
+        "Rule 3: 'Oxygen Recycling Surcharge.' Earl exhales; sensor beeps 'Carbon Offset Applied: $4.50'. Punchline: 'He holds his breath; manager taps shoulder: \"Breath-Holding Loitering Fee: $20.\"'",
+        "Rule 4 (RED TEXT): 'The Tip Jar Tips You.' Jar grows legs, picks his pocket, leaves receipt. Punchline: 'Earl chases it; jar files harassment suit. His lawyer is a used napkin.'",
+        "Rule 5: 'No Refunds. Tips Are Final Sale.' Café folds into giant tip jar, rolls down street. Punchline: 'Earl trapped inside, shaking, hearing \"Would you like to round up for charity?\" forever.'",
+        "Post-credits: Earl opens his own café. Rule 1: 'Eye Contact Free. Breathing Free.' Punchline: 'Goes bankrupt in 4 minutes. The napkin lawyer buys the building.'"
+      ],
+      "sets": [
+        "Hipster café 'FourBucks™' (chalkboard, detachable handle, Venmo projector)",
+        "Sunglasses close-up (fee HUD overlay, douche multiplier meter)",
+        "Oxygen sensor on Earl's nose (carbon offset receipt printing)",
+        "Living tip jar (tiny legs, tiny briefcase, crawlspace entrance)",
+        "Giant rolling tip jar (Earl inside, charity voice loop, street)"
+      ],
+      "topical": "",
+      "why_viral": "Relatable tip-fatigue pushed to physics-breaking rules format; each rule a visual gag; crawlspace barista = disproportionate reaction (Yes List); napkin lawyer callback."
+    },
+    {
+      "title": "Top 3 Guys at the Free EV Charger Who Don't Own an EV",
+      "premise": "Countdown: 3) Coal-Rolling Chad guarding freedom with a diesel fridge. 2) Toaster Tim fast-charging a bagel. 1) Earl on a Rascal scooter blocking a Cybertruck with heated socks.",
+      "format": "top_list",
+      "cold_open": "Drone shot of 'Electrify Merica' station. Earl (voiceover): 'Three types of parasites sucking electrons they didn\\'t earn. Number three...'",
+      "beats": [
+        "#3: Chad in lifted F-250 parked sideways across four plugs. Punchline: 'He\\'s not charging — he\\'s guarding freedom with a diesel generator powering a fridge of Bud Light.'",
+        "#2: Toaster Tim plugged a two-slice into a 350kW DC fast charger. Punchline: 'Screams \"RANGE ANXIETY!\" as his bagel achieves Mach 3. The Cybertruck next to him cries coolant.'",
+        "#1: You, Earl, on a Rascal scooter, American flag blanket, charging socks. Punchline: 'You\\'re blocking the only working plug for six hours. \"This IS an EV, buddy. Electric Velocity. Get bent.\"'",
+        "Bonus: Cybertruck owner taps window: 'Sir, this is for EVs.' Punchline: 'You rev the scooter; the charger catches fire from your socks. Fire truck arrives — it\\'s an EV, dead battery.'",
+        "Chad toasts your bagel on the flames. Punchline: 'Best charging session ever. You split the bagel. The Cybertruck explodes into a modern art sculpture.'"
+      ],
+      "sets": [
+        "EV station 'Electrify Merica' (parody logo, 4 stalls, Chad's truck sideways)",
+        "Toaster Tim close-up (bagel supersonic, Cybertruck tear particle)",
+        "Rascal scooter POV (heated socks glowing, flag blanket flapping)",
+        "Charger fire (flames, dead EV fire truck, Chad toasting bagel)",
+        "Modern art sculpture (Cybertruck wreckage on plaque, tourists clapping)"
+      ],
+      "topical": "EV culture wars / charging infrastructure",
+      "why_viral": "Caricatures both sides (coal-rollers & EV purists) + Earl as worst offender (Yes List); visual escalation (Mach 3 bagel, sock fire, dead fire truck); top-list retention hooks."
+    },
+    {
+      "title": "What If You Tried to Cancel a 'Free Trial' of a Cult You Joined for the Snacks?",
+      "premise": "Earl joins 'The Enlightened Bagel Circle' for free lox. Quitting triggers Bagel Rabbi, Cream Cheese Cardinal, and the Everything Bagel Pope — holy war on carbs.",
+      "format": "what_if_escalation",
+      "cold_open": "Basement fluorescent lights. Earl in robe: 'Free lox on Tuesdays, buddy. I signed the Torah-scroll-knish. \"Rise and Shine\" daily. Month 3: I ghosted. They didn\\'t.'",
+      "beats": [
+        "Bagel Rabbi corners you in dairy aisle. Punchline: 'He hits you with a \"Guilt Trip\" — a literal tripwire made of whipped cream cheese. You face-plant into the yogurt.'",
+        "Cream Cheese Cardinal blesses your tires — they transmute to bagels. Punchline: 'You drive to work on schmear; pigeons swarm the highway. Traffic report: \"Carb Jam on I-95, expect delays.\"'",
+        "Everything Bagel Pope descends on a sesame-seed cloud. Punchline: 'He excommunicates your toaster; it sprouts wings and flies to Jerusalem. Your Pop-Tarts file for asylum.'",
+        "You fake death with a bagel dummy. Funeral at 'Holy Deli'. Punchline: 'You watch from the back, eating a bacon-egg-cheese. The Rabbi winks: \"Same time Tuesday? We have scrapple.\"'",
+        "Post-credits: Earl starts 'The Holy Hash Brown Syndicate'. Punchline: 'First rule: No bagels allowed. The Rabbi applies for membership. You accept — he brings the lox.'"
+      ],
+      "sets": [
+        "Cult basement (knish scroll, bagel altar, free lox tub)",
+        "Grocery dairy aisle (cream cheese tripwire, yogurt impact crater)",
+        "Highway (bagel tires, pigeon swarm, traffic cam overlay)",
+        "Holy Deli (sesame cloud, flying toaster, funeral bagel dummy)",
+        "New cult basement (hash brown altar, Rabbi application form)"
+      ],
+      "topical": "",
+      "why_viral": "Food cult absurdity + escalating holy hitmen (Rabbi -> Cardinal -> Pope) + physical carbs comedy (bagel tires, flying toaster) + Earl's bacon betrayal = shareable 'wait for it' ending."
     }
   ],
   "revision_claude": "19-12 08:40 · Recomiendo para las producciones: 1) «POV: 6 Days Left to Buy Christmas Gifts» (Claude, de temporada: usar ya), 2) «What If You Tried to Return a Mattress After 364 Nights?», 3) «What If You Were Born in Aisle 4 at Home Despot?» (vida entera en 45 s, idea que pide Luis), 4) «Fake Ad: The Ugly Christmas Sweater That Unionized» (Claude). Flojas: Hurricane Publix (no es temporada de huracanes en diciembre) y AirSub (el chiste se agota en la premisa). Rules of Nextdoor: buena, pero «mapache terrorista» choca con Rocco de ORYNAX: cambiar el animal."

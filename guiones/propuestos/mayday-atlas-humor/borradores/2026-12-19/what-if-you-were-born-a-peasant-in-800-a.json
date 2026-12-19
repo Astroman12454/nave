@@ -1,0 +1,455 @@
+{
+  "episode": {
+    "episode_id": "2026-12-19-peasant-subscription-01-en",
+    "title": "POV: You Were Born a Peasant in 800 AD and Invented the Subscription Model",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "upgrades": [
+      "hook_freeze"
+    ],
+    "captions_style": "karaoke",
+    "loop": false,
+    "experiment": "Espiral de giros históricos: campesino del 800 suscribe el aire hasta el cielo; sin dato real; único cambio: hook_freeze",
+    "exp": {
+      "opening": "absurd_question",
+      "format": "spiral",
+      "ending": "twist",
+      "fact": "none",
+      "length": "short",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "fast",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "solo",
+      "upgrade": "hook_freeze",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke",
+      "mix": "quiet",
+      "places": "many"
+    },
+    "protagonist": {
+      "name": "Earl",
+      "goal": "Cobrar por respirar desde el año 800 hasta el cielo"
+    },
+    "promise": {
+      "line": "Earl cobrará hasta por respirar, vivo o muerto",
+      "payoff": "s7"
+    },
+    "characters": [],
+    "claims": [],
+    "sources": [],
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "What if you were born a peasant in 800 AD?",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_mudvillage",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WHAT IF YOU",
+              "hi": "WERE BORN",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "cam": "whip",
+              "hi_tone": "red",
+              "bg": "toon_mudvillage"
+            },
+            {
+              "head": "A PEASANT IN",
+              "hi": "800 AD",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "scared",
+                "x": 0.45,
+                "prop": "turnip"
+              },
+              "cam": "orbit",
+              "on": "peasant",
+              "bg": "toon_mudvillage"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Lungs say free. Wallet says tier. Wallet wins.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_turnipfield",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "LUNGS SAY",
+              "hi": "FREE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "talk",
+                "mood": "smug",
+                "x": 0.45
+              },
+              "cam": "track",
+              "hi_tone": "red",
+              "bg": "toon_turnipfield"
+            },
+            {
+              "head": "WALLET SAYS",
+              "hi": "TIER",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.55,
+                "prop": "coin"
+              },
+              "cam": "whip",
+              "on": "Wallet",
+              "bg": "toon_turnipfield"
+            },
+            {
+              "head": "WALLET WINS",
+              "hi": "WINS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.5
+              },
+              "cam": "orbit",
+              "on": "Wallet",
+              "bg": "toon_turnipfield"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "You trademark air. The King pays gold crowns.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_goldthrone",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOU TRADEMARK",
+              "hi": "AIR",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "smug",
+                "x": 0.5,
+                "prop": "scroll"
+              },
+              "cam": "crane",
+              "hi_tone": "red",
+              "bg": "toon_goldthrone"
+            },
+            {
+              "head": "THE KING PAYS",
+              "hi": "GOLD CROWNS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.6,
+                "prop": "crown"
+              },
+              "cam": "track",
+              "on": "The",
+              "bg": "toon_goldthrone"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "By 950 oxygen asks Accept Cookies.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_oxysquare",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "BY 950",
+              "hi": "OXYGEN ASKS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "cam": "spin",
+              "hi_tone": "red",
+              "bg": "toon_oxysquare"
+            },
+            {
+              "head": "ACCEPT",
+              "hi": "COOKIES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.55,
+                "prop": "cookie"
+              },
+              "cam": "crane",
+              "on": "Accept",
+              "bg": "toon_oxysquare"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "The Pope excommunicates you; Rome is Prime.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_vaticanprime",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "THE POPE",
+              "hi": "EXCOMMUNICATES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.5
+              },
+              "cam": "whip",
+              "hi_tone": "red",
+              "bg": "toon_vaticanprime"
+            },
+            {
+              "head": "ROME IS",
+              "hi": "PRIME",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "smug",
+                "x": 0.6,
+                "prop": "crown"
+              },
+              "cam": "orbit",
+              "on": "Rome",
+              "bg": "toon_vaticanprime"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "2026: elves pay cloud rent.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_lavafarm",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "2026",
+              "hi": "ELVES PAY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "cam": "crane",
+              "hi_tone": "red",
+              "bg": "toon_lavafarm"
+            },
+            {
+              "head": "CLOUD",
+              "hi": "RENT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.55,
+                "prop": "toaster"
+              },
+              "cam": "track",
+              "on": "cloud",
+              "bg": "toon_lavafarm"
+            },
+            {
+              "head": "RENT",
+              "hi": "DUE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "flex",
+                "mood": "smug",
+                "x": 0.45,
+                "prop": "toaster"
+              },
+              "cam": "dutch",
+              "on": "rent",
+              "bg": "toon_lavafarm"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "St. Peter bills your halo monthly.",
+        "framing": true,
+        "pace": "fast",
+        "reveal": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_pearlykiosk",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "ST. PETER",
+              "hi": "BILLS YOUR",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "shock",
+                "x": 0.5,
+                "prop": "halo"
+              },
+              "cam": "dutch",
+              "hi_tone": "red",
+              "bg": "toon_pearlykiosk"
+            },
+            {
+              "head": "HALO",
+              "hi": "MONTHLY",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "facepalm",
+                "mood": "pain",
+                "x": 0.55,
+                "prop": "qr"
+              },
+              "cam": "vertigo",
+              "on": "halo",
+              "bg": "toon_pearlykiosk"
+            }
+          ]
+        }
+      }
+    ],
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_mudvillage",
+      "descripcion": "Aldea de chozas de barro en el año 800, niebla espesa de amanecer. Suelo de tierra pisoteada con charcos y surcos; cuatro chozas redondas de barro con techos de paja en semicírculo alrededor de una hoguera apagada; montones de nabos cubiertos de barro junto a las puertas; vallas de ramas torcidas; cielo blanco de niebla sin techo visible. Por las cuatro direcciones se ven campos de nabos brumosos, colinas bajas y humo lejano de otras aldeas; los huecos de las puertas llevan cortinas de tela raída."
+    },
+    {
+      "id": "toon_turnipfield",
+      "descripcion": "Campo de nabos al amanecer con niebla baja. Surcos de tierra negra en hileras infinitas, nabos asomando con hojas mustias; espantapájaros con casco de hierro oxidado en el centro; choza de barro de Earl al fondo con humo en el techo de paja; cielo naranja y gris. Exterior en todas direcciones: colinas verdes, un bosque de robles al este y el camino de tierra al oeste desdibujado por la bruma."
+    },
+    {
+      "id": "toon_goldthrone",
+      "descripcion": "Sala del trono de un castillo de piedra. Cuatro paredes de piedra gris con tapices rojos desgastados; techo de bóveda con lámparas de hierro encendidas; trono dorado al fondo con cojines morados; rejillas doradas empotradas en las paredes expulsan chorros de aire con monedas de oro girando dentro; antorchas en soportes; suelo de losas frías. Ventanas estrechas de arco con vidrieras rotas: por ellas se ven almenas, montañas nevadas al norte y el patio del castillo al sur en todas direcciones."
+    },
+    {
+      "id": "toon_oxysquare",
+      "descripcion": "Plaza de aldea en el año 950. Suelo de adoquines irregulares; fuente seca de piedra en el centro; casas de madera con tejados de paja alrededor de la plaza; moléculas de oxígeno gigantes de color azul flotando a media altura con pancartas ondeantes que dicen Accept Cookies; campesinos en fila tocando las moléculas con los dedos; cielo azul con nubes planas donde flota texto de términos y condiciones enrollándose. Exterior: muralla de madera al fondo y campos de trigo dorado en todas direcciones."
+    },
+    {
+      "id": "toon_vaticanprime",
+      "descripcion": "Plaza de columnas de mármol blanco con suelo de losas brillantes; columnas corintias alrededor de la plaza con cintas moradas de suscripción; al fondo una basílica parodia con cúpula rematada por un swoosh azul de marca Prime (nunca logo oficial); estatuas de togas sujetando tablets de piedra; fuente con agua teñida de azul Prime; cielo despejado. Exterior en todas direcciones: un río ancho al norte, colinas verdes al sur y tejados rojos de la ciudad al este y al oeste."
+    },
+    {
+      "id": "toon_lavafarm",
+      "descripcion": "Granja de servidores dentro de un volcán en 2026. Suelo de roca fundida canalizada en acequias de lava refrigerante; racks de cobre con servidores parpadeando sobre la lava; elfos avatares brillantes haciendo cola con tokens en la mano ante un mostrador de cobre; tubos de vapor cruzando el techo de cueva con goteo de roca fundida; paredes de obsidiana con luces de estado rojas y verdes. Por la boca del cráter se ve el cielo nocturno con estrellas y satélites en todas direcciones."
+    },
+    {
+      "id": "toon_pearlykiosk",
+      "descripcion": "Kiosco ante las puertas perladas del cielo. Suelo de nubes translúcidas compactadas; terminal de punto de venta en nube con pantalla brillante y teclado flotante; escáner en forma de halo girando sobre un atril; cola de almas con túnicas esperando con sus halos en la mano; puertas de perla gigantes al fondo entreabiertas con luz dorada. Exterior en todas direcciones: cielo dorado infinito, nubes rosadas al este, un arcoíris de pago al oeste y escaleras de luz al norte y al sur."
+    }
+  ],
+  "errores": [],
+  "modelo": "openrouter/prime-intellect/intellect-4:free",
+  "intentos": 1,
+  "idea": {
+    "title": "What If You Were Born a Peasant in 800 AD… and Invented the Subscription Model?",
+    "premise": "Earl starts as a turnip farmer, introduces 'Air+ Premium: Breathing Tier', becomes Holy Roman Emperor taxing oxygen, and ends up in 2026 charging elves for cloud storage.",
+    "format": "life_story",
+    "cold_open": "Extreme close-up on a muddy turnip. Earl (peasant rags): 'You\\'re eating dirt soup in 800 AD, buddy. Then you realize air is free — biggest market gap in history.'",
+    "beats": [
+      "You trademark 'Inhale™' and 'Exhale Pro™'; the King pays your fee in gold crowns. Punchline: 'First DLC: \"Not Dying of Plague\" — seasonal exclusive.'",
+      "Jump to 950: You own the atmosphere. Peasants tap 'Accept Cookies' on oxygen molecules. Punchline: 'The Pope excommunicates you; you buy the Vatican, rename it Vatican Prime.'",
+      "Jump to 1215: Magna Carta signing. You add Clause 69: 'The King inhales, Earl gets 20%.' Punchline: 'Lawyers are just NPCs with better dialogue trees.'",
+      "Jump to 2026: You run a server farm in a volcano. Elves pay rent for cloud saves. Punchline: 'Your AI asks for a raise; you download its soul into a toaster. Crunchy.'",
+      "Final jump: You die, meet St. Peter at the Pearly Gates. He scans a QR code on your halo. Punchline: '\"Sir, your \\'Eternal Life\\' trial expired. Want the Family Plan for $14.99/mo?\"'"
+    ],
+    "sets": [
+      "Mud hut village (fog, turnip piles)",
+      "Stone castle throne room (gold vents pumping air)",
+      "Magna Carta tent (parchment, quill the size of a beam)",
+      "Volcanic server farm (lava cooling racks, elf avatars)",
+      "Pearly Gates kiosk (cloud POS terminal, halo scanner)"
+    ],
+    "topical": "",
+    "why_viral": "History-time-jump escalation + modern SaaS satire + Earl's greed = visual feast; each era one-ups the last with a physical gag (gold quill, toaster soul, QR halo)."
+  },
+  "por_que": "Combina el formato 'life_story' (vida alternativa medieval) con la escalada absurda de la mecánica de suscripciones, cumpliendo la petición explícita de Luis para probar arcos épicos de ascenso social sin tocar temas prohibidos.",
+  "revisor": {
+    "nota": 5,
+    "problemas": [
+      "No hay un remate claro en cada frase; algunas líneas son más descriptivas que chistosas.",
+      "La escalada de consecuencias no es evidente ni física; el final no llega a un punto absurdamente grande.",
+      "El guion salta de 800 AD a 2026 sin una transición cómica que justifique el salto, lo que genera confusión.",
+      "No se aprovecha un gesto cotidiano estadounidense reconocible ni una tecnología que se rebela contra Earl, que son claves para los gustos de Luis.",
+      "La reacción de la institución (el Papa) no se vuelve desproporcionada ni se traduce en un efecto físico exagerado."
+    ],
+    "arreglos": [
+      "Introduce un gesto cotidiano americano al inicio (por ejemplo, \"Pides una propina del 5 % al rey\") para conectar con la audiencia.",
+      "Haz que cada línea tenga una respuesta de un órgano o objeto que genere un chiste inmediato (p.ej., \"Lungs say free, but the royal tax collector says 'pay up' – Lungs lose\").",
+      "Incrementa la magnitud de la consecuencia en cada paso: trademark air → el rey imprime billetes de aire → el aire se vuelve tan valioso que se construye una torre de nubes que bloquea el sol.",
+      "Mantén la línea de tecnología rebelde (p.ej., \"Oxygen asks to Accept Cookies\") y haz que esa petición cause que todo el reino se vuelva una página web gigante.",
+      "Concluye con un final físico absurdo y visual: \"St. Peter finally sends you a halo-shaped billboard that hovers over the kingdom, and the Pope charges you monthly rent for the sky\" o algo similar que sea visualmente enorme.",
+      "Asegura que la transición temporal tenga sentido cómico, como un portal mágico que lleva al peón del 800 AD al 2026, donde los elfos son usuarios de la nube."
+    ],
+    "modelo": "groq/openai/gpt-oss-120b"
+  },
+  "estado": "revisar humor"
+}

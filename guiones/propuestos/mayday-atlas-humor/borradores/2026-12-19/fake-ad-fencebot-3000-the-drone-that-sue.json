@@ -1,0 +1,40 @@
+{
+  "episode": null,
+  "sets_nuevos": [],
+  "errores": [
+    "formato: Expecting ',' delimiter: line 247 column 14 (char 6786)"
+  ],
+  "modelo": "groq/qwen/qwen3.8-27b",
+  "intentos": 2,
+  "idea": {
+    "title": "Fake Ad: 'FenceBot 3000' — The Drone That Sues Your Neighbor For You",
+    "premise": "Earl buys a drone that files micro-lawsuits for grass blades crossing the line; neighbor counters with a drone army; HOA becomes a warlord; ends in PPV orbital strike.",
+    "format": "fake_ad",
+    "cold_open": "Slick infomercial lighting. Earl in camo: 'Tired of Dale\\'s crabgrass violating your sovereignty? Meet FenceBot 3000 — the only drone with a law degree and a vendetta.'",
+    "beats": [
+      "Demo: FenceBot scans Dale's lawn, detects 'Aggressive Crabgrass', serves subpoena via air-drop. Punchline: 'Dale gets served by a missile-locked envelope. Objection overruled — by physics.'",
+      "Dale deploys 'SprinklerBot 9000' — waters his grass AND your open windows. Punchline: 'FenceBot retaliates: \"Property Line Adjusted. Your bedroom is now Dale's. Pay rent in beef jerky.\"'",
+      "HOA drops 'JudgeBot Supreme' — a Roomba with a gavel. Punchline: 'It fines Earl for \"Illegal Breathing in Shared Airspace\", fines Dale for \"Ugly Shirt — Visual Pollution.\"'",
+      "Escalation: FenceBot calls orbital strike on the property line. Punchline: 'The missile is a giant surveyor\\'s stake; it splits the county in two. New border: \"East Earl\" vs \"West Dale.\"'",
+      "PPV graphic: 'Earl vs. Dale: The Final Zoning — $79.99'. Punchline: 'Referee is a satellite laser; winner gets the septic tank. You both lose. Dale\\'s lawyer is a raccoon.'"
+    ],
+    "sets": [
+      "Infomercial studio (parody 'As Seen On TV' logos, FenceBot spinning)",
+      "Suburban trench warfare (lawn mines, legal doc confetti)",
+      "HOA bunker (JudgeBot Roomba on red carpet, gavel soundwaves)",
+      "Orbital view (satellite laser drawing line, county split)",
+      "PPV poster art (Earl & Dale in wrestling poses, raccoon referee)"
+    ],
+    "topical": "",
+    "why_viral": "Fake ad format + escalating neighbor war (Crazy Idea) + drone/legal absurdity + physical stakes (bedroom loss, orbital stake); Dale cameo rewards loyal viewers."
+  },
+  "por_que": "Aprovecha la mecánica de 'objeto que se rebela' (el dron) y la reacción desproporcionada institucional (HOA/bancos legales), escalando hasta un final físico y absurdo (impacto orbital) que encaja con el humor de consecuencias crecientes.",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "sin episodio"
+    ],
+    "arreglos": []
+  },
+  "estado": "con errores"
+}

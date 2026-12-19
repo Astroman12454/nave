@@ -23,21 +23,21 @@
   "estadistico": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-19 00:45",
+    "ultima": "2026-12-19 08:46",
     "ok": true,
     "nota": "ánimo 🙂 (19.1 %)"
   },
   "ideas-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-19 00:47",
+    "ultima": "2026-12-19 08:50",
     "ok": true,
     "nota": "6 ideas (nvidia/nvidia/nemotron-3-ultra-550b-a55b)"
   },
   "guionista-humor": {
     "fallos_seguidos": 0,
     "apagado": false,
-    "ultima": "2026-12-19 00:55",
+    "ultima": "2026-12-19 09:07",
     "ok": true,
     "nota": "0/3 borradores listos"
   }

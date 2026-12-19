@@ -1,0 +1,482 @@
+{
+  "episode": {
+    "episode_id": "2026-12-19-cultfreetrial-01-en",
+    "title": "POV: You Canceled a Cult's Free Trial for the Snacks",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "stadium",
+    "format": "humor",
+    "upgrades": [
+      "punch_sfx"
+    ],
+    "captions_style": "karaoke",
+    "loop": false,
+    "experiment": "Plan del motor: opening absurd_question, format spiral, ending twist",
+    "exp": {
+      "opening": "absurd_question",
+      "format": "spiral",
+      "ending": "twist",
+      "fact": "none",
+      "length": "short",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "fast",
+      "music": "stadium",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "solo",
+      "upgrade": "punch_sfx",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke",
+      "mix": "quiet",
+      "places": "many"
+    },
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "characters": [],
+    "claims": [],
+    "sources": [],
+    "protagonist": {
+      "name": "Earl",
+      "goal": "cancelar la prueba gratis de The Enlightened Bagel Circle sin desatar la guerra santa de los carbohidratos"
+    },
+    "promise": {
+      "line": "Quitting triggers Bagel Rabbi, Cream Cheese Cardinal y Everything Bagel Pope; el giro final: el Rabbi se apunta a la secta hash brown y trae el lox",
+      "payoff": "s7"
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "What if you canceled a cult's free trial?",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_bagelbasement",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "WHAT IF YOU",
+              "hi": "CANCELED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.5
+              },
+              "hi_tone": "red",
+              "bg": "toon_bagelbasement"
+            },
+            {
+              "head": "A CULT'S",
+              "hi": "FREE TRIAL",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.6,
+                "prop": "scroll"
+              },
+              "cam": "orbit",
+              "on": "a",
+              "bg": "toon_bagelbasement"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "You ghosted. They didn't.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_earlkitch",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "YOU",
+              "hi": "GHOSTED",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "smug",
+                "x": 0.4,
+                "prop": "phone"
+              },
+              "cam": "track",
+              "hi_tone": "red",
+              "bg": "toon_earlkitch"
+            },
+            {
+              "head": "THEY",
+              "hi": "DIDN'T",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.5
+              },
+              "cam": "whip",
+              "on": "They",
+              "bg": "toon_earlkitch"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "Rabbi guilt-trips you into yogurt.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_dairyaisle",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "RABBI",
+              "hi": "GUILT-TRIPS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.36
+              },
+              "cam": "spin",
+              "hi_tone": "red",
+              "bg": "toon_dairyaisle"
+            },
+            {
+              "head": "YOU",
+              "hi": "INTO YOGURT",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "fall",
+                "mood": "pain",
+                "x": 0.5
+              },
+              "cam": "dutch",
+              "on": "you",
+              "drop": "yogurt",
+              "bg": "toon_dairyaisle"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "Cardinal bagels your tires. Carb jam I-95.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_carbhighway",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "CARDINAL",
+              "hi": "BAGELS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.45
+              },
+              "cam": "track",
+              "hi_tone": "red",
+              "bg": "toon_carbhighway"
+            },
+            {
+              "head": "YOUR TIRES",
+              "hi": "CARB JAM I-95",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "panic",
+                "mood": "scared",
+                "x": 0.55
+              },
+              "cam": "crane",
+              "on": "your",
+              "bg": "toon_carbhighway"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "Pope excommunicates your toaster. It flies to Jerusalem.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_bagelplaza",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "POPE",
+              "hi": "EXCOMMUNICATES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "point",
+                "mood": "smug",
+                "x": 0.4
+              },
+              "cam": "whip",
+              "hi_tone": "red",
+              "bg": "toon_bagelplaza"
+            },
+            {
+              "head": "YOUR TOASTER",
+              "hi": "IT FLIES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "stand",
+                "mood": "shock",
+                "x": 0.6,
+                "prop": "toaster"
+              },
+              "cam": "spin",
+              "on": "your",
+              "bg": "toon_bagelplaza"
+            },
+            {
+              "head": "TO",
+              "hi": "JERUSALEM",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "happy",
+                "x": 0.5
+              },
+              "cam": "crane",
+              "on": "It",
+              "bg": "toon_bagelplaza"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Fake death. Rabbi winks: Tuesday, scrapple.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_holydeli_funeral",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FAKE",
+              "hi": "DEATH",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "sit",
+                "mood": "smug",
+                "x": 0.5,
+                "prop": "sandwich"
+              },
+              "cam": "track",
+              "hi_tone": "red",
+              "bg": "toon_holydeli_funeral"
+            },
+            {
+              "head": "RABBI",
+              "hi": "WINKS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.4
+              },
+              "cam": "dutch",
+              "on": "Rabbi",
+              "bg": "toon_holydeli_funeral"
+            },
+            {
+              "head": "TUESDAY",
+              "hi": "SCRAPPLE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.6
+              },
+              "cam": "orbit",
+              "on": "Tuesday",
+              "bg": "toon_holydeli_funeral"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "Hash Brown Syndicate: no bagels. Rabbi applies. You accept — he brings lox.",
+        "framing": true,
+        "pace": "fast",
+        "reveal": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hashbrownbase",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "HASH BROWN",
+              "hi": "SYNDICATE",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cheer",
+                "mood": "happy",
+                "x": 0.5
+              },
+              "cam": "crane",
+              "hi_tone": "red",
+              "bg": "toon_hashbrownbase"
+            },
+            {
+              "head": "NO",
+              "hi": "BAGELS",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "cross_arms",
+                "mood": "smug",
+                "x": 0.36
+              },
+              "cam": "track",
+              "on": "no",
+              "bg": "toon_hashbrownbase"
+            },
+            {
+              "head": "RABBI",
+              "hi": "APPLIES",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "look",
+                "mood": "confused",
+                "x": 0.45,
+                "prop": "form"
+              },
+              "cam": "whip",
+              "on": "Rabbi",
+              "bg": "toon_hashbrownbase"
+            },
+            {
+              "head": "YOU ACCEPT",
+              "hi": "HE BRINGS LOX",
+              "graphic": {
+                "type": "mascot",
+                "who": "earl",
+                "pose": "shrug",
+                "mood": "smug",
+                "x": 0.55
+              },
+              "cam": "orbit",
+              "on": "You",
+              "drop": "lox",
+              "bg": "toon_hashbrownbase"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_bagelbasement",
+      "descripcion": "Sotano del culto: cuatro paredes de hormigon pintadas de blanco sucio con manchas de mantequilla; pared norte con un altar de bagel gigante dorado sobre velas de mantequilla encendidas; pared este con un atril que sostiene el knish scroll enrollado (Torah-scroll-knish) con titulares RISE AND SHINE; pared oeste con una tina de lox gratis con cuchara de madera colgada; pared sur con la puerta de escaleras y un calendario marcado MONTH 3 tachado; techo de tuberias vistas con tubos fluorescentes que zumban; suelo de linoleo gris con migas de sesamo; dos ventanucos altos a nivel de acera por los que se ven zapatos de peatones y hierba."
+    },
+    {
+      "id": "toon_earlkitch",
+      "descripcion": "Cocina de Earl: paredes amarillo huevo con imanes de bagel en la nevera de la pared norte; pared este con ventana sobre el fregadero que da a un patio trasero con barbacoa apagada y cesped; pared sur con la puerta y un movil sobre la encimera lleno de mensajes del culto sin leer; pared oeste con el tostador sobre la encimera junto a una caja de pastas; techo con lampara de cocina apagada y detector de humo; suelo de tablas de madera con una alfombra de migas; por la ventana se ven la barbacoa, la valla del vecino y el cielo."
+    },
+    {
+      "id": "toon_dairyaisle",
+      "descripcion": "Pasillo de lacteos del supermercado: pared norte con estanterias de yogures griegos hasta el techo; pared este con la seccion de quesos crema en bloques apilados y un cartel CREAM CHEESE SPECIAL; pared sur con neveras de cristal de leche y huevos; pared oeste con la salida de emergencia verde al fondo; techo de placas blancas con luces largas y altavoces de musica ambiental; suelo de terrazo brillante recien fregado; en el suelo del pasillo un cable trampa de queso crema batido con nube de nata que cruza entre estanterias; crater de impacto de yogur griego derramado junto a la base."
+    },
+    {
+      "id": "toon_carbhighway",
+      "descripcion": "Autopista de cuatro carriles: asfalto gris con lineas blancas y marcas de derrape de bagel; mediana central de hierba con arbustos; cartel verde elevado I-95 con paneles de salida; postes con camaras de trafico y panel de mensaje variable que parpadea CARB JAM EXPECT DELAYS; arcen derecho con un coche de Earl sobre cuatro llantas convertidas en bagels con schmear goteando; cielo azul con nubes; bandada de palomas gigantes descendiendo en picado sobre la calzada; alrededor en todas direcciones: asfalto hasta el horizonte, puentes peatonales a lo lejos, bosque bajo en los laterales y colinas al fondo."
+    },
+    {
+      "id": "toon_bagelplaza",
+      "descripcion": "Plaza frente a la Holy Deli: fachada del deli con toldo a rayas y escaparate de bagels en la pared norte; adoquines grises con semillas de sesamo esparcidas; banco de parque con un cartel TOASTER REFUGEES ASYLUM apoyado; sobre la plaza una nube de semillas de sesamo en espiral de la que desciende el Pope del bagel todo-terreno con capa de amapola; el tostador de Earl flotando con alas de masa que bate hacia el cielo en direccion este; alrededor en todas direcciones: la calle con coches aparcados, edificios de ladrillo de dos plantas, farolas y el cielo abierto con gaviotas."
+    },
+    {
+      "id": "toon_holydeli_funeral",
+      "descripcion": "Interior de la Holy Deli convertido en velatorio: pared norte con mostrador de azulejos blancos y vitrina de bagels con flores de pan; pared este con ventanas de cristal a la calle por las que se ven peatones y el toldo; pared sur con sillas plegables vacias y un ataud de bagel dummy con corteza dorada y semillas de sesamo como lapida; pared oeste con la caja registradora y un cartel FUNERAL TODAY CLOSED FOR LOX; techo con ventiladores de techo girando lento y lamparas de carniceria; suelo de linoleo con serrin; en la ultima fila Earl de espaldas con un bacon-egg-cheese a medio comer; por las ventanas se ven la plaza, la calle y el cielo."
+    },
+    {
+      "id": "toon_hashbrownbase",
+      "descripcion": "Nuevo sotano de la secta hash brown: pared norte con altar de hash brown dorado en forma de torre con velas de aceite; pared este con un letrero enorme NO BAGELS ALLOWED con el bagel tachado en rojo; pared oeste con una mesa de formularios de membresia y un boligrafo encadenado; pared sur con la puerta de escaleras y una tina de lox que el Rabbi acaba de traer junto a su solicitud firmada; techo de tuberias con fluorescentes nuevos y un ventilador; suelo de linoleo limpio sin migas de sesamo; sin ventanas, solo rejilla de ventilacion al callejon."
+    }
+  ],
+  "errores": [
+    "scenes[5]: objeto 2D «sentado sin asiento 3D (flotaría): de pie» en un vídeo con escenarios 3D (tiene que estar en el escenario 3D)",
+    "escena s3: drop «yogurt» no existe (hay: ['balls', 'boxes', 'cans', 'money', 'pizza', 'presents'])",
+    "escena s7: drop «lox» no existe (hay: ['balls', 'boxes', 'cans', 'money', 'pizza', 'presents'])",
+    "scenes[6] (s7): tokens sin letras ['—'] (no uses guiones o símbolos sueltos)"
+  ],
+  "modelo": "openrouter/prime-intellect/intellect-4:free",
+  "intentos": 2,
+  "idea": {
+    "title": "What If You Tried to Cancel a 'Free Trial' of a Cult You Joined for the Snacks?",
+    "premise": "Earl joins 'The Enlightened Bagel Circle' for free lox. Quitting triggers Bagel Rabbi, Cream Cheese Cardinal, and the Everything Bagel Pope — holy war on carbs.",
+    "format": "what_if_escalation",
+    "cold_open": "Basement fluorescent lights. Earl in robe: 'Free lox on Tuesdays, buddy. I signed the Torah-scroll-knish. \"Rise and Shine\" daily. Month 3: I ghosted. They didn\\'t.'",
+    "beats": [
+      "Bagel Rabbi corners you in dairy aisle. Punchline: 'He hits you with a \"Guilt Trip\" — a literal tripwire made of whipped cream cheese. You face-plant into the yogurt.'",
+      "Cream Cheese Cardinal blesses your tires — they transmute to bagels. Punchline: 'You drive to work on schmear; pigeons swarm the highway. Traffic report: \"Carb Jam on I-95, expect delays.\"'",
+      "Everything Bagel Pope descends on a sesame-seed cloud. Punchline: 'He excommunicates your toaster; it sprouts wings and flies to Jerusalem. Your Pop-Tarts file for asylum.'",
+      "You fake death with a bagel dummy. Funeral at 'Holy Deli'. Punchline: 'You watch from the back, eating a bacon-egg-cheese. The Rabbi winks: \"Same time Tuesday? We have scrapple.\"'",
+      "Post-credits: Earl starts 'The Holy Hash Brown Syndicate'. Punchline: 'First rule: No bagels allowed. The Rabbi applies for membership. You accept — he brings the lox.'"
+    ],
+    "sets": [
+      "Cult basement (knish scroll, bagel altar, free lox tub)",
+      "Grocery dairy aisle (cream cheese tripwire, yogurt impact crater)",
+      "Highway (bagel tires, pigeon swarm, traffic cam overlay)",
+      "Holy Deli (sesame cloud, flying toaster, funeral bagel dummy)",
+      "New cult basement (hash brown altar, Rabbi application form)"
+    ],
+    "topical": "",
+    "why_viral": "Food cult absurdity + escalating holy hitmen (Rabbi -> Cardinal -> Pope) + physical carbs comedy (bagel tires, flying toaster) + Earl's bacon betrayal = shareable 'wait for it' ending."
+  },
+  "por_que": "Usa la mecánica de 'reacción desproporcionada de una secta/institución' (la guerra santa por carbohidratos) a partir de un gesto cotidiano (inscripción a prueba gratuita), evitando el cliché de mudanza o gigante, y manteniendo la escalada hasta un conflicto físico absurdo.",
+  "revisor": {
+    "nota": 4,
+    "problemas": [
+      "La mecánica 'instituciones religiosas compitiendo' repite el patrón FBI/secta/cura de ideas ya aprobadas (Bless you, baja gimnasio) sin aportar mecánica nueva.",
+      "El remate final (Rabbi trae lox / Hash Brown Syndicate) es un chiste de comida judía estático, no una consecuencia física absurda que crezca (caja Kansas, dragón, funeral, Canadá).",
+      "Falta el 'turno' de Earl: en los ejemplos aprobados, Earl propone, come, invade, despierta transformado. Aquí Earl es pasivo: le hacen cosas (guilt-trip, bagels, excomulgan tostadora).",
+      "La tostadora volando a Jerusalén es 'objeto gigante/viaje' sin payoff físico sobre Earl (no le aplasta, no le persigue, no le casa).",
+      "El 'fake death' se resuelve en un guiño y scrapple: anti-clímax narrativo, rompe la escalada."
+    ],
+    "arreglos": [
+      "Cambia el disparador a algo mundano y muy 'EE.UU.' (ej. 'What if you left a 1-star review on God's Google Maps profile?').",
+      "Que la escalada sea física y acumulativa sobre Earl: el cura le bendice las ruedas -> el obispo le excomulga el motor -> el Vaticano le embarga el alma -> Earl despierta siendo el Papa pero en un food truck de scrapple en Ohio.",
+      "Elimina la lista de personajes religiosos (Rabbi/Cardenal/Papa) que parece sketch de SNL; usa una sola institución que reaccione desproporcionada (ej. la HOA del cielo).",
+      "El final debe ser Earl en una situación física ridícula e irreversible: casado con una nube, dueño del infierno, alcalde de un pueblo de bagels vivientes."
+    ],
+    "modelo": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  "estado": "con errores"
+}
