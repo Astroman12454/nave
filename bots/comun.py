@@ -14,7 +14,7 @@ MADRID = ZoneInfo("Europe/Madrid")
 ESTADO = RAIZ / "bots" / "estado.json"
 
 
-def json_ia(salida: str) -> dict:
+def json_ia(salida: str, reparar: bool = False) -> dict:
     """JSON de la respuesta de una IA. Tolera barras invertidas sueltas (\\e, \\$…), que tumbaron Ideas de humor el 17-12-2026."""
     import re
     m = re.search(r"```json\s*(\{.*\})\s*```", salida, re.S) or re.search(r"(\{.*\})", salida, re.S)
@@ -31,7 +31,23 @@ def json_ia(salida: str) -> dict:
             try:
                 return json.loads(_comillas_internas(arreglado), strict=False)
             except json.JSONDecodeError:   # 19-12-2026: coma olvidada entre dos campos u objetos (gpt-oss, sala de guionistas)
-                return json.loads(_comas_que_faltan(_comillas_internas(arreglado)), strict=False)
+                try:
+                    return json.loads(_comas_que_faltan(_comillas_internas(arreglado)), strict=False)
+                except json.JSONDecodeError as e:   # 20-12-2026: tercera vez «Expecting ',' delimiter»: reparador general si está
+                    datos = _reparador(texto) if reparar else None   # solo guiones: puede perder un trozo y el validador lo ve
+                    if not datos:
+                        raise e
+                    return datos
+
+
+def _reparador(texto: str) -> dict | None:
+    """json_repair (si está instalado: lo instala guiones.yml/diario.yml) para lo que no arreglan los parches de arriba."""
+    try:
+        from json_repair import loads
+        datos = loads(texto)
+    except Exception:   # noqa: BLE001
+        return None
+    return datos if isinstance(datos, dict) and datos else None
 
 
 def _comas_que_faltan(texto: str) -> str:

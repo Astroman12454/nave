@@ -48,6 +48,8 @@ Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.
   ([mamá contra la app](https://www.youtube.com/shorts/ceVKBRlgoys), 37 s, 334 visitas, la más floja del canal en humor).
 - 2026-12-16 · **En TikTok, comparar por segundos vistos, no por porcentaje** (cifras en `manuales/mayday-atlas.md`): los vídeos de 16, 23 y 30 s
   retienen 5,3–5,6 s por igual. [Guerra de nieve](https://www.youtube.com/shorts/wW3rNJkVeyU)
+- 2026-12-20 · **Narrar en «you» o «I», no en tercera persona** (común con Earl, cifras en `manuales/mayday-atlas.md`): el único de Rocco en
+  tercera persona es el más flojo en índice (0,57; 6,9 % visto en TikTok). [Mamá contra la app](https://www.youtube.com/shorts/ceVKBRlgoys)
 
 ## Archivo: aprendizajes de virales de terror (hasta el 13-12-2026)
 

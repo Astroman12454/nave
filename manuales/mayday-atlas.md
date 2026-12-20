@@ -120,3 +120,7 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   cortes cada 1,5–2,5 s. Para nosotros: Gary (o el vecino) prepara la jugada contra Earl y le sale a él, con rótulos de 1–3 palabras en el remate,
   no frases. No se copian personajes ni metraje real. Una muestra fuerte (y el episodio 97 del mismo canal, 298 k): experimento, no norma.
   [Grim Reaper Vs The Angel 96](https://www.youtube.com/shorts/-HuLvbMtxo8)
+- 2026-12-20 · **Narrar en «you» o «I», no en tercera persona («Earl does…»):** los 3 vídeos de humor en tercera persona son los
+  más flojos de su canal (Earl: índice 0,66 con 2 vídeos, ~670 visitas en YouTube y 9 % visto en TikTok, frente a 1,00 en segunda y 1,10 en
+  primera; ORYNAX: 0,57). Pocos vídeos y mezclado con la duración: se mantiene como experimento, no como norma.
+  [Megaclub](https://youtube.com/shorts/UHlrVjuIQNI) · [Playhouse](https://www.youtube.com/shorts/qxZ27-BE2kQ)

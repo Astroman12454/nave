@@ -121,6 +121,49 @@
       ],
       "topical": "2026-12-24 Christmas Eve",
       "why_viral": "Highly relatable last-minute holiday panic satire focused on iconic American retail rituals."
+    },
+    {
+      "autor": "Claude (revisión 08:40)",
+      "title": "Diary of a Mall Santa, December 23",
+      "premise": "Earl takes a mall Santa shift for gas money and writes the diary of the worst three days of his life, hour by hour.",
+      "format": "diary",
+      "cold_open": "Earl in a cheap Santa suit on the mall throne, beard half off, a kid's wish list unrolling across the floor like a receipt.",
+      "beats": [
+        "Day 1, 9 AM: a kid asks for a house. Not a toy house. A house with a mortgage.",
+        "Day 1, 4 PM: the elf union strikes over candy-cane pay; Earl is now also the elf.",
+        "Day 2: a mom leaves her receipt on his lap and asks if Santa price-matches.",
+        "Day 3, 11:58 PM: the mall closes with Earl still on the throne, and the security guard knights him King of the Food Court.",
+        "Final entry: Earl wakes up on Dec 26 inside the returns line. He IS the return."
+      ],
+      "sets": [
+        "Mall Santa throne with fake snow and queue",
+        "Mall food court at night",
+        "Store returns counter"
+      ],
+      "topical": "Last shopping days before Christmas (20–24 Dec).",
+      "why_viral": "Seasonal, day-counter structure gives a built-in escalation; ending twist is visual."
+    },
+    {
+      "autor": "Claude (revisión 08:40)",
+      "title": "POV: Your Christmas Lights Are Visible From Space",
+      "premise": "Earl goes one inflatable too far, the HOA declares war, and his house becomes a landmark, a no-fly zone and finally a small country.",
+      "format": "pov",
+      "cold_open": "Earl on a ladder plugging the 47th extension cord into the 46th; the whole street flickers.",
+      "beats": [
+        "Your electric bill arrives by itself, carried by two men in suits.",
+        "The HOA sends a letter, then a lawyer, then a guy in a snowman costume who's clearly the lawyer.",
+        "Planes start landing on your lawn thinking it's an airport.",
+        "Real fact: the brightest US light display holds over half a million bulbs, so you add one more.",
+        "Your house declares independence and Gary applies for a visa."
+      ],
+      "sets": [
+        "Suburban house drowning in lights at night",
+        "HOA meeting room",
+        "Front lawn with a confused small plane"
+      ],
+      "topical": "Christmas lights season; neighbor war (idea Luis likes).",
+      "why_viral": "Neighbor war + visual excess at night; works with time_of_day night and fx fireworks."
     }
-  ]
+  ],
+  "revision_claude": "20-12 08:40 · Recomiendo: 1) «Top 3 Guys at Target on Christmas Eve» (temporada, usar antes del 24), 2) «Diary of a Mall Santa, December 23» (Claude, temporada, formato diario), 3) «How to Win a Garage Sale War (Tutorial)» (guerra con el vecino), 4) «POV: Your Christmas Lights Are Visible From Space» (Claude; ojo: el «real fact» de las luces hay que comprobarlo con fuente antes de usarlo o quitarlo), 5) «Fake Ad: DoorDash Quantum Tier» (marca solo en la voz, logo de parodia). Flojas o repetidas: «Born a Serf in 1066» es casi la misma que la de ayer (campesino del 800 que inventa las suscripciones) y hay dos medievales hoy; «Rules of the 100-Pump Gas Station» repite la gasolinera, que salió anoche en los dos canales (perrito caliente). «Dated a 14th Century Knight»: vale, pero no en la misma semana que el siervo."
 }

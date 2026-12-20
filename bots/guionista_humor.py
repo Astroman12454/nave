@@ -107,7 +107,7 @@ def ejemplos_tono(n: int = 5) -> str:
 
 
 def _json(salida: str) -> dict:
-    return json_ia(salida)
+    return json_ia(salida, reparar=True)
 
 
 def _slug(t: str) -> str:
@@ -341,6 +341,43 @@ def arreglar(ep: dict, exp: dict | None = None) -> dict:
     return ep
 
 
+STAGE_ERR = re.compile(r'escena (s\d+): la narración dice «([^»]+)» y no se ve: pon "stage": "(\w+)"')
+
+
+def poner_stages(ep: dict, errs: list[str]) -> int:
+    """El validador del motor dice qué `stage` falta y en qué escena (acción narrada que no se ve, 19-12-2026). Es mecánico:
+    se pone en el beat cuyo titular tiene la palabra (o en el último sin `stage`), sin gastar otro intento de IA.
+    20-12-2026: 6 de los 15 errores de la sala de guionistas eran esto."""
+    hechos = 0
+    escenas = {sc.get("id"): sc for sc in ep.get("scenes") or []}
+    for e in errs:
+        m = STAGE_ERR.search(e)
+        if not m or m.group(1) not in escenas:
+            continue
+        beats = (escenas[m.group(1)].get("visual") or {}).get("beats") or []
+        libres = [b for b in beats if isinstance(b, dict) and "stage" not in b]
+        if not libres:
+            continue
+        palabra = m.group(2).upper()
+
+        def anda(b: dict) -> bool:
+            g = b.get("graphic") if isinstance(b.get("graphic"), dict) else {}
+            return g.get("pose") in ("walk", "run") or "path" in g
+        quietos = [b for b in libres if not anda(b)] or libres
+        b = next((b for b in quietos if palabra in f"{b.get('head', '')} {b.get('hi', '')}".upper()), quietos[-1])
+        b["stage"] = m.group(3)
+        for k in ("insert", "pov"):
+            b.pop(k, None)
+        g = b.get("graphic")
+        if isinstance(g, dict):   # con stage el protagonista está quieto en la acción (validador del motor)
+            g.pop("pov", None)
+            g.pop("path", None)
+            if g.get("pose") in ("walk", "run"):
+                g["pose"] = "stand"
+        hechos += 1
+    return hechos
+
+
 def validar(ep: dict, sets_nuevos: list[str]) -> list[str]:
     """Validador real del motor. Los escenarios nuevos aún no existen en el motor: ese aviso se acepta (los construye Claude)."""
     sys.path.insert(0, str(MOTOR))
@@ -373,8 +410,11 @@ def escribir(idea: dict, normas: dict, usados: list[str], ejemplo: dict, intento
             ep, sets = arreglar(datos["episode"], plan["exp"]), datos.get("sets_nuevos", [])
             reparar_fuentes(ep)
             errs = validar(ep, [s.get("id", "") for s in sets])
+            if ep and poner_stages(ep, errs):
+                errs = validar(ep, [s.get("id", "") for s in sets])
         except (ValueError, KeyError, TypeError) as e:
             ep, sets, errs = None, [], [f"formato: {e}"]
+            print("  guionista · JSON roto, final de la salida:\n" + salida[-1500:], flush=True)
         ultimo = {"episode": ep, "sets_nuevos": sets, "errores": errs, "modelo": modelo, "intentos": intento}
         if not errs:
             return ultimo

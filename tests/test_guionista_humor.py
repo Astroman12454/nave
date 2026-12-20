@@ -20,7 +20,9 @@ def _episodio_nuevo(gh):
     ep = json.loads(s)
     ep["episode_id"] = "2099-01-01-test-earl-01-en"
     ep["exp"] = {"camera": "normal", "frame": "none", "hud": "none", "captions": "karaoke", **ep["exp"]}   # piezas posteriores al episodio
-    return ep, [f"toon_zz{i}" for i in range(len(nombres))]
+    nuevos = [f"toon_zz{i}" for i in range(len(nombres))]
+    gh.poner_stages(ep, gh.validar(ep, nuevos))   # escenario renombrado: la acción narrada ya no la «enseña» el sitio (motor 19-12)
+    return ep, nuevos
 
 
 def test_escenarios_nuevos_se_aceptan_y_lo_demas_lo_juzga_el_motor(monkeypatch):
@@ -147,3 +149,18 @@ def test_drop_inventado_y_guiones_sueltos_se_arreglan():
     sc = ep["scenes"][0]
     assert sc["narration"] == "Fake death, Rabbi winks and leaves."
     assert [b.get("drop") for b in sc["visual"]["beats"]] == [None, "presents", "cans"]
+
+
+def test_poner_stages_desde_el_validador():
+    import guionista_humor as G
+    ep = {"scenes": [{"id": "s5", "visual": {"beats": [{"head": "FUDGE", "hi": "SWEAR"}, {"head": "X-RAY SHOWS", "hi": "TONGUE", "insert": "x"}, {"head": "END"}]}}]}
+    errs = ['escena s5: la narración dice «x-ray» y no se ve: pon "stage": "doctor" en el beat de esa frase (médico…)', "otro error"]
+    assert G.poner_stages(ep, errs) == 1
+    b = ep["scenes"][0]["visual"]["beats"][1]
+    assert b["stage"] == "doctor" and "insert" not in b
+
+
+def test_json_con_coma_que_falta_dentro_de_una_linea():
+    from comun import json_ia
+    roto = '{"episode": {"scenes": [{"id": "s1" "narration": "hi"}]}, "sets_nuevos": []}'
+    assert json_ia(roto, reparar=True)["episode"]["scenes"][0]["id"] == "s1"

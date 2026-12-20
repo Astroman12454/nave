@@ -26,6 +26,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Reparador de JSON de las IAs
+        continue-on-error: true
+        run: pip install -q json_repair==0.39.1
       - name: Guionista Mayday Atlas
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

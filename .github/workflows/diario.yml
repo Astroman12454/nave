@@ -28,6 +28,10 @@ jobs:
         if: steps.parar.outputs.parada != '1'
         with:
           python-version: "3.12"
+      - name: Reparador de JSON de las IAs
+        if: steps.parar.outputs.parada != '1'
+        continue-on-error: true
+        run: pip install -q json_repair==0.39.1
       - name: Estadístico (objetivos y ánimo)
         if: steps.parar.outputs.parada != '1'
         continue-on-error: true
