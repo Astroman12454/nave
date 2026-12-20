@@ -4,9 +4,9 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | OK (hoy aún no ha corrido: ~09:00) | 2026-12-19 09:08 ✓ (20 virales) |
-| Analista | OK (hoy aún no ha corrido: ~09:10) | 2026-12-19 09:13 ✓ (6 vídeos) |
-| Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-19 13:18 ✓ (pausado) |
+| Explorador | OK | 2026-12-20 09:10 ✓ |
+| Analista | OK | 2026-12-20 09:12 ✓ (6 vídeos) |
+| Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe (más de dos semanas); sin ideas de ORYNAX desde el 16-12 — revisar el Mac | — |
 | Estadístico | OK | 2026-12-20 00:12 ✓ (ánimo 🙂 20,3 %) |
 | Ideas de humor | OK | 2026-12-20 00:18 ✓ (6 ideas + 2 de Claude) |
@@ -14,7 +14,7 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 ## Vídeos del día (humor)
 
-- 20-12 · Por producir: ORYNAX 18:00, 20:30 y 23:00 · Earl 19:00, 21:30 y 00:00 · pruebas ORYNAX 13/15/17 y Earl 14/16/18. ⚠️ Las dos series del videojuego tienen las MISMAS ideas: ORYNAX tomará hoy la seta (ya la hizo Earl) y los dos canales irán a la par con muestra/burrito/chicle.
+- 20-12 (13:45) · Hoy manda recrear virales (6 fichas listas en el motor). Pruebas: ORYNAX 13:00 programada; **Earl 14:00 ronda 1/4 fallida** (falta `reveal: true`, IA sin cuota), probablemente perdida. Por producir: ORYNAX 18:00, 20:30, 23:00 · Earl 19:00, 21:30, 00:00 · resto de pruebas. ⚠️ API de Buffer casi agotada (231/3.000 en 30 días).
 - 19-12 · Earl: 19:00 vuelo a Vegas ✓, 21:30 seta brillante ✓, 00:00 perrito de gasolinera ✓ (3 redes cada uno, enviados en Buffer). Pruebas: 14:00 y 16:00 **perdidas** (guion inválido en 7 intentos), 18:00 «space Wi-Fi» ✓ (IG y TikTok, 3.er intento).
 - 19-12 · ORYNAX: 18:00 Button King ✓, 20:30 multa del camino de entrada ✓, 23:00 perrito de gasolinera ✓ (3 redes). Pruebas: 13:00 ✓, 15:00 solo TikTok (IG «stuck processing»), 17:00 programada sin confirmar.
 - 19-12 · Resubidas a YouTube: cita con zaza (11:01) y White Elephant (12:02). Pruebas: ORYNAX 13:00 programada; **Earl 14:00 perdida** (guion inválido). Por producir: ORYNAX 18:00, 20:30 y 23:00 · Earl 19:00, 21:30 y 00:00 · resto de pruebas.
