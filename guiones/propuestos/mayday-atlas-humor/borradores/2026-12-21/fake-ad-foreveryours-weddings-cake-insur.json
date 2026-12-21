@@ -1,0 +1,40 @@
+{
+  "episode": null,
+  "sets_nuevos": [],
+  "errores": [
+    "IA: Todas las IAs gratuitas fallaron o sin cuota — gemini: gemini-3.5-flash: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and bi | gemini-3-flash-prev || groq: qwen/qwen3.8-27b: HTTP 413: {\"error\":{\"message\":\"Request too large for mode"
+  ],
+  "modelo": "-",
+  "intentos": 2,
+  "idea": {
+    "title": "Fake Ad: ForeverYours Weddings Cake Insurance With a Deposit",
+    "premise": "A wedding insurance ad where every tier escalates until even Earl's own wedding is uninsurable.",
+    "format": "fake_ad",
+    "cold_open": "First frame: a wedding cake collapsing in slow motion, guests gasping. First line: Your cake hit the floor. Breathe. That's what ForeverYours is for.",
+    "beats": [
+      "Bronze covers cake rebuild: same baker, same cake, new price.",
+      "Silver covers bouquet toss injuries. Aunt Deb signed a waiver before catching it. She always does.",
+      "Gold covers the mother-in-law dance. Excluded in all tiers. Both mothers-in-law. We don't take sides, we take deposits.",
+      "PlusOne tier: four hundred dollars per guest, covers their plus-one's plus-one and a stranger they met in the parking lot.",
+      "Family tiers: bride's side gets a tote bag with the groom's side on it, groom's side gets the same tote bag. Equal parts, equal embarrassment.",
+      "ForeverYours: 'til debt do us part. Some restrictions apply. Especially to Uncle Rick."
+    ],
+    "sets": [
+      "wedding venue hall entrance",
+      "cake table",
+      "dance floor",
+      "insurance office with parody logo wall"
+    ],
+    "topical": "",
+    "why_viral": "Wedding industrial complex satire where both families are caricatured equally, prices and exclusions escalate every line, and the ad ends on a dry-cut restrictions disclaimer callback."
+  },
+  "por_que": "Parodia de anuncio con escalada de coberturas de seguro; cada nivel añade un elemento más absurdo hasta que incluso la propia boda de Earl se vuelve imposible de asegurar, ofreciendo una mecánica de escalada de tono publicitario.",
+  "revisor": {
+    "nota": null,
+    "problemas": [
+      "sin episodio"
+    ],
+    "arreglos": []
+  },
+  "estado": "con errores"
+}

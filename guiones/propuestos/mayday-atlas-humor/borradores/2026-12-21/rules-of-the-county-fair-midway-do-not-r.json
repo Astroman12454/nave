@@ -1,0 +1,605 @@
+{
+  "episode": {
+    "episode_id": "2026-12-21-rules-county-fair-midway-01-en",
+    "title": "POV: Rules of the County Fair Midway (Do Not Read Rule 6)",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "club",
+    "format": "humor",
+    "upgrades": [],
+    "captions_style": "karaoke",
+    "loop": true,
+    "viral_ref": "ideas/virales/2026-12-21-earl-00-00-rules-of-the-county-fair-midway.md",
+    "experiment": "rules-of-a-place: Earl rompe cada regla laminada de la feria antes del derby; espiral de giros, remate seco Rule 6/7, bucle sin punto final",
+    "exp": {
+      "opening": "absurd_question",
+      "format": "spiral",
+      "ending": "loop",
+      "fact": "none",
+      "length": "free",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "fast",
+      "music": "club",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "solo",
+      "upgrade": "none",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke",
+      "mix": "loud",
+      "places": "many"
+    },
+    "characters": [],
+    "claims": [],
+    "sources": [],
+    "protagonist": {
+      "name": "Earl",
+      "goal": "break every laminated rule at the county fair before the demolition derby"
+    },
+    "promise": {
+      "line": "Rule 7: if you read Rule 6, the fair keeps the truck.",
+      "payoff": "s8"
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "What if you broke every rule at the county fair?",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_countyfair",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "RULES OF",
+              "hi": "THE MIDWAY",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "point",
+                  "mood": "shock",
+                  "x": 0.36
+                }
+              ],
+              "bg": "toon_countyfair",
+              "on": "What",
+              "cam": "whip",
+              "stamp": "DO NOT READ RULE 6"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Rule 1: one funnel cake per customer. I'm gonna need everybody to look away right now.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_market",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "ONE FUNNEL CAKE",
+              "hi": "PER CUSTOMER",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "cheer",
+                  "mood": "happy",
+                  "x": 0.3
+                },
+                {
+                  "type": "mascot",
+                  "who": "boss",
+                  "pose": "give",
+                  "mood": "smug",
+                  "x": 0.74
+                }
+              ],
+              "bg": "toon_market",
+              "on": "Rule",
+              "cam": "orbit"
+            },
+            {
+              "head": "LOOK AWAY",
+              "hi": "RIGHT NOW",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "facepalm",
+                  "mood": "scared",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_market",
+              "on": "to",
+              "cam": "spin"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "Rule 2: no climbing the giant slide backwards. I did it for the photo. The slide operator gave me a ribbon for commitment.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_themepark",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "GIANT SLIDE",
+              "hi": "BACKWARDS",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "flex",
+                  "mood": "happy",
+                  "x": 0.3
+                },
+                {
+                  "type": "mascot",
+                  "who": "gary",
+                  "pose": "give",
+                  "mood": "smug",
+                  "x": 0.74
+                }
+              ],
+              "bg": "toon_themepark",
+              "on": "Rule",
+              "cam": "track"
+            },
+            {
+              "head": "SLIDE OPERATOR",
+              "hi": "RIBBON",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "cheer",
+                  "mood": "smug",
+                  "x": 0.3,
+                  "take": "eyes_pop"
+                },
+                {
+                  "type": "mascot",
+                  "who": "gary",
+                  "pose": "give",
+                  "mood": "happy",
+                  "x": 0.74
+                }
+              ],
+              "bg": "toon_themepark",
+              "on": "for",
+              "cam": "crane"
+            },
+            {
+              "head": "COMMITMENT",
+              "hi": "AWARDED",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "flex",
+                  "mood": "happy",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_themepark",
+              "on": "commitment",
+              "cam": "dutch",
+              "stamp": "RIBBON FOR COMMITMENT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "Rule 3: do not feed the prize goldfish to the pig. Too late. The pig has a lawyer now.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_farm",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PRIZE GOLDFISH",
+              "hi": "TO THE PIG",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "give",
+                  "mood": "happy",
+                  "x": 0.3
+                }
+              ],
+              "bg": "toon_farm",
+              "on": "Rule",
+              "cam": "vertigo",
+              "stamp": "FED"
+            },
+            {
+              "head": "PIG HAS",
+              "hi": "A LAWYER",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "shrug",
+                  "mood": "scared",
+                  "x": 0.3
+                },
+                {
+                  "type": "mascot",
+                  "who": "boss",
+                  "pose": "stand",
+                  "mood": "smug",
+                  "x": 0.74
+                }
+              ],
+              "bg": "toon_farm",
+              "on": "late",
+              "cam": "whip",
+              "stamp": "PIG LAWYER"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "Rule 4: ring toss rings weigh less than they look and more than your wallet. Sixty dollars later I won a goldfish with trust issues.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_boardwalk",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "RING TOSS",
+              "hi": "RINGS",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "punch",
+                  "mood": "happy",
+                  "x": 0.3
+                },
+                {
+                  "type": "mascot",
+                  "who": "boss",
+                  "pose": "stand",
+                  "mood": "smug",
+                  "x": 0.74
+                }
+              ],
+              "bg": "toon_boardwalk",
+              "on": "Rule",
+              "cam": "orbit"
+            },
+            {
+              "head": "SIXTY DOLLARS",
+              "hi": "LATER",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "panic",
+                  "mood": "scared",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_boardwalk",
+              "on": "than",
+              "cam": "spin",
+              "receipt": [
+                [
+                  "RING TOSS",
+                  "$60.00"
+                ],
+                [
+                  "GOLDFISH",
+                  "TRUST ISSUES"
+                ]
+              ]
+            },
+            {
+              "head": "TRUST",
+              "hi": "ISSUES",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "look",
+                  "mood": "fear",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_boardwalk",
+              "on": "trust",
+              "cam": "track",
+              "stamp": "TRUST ISSUES"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Rule 5: do not make eye contact with the basketball carny. I made eye contact. He offered me a family plan.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_basketball",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "BASKETBALL",
+              "hi": "CARNY",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "look",
+                  "mood": "shock",
+                  "x": 0.3
+                },
+                {
+                  "type": "mascot",
+                  "who": "boss",
+                  "pose": "wave",
+                  "mood": "smug",
+                  "x": 0.74
+                }
+              ],
+              "bg": "toon_basketball",
+              "on": "Rule",
+              "cam": "crane"
+            },
+            {
+              "head": "FAMILY",
+              "hi": "PLAN",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "facepalm",
+                  "mood": "scared",
+                  "x": 0.3
+                },
+                {
+                  "type": "mascot",
+                  "who": "boss",
+                  "pose": "give",
+                  "mood": "evil",
+                  "x": 0.74
+                }
+              ],
+              "bg": "toon_basketball",
+              "on": "made",
+              "cam": "dutch",
+              "stamp": "FAMILY PLAN"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "Rule 6 is personal: do not bet your truck on the demolition derby. I read it after signing. The ink seeped into my bones; the xray shows my skeleton signing itself.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_speedway",
+          "transition": "cut",
+          "reveal": false,
+          "beats": [
+            {
+              "head": "BET YOUR",
+              "hi": "TRUCK",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "talk",
+                  "mood": "smug",
+                  "x": 0.3
+                },
+                {
+                  "type": "mascot",
+                  "who": "boss",
+                  "pose": "give",
+                  "mood": "evil",
+                  "x": 0.74
+                }
+              ],
+              "bg": "toon_speedway",
+              "on": "Rule",
+              "cam": "vertigo",
+              "stamp": "SIGNED"
+            },
+            {
+              "head": "READ AFTER",
+              "hi": "SIGNING",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "look",
+                  "mood": "shock",
+                  "x": 0.5,
+                  "glance": "down"
+                }
+              ],
+              "bg": "toon_speedway",
+              "on": "derby",
+              "cam": "whip",
+              "stamp": "RULE 6: PERSONAL"
+            },
+            {
+              "head": "SKELETON",
+              "hi": "SIGNS ITSELF",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "panic",
+                  "mood": "pain",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_speedway",
+              "on": "bones",
+              "cam": "orbit",
+              "stamp": "XRAY: BONES SIGNED"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s8",
+        "narration": "Rule 7: if you read Rule 6, the fair keeps the truck. In related news, Rule 1 exists for a reason, I'm on funnel cake number fourteen because",
+        "framing": true,
+        "pace": "fast",
+        "reveal": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_fair",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FAIR KEEPS",
+              "hi": "THE TRUCK",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "point",
+                  "mood": "shock",
+                  "x": 0.3
+                },
+                {
+                  "type": "mascot",
+                  "who": "boss",
+                  "pose": "stand",
+                  "mood": "smug",
+                  "x": 0.74
+                }
+              ],
+              "bg": "toon_fair",
+              "on": "Rule",
+              "cam": "spin"
+            },
+            {
+              "head": "RULE 1",
+              "hi": "EXISTS",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "shrug",
+                  "mood": "bored",
+                  "x": 0.3
+                }
+              ],
+              "bg": "toon_fair",
+              "on": "related",
+              "cam": "track"
+            },
+            {
+              "head": "FUNNEL CAKE",
+              "hi": "NUMBER FOURTEEN",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "cheer",
+                  "mood": "happy",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_fair",
+              "on": "cake",
+              "cam": "crane",
+              "stamp": "FOURTEEN"
+            }
+          ]
+        }
+      }
+    ],
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)"
+  },
+  "sets_nuevos": [],
+  "errores": [
+    "escena s1 beat 0: stamp es el sello que cae de golpe (2–14 letras: DENIED, APPROVED…), solo 3D",
+    "escena s3 beat 2: stamp es el sello que cae de golpe (2–14 letras: DENIED, APPROVED…), solo 3D",
+    "escena s7 beat 1: stamp es el sello que cae de golpe (2–14 letras: DENIED, APPROVED…), solo 3D",
+    "escena s7 beat 2: stamp es el sello que cae de golpe (2–14 letras: DENIED, APPROVED…), solo 3D",
+    "viral_ref: no encuentro la ficha ideas/virales/2026-12-21-earl-00-00-rules-of-the-county-fair-midway.md (y su .json): analízala antes con viral-analyze.yml",
+    "scenes[3] (s4).visual: 12 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "scenes[4] (s5).visual: 16 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "scenes[5] (s6).visual: 12 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "scenes[6] (s7).visual: 12 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "scenes[7] (s8).visual: 13 palabras sin cambiar de titular (máximo 11; añade un beat)"
+  ],
+  "modelo": "openrouter/prime-intellect/intellect-4:free",
+  "intentos": 2,
+  "idea": {
+    "title": "Rules of the County Fair Midway (Do Not Read Rule 6)",
+    "premise": "Earl reads the fair's laminated rules and breaks every single one before the demolition derby.",
+    "format": "rules",
+    "cold_open": "First frame: a laminated rules sign duct-taped to the funnel cake stand. First line: Rule 1: one funnel cake per customer. I'm gonna need everybody to look away right now.",
+    "beats": [
+      "Rule 2: no climbing the giant slide backwards. I did it for the photo. The slide operator gave me a ribbon for commitment.",
+      "Rule 3: do not feed the prize goldfish to the pig. Too late. The pig has a lawyer now.",
+      "Rule 4: ring toss rings weigh less than they look and more than your wallet. Sixty dollars later I won a goldfish with trust issues.",
+      "Rule 5: do not make eye contact with the basketball carny. I made eye contact. He offered me a family plan.",
+      "Rule 6 is personal: do not bet your truck on the demolition derby. I read it after signing.",
+      "Rule 7: if you read Rule 6, the fair keeps the truck. In related news, Rule 1 exists for a reason — I'm on funnel cake number fourteen."
+    ],
+    "sets": [
+      "fair entrance arch with lights",
+      "funnel cake stand",
+      "midway game row with ring toss",
+      "basketball booth",
+      "demolition derby pit"
+    ],
+    "topical": "",
+    "why_viral": "Rules-of-a-place format with escalating absurd consequences, carnies and customers caricatured equally, and the personal Rule 6 payoff lands as a dry cut."
+  },
+  "por_que": "Usa la mecánica de leer reglas y romperlas una a una, con cada infracción provocando una reacción desproporcionada que culmina en un derby de demolición absurdo.",
+  "revisor": {
+    "nota": 5,
+    "problemas": [
+      "Los remates no son consistentes en todas las frases; algunos son débiles o confusos.",
+      "La consecuencia no crece de forma acumulativa hasta un final físicamente absurdo; cada regla rota genera un gag aislado.",
+      "Falta un objeto tecnológico o doméstico que se rebela contra Earl, que es uno de los ganchos favoritos de Luis.",
+      "El escenario del county fair es americano, pero no se centra en un gesto cotidiano muy reconocible (propina, \"no ice\", etc.).",
+      "El final no alcanza el nivel de absurdo físico (ej. caja del tamaño de Kansas, dragón, propio funeral) que Luis busca."
+    ],
+    "arreglos": [
+      "Añadir un elemento tecnológico del fair (por ejemplo, una app de “FairTracker” que empieza a dar órdenes a Earl y se vuelve contra él).",
+      "Convertir cada regla violada en una consecuencia que se vuelve progresivamente más grande y física: \n- Funnel cake número 14 se convierte en una montaña de masa que cubre el parque. \n- Deslizarse hacia atrás abre un túnel que succiona el carrusel. \n- El cerdo con abogado demanda al fair y la corte llega en una carpa gigante. \n- Los aros del ring toss son tan pesados que hacen colapsar el suelo y aparecen anillos planetarios. \n- El carny del baloncesto te recluta para su secta de “Familia de la Canasta”. \n- Apostar el camión desencadena una demolición que destruye todo el recinto, y el camión se multiplica. \n- Al leer la regla 6, el fair se vuelve consciente y se lleva el camión como “tributo”.",
+      "Asegurarse de que cada línea termine con un remate claro y rápido (p.ej., “el cerdo ahora tiene un abogado y me está cobrando intereses”).",
+      "Terminar con un clímax físico absurdo: el fair se transforma en una criatura gigante hecha de pastel, luces y aros que persigue a Earl, obligándolo a correr mientras su smartwatch le muestra la cuenta de calorías quemadas en tiempo real.",
+      "Incluir un gesto cotidiano muy americano como “¡más salsa para la funnel cake!” o “¡una propina del 5% al operador del slide!” para conectar con la lista de gustos de Luis."
+    ],
+    "modelo": "groq/openai/gpt-oss-120b"
+  },
+  "estado": "con errores"
+}

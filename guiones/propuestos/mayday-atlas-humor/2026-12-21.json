@@ -1,0 +1,142 @@
+{
+  "fecha": "2026-12-21",
+  "modelo": "openrouter/prime-intellect/intellect-4:free",
+  "ideas": [
+    {
+      "title": "How to Survive a Renaissance Faire Without Buying the $900 Sword",
+      "premise": "Earl teaches you how to survive a Renaissance Faire on a budget and fails at every single step.",
+      "format": "fake_tutorial",
+      "cold_open": "First frame: Earl mid-bite on a giant turkey leg at the faire gate, a purist in a velvet hat staring at him. First line: Step one: do NOT make eye contact with the turkey leg vendor. Too late, he saw me cry.",
+      "beats": [
+        "Step two: admission is forty-five bucks plus a twelve-dollar m'lord fee. I asked what it covers. He said the m'lord. Fair enough.",
+        "Step three: a purist corrects my turkey leg — it's not a drumstick, it's a drumstick, m'lord. I tipped him five dollars for the correction. He tipped me back a glare.",
+        "Step four: the sword guy. Nine hundred dollars, hand-forged by a guy named Dave who also does birthday parties. Comes with a sheath, a certificate, and Dave's number in case it gets feelings.",
+        "Step five: the purist lectured me for an hour about authenticity, then bought two swords. We are not so different, m'lord.",
+        "Step six: I challenged the jousting knight for respect. He charged. My card declined at the ticket booth first — somehow that hurt worse.",
+        "Step seven: the queen offered me a knighthood for four hundred dollars and my turkey leg. I said yes before she finished the sentence. She respected that.",
+        "Final step: buy the sword. It's the only way out — the exit gate charges a fee unless you're armed. Dave waved from the parking lot. He knew."
+      ],
+      "sets": [
+        "faire entrance gate with velvet-hat purist",
+        "turkey leg stand",
+        "sword vendor booth with Dave",
+        "jousting arena",
+        "queen's court throne"
+      ],
+      "topical": "",
+      "why_viral": "Recognizable American weekend ritual, Earl overpays at every step, purists and tourists caricatured equally, and the tutorial escalates to a twist where the sword is the only exit."
+    },
+    {
+      "title": "Rules of the County Fair Midway (Do Not Read Rule 6)",
+      "premise": "Earl reads the fair's laminated rules and breaks every single one before the demolition derby.",
+      "format": "rules",
+      "cold_open": "First frame: a laminated rules sign duct-taped to the funnel cake stand. First line: Rule 1: one funnel cake per customer. I'm gonna need everybody to look away right now.",
+      "beats": [
+        "Rule 2: no climbing the giant slide backwards. I did it for the photo. The slide operator gave me a ribbon for commitment.",
+        "Rule 3: do not feed the prize goldfish to the pig. Too late. The pig has a lawyer now.",
+        "Rule 4: ring toss rings weigh less than they look and more than your wallet. Sixty dollars later I won a goldfish with trust issues.",
+        "Rule 5: do not make eye contact with the basketball carny. I made eye contact. He offered me a family plan.",
+        "Rule 6 is personal: do not bet your truck on the demolition derby. I read it after signing.",
+        "Rule 7: if you read Rule 6, the fair keeps the truck. In related news, Rule 1 exists for a reason — I'm on funnel cake number fourteen."
+      ],
+      "sets": [
+        "fair entrance arch with lights",
+        "funnel cake stand",
+        "midway game row with ring toss",
+        "basketball booth",
+        "demolition derby pit"
+      ],
+      "topical": "",
+      "why_viral": "Rules-of-a-place format with escalating absurd consequences, carnies and customers caricatured equally, and the personal Rule 6 payoff lands as a dry cut."
+    },
+    {
+      "title": "Top 3 Guys at Gate B12 Who've Been Standing Since Yesterday",
+      "premise": "Earl ranks the three types of people who stand up before boarding starts, and he is all three.",
+      "format": "top_list",
+      "cold_open": "First frame: POV from gate B12, Earl standing with backpack already on, ninety minutes early. First line: Boarding starts in ninety minutes and my bag's already on my shoulder like the plane's on fire.",
+      "beats": [
+        "Number three: the guy who forms a single-file line forty minutes early for pre-boarding of a group that doesn't exist. Gate agent says sir, we haven't opened the door. He says then why is the line so short.",
+        "Number two: the guy who stands up every time the gate agent touches the phone. Sir, that was her coffee. Now she's standing too. It's contagious.",
+        "Number one: me. Standing since yesterday, first in line, zone nine ticket, because I paid eighty-nine dollars to pick seat 1A like a king.",
+        "Honorable mention: the guy who claps when the plane lands like the pilot did a backflip. Sir, we taxi'd.",
+        "And that's why they call us gate lice. We prefer early birds."
+      ],
+      "sets": [
+        "gate B12 seating area",
+        "boarding podium",
+        "jet bridge",
+        "overhead bin aisle inside cabin"
+      ],
+      "topical": "",
+      "why_viral": "Airport gate lice is a universally recognized American annoyance, every type caricatured equally, Earl is the fool paying to stand, and the ranking builds to a callback punchline."
+    },
+    {
+      "title": "Earl's Diary: Pumpkin Spice Season, Day 1 to Day 14",
+      "premise": "Earl documents his two-week descent into pumpkin spice everything, one diary page at a time.",
+      "format": "diary",
+      "cold_open": "First frame: close-up of a diary page reading Day 1. First line: Day 1: tried the pumpkin spice latte. Just one. For the bit.",
+      "beats": [
+        "Day 3: bought the candle. Smells like fall, if fall were a candle.",
+        "Day 5: forty gourds on the porch. Mailman asked if I'm starting a farm. I said yes before I knew what yes meant.",
+        "Day 7: fought a woman at the pumpkin patch over the last donut. She had a stroller and no fear. I have a bruise and a donut. We both lost.",
+        "Day 9: pumpkin spice toothpaste. My breath smells like October and regret.",
+        "Day 12: pumpkin spice chili. My stomach called a town hall. It passed a resolution.",
+        "Day 14: I am become pumpkin, destroyer of basic. Actually I'm just out of latte money.",
+        "Day 1: it's August fourteenth and the spice is back. Just one latte. For the bit."
+      ],
+      "sets": [
+        "coffee shop counter with parody logo",
+        "Earl's porch covered in gourds",
+        "pumpkin patch field and donut stand",
+        "kitchen table with spice bottles",
+        "bathroom mirror with toothpaste shot"
+      ],
+      "topical": "",
+      "why_viral": "Day-by-day obsession escalation with a recognizable seasonal ritual, Earl overpays and overcommits, rival patch shoppers caricatured equally, and the ending loops back to Day 1."
+    },
+    {
+      "title": "Fake Ad: ForeverYours Weddings Cake Insurance With a Deposit",
+      "premise": "A wedding insurance ad where every tier escalates until even Earl's own wedding is uninsurable.",
+      "format": "fake_ad",
+      "cold_open": "First frame: a wedding cake collapsing in slow motion, guests gasping. First line: Your cake hit the floor. Breathe. That's what ForeverYours is for.",
+      "beats": [
+        "Bronze covers cake rebuild: same baker, same cake, new price.",
+        "Silver covers bouquet toss injuries. Aunt Deb signed a waiver before catching it. She always does.",
+        "Gold covers the mother-in-law dance. Excluded in all tiers. Both mothers-in-law. We don't take sides, we take deposits.",
+        "PlusOne tier: four hundred dollars per guest, covers their plus-one's plus-one and a stranger they met in the parking lot.",
+        "Family tiers: bride's side gets a tote bag with the groom's side on it, groom's side gets the same tote bag. Equal parts, equal embarrassment.",
+        "ForeverYours: 'til debt do us part. Some restrictions apply. Especially to Uncle Rick."
+      ],
+      "sets": [
+        "wedding venue hall entrance",
+        "cake table",
+        "dance floor",
+        "insurance office with parody logo wall"
+      ],
+      "topical": "",
+      "why_viral": "Wedding industrial complex satire where both families are caricatured equally, prices and exclusions escalate every line, and the ad ends on a dry-cut restrictions disclaimer callback."
+    },
+    {
+      "title": "What if your team-building escape room had a 0% escape rate?",
+      "premise": "Earl's office team-building escape room escalates from fun to chaos in forty-five minutes, and the door was never locked.",
+      "format": "story",
+      "cold_open": "First frame: Earl handcuffed to a radiator inside a pirate room, clock at 44:59. First line: Forty-four minutes, fifty-nine seconds, and Greg from accounting already solved puzzle one without telling anybody.",
+      "beats": [
+        "Waiver wall: fourteen pages. Liability covers emotional damage from mirrors, but not from Greg.",
+        "Greg solved puzzle one solo in four seconds while the rest of us stood around like coat racks.",
+        "Hint button costs ten dollars a minute. I paid sixty. The game master's voice said you're doing great in the tone of a GPS rerouting.",
+        "Bookshelf opens into a second room nobody booked. Someone pulls the fire alarm just to feel something. The alarm is decorative.",
+        "Clock hits zero. Door was unlocked the whole time. Game master forgot to lock it. We still tipped two hundred dollars because it felt rude not to.",
+        "Final frame: waiver wall, page fifteen, freshly printed: we know about the door. Please come again."
+      ],
+      "sets": [
+        "escape room lobby with waiver wall",
+        "pirate room interior",
+        "mad scientist lab behind the bookshelf",
+        "break room with microwave"
+      ],
+      "topical": "",
+      "why_viral": "Corporate team-building is a recognizable American ritual, coworker types caricatured equally, Earl overpays for hints, and the unlocked-door twist with waiver callback lands as a dry cut."
+    }
+  ]
+}

@@ -1,0 +1,675 @@
+{
+  "episode": {
+    "episode_id": "2026-12-21-pumpkin-diary-01-en",
+    "title": "POV: Pumpkin Spice Season Owns Your Diary",
+    "style": "infographic",
+    "part": 1,
+    "parts": 1,
+    "pillar": "comedy",
+    "music": "club",
+    "format": "humor",
+    "captions_style": "karaoke",
+    "loop": true,
+    "viral_ref": "ideas/virales/2026-12-20-earl-00-00-it-s-impossible-to-get-fired-in-japan.md",
+    "experiment": "diario Day1-Day14 de obsesion pumpkin spice con bucle al Day 1; cambio: musica club y coletilla de Gary (secondary)",
+    "exp": {
+      "opening": "absurd_question",
+      "format": "spiral",
+      "ending": "loop",
+      "fact": "none",
+      "length": "free",
+      "pov": "second",
+      "joke": "two_sides",
+      "pace": "fast",
+      "music": "club",
+      "topic": "us_satire",
+      "title": "pov",
+      "cast": "recurring",
+      "upgrade": "none",
+      "camera": "normal",
+      "frame": "none",
+      "hud": "none",
+      "captions": "karaoke",
+      "mix": "quiet",
+      "places": "many"
+    },
+    "characters": [],
+    "claims": [],
+    "sources": [],
+    "protagonist": {
+      "name": "Earl",
+      "goal": "sobrevivir la temporada pumpkin spice con un solo latte"
+    },
+    "promise": {
+      "line": "Just one latte. For the bit.",
+      "payoff": "s10"
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "narration": "What if you fell into pumpkin spice season?",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_homeoffice",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "PUMPKIN SPICE",
+              "hi": "SEASON",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "panic",
+                  "mood": "shock",
+                  "x": 0.36
+                }
+              ],
+              "bg": "toon_homeoffice",
+              "on": "What",
+              "stamp": "DAY 1",
+              "cam": "whip"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "narration": "Day one: you order the pumpkin spice latte. Just one. For the bit.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_coffee",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "LATTE",
+              "hi": "JUST ONE",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "point",
+                  "mood": "happy",
+                  "x": 0.3
+                }
+              ],
+              "bg": "toon_coffee",
+              "on": "Day",
+              "stamp": "PUMPKIN SPICE LATTE",
+              "cam": "orbit"
+            },
+            {
+              "head": "FOR THE",
+              "hi": "BIT",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "shrug",
+                  "mood": "smug",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_coffee",
+              "on": "the",
+              "cam": "crane"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "narration": "Day three: you buy the candle. It smells like fall, if fall were a candle.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_grocery",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SMELLS LIKE",
+              "hi": "FALL",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "cheer",
+                  "mood": "happy",
+                  "x": 0.3
+                }
+              ],
+              "bg": "toon_grocery",
+              "on": "Day",
+              "stamp": "DAY 3",
+              "cam": "orbit"
+            },
+            {
+              "head": "FALL WERE",
+              "hi": "A CANDLE",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "look",
+                  "mood": "smug",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_living",
+              "on": "fall",
+              "cam": "spin"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "narration": "Day five: forty gourds on your porch. The mailman asks if you're starting a farm. You say yes before you know what yes means.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_frontyard",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "FORTY",
+              "hi": "GOURDS",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "stand",
+                  "mood": "shock",
+                  "x": 0.3
+                }
+              ],
+              "bg": "toon_frontyard",
+              "on": "Day",
+              "stamp": "DAY 5",
+              "cam": "whip"
+            },
+            {
+              "head": "STARTING A",
+              "hi": "FARM",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "shrug",
+                  "mood": "confused",
+                  "x": 0.3
+                },
+                {
+                  "type": "mascot",
+                  "who": "gary",
+                  "pose": "talk",
+                  "mood": "smug",
+                  "x": 0.74
+                }
+              ],
+              "bg": "toon_frontyard",
+              "on": "you're",
+              "speaker": "secondary",
+              "line": "As your neighbor, I'm legally concerned.",
+              "cam": "track"
+            },
+            {
+              "head": "YES BEFORE",
+              "hi": "KNOWING",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "cheer",
+                  "mood": "happy",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_frontyard",
+              "on": "yes",
+              "stamp": "FARM OWNER",
+              "cam": "crane"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "narration": "Day seven: you fight a woman at the pumpkin patch over the last donut. She has a stroller and no fear. You have a bruise and a donut. You both lose.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_pumpkinpatch",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "LAST",
+              "hi": "DONUT",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "punch",
+                  "mood": "angry",
+                  "x": 0.3
+                }
+              ],
+              "bg": "toon_pumpkinpatch",
+              "on": "Day",
+              "stamp": "DAY 7",
+              "cam": "track"
+            },
+            {
+              "head": "STROLLER",
+              "hi": "NO FEAR",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "run",
+                  "mood": "scared",
+                  "x": 0.5,
+                  "vs": [
+                    "STROLLER",
+                    "DONUT"
+                  ]
+                }
+              ],
+              "bg": "toon_donutshop",
+              "on": "the",
+              "cam": "dutch"
+            },
+            {
+              "head": "BRUISE",
+              "hi": "AND DONUT",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "facepalm",
+                  "mood": "pain",
+                  "x": 0.5,
+                  "receipt": [
+                    [
+                      "BRUISE",
+                      "1"
+                    ],
+                    [
+                      "DONUT",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "bg": "toon_pumpkinpatch",
+              "on": "have",
+              "stamp": "BOTH LOSE",
+              "cam": "crane"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "narration": "Day nine: pumpkin spice toothpaste. Your breath smells like October and regret.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_bathroom",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "OCTOBER",
+              "hi": "BREATH",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "look",
+                  "mood": "pain",
+                  "x": 0.36
+                }
+              ],
+              "bg": "toon_bathroom",
+              "on": "Day",
+              "stamp": "DAY 9",
+              "cam": "whip"
+            },
+            {
+              "head": "AND",
+              "hi": "REGRET",
+              "graphic": [
+                {
+                  "type": "sfx_words",
+                  "x": 0.5,
+                  "words": [
+                    "OCTOBER",
+                    "REGRET"
+                  ]
+                }
+              ],
+              "bg": "toon_bathroom",
+              "on": "regret",
+              "cam": "spin"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "narration": "Day eleven: pumpkin spice smoothie. The xray says your bones are orange. You are the fall guy.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_hospital",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "ORANGE",
+              "hi": "BONES",
+              "graphic": [
+                {
+                  "type": "xray",
+                  "who": "earl",
+                  "pose": "stand",
+                  "mood": "shock",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_hospital",
+              "on": "Day",
+              "stamp": "DAY 11",
+              "cam": "crane"
+            },
+            {
+              "head": "FALL",
+              "hi": "GUY",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "fall",
+                  "mood": "pain",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_hospital",
+              "on": "You",
+              "stamp": "FALL GUY",
+              "cam": "vertigo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s8",
+        "narration": "Day twelve: pumpkin spice chili. Your stomach calls a town hall. It passes a resolution.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_kitchen",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "TOWN",
+              "hi": "HALL",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "sit",
+                  "mood": "angry",
+                  "x": 0.3
+                }
+              ],
+              "bg": "toon_kitchen",
+              "on": "Day",
+              "stamp": "DAY 12",
+              "cam": "whip"
+            },
+            {
+              "head": "RESOLUTION",
+              "hi": "PASSED",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "cheer",
+                  "mood": "happy",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_kitchen",
+              "on": "It",
+              "stamp": "RESOLUTION PASSED",
+              "cam": "crane"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s9",
+        "narration": "Day fourteen: you are become pumpkin, destroyer of basic. Actually you're just out of latte money at the bank in Ohio.",
+        "framing": true,
+        "pace": "fast",
+        "visual": {
+          "kind": "info",
+          "bg": "toon_bank",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "DESTROYER",
+              "hi": "OF BASIC",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "shrug",
+                  "mood": "bored",
+                  "x": 0.3
+                }
+              ],
+              "bg": "toon_bank",
+              "on": "Day",
+              "stamp": "DAY 14",
+              "cam": "whip"
+            },
+            {
+              "head": "OUT OF",
+              "hi": "LATTE MONEY",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "facepalm",
+                  "mood": "pain",
+                  "x": 0.5,
+                  "vs": [
+                    "SPICE",
+                    "WALLET"
+                  ],
+                  "receipt": [
+                    [
+                      "SPICE",
+                      "ALL"
+                    ],
+                    [
+                      "WALLET",
+                      "EMPTY"
+                    ]
+                  ]
+                }
+              ],
+              "bg": "toon_bank",
+              "on": "out",
+              "stamp": "OHIO",
+              "cam": "dutch"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s10",
+        "narration": "Day one: it's August fourteenth and the spice is back. Just one latte. For the bit,",
+        "framing": true,
+        "pace": "fast",
+        "reveal": true,
+        "visual": {
+          "kind": "info",
+          "bg": "toon_homeoffice",
+          "transition": "cut",
+          "beats": [
+            {
+              "head": "SPICE IS",
+              "hi": "BACK",
+              "graphic": [
+                {
+                  "type": "mascot",
+                  "who": "earl",
+                  "pose": "shrug",
+                  "mood": "smug",
+                  "x": 0.36
+                }
+              ],
+              "bg": "toon_homeoffice",
+              "on": "Day",
+              "stamp": "DAY 1",
+              "cam": "whip"
+            },
+            {
+              "head": "FOR THE",
+              "hi": "BIT",
+              "graphic": [
+                {
+                  "type": "photo",
+                  "x": 0.5
+                }
+              ],
+              "bg": "toon_homeoffice",
+              "on": "one",
+              "cam": "spin"
+            }
+          ]
+        }
+      }
+    ],
+    "variety_exception": "Luis 12-12-2026: máquina en automático, solo humor con Earl (3 vídeos al día)",
+    "upgrades": []
+  },
+  "sets_nuevos": [
+    {
+      "id": "toon_homeoffice",
+      "descripcion": "Escritorio de Earl junto a la ventana; pared frontal con estanteria de libros y lampara, pared izquierda puerta entreabierta al pasillo, pared derecha ventana con calle suburbana arboles y coches aparcados, techo blanco con fluorescente, suelo de madera, diario abierto en la pagina Day 1 sobre el escritorio."
+    },
+    {
+      "id": "toon_coffee",
+      "descripcion": "Cafeteria con mostrador de parodia: logo de calabaza sonriente en el frontal, maquina de espresso humeante, tazas naranjas colgadas, pared izquierda con pizarra de menu Pumpkin Spice, pared derecha ventana al aparcamiento con clientes en cola, puerta trasera con campanilla, techo con lamparas colgantes, suelo de damero naranja y crema."
+    },
+    {
+      "id": "toon_grocery",
+      "descripcion": "Pasillo de supermercado con velas de pumpkin spice en estanterias a ambos lados, pared frontal con cajas registradoras y letrero PARODY MART, pared izquierda neveras iluminadas, pared derecha estanterias de especias hasta el techo, techo con luces de tubo, suelo de linoleo gris, clientes de fondo empujando carros."
+    },
+    {
+      "id": "toon_living",
+      "descripcion": "Salon de Earl: sofa naranja, mesita con la vela pumpkin spice encendida, pared frontal chimenea con repisa de calabazas decorativas, pared izquierda ventana al porche con luz de atardecer, pared derecha cuadro de hojas de otono, techo con lampara de araña apagada, suelo de alfombra beige."
+    },
+    {
+      "id": "toon_frontyard",
+      "descripcion": "Porche y jardin delantero de Earl: escalones del porche flanqueados por cuarenta calabazas de todos los tamanos, puerta principal con corona de especias, ventanas con luces naranjas, valla de madera a la izquierda con Gary el vecino asomado, buzon a la derecha con el cartero de fondo, cesped con hojas caidas, cielo de agosto con nubes."
+    },
+    {
+      "id": "toon_pumpkinpatch",
+      "descripcion": "Campo de calabazas: hileras de calabazas hasta el horizonte, pared frontal de valla de madera con cartel PARODY PATCH, puesto de donuts a la derecha con toldo a rayas, carretillas y pacas de paja, familias rivales cargando carros desbordados, cielo azul con globos de helio de calabaza."
+    },
+    {
+      "id": "toon_donutshop",
+      "descripcion": "Puesto de donuts junto al campo: mostrador de madera con vitrina de donuts glaseados naranja, ultimo donut solitario bajo campana de cristal, letrero PARODY DONUTS, pared trasera de tablones con cuadros de calabazas, techo de lona a rayas, suelo de tierra pisada con marcas de carretilla."
+    },
+    {
+      "id": "toon_bathroom",
+      "descripcion": "Bano de Earl: espejo ovalado sobre lavabo con tubo de pasta pumpkin spice y cepillo apoyados, pared frontal azulejo naranja roto, pared izquierda ducha con cortina de hojas, pared derecha toallero con toalla con olor a octubre, techo con bombilla desnuda, suelo de baldosas agrietadas, reflejo de Earl en el espejo."
+    },
+    {
+      "id": "toon_hospital",
+      "descripcion": "Sala de radiografias: camilla blanca al centro, panel luminoso con radiografia de Earl mostrando huesos de color naranja, pared frontal ventana a la recepcion con enfermeras, pared izquierda maquina de rayos X con luces parpadeantes, pared derecha archivador de historiales, techo con riel de cortina, suelo de linoleo brillante."
+    },
+    {
+      "id": "toon_kitchen",
+      "descripcion": "Cocina de Earl: mesa de madera con frascos de especias pumpkin spice alineados, olla humeante de chili naranja en el fogon, pared frontal ventana al patio con calabazas apiladas, pared izquierda nevera cubierta de imanes de calabaza, pared derecha reloj de pared en forma de hoja, techo con extractor, suelo de linoleo con manchas de chili."
+    },
+    {
+      "id": "toon_bank",
+      "descripcion": "Sucursal bancaria de Ohio: mostrador con cristal antibalas y letrero PARODY BANK, cola de clientes con latte en la mano, pared izquierda cajero automatico con pantalla SALDO INSUFICIENTE, pared derecha puerta giratoria con hojas pegadas, techo con camaras de seguridad, suelo de marmol con huellas naranjas."
+    }
+  ],
+  "errores": [
+    "escena s2 beat 0: stamp es el sello que cae de golpe (2–14 letras: DENIED, APPROVED…), solo 3D",
+    "escena s8 beat 1: stamp es el sello que cae de golpe (2–14 letras: DENIED, APPROVED…), solo 3D",
+    "viral_ref: no encuentro la ficha ideas/virales/2026-12-20-earl-00-00-it-s-impossible-to-get-fired-in-japan.md (y su .json): analízala antes con viral-analyze.yml",
+    "exp.cast recurring: un personaje fijo dice su coletilla tal cual en una escena con speaker = él: {\"secondary\": \"As your neighbor, I'm legally concerned.\", \"grandma\": \"Back in my day, we had nothing, and we liked it.\", \"cop\": \"License, registration, and vibes.\", \"boss\": \"Let's circle back on that.\", \"cashier\": \"Paper or plastic, sweetie?\", \"dad\": \"Do you think money grows on trees?\", \"mom\": \"I'm not mad. I'm disappointed.\", \"mocker\": \"Bro, I'm literally crying.\"}",
+    "exp.ending loop: la última frase se queda a medias para que la primera la termine (acaba en «…which is why», «…and that's how», «because» o «—», sin punto final)",
+    "scenes[4] (s5).visual: 15 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "scenes[6] (s7).visual: 12 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "scenes[8] (s9).visual: 12 palabras sin cambiar de titular (máximo 11; añade un beat)",
+    "scenes[9] (s10).visual.beats[1].graphic[0].url: solo https de fuentes con licencia clara (Wikimedia Commons, NASA, NOAA, NTSB, LOC, DVIDS, .mil/.gov de EE. UU.)",
+    "scenes[9] (s10).visual.beats[1].graphic[0].license: Public domain, CC0, CC BY o CC BY-SA (comprobada en la página de la foto)",
+    "scenes[9] (s10).visual.beats[1].graphic[0].credit obligatorio (autor/organismo tal como lo pide la licencia)",
+    "scenes[9] (s10).visual: 15 palabras sin cambiar de titular (máximo 11; añade un beat)"
+  ],
+  "modelo": "openrouter/prime-intellect/intellect-4:free",
+  "intentos": 2,
+  "idea": {
+    "title": "Earl's Diary: Pumpkin Spice Season, Day 1 to Day 14",
+    "premise": "Earl documents his two-week descent into pumpkin spice everything, one diary page at a time.",
+    "format": "diary",
+    "cold_open": "First frame: close-up of a diary page reading Day 1. First line: Day 1: tried the pumpkin spice latte. Just one. For the bit.",
+    "beats": [
+      "Day 3: bought the candle. Smells like fall, if fall were a candle.",
+      "Day 5: forty gourds on the porch. Mailman asked if I'm starting a farm. I said yes before I knew what yes meant.",
+      "Day 7: fought a woman at the pumpkin patch over the last donut. She had a stroller and no fear. I have a bruise and a donut. We both lost.",
+      "Day 9: pumpkin spice toothpaste. My breath smells like October and regret.",
+      "Day 12: pumpkin spice chili. My stomach called a town hall. It passed a resolution.",
+      "Day 14: I am become pumpkin, destroyer of basic. Actually I'm just out of latte money.",
+      "Day 1: it's August fourteenth and the spice is back. Just one latte. For the bit."
+    ],
+    "sets": [
+      "coffee shop counter with parody logo",
+      "Earl's porch covered in gourds",
+      "pumpkin patch field and donut stand",
+      "kitchen table with spice bottles",
+      "bathroom mirror with toothpaste shot"
+    ],
+    "topical": "",
+    "why_viral": "Day-by-day obsession escalation with a recognizable seasonal ritual, Earl overpays and overcommits, rival patch shoppers caricatured equally, and the ending loops back to Day 1."
+  },
+  "por_que": "Formato de diario día a día donde la obsesión por el pumpkin spice crece en cada entrada hasta una consecuencia física ridícula, aprovechando un gesto cotidiano (el amor americano por el pumpkin spice).",
+  "revisor": {
+    "nota": 5,
+    "problemas": [
+      "No hay remate claro en cada frase; varios enunciados son descriptivos sin un punchline contundente.",
+      "La consecuencia no crece de forma física y cada vez más absurda; el \"convertirse en calabaza\" es más metafórico que tangible.",
+      "Falta la reacción desproporcionada de alguna institución o personaje secundario (ej. FBI, vecino, cura) que Luis valora.",
+      "El final vuelve al inicio sin una conclusión física absurda que cierre el bucle de forma impactante.",
+      "El estilo es algo plano; no se percibe la mecánica de chiste distinta en cada escena que Luis busca."
+    ],
+    "arreglos": [
+      "Agregar un remate al final de cada escena, por ejemplo: \"Day three: la vela huele a otoño, pero también a la alarma de incendios del vecino\".",
+      "Incrementar la exageración física: que la casa se cubra de espuma de calabaza, que el coche se convierta en una calabaza con ruedas, etc.",
+      "Introducir un personaje secundario que reaccione desproporcionadamente, como el vecino que llama al FBI por \"contaminación de temporada\" o el barista que empieza una secta del \"Culto al Pumpkin Spice\".",
+      "Hacer que la consecuencia final sea una escena física absurda: Earl se transforma en una calabaza gigante que bloquea la autopista de Ohio, provocando un atasco de camiones de mudanza y la intervención del Departamento de Seguridad Nacional.",
+      "Mantener la estructura de \"Day X\" pero cerrar con un punchline que cierre el bucle: \"Day fourteen: la calabaza gigante se derrite bajo el sol de agosto y el único que sobrevive es el barista, que ahora vende \"latte de rescate\"\"."
+    ],
+    "modelo": "groq/openai/gpt-oss-120b"
+  },
+  "estado": "con errores"
+}
