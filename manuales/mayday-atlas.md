@@ -20,8 +20,8 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
 ## Calendario (Luis, 12-12-2026: máquina en automático)
 
 - **Solo humor con Earl** hasta nuevo aviso. **3 vídeos al día**, salidas a las **19:00, 21:30 y 00:00** (Madrid).
-- Producción: la hace Claude (tareas programadas «Mayday Atlas – humor»), ~2 h 30 min antes de cada salida, partiendo de las ideas de
-  `guiones/propuestos/mayday-atlas-humor/` y con escenarios 3D nuevos para cada historia.
+- Producción: la hace Claude (tareas programadas «Mayday Atlas – humor»), ~2 h 30 min antes de cada salida, con idea y guion escritos por Claude (Luis, 21-12-2026: «los guiones los generas tú»;
+  las ideas de las IAs gratuitas de `guiones/propuestos/mayday-atlas-humor/` ya no son el punto de partida) y con escenarios 3D nuevos para cada historia.
 - **Aprobación por defecto:** cada vídeo se programa a su hora y se avisa a Luis al móvil; si responde «no» antes de la hora, no sale.
 - YouTube: Buffer gratis sube 2 Shorts al día; el 3.º va por la API de YouTube (privado hasta que Google audite el proyecto).
 

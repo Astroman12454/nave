@@ -32,3 +32,12 @@ Lo leen todos los bots antes de cada tarea. Solo lo edita Claude.
 ## Problemas
 - ...
 ```
+
+## Quién escribe los guiones (Luis, 21-12-2026)
+
+- **Claude escribe todos los guiones** de los dos canales: los vídeos de verdad (YouTube, TikTok e Instagram) en sus producciones y los
+  de prueba (solo TikTok e Instagram) en la tarea diaria «Guiones de las pruebas», que los deja en `episodes/cola/` de cada canal.
+- Las IAs gratuitas y ChatGPT **no escriben ideas, premisas ni guiones**. Bots en pausa: Ideas de humor y Sala de guionistas
+  (`.github/workflows/diario.yml`). Siguen: Explorador, Analista y Estadístico (datos, no guiones).
+- `guiones/propuestos/` queda como archivo. El banco `mayday-atlas-humor/foco-us_satire.json` (escrito por Claude, aprobado por Luis)
+  sí sirve como lista de ideas.

@@ -9,7 +9,7 @@ El terror creepypasta queda archivado (abajo, solo como referencia).
 | --- | --- |
 | Luis | Aprueba. Con la aprobación por defecto, un vídeo sale salvo que diga «no» |
 | Claude | **Produce**: elige la idea, escribe el episodio, construye escenarios, renderiza, revisa el QA, publica y avisa a Luis (como en Mayday Atlas) |
-| ChatGPT (subjefe) | **Propone**: cada pasada deja ideas y un guion de humor con Rocco en `guiones/propuestos/orynax/`. No escribe en el repo de ORYNAX, no renderiza ni publica |
+| ChatGPT (subjefe) | Desde el 21-12-2026 **ya no propone ideas ni guiones** (Luis: los guiones los escribe Claude, también los de las pruebas de TikTok e Instagram). Antes dejaba ideas y un guion en `guiones/propuestos/orynax/`. No escribe en el repo de ORYNAX, no renderiza ni publica |
 | Bots | Explorador: virales de humor animado para ORYNAX. Analista y Estadístico: igual que en Mayday Atlas |
 
 ## Rocco

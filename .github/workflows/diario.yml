@@ -49,7 +49,8 @@ jobs:
             episodes
             CLAUDE.md
       - name: Ideas de humor (Earl)
-        if: steps.parar.outputs.parada != '1'
+        # EN PAUSA (Luis, 21-12-2026: «a partir de ahora los guiones los generas tú (Claude); las IAs gratis no hacen buenos guiones»). Para volver a encenderlo: quita «false &&».
+        if: false && steps.parar.outputs.parada != '1'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -60,7 +61,8 @@ jobs:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
         run: python bots/ideas_humor.py
       - name: Sala de guionistas de Earl (juez + guionista + revisor)
-        if: steps.parar.outputs.parada != '1'
+        # EN PAUSA (Luis, 21-12-2026: «a partir de ahora los guiones los generas tú (Claude); las IAs gratis no hacen buenos guiones»). Para volver a encenderlo: quita «false &&».
+        if: false && steps.parar.outputs.parada != '1'
         continue-on-error: true
         timeout-minutes: 35
         env:

@@ -10,7 +10,7 @@ Mayday Atlas en automático desde el 12-12-2026: cada vídeo se programa y avisa
 | --- | --- | --- |
 | 1 | Luis | Aprobación final («publica» / «rechaza») desde el móvil |
 | 2 | Claude | Cerebro: revisa informes, aprueba guiones, mantiene `manuales/` y `controles/` |
-| 3 | ChatGPT (Codex, en el Mac) | Subjefe: revisa a los bots entre revisiones de Claude y propone ideas y guiones de humor para ORYNAX (Rocco) |
+| 3 | ChatGPT (Codex, en el Mac) | Subjefe: revisa a los bots entre revisiones de Claude y ya no escribe ideas ni guiones (21-12-2026: los guiones los escribe Claude) |
 | 4 | Bots | Explorador, Analista, Ideas de humor, Estadístico (objetivos y ánimo), Guionista Mayday Atlas (en pausa) |
 
 ## Estructura
