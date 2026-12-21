@@ -12,7 +12,14 @@ pytestmark = pytest.mark.skipif(not (MOTOR / "cutaway").exists(), reason="sin el
 
 
 def _episodio_nuevo(gh):
-    ep = gh.episodios_humor(1)[0]
+    for cand in gh.episodios_humor(8):   # 21-12-2026: el motor endurece normas (diálogo contado → `says`); vale el 1.º que aún pasa
+        ep, nuevos = _preparar(gh, cand)
+        if gh.validar(ep, nuevos) == []:
+            return ep, nuevos
+    return ep, nuevos
+
+
+def _preparar(gh, ep):
     s = json.dumps(ep)
     nombres = sorted({b["bg"] for sc in ep["scenes"] for b in sc["visual"]["beats"] if b.get("bg", "").startswith("toon_")}, key=len, reverse=True)
     for i, n in enumerate(nombres):
@@ -182,3 +189,14 @@ def test_arreglar_quita_sello_largo_foto_sin_url_y_viral_ref_inexistente():
     assert "stamp" not in b0 and "graphic" not in b0
     assert b1["stamp"] == "DENIED" and b1["graphic"] == [{"type": "mascot"}]
     assert "viral_ref" not in ep
+
+
+def test_cam_inventada_y_extras_fuera_del_3d_se_arreglan():
+    import guionista_humor as gh
+    bs = [{"bg": "toon_gym", "cam": "shake"}, {"bg": "toon_gym", "cam": "glide right"}, {"bg": "toon_gym", "cam": "zoom punch"},
+          {"bg": "toon_gym", "cam": "zoom punch", "insert": {"x": 1}}, {"bg": "toon_gym", "cam": "Orbit", "extras": ["a"]},
+          {"bg": "office", "extras": ["a"]}]
+    for b in bs:
+        gh.limpiar_cam(b)
+    assert "cam" not in bs[0] and bs[1]["cam"] == "track" and "cam" not in bs[2] and bs[3]["cam"] == "crash"
+    assert bs[4]["cam"] == "orbit" and bs[4]["extras"] == ["a"] and "extras" not in bs[5]

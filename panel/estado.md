@@ -10,10 +10,11 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 | ChatGPT · subjefe | 🔴 Sin ningún informe (más de dos semanas); sin ideas de ORYNAX desde el 16-12 — revisar el Mac | — |
 | Estadístico | OK | 2026-12-21 00:42 ✓ (ánimo 🙂 22,2 %) |
 | Ideas de humor | OK | 2026-12-21 00:45 ✓ (6 ideas + 2 de Claude, de Navidad) |
-| Sala de guionistas (Earl) | 🟠 0/3 a las 01:07 (sello largo, viral_ref copiado, titulares de >11 palabras, IA sin cuota); arreglado lo mecánico a las 08:40 (`limpiar_rotulos`, sin `viral_ref`, gary→secondary) | 2026-12-21 01:07 ✓ (0/3) |
+| Sala de guionistas (Earl) | 🟠 0/3 a las 01:07; arreglado lo mecánico a las 08:40 (`limpiar_rotulos`, sin `viral_ref`, gary→secondary) y a las 13:40 (`limpiar_cam`, `extras` fuera del 3D, diálogo en estilo directo con `says`) | 2026-12-21 01:07 ✓ (0/3) |
 
 ## Vídeos del día (humor)
 
+- 21-12 (13:45) · Pruebas: **ORYNAX 13:00 y Earl 14:00 con la ronda 1/4 de guion fallida** (Earl: otra vez falta `reveal` con `beat_pause`; ORYNAX: JSON roto y `viral_ref` a ficha inexistente; Gemini 3.5 con 503). Earl 00:00 gimnasio ✓. Por producir: ORYNAX 18:00, 20:30, 23:00 · Earl 19:00, 21:30, 00:00. Buffer no consultado (API casi agotada).
 - 🔴 21-12 (08:45) · **API de Buffer casi agotada: 65 de 3.000 peticiones para 3 días y 7 h** (se renueva el 24-12 hacia las 16:45). Si se acaba, fallan las publicaciones y comprobaciones de GitHub.
 - 20-12 · Earl: 19:00 lotería (salió tarde, 21:26; IG y YouTube ✓, **TikTok en error**: «media con retraso, reintentar»), 21:30 pueblo del botón ✓ (3 redes), 00:00 gimnasio imposible de cancelar ✓ (3 redes). Pruebas 14:00, 16:00 y 18:00 **perdidas** (guion inválido: falta `reveal` con `beat_pause` + IA sin cuota).
 - 20-12 · ORYNAX: 18:00 galleta ✓, **20:30 DMV no salió** (render fallido 4 veces: MP4 de 43 MB, hoja de planos…), 23:00 cheque ✓. Pruebas: 13:00 ✓, 15:00 y 17:00 no salieron (rondas fallidas).

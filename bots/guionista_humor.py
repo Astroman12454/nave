@@ -151,6 +151,9 @@ REGLAS QUE EL VALIDADOR COMPRUEBA (si fallas una, el guion se rechaza):
 - Escenarios: todos NUEVOS y de esta historia, con nombre "toon_<sitio>" (y variantes "toon_<sitio>_<algo>"). No uses ninguno de estos ya usados: {usados}.
   Describe cada escenario nuevo COMPLETO en 3D (las 4 paredes, techo y lo que se ve por las ventanas; exteriores en todas direcciones).
 - Chistes propios de ESTA historia: no copies gags de los ejemplos ni de las normas. Prohibidos por repetidos: {gastados}.
+- Si habla alguien que sale en plano (cajera, policía, jefe, familia…), NUNCA lo cuentes («the cashier asks…», «mom says that…»): su frase va
+  en estilo directo dentro de la narración de la escena, que lleva "says": [{{"who": "<cashier|cop|boss|…>", "text": "<su frase exacta>"}}] (trozo EXACTO de narration; tiene que salir en esa escena con su mascota "who"; mascotas nunca).
+- "cam" solo de esta lista o nada (cámara quieta en la mitad de los beats): {cams}. Nada de «shake», «zoom», «pan» ni «glide».
 - Cada ≤11 palabras de narración cambia el titular (un beat nuevo); cada beat menos el primero lleva "on": la palabra de la narración donde empieza, en orden.
 - Beats: "head" y "hi" en MAYÚSCULAS (≤14 caracteres cada uno), "graphic": {{"type": "mascot", "who": "earl", "pose": …, "mood": …, "x": 0.36}}, "bg", "cam".
   Poses: {poses}. Moods: {moods}. Cámaras (varía en cada beat): {cams}. Un plano nuevo cambia de escenario u objeto, no solo de cámara.
@@ -304,6 +307,31 @@ def limpiar_rotulos(b: dict) -> None:
             b.pop("graphic")
 
 
+CAMS = {"orbit", "vertigo", "crane", "dutch", "whip", "crash", "push", "spin", "track", "face"}
+CAM_ALIAS = {"pan": "track", "glide": "track", "slide": "track", "dolly": "track", "follow": "track", "tracking": "track",
+             "whip_pan": "whip", "whippan": "whip", "swish": "whip", "rotate": "orbit", "circle": "orbit", "arc": "orbit",
+             "tilt": "dutch", "jib": "crane", "rise": "crane", "boom": "crane", "dolly_zoom": "vertigo", "zoom": "push",
+             "zoom_in": "push", "push_in": "push", "zoom_punch": "crash", "punch": "crash", "punch_in": "crash"}
+
+
+def limpiar_cam(b: dict) -> None:
+    """21-12-2026: en las pruebas de Earl de las 14:00 la IA escribió `cam` «shake», «zoom punch», «glide right» en 5 de 7
+    intentos (el motor solo tiene orbit, vertigo, crane, dutch, whip, crash, push, spin, track, face). Se traduce al que existe
+    o se quita (cámara quieta: el motor la quiere quieta en la mitad de los beats); crash/push solo con `insert`.
+    `extras` solo vale en escenarios 3D (toon_*)."""
+    if "cam" in b:
+        v = re.sub(r"[\s-]+", "_", str(b["cam"]).strip().lower())
+        v = v if v in CAMS else CAM_ALIAS.get(v) or CAM_ALIAS.get(re.sub(r"_(left|right|up|down|in|out)$", "", v))
+        if v in ("crash", "push") and not b.get("insert"):
+            v = None
+        if v:
+            b["cam"] = v
+        else:
+            b.pop("cam")
+    if "extras" in b and not str(b.get("bg", "")).startswith("toon_"):
+        b.pop("extras")
+
+
 def limpiar_narracion(t: str) -> str:
     """Guiones y símbolos sueltos («—», «-», «&») son tokens sin letras para el validador: pasan a coma o a «and»."""
     t = re.sub(r"\s+&\s+", " and ", t)
@@ -349,6 +377,7 @@ def arreglar(ep: dict, exp: dict | None = None) -> dict:
             limpiar_atmos(b)
             limpiar_drop(b)
             limpiar_rotulos(b)
+            limpiar_cam(b)
     ep.pop("viral_ref", None)   # la sala no recrea virales: la IA copia el viral_ref del ejemplo (21-12-2026: 2 de 3 borradores)
     if not isinstance(ep.get("experiment"), str) or not 8 <= len(ep["experiment"]) <= 140:
         partes = [f"{k} {v}" for k, v in exp.items() if k in ("opening", "format", "ending", "changed") and v]
