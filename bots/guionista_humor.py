@@ -285,6 +285,25 @@ def limpiar_drop(b: dict) -> None:
         b.pop("drop")
 
 
+WHO_ALIAS = {"gary": "secondary", "neighbor": "secondary", "neighbour": "secondary"}
+
+
+def limpiar_rotulos(b: dict) -> None:
+    """21-12-2026: 6 de los 22 errores de la sala eran `stamp` de frases largas («DO NOT READ RULE 6») y fotos sin url ni
+    licencia (el humor no lleva fotos reales). El sello solo vale con 2–14 letras; lo demás se quita sin gastar intento."""
+    st = b.get("stamp")
+    if st is not None and not (isinstance(st, str) and 2 <= len(st.strip()) <= 14):
+        b.pop("stamp")
+    g = b.get("graphic")
+    for m in (g if isinstance(g, list) else [g]):   # 21-12-2026: el motor rechaza who «gary» (saldría un muñeco plano)
+        if isinstance(m, dict) and m.get("type") == "mascot" and str(m.get("who", "")).lower() in WHO_ALIAS:
+            m["who"] = WHO_ALIAS[str(m["who"]).lower()]
+    if isinstance(g, list):
+        g[:] = [x for x in g if not (isinstance(x, dict) and x.get("type") == "photo" and not x.get("url"))]
+        if not g:
+            b.pop("graphic")
+
+
 def limpiar_narracion(t: str) -> str:
     """Guiones y símbolos sueltos («—», «-», «&») son tokens sin letras para el validador: pasan a coma o a «and»."""
     t = re.sub(r"\s+&\s+", " and ", t)
@@ -329,6 +348,8 @@ def arreglar(ep: dict, exp: dict | None = None) -> dict:
         for b in ((sc.get("visual") or {}).get("beats") or []):
             limpiar_atmos(b)
             limpiar_drop(b)
+            limpiar_rotulos(b)
+    ep.pop("viral_ref", None)   # la sala no recrea virales: la IA copia el viral_ref del ejemplo (21-12-2026: 2 de 3 borradores)
     if not isinstance(ep.get("experiment"), str) or not 8 <= len(ep["experiment"]) <= 140:
         partes = [f"{k} {v}" for k, v in exp.items() if k in ("opening", "format", "ending", "changed") and v]
         ep["experiment"] = ("Plan del motor: " + ", ".join(partes))[:140] if partes else "Humor: espiral de giros absurdos"

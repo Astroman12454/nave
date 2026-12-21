@@ -8,12 +8,15 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 | Analista | OK | 2026-12-20 09:12 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe (más de dos semanas); sin ideas de ORYNAX desde el 16-12 — revisar el Mac | — |
-| Estadístico | OK | 2026-12-20 00:12 ✓ (ánimo 🙂 20,3 %) |
-| Ideas de humor | OK | 2026-12-20 00:18 ✓ (6 ideas + 2 de Claude) |
-| Sala de guionistas (Earl) | 🟠 0/3 a las 00:45 (stage que falta, JSON roto, frases largas); arreglado a las 08:40 (`poner_stages`, json_repair) | 2026-12-20 00:45 ✓ (0/3) |
+| Estadístico | OK | 2026-12-21 00:42 ✓ (ánimo 🙂 22,2 %) |
+| Ideas de humor | OK | 2026-12-21 00:45 ✓ (6 ideas + 2 de Claude, de Navidad) |
+| Sala de guionistas (Earl) | 🟠 0/3 a las 01:07 (sello largo, viral_ref copiado, titulares de >11 palabras, IA sin cuota); arreglado lo mecánico a las 08:40 (`limpiar_rotulos`, sin `viral_ref`, gary→secondary) | 2026-12-21 01:07 ✓ (0/3) |
 
 ## Vídeos del día (humor)
 
+- 🔴 21-12 (08:45) · **API de Buffer casi agotada: 65 de 3.000 peticiones para 3 días y 7 h** (se renueva el 24-12 hacia las 16:45). Si se acaba, fallan las publicaciones y comprobaciones de GitHub.
+- 20-12 · Earl: 19:00 lotería (salió tarde, 21:26; IG y YouTube ✓, **TikTok en error**: «media con retraso, reintentar»), 21:30 pueblo del botón ✓ (3 redes), 00:00 gimnasio imposible de cancelar ✓ (3 redes). Pruebas 14:00, 16:00 y 18:00 **perdidas** (guion inválido: falta `reveal` con `beat_pause` + IA sin cuota).
+- 20-12 · ORYNAX: 18:00 galleta ✓, **20:30 DMV no salió** (render fallido 4 veces: MP4 de 43 MB, hoja de planos…), 23:00 cheque ✓. Pruebas: 13:00 ✓, 15:00 y 17:00 no salieron (rondas fallidas).
 - 20-12 (13:45) · Hoy manda recrear virales (6 fichas listas en el motor). Pruebas: ORYNAX 13:00 programada; **Earl 14:00 ronda 1/4 fallida** (falta `reveal: true`, IA sin cuota), probablemente perdida. Por producir: ORYNAX 18:00, 20:30, 23:00 · Earl 19:00, 21:30, 00:00 · resto de pruebas. ⚠️ API de Buffer casi agotada (231/3.000 en 30 días).
 - 19-12 · Earl: 19:00 vuelo a Vegas ✓, 21:30 seta brillante ✓, 00:00 perrito de gasolinera ✓ (3 redes cada uno, enviados en Buffer). Pruebas: 14:00 y 16:00 **perdidas** (guion inválido en 7 intentos), 18:00 «space Wi-Fi» ✓ (IG y TikTok, 3.er intento).
 - 19-12 · ORYNAX: 18:00 Button King ✓, 20:30 multa del camino de entrada ✓, 23:00 perrito de gasolinera ✓ (3 redes). Pruebas: 13:00 ✓, 15:00 solo TikTok (IG «stuck processing»), 17:00 programada sin confirmar.

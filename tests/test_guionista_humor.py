@@ -21,6 +21,11 @@ def _episodio_nuevo(gh):
     ep["episode_id"] = "2099-01-01-test-earl-01-en"
     ep["exp"] = {"camera": "normal", "frame": "none", "hud": "none", "captions": "karaoke", **ep["exp"]}   # piezas posteriores al episodio
     nuevos = [f"toon_zz{i}" for i in range(len(nombres))]
+    for sc in ep["scenes"]:   # ejemplos anteriores al 21-12 con who «gary»: lo arregla el bot como a la IA
+        for b in sc["visual"]["beats"]:
+            gh.limpiar_rotulos(b)
+            if ep["exp"].get("cast") == "solo" and isinstance(b.get("graphic"), list):
+                b["graphic"] = [g for g in b["graphic"] if not (isinstance(g, dict) and g.get("who") == "secondary")]
     gh.poner_stages(ep, gh.validar(ep, nuevos))   # escenario renombrado: la acción narrada ya no la «enseña» el sitio (motor 19-12)
     return ep, nuevos
 
@@ -164,3 +169,16 @@ def test_json_con_coma_que_falta_dentro_de_una_linea():
     from comun import json_ia
     roto = '{"episode": {"scenes": [{"id": "s1" "narration": "hi"}]}, "sets_nuevos": []}'
     assert json_ia(roto, reparar=True)["episode"]["scenes"][0]["id"] == "s1"
+
+
+def test_arreglar_quita_sello_largo_foto_sin_url_y_viral_ref_inexistente():
+    import guionista_humor as G
+    ep = {"viral_ref": "ideas/virales/no-existe-nunca.md",
+          "scenes": [{"id": "s1", "narration": "Hi.", "visual": {"beats": [
+              {"stamp": "DO NOT READ RULE 6", "graphic": [{"type": "photo", "x": 0.5}]},
+              {"stamp": "DENIED", "graphic": [{"type": "mascot"}, {"type": "photo"}]}]}}]}
+    G.arreglar(ep)
+    b0, b1 = ep["scenes"][0]["visual"]["beats"]
+    assert "stamp" not in b0 and "graphic" not in b0
+    assert b1["stamp"] == "DENIED" and b1["graphic"] == [{"type": "mascot"}]
+    assert "viral_ref" not in ep
