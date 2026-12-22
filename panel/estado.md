@@ -4,16 +4,17 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | OK | 2026-12-20 09:10 ✓ |
-| Analista | OK | 2026-12-20 09:12 ✓ (6 vídeos) |
+| Explorador | OK | 2026-12-21 09:54 ✓ (20 virales) |
+| Analista | OK | 2026-12-21 09:57 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
-| ChatGPT · subjefe | 🔴 Sin ningún informe (más de dos semanas); sin ideas de ORYNAX desde el 16-12 — revisar el Mac | — |
-| Estadístico | OK | 2026-12-21 00:42 ✓ (ánimo 🙂 22,2 %) |
-| Ideas de humor | OK | 2026-12-21 00:45 ✓ (6 ideas + 2 de Claude, de Navidad) |
-| Sala de guionistas (Earl) | 🟠 0/3 a las 01:07; arreglado lo mecánico a las 08:40 (`limpiar_rotulos`, sin `viral_ref`, gary→secondary) y a las 13:40 (`limpiar_cam`, `extras` fuera del 3D, diálogo en estilo directo con `says`) | 2026-12-21 01:07 ✓ (0/3) |
+| ChatGPT · subjefe | 🔴 Sin ningún informe nunca; desde el 21-12 ya no escribe ideas ni guiones — revisar el Mac | — |
+| Estadístico | OK | 2026-12-22 03:13 ✓ (ánimo 🙂 23,8 %) |
+| Ideas de humor | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 00:45 ✓ |
+| Sala de guionistas (Earl) | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 15:31 ✓ |
 
 ## Vídeos del día (humor)
 
+- 22-12 (08:45) · **Ayer salieron los 6 vídeos de verdad** (Earl: Super Bowl, hash browns, discoteca; ORYNAX: ascensor, lavadero, árbol) **+ 2 recreaciones de Earl de madrugada** (tailgate, reunión). Pruebas: Earl 2/3 (pollo 16:00 perdido: revisión visual + 429), ORYNAX 3/3 programadas tarde (pizza 13:00 sin confirmar). Hoy: Earl 19:00 Papá Noel programado; guiones de prueba a las 09:12. API de Buffer otra vez con margen (1.790/día). ⚠️ 4 Shorts de YouTube por Buffer en 24 h (vigilar el de las 18:57).
 - 21-12 (13:45) · Pruebas: **ORYNAX 13:00 y Earl 14:00 con la ronda 1/4 de guion fallida** (Earl: otra vez falta `reveal` con `beat_pause`; ORYNAX: JSON roto y `viral_ref` a ficha inexistente; Gemini 3.5 con 503). Earl 00:00 gimnasio ✓. Por producir: ORYNAX 18:00, 20:30, 23:00 · Earl 19:00, 21:30, 00:00. Buffer no consultado (API casi agotada).
 - 🔴 21-12 (08:45) · **API de Buffer casi agotada: 65 de 3.000 peticiones para 3 días y 7 h** (se renueva el 24-12 hacia las 16:45). Si se acaba, fallan las publicaciones y comprobaciones de GitHub.
 - 20-12 · Earl: 19:00 lotería (salió tarde, 21:26; IG y YouTube ✓, **TikTok en error**: «media con retraso, reintentar»), 21:30 pueblo del botón ✓ (3 redes), 00:00 gimnasio imposible de cancelar ✓ (3 redes). Pruebas 14:00, 16:00 y 18:00 **perdidas** (guion inválido: falta `reveal` con `beat_pause` + IA sin cuota).
