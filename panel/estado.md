@@ -4,16 +4,17 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | OK | 2026-12-22 09:54 ✓ (virales de 2 canales) |
+| Explorador | OK | 2026-12-22 09:54 ✓ (virales de 2 canales; hoy a las ~09:54) |
 | Analista | OK | 2026-12-22 09:55 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe nunca; desde el 21-12 ya no escribe ideas ni guiones — revisar el Mac | — |
-| Estadístico | OK | 2026-12-22 03:13 ✓ (ánimo 🙂 23,8 %) |
+| Estadístico | OK | 2026-12-23 01:34 ✓ (ánimo 😊 25,7 %) |
 | Ideas de humor | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 00:45 ✓ |
 | Sala de guionistas (Earl) | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 15:31 ✓ |
 
 ## Vídeos del día (humor)
 
+- 23-12 (08:45) · Ayer salieron **5 de 6 vídeos de verdad**: Earl Papá Noel (YouTube rebotó en Buffer por el tope y salió por la API) y armadura en Times Square ✓; 🔴 **Earl 00:00 timbre con cámara NO salió** (QA «tramo quieto» 1,13 s, 4 intentos). ORYNAX bingo ✓, colchones ✓, Papá Noel del centro comercial IG/TikTok ✓ y YouTube reprogramado sin enlace. Pruebas: Earl 3/3 y ORYNAX 3/3 + 1 extra (perritos rechazado por QA, entró el banco). Hashtags viejos de Earl ya quitados por Luis.
 - 22-12 (13:45) · **Cadena de pruebas funcionando**: Earl 14:00 colchón y 16:00 pickleball programadas (el 1.er guion de pickleball falló en el render y entró el siguiente solo), 18:00 renderizándose; ORYNAX 13:00 y 15:00 programadas, 17:00 renderizándose. Earl 19:00 Papá Noel programado (3.er Short de YouTube por Buffer en 24 h: vigilar). ⚠️ Las pruebas de Earl salen con hashtags viejos `#DisasterStory #Documentary` (propuesto a Luis).
 - 22-12 (08:45) · **Ayer salieron los 6 vídeos de verdad** (Earl: Super Bowl, hash browns, discoteca; ORYNAX: ascensor, lavadero, árbol) **+ 2 recreaciones de Earl de madrugada** (tailgate, reunión). Pruebas: Earl 2/3 (pollo 16:00 perdido: revisión visual + 429), ORYNAX 3/3 programadas tarde (pizza 13:00 sin confirmar). Hoy: Earl 19:00 Papá Noel programado; guiones de prueba a las 09:12. API de Buffer otra vez con margen (1.790/día). ⚠️ 4 Shorts de YouTube por Buffer en 24 h (vigilar el de las 18:57).
 - 21-12 (13:45) · Pruebas: **ORYNAX 13:00 y Earl 14:00 con la ronda 1/4 de guion fallida** (Earl: otra vez falta `reveal` con `beat_pause`; ORYNAX: JSON roto y `viral_ref` a ficha inexistente; Gemini 3.5 con 503). Earl 00:00 gimnasio ✓. Por producir: ORYNAX 18:00, 20:30, 23:00 · Earl 19:00, 21:30, 00:00. Buffer no consultado (API casi agotada).
