@@ -11,7 +11,7 @@
 
 ## Encontrado
 - **Los 12 huecos de hoy están programados** (6 por canal), pero las dos producciones del lote tropezaron esta mañana:
-  - **Earl:** los 6 `auto-produce` acabaron en fallo: **Buffer devolvió HTTP 401** (token caducado) al publicar IG y TikTok (09:39–09:06 UTC). YouTube
+  - **Earl:** los 6 `auto-produce` acabaron en fallo: **Buffer devolvió HTTP 401** (token caducado) al publicar IG y TikTok (08:39–09:06 UTC). YouTube
     sí salió por la API directa (19:00 [Xr9F8OFGCNY](https://youtube.com/shorts/Xr9F8OFGCNY), 21:30 [djQsS0ZVHj8](https://youtube.com/shorts/djQsS0ZVHj8),
     00:00 [h1b0qwOxzKk](https://youtube.com/shorts/h1b0qwOxzKk)). Después alguien reconectó Buffer (comprobación de conexión verde a las 11:19) y
     los 12 posts de IG/TikTok se crearon entre las 10:10 y las 11:06; ahora están en `scheduled`. El paso «Apuntar en _produced.json» también falló en los 6.
