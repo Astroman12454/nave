@@ -8,12 +8,13 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 | Analista | OK | 2026-12-24 09:54 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe nunca; desde el 21-12 ya no escribe ideas ni guiones — revisar el Mac | — |
-| Estadístico | OK | 2026-12-24 01:31 ✓ (ánimo 😊 26,9 %) |
+| Estadístico | OK | 2026-12-25 01:23 ✓ (ánimo 😊 28,8 %) |
 | Ideas de humor | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 00:45 ✓ |
 | Sala de guionistas (Earl) | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 15:31 ✓ |
 
 ## Vídeos del día (humor)
 
+- 25-12 (08:45) · **Ayer salieron los 12 huecos** de los dos canales (Earl 15 posts enviados; ORYNAX 6 de 6). ⚠️ YouTube de ORYNAX 18:00 rebotó por el tope de Buffer y salió a las 23:41. Lote de hoy fijado en los dos canales (sale a las 09:03). `_produced.json` sigue sin los del 23–24-12.
 - 24-12 (13:45) · **12 de 12 huecos programados** en los dos canales (pruebas lanzadas a mano pese a `PAUSA_PRUEBAS`). Earl 19:00 y 21:30 con YouTube directo por API; hashtags ya correctos. ORYNAX 13:00 ✓ enviada. `_produced.json` sigue sin registrar los del 23–24-12.
 - 24-12 (08:50) · **Ayer salieron los 12 huecos** (Earl 3 pruebas + 3 de verdad; ORYNAX 3 + 3) tras relanzarlos a mano. ⚠️ Earl 19:00 Nochebuena con hashtags viejos; ORYNAX 18:00 salió a las 18:59; los 6 de ORYNAX del 23-12 sin registrar en `_produced.json` (23:00 coro sin confirmar). `PAUSA_PRUEBAS` sigue en los dos canales. Hoy Earl: borracho (19:00) y móvil perdido (21:30) con hoja aprobada.
 - 23-12 (13:45) · **Luis paró las pruebas a las 10:01** (PAUSA_PRUEBAS en los dos canales; Earl 14:00 pavo y ORYNAX 13:00 apagón cancelados y borrados de Buffer; Costco y cita ya habían fallado en el render). **Vídeos de verdad de hoy aparcados**, guiones pendientes de su aprobación. Buffer de Earl vacío hoy. Siguen abiertos: Earl 00:00 timbre sin publicar y YouTube de ORYNAX 20:30 sin enlace.
