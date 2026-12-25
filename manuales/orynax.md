@@ -25,6 +25,8 @@ Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.
   y si hay dato real o no los decide en cada vídeo `python -m cutaway.engine.experiments plan` del motor (`cutaway/experiments.json`).
   Ya no son obligatorios el clímax primero, los 55–100 palabras, la pregunta final ni el «Real fact». Las ideas propuestas deben ser
   variadas en formato y mecánica de chiste.
+- **Duración (Luis, 25-12-2026, NORMAS.md §18 del motor; manda sobre los 15–45 s del 14-12):** 40–60 s (100–160 palabras), premisa que le
+  pasa a todo el mundo y el absurdo como consecuencia, un motivo para comentar dentro del vídeo y nunca la misma premisa que Earl.
 - Un remate en cada frase. Primera frase corta (≤12 palabras).
 - Si lleva pregunta final: abierta, **nunca de dos opciones**. Si lleva dato real: con fuente y que tenga que ver con la historia.
 - Escenarios 3D de dibujos hechos para la historia, completos (4 paredes, techo, exteriores), sin repetir los de los 3 vídeos de humor anteriores.
@@ -44,7 +46,7 @@ Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.
   (hay una idea lista en `guiones/propuestos/orynax/2026-12-15.json`).
   [Tuck & Pocket, 184 k vistas, 74 likes por mil](https://www.youtube.com/shorts/J84Y1iTVCJg)
 - 2026-12-16 · **Dos aprendizajes comunes con Earl** (detalle y cifras en `manuales/mayday-atlas.md`): abrir con «gesto mínimo → consecuencia enorme» en
-  una frase ([puerta](https://www.youtube.com/shorts/JjsPol_2U18), 850 visitas en unas 5 h) y no pasar de ~32 s salvo experimento a propósito
+  una frase ([puerta](https://www.youtube.com/shorts/JjsPol_2U18), 850 visitas en unas 5 h) y no pasar de ~32 s salvo experimento a propósito (**superado el 25-12-2026 por la norma de Luis: 40–60 s**)
   ([mamá contra la app](https://www.youtube.com/shorts/ceVKBRlgoys), 37 s, 334 visitas, la más floja del canal en humor).
 - 2026-12-16 · **En TikTok, comparar por segundos vistos, no por porcentaje** (cifras en `manuales/mayday-atlas.md`): los vídeos de 16, 23 y 30 s
   retienen 5,3–5,6 s por igual. [Guerra de nieve](https://www.youtube.com/shorts/wW3rNJkVeyU)

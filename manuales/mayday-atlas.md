@@ -106,6 +106,7 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
 - 2026-12-16 · **Pasar de 35 s está saliendo caro en YouTube.** De los vídeos de humor con cifra desde el 13-12, los dos únicos de más de 35 s
   son los dos peores: megadiscoteca (35 s) 303 visitas y mamá contra la app (37 s, ORYNAX) 334 en sus primeras horas; los de 15 a 32 s están entre 712 y 1.188.
   Son dos vídeos y los dos llevan música `club`. La duración sigue siendo un experimento (15–45 s): pasar de 32 s solo a propósito y medirlo.
+  **Superado el 25-12-2026 por la norma de Luis (NORMAS.md §18 del motor): 40–60 s (100–160 palabras); los que saltan duran 34–61 s.**
   [Megadiscoteca](https://www.youtube.com/shorts/UHlrVjuIQNI)
 - 2026-12-16 · **Lógica de tacaño con final circular:** por no pagar una tarifa pequeña, el protagonista sufre una odisea de años y al final le
   cobran la misma tarifa. El primer fotograma es la cifra (la báscula marcando 51 lb). Encaja con la sátira de EE. UU. y con Earl, que pierde por

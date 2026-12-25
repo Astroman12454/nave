@@ -94,7 +94,7 @@ contra grupos), exagerado, que habla de tú al espectador con un remate en cada 
 (¿qué pasaría si…?) llevando una situación absurda al extremo, pero desde el 14-12-2026 Luis quiere PROBAR DE TODO para encontrar
 lo que se hace viral: formatos distintos (tutorial falso, top 3, anuncio falso, diario de Earl por días, reglas absurdas de un sitio,
 POV, historia en orden…), entradas distintas (el clímax primero, en mitad de la acción, una pregunta absurda, una afirmación imposible,
-«POV: …»), finales distintos (giro, bucle que enlaza con el principio, corte seco, callback, pregunta), duraciones de 15 a 45 s, con o sin
+«POV: …»), finales distintos (giro, bucle que enlaza con el principio, corte seco, callback, pregunta), duración de 40 a 60 s (norma de Luis del 25-12-2026: premisa que le pasa a todo el mundo y el absurdo como consecuencia), con o sin
 dato real. Voz rápida y cortes secos.
 
 NORMAS FIJAS DE LUIS:
