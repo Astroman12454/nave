@@ -4,8 +4,8 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | OK | 2026-12-25 10:00 ✓ |
-| Analista | OK | 2026-12-25 10:02 ✓ (6 vídeos) |
+| Explorador | OK | 2026-12-26 09:39 ✓ |
+| Analista | OK | 2026-12-26 09:41 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe nunca; desde el 21-12 ya no escribe ideas ni guiones — revisar el Mac | — |
 | Estadístico | OK | 2026-12-26 01:16 ✓ (ánimo 😊 31,5 %) |
@@ -14,6 +14,7 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 ## Vídeos del día (humor)
 
+- 26-12 (13:45) · **12 de 12 huecos programados** en los dos canales (vídeos de 51–55 s). El lote de las 09:03 necesitó relanzamientos (control «render del commit aprobado» y pruebas del motor), sin 401 de Buffer. ⚠️ `motor-sync` de ORYNAX en rojo: un test rechaza el `hashtag_set` del episodio de la basura.
 - 26-12 (08:45) · **Ayer salieron los 12 huecos** de los dos canales (Earl 15 posts enviados, YouTube por API; ORYNAX 6 de 6 con YouTube por Buffer: el tope no saltó). `_produced.json` de Earl ya registra los del 25-12. Lote de hoy fijado en los dos canales (09:03).
 - 25-12 (13:45) · **12 de 12 huecos programados** en los dos canales. Earl: Buffer dio 401 en las 6 producciones de la mañana (YouTube salió por la API); tras reconectar, IG/TikTok quedaron programados. ORYNAX: producciones caídas por un test del motor (ya arreglado) y relanzadas solo para publicar. ⚠️ Posible tope de YouTube en ORYNAX a las 20:30 y 23:00. Manuales: la duración pasa a 40–60 s (norma de Luis §18).
 - 25-12 (08:45) · **Ayer salieron los 12 huecos** de los dos canales (Earl 15 posts enviados; ORYNAX 6 de 6). ⚠️ YouTube de ORYNAX 18:00 rebotó por el tope de Buffer y salió a las 23:41. Lote de hoy fijado en los dos canales (sale a las 09:03). `_produced.json` sigue sin los del 23–24-12.
