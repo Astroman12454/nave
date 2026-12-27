@@ -8,12 +8,13 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 | Analista | OK | 2026-12-26 09:41 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe nunca; desde el 21-12 ya no escribe ideas ni guiones — revisar el Mac | — |
-| Estadístico | OK | 2026-12-26 01:16 ✓ (ánimo 😊 31,5 %) |
+| Estadístico | OK | 2026-12-27 00:47 ✓ (ánimo 😊 32,4 %) |
 | Ideas de humor | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 00:45 ✓ |
 | Sala de guionistas (Earl) | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 15:31 ✓ |
 
 ## Vídeos del día (humor)
 
+- 🔴 27-12 (08:50) · **Ayer salieron los 12 huecos** de los dos canales (Earl YouTube por API; ORYNAX 3 redes por Buffer). **El lote de hoy no está fijado** en ninguno de los dos (`_lote.json` con fecha del 26): a las 09:03 no se lanzará nada aunque los 12 guiones ya están escritos. `motor-sync` de ORYNAX otra vez en verde.
 - 26-12 (13:45) · **12 de 12 huecos programados** en los dos canales (vídeos de 51–55 s). El lote de las 09:03 necesitó relanzamientos (control «render del commit aprobado» y pruebas del motor), sin 401 de Buffer. ⚠️ `motor-sync` de ORYNAX en rojo: un test rechaza el `hashtag_set` del episodio de la basura.
 - 26-12 (08:45) · **Ayer salieron los 12 huecos** de los dos canales (Earl 15 posts enviados, YouTube por API; ORYNAX 6 de 6 con YouTube por Buffer: el tope no saltó). `_produced.json` de Earl ya registra los del 25-12. Lote de hoy fijado en los dos canales (09:03).
 - 25-12 (13:45) · **12 de 12 huecos programados** en los dos canales. Earl: Buffer dio 401 en las 6 producciones de la mañana (YouTube salió por la API); tras reconectar, IG/TikTok quedaron programados. ORYNAX: producciones caídas por un test del motor (ya arreglado) y relanzadas solo para publicar. ⚠️ Posible tope de YouTube en ORYNAX a las 20:30 y 23:00. Manuales: la duración pasa a 40–60 s (norma de Luis §18).

@@ -125,3 +125,8 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   más flojos de su canal (Earl: índice 0,66 con 2 vídeos, ~670 visitas en YouTube y 9 % visto en TikTok, frente a 1,00 en segunda y 1,10 en
   primera; ORYNAX: 0,57). Pocos vídeos y mezclado con la duración: se mantiene como experimento, no como norma.
   [Megaclub](https://youtube.com/shorts/UHlrVjuIQNI) · [Playhouse](https://www.youtube.com/shorts/qxZ27-BE2kQ)
+- 2026-12-27 · **Los de 40–60 s ya rinden más en Instagram (confirma la norma §18 de Luis, no la cambia):** en el informe de experimentos
+  de Earl la banda `xlong` saca índice 1,26 (n=12) y una mediana de **1.415 visitas en Instagram** frente a 157 de los cortos (n=7), con
+  21,8 s vistos frente a 8,2. En TikTok el % baja (13,7 %) pero los segundos vistos suben (5,4 s): medir por segundos. Abrir en plena acción
+  (`mid_action`) sigue arriba en los dos canales (Earl 1,25 con 16 vídeos; ORYNAX 1,37 con 10). Lo peor medido: `object_closeup` (0,51) y el avance `teaser` (0,65).
+  [Borracho a la carrera, 2.645 en YouTube y 1.550 en IG](https://youtube.com/shorts/rTFtda57wnk) · [Móvil perdido](https://youtube.com/shorts/uhfMi1Oem_Y)
