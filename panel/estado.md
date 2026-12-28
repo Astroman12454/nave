@@ -4,8 +4,8 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | OK | 2026-12-27 09:50 ✓ |
-| Analista | OK | 2026-12-27 09:54 ✓ (6 vídeos) |
+| Explorador | OK | 2026-12-28 10:49 ✓ |
+| Analista | OK | 2026-12-28 10:55 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe nunca; desde el 21-12 ya no escribe ideas ni guiones — revisar el Mac | — |
 | Estadístico | OK | 2026-12-28 01:02 ✓ (ánimo 😊 34,0 %) |
@@ -14,6 +14,7 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 ## Vídeos del día (humor)
 
+- 28-12 (13:45) · **12 de 12 huecos programados** en los dos canales. Earl: lo de YouTube de la mañana ya está resuelto (Luis): 19:00 pasa a «la ex y el castillo» (3 redes, YouTube por API), el toro mecánico se va a mañana 19:00, y 21:30 y 00:00 llevan ya la versión nueva en YouTube. ORYNAX: el lote de las 09:01 grabó las voces y los 4 que faltaban quedaron programados (YouTube por Buffer). TikTok: 4 al día por canal.
 - 🔴 28-12 (08:45) · **Ayer salieron los 12 huecos** de los dos canales. Hoy Earl 6/6 programados desde anoche (pruebas 14:00 y 16:00 solo IG por el tope de TikTok); ⚠️ los 3 YouTube de Earl de hoy son la versión anterior (subida por API el 27-12). ORYNAX 2/6 programados, los otros 4 esperan la voz del lote de las 09:01. 🔴 **TikTok casi a cero en los dos canales desde el 25-12** (0–7 visitas por vídeo); Instagram, en cambio, ~1.500.
 - 27-12 (13:45) · **Lote lanzado a mano a las 12:28** (la 1.ª tanda falló en los dos canales y se relanzó tras arreglar el motor). **10 de 12 programados**; ORYNAX 13:00 ya enviada. 🔄 Earl 19:00 «The Cookout» y ORYNAX 23:00 «You too» aún en render.
 - 🔴 27-12 (08:50) · **Ayer salieron los 12 huecos** de los dos canales (Earl YouTube por API; ORYNAX 3 redes por Buffer). **El lote de hoy no está fijado** en ninguno de los dos (`_lote.json` con fecha del 26): a las 09:03 no se lanzará nada aunque los 12 guiones ya están escritos. `motor-sync` de ORYNAX otra vez en verde.
