@@ -130,3 +130,10 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   21,8 s vistos frente a 8,2. En TikTok el % baja (13,7 %) pero los segundos vistos suben (5,4 s): medir por segundos. Abrir en plena acción
   (`mid_action`) sigue arriba en los dos canales (Earl 1,25 con 16 vídeos; ORYNAX 1,37 con 10). Lo peor medido: `object_closeup` (0,51) y el avance `teaser` (0,65).
   [Borracho a la carrera, 2.645 en YouTube y 1.550 en IG](https://youtube.com/shorts/rTFtda57wnk) · [Móvil perdido](https://youtube.com/shorts/uhfMi1Oem_Y)
+- 2026-12-29 · **Las ideas que da Luis rompen el techo de YouTube (×5–10 la base de ~1.000):** «The Cookout» (idea de Luis del 26-12,
+  historia por días con vecinos con cara propia) lleva **10.488 visitas** y 187 likes en ~2 días; «La ex y el castillo» (recreación del
+  vídeo que pasó Luis el 28-12) **6.781** en un día; «The Quarter» (recreación de otro vídeo de Luis) **4.947**. Los tres parten de algo que
+  le pasa a todo el mundo (mudarse, la ex que vuelve, perder una moneda) y llevan un detalle para comentar dentro (sudadera en el porche,
+  moneda en la gorra). Va en la línea de §18 (premisa reconocible + segunda parte de lo que salte): las producciones ya preparan las segundas
+  partes de la ex y de la barbacoa (guiones del 30-12). Seguir con recreaciones de los vídeos que mande Luis.
+  [The Cookout](https://youtube.com/shorts/u9rxqy8L13k) · [La ex y el castillo](https://youtube.com/shorts/j5DUW3gAFTk) · [The Quarter](https://www.youtube.com/shorts/CL8E1yY88xI)
