@@ -142,3 +142,9 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   juzgar un vídeo de YouTube antes de las 36 h. En Instagram y TikTok el mismo vídeo saca lo de siempre (1.637 y 341), así que lo que pega es
   la premisa en YouTube, no el montaje. Las segundas partes de la ex (30-12: catapulta, «le dio like», el club de los ex en ORYNAX) son la
   prueba buena de §18: si una sigue por encima de 5.000, la ex es serie. [La ex y el castillo](https://youtube.com/shorts/j5DUW3gAFTk)
+- 2026-12-30 · **Escalada «cada vez el doble» con un contador fijo en pantalla:** dos de los cuatro virales del día en EE. UU. son la misma
+  máquina: algo se duplica en cada plano (2 FT → 4 → 8 … → 1.024; cada ficha de dominó ×2 hasta la Luna) y un número grande arriba marca el
+  paso sin gastar narración; el sitio cambia con la escala (piscina → parking → el pueblo desde el aire) y un secundario suelta una norma
+  ridícula en pleno caos («No running!»). Para Earl, solo sobre una molestia cotidiana (la factura, la cola, la propina, la lista de la
+  compra que se duplica) y con el contador como rótulo, nunca en POV continuo. [Olas ×2, 1,07 M](https://www.youtube.com/shorts/PjJSBR2DSpg) ·
+  [Dominó ×2, 621 k](https://www.youtube.com/shorts/qsBb_BZs_Cg)

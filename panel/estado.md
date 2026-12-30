@@ -4,8 +4,8 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | OK | 2026-12-29 10:36 ✓ |
-| Analista | OK | 2026-12-29 10:43 ✓ (6 vídeos) |
+| Explorador | OK | 2026-12-30 10:20 ✓ |
+| Analista | OK | 2026-12-30 10:25 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe nunca; desde el 21-12 ya no escribe ideas ni guiones — revisar el Mac | — |
 | Estadístico | OK | 2026-12-30 02:24 ✓ (ánimo 🙂 24 %; Earl pasa las 100.000 visitas) |
@@ -14,6 +14,7 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 ## Vídeos del día (humor)
 
+- 30-12 (13:45) · **Todo lo que debía salir hasta ahora ha salido** (Earl: 00:00 + madrugada 03:00/06:00/09:00 + YouTube del vecino por la API a las 12:49; ORYNAX: madrugada 03:00/06:00/09:00 + TikTok de la compra borracha 11:59). Ayer «Retirement home» y «Lunch bank» de ORYNAX **confirmados** en IG + TikTok. Resto del día programado en los dos canales, nada en error. El lote del 31-12 ya se lanzó hoy a las 11:18 en los dos canales.
 - 🎉 30-12 (08:45) · **Ayer salieron los 3 de Earl en las 3 redes** y «La servilleta» de ORYNAX; «Retirement home» y «Lunch bank» (IG + TikTok) sin confirmar. **La ex y el castillo: 25.720 visitas en YouTube**; Earl pasa las 100.000. Nueva madrugada (03:00, 06:00, 09:00) con los ya hechos: 2 enviados. Hoy, lote de los dos canales a las 09:01. ⚠️ Lectura de Buffer de ORYNAX falla (ficha renombrada).
 - 29-12 (13:45) · **Hoy 6 de 6 huecos con algo programado.** Luis adelantó a hoy en ORYNAX «Retirement home» (18:00) y «Lunch bank» (23:00) solo en IG + TikTok; su YouTube sigue el 30-12. Earl 3/3 sin cambios. Mañana ORYNAX solo tiene IG + TikTok a las 23:00. Sin pruebas.
 - 🎉 29-12 (08:45) · **Ayer salieron los 12 huecos** de los dos canales. YouTube de Earl despega: The Cookout 10.488, la ex 6.781, la moneda 4.947 (+51 suscriptores). TikTok vuelve a 220–700 en los del 27-12. Hoy Earl 3/3 programados; ⚠️ ORYNAX solo 20:30 (18:00 y 23:00 sin episodio); sin pruebas hoy en ninguno.
