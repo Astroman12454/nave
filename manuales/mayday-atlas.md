@@ -137,3 +137,8 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   moneda en la gorra). Va en la línea de §18 (premisa reconocible + segunda parte de lo que salte): las producciones ya preparan las segundas
   partes de la ex y de la barbacoa (guiones del 30-12). Seguir con recreaciones de los vídeos que mande Luis.
   [The Cookout](https://youtube.com/shorts/u9rxqy8L13k) · [La ex y el castillo](https://youtube.com/shorts/j5DUW3gAFTk) · [The Quarter](https://www.youtube.com/shorts/CL8E1yY88xI)
+- 2026-12-30 · **«La ex y el castillo» es el primer vídeo que salta de verdad: 25.720 visitas y 421 likes en YouTube en ~1,5 días**
+  (6.781 → 25.720 en 15 h; luego se para, como The Cookout a los ~10.700). El salto llega entre las 12 y las 36 h, no en la primera hora: no
+  juzgar un vídeo de YouTube antes de las 36 h. En Instagram y TikTok el mismo vídeo saca lo de siempre (1.637 y 341), así que lo que pega es
+  la premisa en YouTube, no el montaje. Las segundas partes de la ex (30-12: catapulta, «le dio like», el club de los ex en ORYNAX) son la
+  prueba buena de §18: si una sigue por encima de 5.000, la ex es serie. [La ex y el castillo](https://youtube.com/shorts/j5DUW3gAFTk)
