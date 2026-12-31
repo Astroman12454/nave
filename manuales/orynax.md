@@ -52,6 +52,10 @@ Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.
   retienen 5,3–5,6 s por igual. [Guerra de nieve](https://www.youtube.com/shorts/wW3rNJkVeyU)
 - 2026-12-20 · **Narrar en «you» o «I», no en tercera persona** (común con Earl, cifras en `manuales/mayday-atlas.md`): el único de Rocco en
   tercera persona es el más flojo en índice (0,57; 6,9 % visto en TikTok). [Mamá contra la app](https://www.youtube.com/shorts/ceVKBRlgoys)
+- 2026-12-31 · **Las pruebas de madrugada en Madrid triplican TikTok (a vigilar, n=3):** las de las 03:00, 06:00 y 09:00 del 30-12
+  (noche en EE. UU.) sacan 694–731 visitas en TikTok frente a las ~230–250 de siempre a media tarde, con Instagram igual (400–2.000).
+  En Earl no se repite (TikTok a 0–56, otro problema), así que aún no es norma: si los próximos 3 de madrugada siguen por encima de 500,
+  proponer a Luis mover una salida de TikTok de ORYNAX a esa franja. [Cat on you](https://www.instagram.com/reel/DhjiERihkKK/)
 
 ## Archivo: aprendizajes de virales de terror (hasta el 13-12-2026)
 

@@ -8,12 +8,13 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 | Analista | OK | 2026-12-30 10:25 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe nunca; desde el 21-12 ya no escribe ideas ni guiones — revisar el Mac | — |
-| Estadístico | OK | 2026-12-30 02:24 ✓ (ánimo 🙂 24 %; Earl pasa las 100.000 visitas) |
+| Estadístico | OK | 2026-12-31 02:09 ✓ (ánimo 🙂 24,5 %; Earl 121.130 visitas y 98 suscriptores) |
 | Ideas de humor | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 00:45 ✓ |
 | Sala de guionistas (Earl) | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 15:31 ✓ |
 
 ## Vídeos del día (humor)
 
+- 🎉 31-12 (08:50) · **Ayer salió todo** en los dos canales (Earl 3/3 + pruebas + madrugada; ORYNAX 3/3 + pruebas + «Hot plate» a las 03:00). **«El vecino y la escalera» de Earl: 6.473 visitas en YouTube en ~8 h.** Nochevieja: los dos canales reordenaron lo programado a las 03:04; los vídeos de esta noche (Earl 19:00/21:30/00:00, ORYNAX 23:00 y 2 pruebas) salen del lote de las 09:01. ⚠️ TikTok de Earl a 0 desde el 30-12; lectura de estado de Earl falla por una ficha renombrada (motor).
 - 30-12 (13:45) · **Todo lo que debía salir hasta ahora ha salido** (Earl: 00:00 + madrugada 03:00/06:00/09:00 + YouTube del vecino por la API a las 12:49; ORYNAX: madrugada 03:00/06:00/09:00 + TikTok de la compra borracha 11:59). Ayer «Retirement home» y «Lunch bank» de ORYNAX **confirmados** en IG + TikTok. Resto del día programado en los dos canales, nada en error. El lote del 31-12 ya se lanzó hoy a las 11:18 en los dos canales.
 - 🎉 30-12 (08:45) · **Ayer salieron los 3 de Earl en las 3 redes** y «La servilleta» de ORYNAX; «Retirement home» y «Lunch bank» (IG + TikTok) sin confirmar. **La ex y el castillo: 25.720 visitas en YouTube**; Earl pasa las 100.000. Nueva madrugada (03:00, 06:00, 09:00) con los ya hechos: 2 enviados. Hoy, lote de los dos canales a las 09:01. ⚠️ Lectura de Buffer de ORYNAX falla (ficha renombrada).
 - 29-12 (13:45) · **Hoy 6 de 6 huecos con algo programado.** Luis adelantó a hoy en ORYNAX «Retirement home» (18:00) y «Lunch bank» (23:00) solo en IG + TikTok; su YouTube sigue el 30-12. Earl 3/3 sin cambios. Mañana ORYNAX solo tiene IG + TikTok a las 23:00. Sin pruebas.

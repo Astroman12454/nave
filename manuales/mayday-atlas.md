@@ -148,3 +148,8 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   ridícula en pleno caos («No running!»). Para Earl, solo sobre una molestia cotidiana (la factura, la cola, la propina, la lista de la
   compra que se duplica) y con el contador como rótulo, nunca en POV continuo. [Olas ×2, 1,07 M](https://www.youtube.com/shorts/PjJSBR2DSpg) ·
   [Dominó ×2, 621 k](https://www.youtube.com/shorts/qsBb_BZs_Cg)
+- 2026-12-31 · **«Cada vez más grande» con un objeto que cambia en cada plano también pega en YouTube sin la ex:** «El vecino y la escalera»
+  (pide la escalera, luego la parrilla, el sofá, el perro, la casa) lleva 6.473 visitas en YouTube unas 8 h después de subirse por la API,
+  ya más que cualquier vídeo de Earl que no sea de la ex o The Cookout. Encaja con los experimentos: escalada es la mecánica que más
+  retiene (índice 1,49, n=24) y los de más de 60 s van primero en duración (1,41, n=27). Repetir la estructura «una cosa más cada plano»
+  sobre algo del barrio o de la familia, con el objeto nuevo siempre a la vista. [El vecino y la escalera](https://youtube.com/shorts/jk-kfhNIsWY)
