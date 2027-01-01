@@ -4,8 +4,8 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | OK | 2026-12-31 10:26 ✓ |
-| Analista | OK | 2026-12-31 10:28 ✓ (6 vídeos) |
+| Explorador | OK | 2027-01-01 10:46 ✓ |
+| Analista | OK | 2027-01-01 10:51 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe nunca; desde el 21-12 ya no escribe ideas ni guiones — revisar el Mac | — |
 | Estadístico | OK | 2027-01-01 02:27 ✓ (ánimo 😊 26 %; Earl 143.726 visitas y 106 suscriptores) |
@@ -14,6 +14,7 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 ## Vídeos del día (humor)
 
+- 1-01 (13:45) · **Todo lo que debía salir hasta ahora ha salido** (Earl 4 posts enviados, entre ellos «la ex y Gary» en YouTube por Buffer a las 12:59; ORYNAX «Quiet» IG+TikTok y 2 TikTok de madrugada). Resto del día programado en los dos canales, 0 en error. ORYNAX cubre YouTube hoy con los aplazados (Hot plate 18:14, Lunch bank 20:40, I'm fine 23:40). ✅ «Pruebas del motor» otra vez en verde. ⚠️ Ningún canal tiene lote para el 2-01 (`_lote.json` del 31-12).
 - 🎉 1-01 (08:50) · **Nochevieja salió entera en los dos canales** (Earl 3/3 y ORYNAX 3/3 en las 3 redes; 16 posts de Earl enviados, 0 en error). **Earl pasa las 100.000 visitas (143.726)**; «El vecino y la escalera» 18.175 en YouTube. Hoy Earl hecho y programado (ganso, mahjong, bañera; YouTube de «Tijeras» a las 21:30). ⚠️ «Pruebas del motor» en rojo en los dos canales (`toon_datebistro`, persona atraviesa mesa).
 - 31-12 (13:50) · **Nochevieja lista en los dos canales**: los 3 de Earl (19:00, 21:30, 00:00) y «Two midnights» de ORYNAX (23:00) están hechos y programados; nada en error. Lo de la mañana ha salido: Earl «términos», 2 pruebas y «el viaje a casa» en YouTube por la API; ORYNAX «Under the bed» y las 2 pruebas del lote (rehechas tras fallar el QA: ⚠️ sin apuntar en `_produced.json`). El TikTok de Earl «a cero» son datos viejos de Buffer, no la cuenta.
 - 🎉 31-12 (08:50) · **Ayer salió todo** en los dos canales (Earl 3/3 + pruebas + madrugada; ORYNAX 3/3 + pruebas + «Hot plate» a las 03:00). **«El vecino y la escalera» de Earl: 6.473 visitas en YouTube en ~8 h.** Nochevieja: los dos canales reordenaron lo programado a las 03:04; los vídeos de esta noche (Earl 19:00/21:30/00:00, ORYNAX 23:00 y 2 pruebas) salen del lote de las 09:01. ⚠️ TikTok de Earl a 0 desde el 30-12; lectura de estado de Earl falla por una ficha renombrada (motor).

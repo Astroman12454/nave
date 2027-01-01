@@ -159,3 +159,7 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   reconocible (la ex, el vecino que pide prestado) que sube la apuesta en cada plano. Encaja con la norma §18 de Luis (1 de cada 3 sobre un
   tipo de persona que se comparte); no la cambia: de esos, elegir primero los que permiten escalada con objeto a la vista (el suegro, la
   compañera de piso, el jefe…). [El vecino y la escalera](https://youtube.com/shorts/jk-kfhNIsWY) · [La ex y el castillo](https://youtube.com/shorts/j5DUW3gAFTk)
+- 2027-01-01 (tarde) · **La pregunta absurda como entrada se queda corta frente a empezar en plena acción, ya con volumen:** en producción,
+  `mid_action` 1,18 de índice con 36 vídeos (TikTok ~12 s vistos, IG 51 % visto) frente a `absurd_question` 0,72 con 12 vídeos (TikTok ~4 s,
+  IG 38 %). La pregunta «What if…» puede ir en el TÍTULO, pero el fotograma 0 enseña la situación ya en marcha (encaja con NORMAS §2 de Luis).
+  Fuente: `python -m cutaway.engine.experiments report` del 1-01, cifras de las 06:23 UTC.
