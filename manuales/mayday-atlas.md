@@ -153,3 +153,9 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   ya más que cualquier vídeo de Earl que no sea de la ex o The Cookout. Encaja con los experimentos: escalada es la mecánica que más
   retiene (índice 1,49, n=24) y los de más de 60 s van primero en duración (1,41, n=27). Repetir la estructura «una cosa más cada plano»
   sobre algo del barrio o de la familia, con el objeto nuevo siempre a la vista. [El vecino y la escalera](https://youtube.com/shorts/jk-kfhNIsWY)
+- 2027-01-01 · **Confirmado: «alguien de tu vida se pasa de la raya» + escalada es lo único que rompe el techo de YouTube:** «El vecino y
+  la escalera» pasa de 6.473 a 18.175 visitas en un día (~1,5 días desde la subida) y se pone con «La ex y el castillo» (25.673, 421 likes):
+  son los dos únicos vídeos de Earl por encima de 11.000 y el canal gana +22.596 visitas en un día (143.726). Los dos son una persona
+  reconocible (la ex, el vecino que pide prestado) que sube la apuesta en cada plano. Encaja con la norma §18 de Luis (1 de cada 3 sobre un
+  tipo de persona que se comparte); no la cambia: de esos, elegir primero los que permiten escalada con objeto a la vista (el suegro, la
+  compañera de piso, el jefe…). [El vecino y la escalera](https://youtube.com/shorts/jk-kfhNIsWY) · [La ex y el castillo](https://youtube.com/shorts/j5DUW3gAFTk)

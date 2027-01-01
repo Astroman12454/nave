@@ -56,6 +56,11 @@ Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.
   (noche en EE. UU.) sacan 694–731 visitas en TikTok frente a las ~230–250 de siempre a media tarde, con Instagram igual (400–2.000).
   En Earl no se repite (TikTok a 0–56, otro problema), así que aún no es norma: si los próximos 3 de madrugada siguen por encima de 500,
   proponer a Luis mover una salida de TikTok de ORYNAX a esa franja. [Cat on you](https://www.instagram.com/reel/DhjiERihkKK/)
+- 2027-01-01 · **La ex también es el mejor tema de Rocco, pero YouTube sigue en su techo de ~1.000:** «Exes club» es el vídeo de Rocco con
+  más Instagram de la semana (2.338) y más YouTube (1.217); «Ex avocado», 982. En cambio, 8 de los 10 mejores de la semana en YouTube
+  quedan en 980–1.220 y ninguno salta como los de Earl (la ex 25.673, el vecino 18.175), que además llevan escalada plano a plano.
+  Probar en Rocco un tipo de persona que se comparte CON escalada (una cosa más cada plano), sin repetir la premisa de Earl (norma §18 de
+  Luis: nunca la misma premisa en los dos canales). [Exes club](https://www.youtube.com/shorts/OyBfImWSTm4)
 
 ## Archivo: aprendizajes de virales de terror (hasta el 13-12-2026)
 
