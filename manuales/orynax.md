@@ -62,6 +62,11 @@ Mismas normas de humor que el motor común (CLAUDE.md y `cutaway/EPISODE_FORMAT.
   Probar en Rocco un tipo de persona que se comparte CON escalada (una cosa más cada plano), sin repetir la premisa de Earl (norma §18 de
   Luis: nunca la misma premisa en los dos canales). [Exes club](https://www.youtube.com/shorts/OyBfImWSTm4)
 
+- 2027-01-02 · **Rocco: empezar en plena acción rinde más que el gesto grande del fotograma 0:** en producción, `mid_action` 1,51 de índice
+  con 32 vídeos (TikTok ~17 s vistos) frente a `action_open` 0,91 con 15 (TikTok ~6 s); y los de más de 60 s (`xlong`) también 1,51 (n=26).
+  Igual que en Earl: la situación entera ya en marcha desde el segundo 0 (NORMAS §2), no una pose de impacto suelta. Fuente: `experiments
+  report` de ORYNAX del 2-01.
+
 ## Archivo: aprendizajes de virales de terror (hasta el 13-12-2026)
 
 No se aplican al humor; se guardan por si Luis vuelve al terror.

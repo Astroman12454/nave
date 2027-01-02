@@ -163,3 +163,7 @@ Shorts en **inglés**. Público objetivo: **Estados Unidos**.
   `mid_action` 1,18 de índice con 36 vídeos (TikTok ~12 s vistos, IG 51 % visto) frente a `absurd_question` 0,72 con 12 vídeos (TikTok ~4 s,
   IG 38 %). La pregunta «What if…» puede ir en el TÍTULO, pero el fotograma 0 enseña la situación ya en marcha (encaja con NORMAS §2 de Luis).
   Fuente: `python -m cutaway.engine.experiments report` del 1-01, cifras de las 06:23 UTC.
+- 2027-01-02 · **Música `comedy` frente a `stadium`/`club`, ya con volumen:** en producción, `comedy` saca 1,52 de índice con 24 vídeos
+  (TikTok ~17 s vistos y 31 % visto) y `mystery` 0,98 (10), mientras `stadium` se queda en 0,72 (12) y `club` en 0,75 (7), con TikTok en ~4 s.
+  Ojo: va muy junto con la escalada (los de escalada llevan casi todos `comedy`), así que no está separado del todo. Mientras tanto, `comedy`
+  como música por defecto y `club`/`stadium` solo cuando el sitio lo pida (discoteca, estadio). Fuente: `experiments report` del 2-01.

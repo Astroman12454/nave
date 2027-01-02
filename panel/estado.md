@@ -4,16 +4,17 @@ Fase actual: **5–6 · Mayday Atlas en automático + objetivos** (12-12-2026). 
 
 | Bot | Estado | Última ejecución |
 | --- | --- | --- |
-| Explorador | OK | 2027-01-01 10:46 ✓ |
+| Explorador | OK | 2027-01-01 10:46 ✓ (hoy ~10:46) |
 | Analista | OK | 2027-01-01 10:51 ✓ (6 vídeos) |
 | Guionista Mayday Atlas | ⏸ En pausa desde 12-12 (solo humor) | 2026-12-20 13:25 ✓ (pausado) |
 | ChatGPT · subjefe | 🔴 Sin ningún informe nunca; desde el 21-12 ya no escribe ideas ni guiones — revisar el Mac | — |
-| Estadístico | OK | 2027-01-01 02:27 ✓ (ánimo 😊 26 %; Earl 143.726 visitas y 106 suscriptores) |
+| Estadístico | OK | 2027-01-02 02:20 ✓ (ánimo 😊 27 %; Earl 153.663 visitas y 111 suscriptores) |
 | Ideas de humor | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 00:45 ✓ |
 | Sala de guionistas (Earl) | ⏸ En pausa desde el 21-12 (los guiones los escribe Claude) | 2026-12-21 15:31 ✓ |
 
 ## Vídeos del día (humor)
 
+- 🎉 2-01 (08:45) · **Ayer salió todo en los dos canales, 0 en error** (Earl 4 YouTube + IG/TikTok; ORYNAX 3 YouTube + 2 pruebas + madrugada). **Earl pasa las 150.000 visitas (153.663)**. Hoy cubiertos los dos: Earl 5 YouTube por la API + 8 IG/TikTok en Buffer; ORYNAX 3 pruebas + 3 YouTube (17:58, 20:48, 23:46). Lotes de hoy (para el 3 y el 4) salen a las 09:01.
 - 1-01 (13:45) · **Todo lo que debía salir hasta ahora ha salido** (Earl 4 posts enviados, entre ellos «la ex y Gary» en YouTube por Buffer a las 12:59; ORYNAX «Quiet» IG+TikTok y 2 TikTok de madrugada). Resto del día programado en los dos canales, 0 en error. ORYNAX cubre YouTube hoy con los aplazados (Hot plate 18:14, Lunch bank 20:40, I'm fine 23:40). ✅ «Pruebas del motor» otra vez en verde. ⚠️ Ningún canal tiene lote para el 2-01 (`_lote.json` del 31-12).
 - 🎉 1-01 (08:50) · **Nochevieja salió entera en los dos canales** (Earl 3/3 y ORYNAX 3/3 en las 3 redes; 16 posts de Earl enviados, 0 en error). **Earl pasa las 100.000 visitas (143.726)**; «El vecino y la escalera» 18.175 en YouTube. Hoy Earl hecho y programado (ganso, mahjong, bañera; YouTube de «Tijeras» a las 21:30). ⚠️ «Pruebas del motor» en rojo en los dos canales (`toon_datebistro`, persona atraviesa mesa).
 - 31-12 (13:50) · **Nochevieja lista en los dos canales**: los 3 de Earl (19:00, 21:30, 00:00) y «Two midnights» de ORYNAX (23:00) están hechos y programados; nada en error. Lo de la mañana ha salido: Earl «términos», 2 pruebas y «el viaje a casa» en YouTube por la API; ORYNAX «Under the bed» y las 2 pruebas del lote (rehechas tras fallar el QA: ⚠️ sin apuntar en `_produced.json`). El TikTok de Earl «a cero» son datos viejos de Buffer, no la cuenta.
